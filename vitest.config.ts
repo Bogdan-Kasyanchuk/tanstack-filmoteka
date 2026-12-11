@@ -17,6 +17,13 @@ export default defineConfig({
         })
     ],
     test: {
+        // Модулі з `@/env.server` розбирають env під час імпорту. Значення тут,
+        // щоб тести не ставили їх через vi.hoisted перед кожним імпортом.
+        // TMDB_API_URL навмисно немає: тести ходять (через MSW) на адресу за замовчуванням.
+        env: {
+            TMDB_API_KEY: 'test-key',
+            APP_URL: 'http://localhost:3000'
+        },
         setupFiles: [
             './tests/setup.ts'
         ],
@@ -28,7 +35,8 @@ export default defineConfig({
                     environment: 'node',
                     include: [
                         'src/**/*.test.ts',
-                        'scripts/**/*.test.ts'
+                        'scripts/**/*.test.ts',
+                        'tests/**/*.test.ts'
                     ]
                 }
             },

@@ -1,0 +1,452 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "id": 1003596,
+      "title": "Месники: Сходження Доктора Дума",
+      "original_language": "en",
+      "original_title": "Avengers: Doomsday",
+      "overview": "У фільмі «Месники: Сходження Доктора Дума» улюблені герої з трьох різних всесвітів опиняться на смертельно небезпечному шляху та зіштовхнуться з загрозою, масштабів якої їм ще ніколи не доводилося зустрічати.",
+      "popularity": 359.5619,
+      "poster_path": "/p9pKlEL13P2sIYB2EFOEQux2umC.jpg",
+      "release_date": "2026-12-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.6,
+      "vote_count": 18,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "genre_ids": [
+        878,
+        12
+      ],
+      "id": 1170608,
+      "title": "Дюна: Частина третя",
+      "original_language": "en",
+      "original_title": "Dune: Part Three",
+      "overview": "Минуло майже два десятиліття відтоді, як Пол Атрід захопив владу в Імперіумі. Тепер він — безжальний Імператор, змушений розплачуватися за своє правління: старі союзники повертаються, з’являються нові жахливі загрози, а в кожній тіні чатує зрада. Переслідуваний видіннями краху Імперії та поверненням коханої, яку він давно втратив, Пол опиняється втягнутим у масштабну змову, у центрі якої — загадкова роль Чані. Вороги стискають кільце, і Пол мусить усвідомити справжню ціну влади та долю тих, кого він любить понад усе.",
+      "popularity": 143.5688,
+      "poster_path": "/xjtDxW0EhBEpHI8U7L8UlzVymoQ.jpg",
+      "release_date": "2026-12-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.261,
+      "vote_count": 23,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 1515392,
+      "title": "Поганий день",
+      "original_language": "en",
+      "original_title": "Bad Day",
+      "overview": "Камерон Діас у головній ролі в комедії про самотню маму, яка намагається виконати маленьку обіцянку, дану доньці, у найгірший день свого життя.",
+      "popularity": 8.4007,
+      "poster_path": "/fIuqHVajQ6xxiPlj2j4sSK3ETo5.jpg",
+      "release_date": "2026-12-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.571,
+      "vote_count": 7,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+      "genre_ids": [
+        18,
+        10768
+      ],
+      "id": 256726,
+      "name": "Епоха гламуру",
+      "original_language": "ko",
+      "original_name": "천천히 강렬하게",
+      "overview": "Друзі зі звичайних родин хапаються за шанс пробитися у блискучий світ корейського шоу-бізнесу 1970-х і завзято торують свій шлях до слави.",
+      "popularity": 10.2042,
+      "poster_path": "/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "first_air_date": "2026-12-11",
+      "softcore": false,
+      "vote_average": 10,
+      "vote_count": 1,
+      "media_type": "tv",
+      "origin_country": [
+        "KR"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "genre_ids": [
+        35,
+        28
+      ],
+      "id": 1625106,
+      "title": "Permafrost",
+      "original_language": "sv",
+      "original_title": "Permafrost",
+      "overview": "",
+      "popularity": 24.3182,
+      "poster_path": "/hZOwusCEIrynmSh8gCWxEWTtWv5.jpg",
+      "release_date": "2026-12-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.5,
+      "vote_count": 6,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+      "genre_ids": [
+        18,
+        80
+      ],
+      "id": 270596,
+      "name": "Убивство Джонбене Ремсі",
+      "original_language": "en",
+      "original_name": "The Murder of JonBenét Ramsey",
+      "overview": "Коли вбивають їхню доньку, Петсі й Джон Ремсі переживають горе й тиск, поки сповнене помилок слідство розвалюється на тлі конфліктів і галасу в ЗМІ.",
+      "popularity": 37.5225,
+      "poster_path": "/q1dCqtHHjm349sNuKCROtcOktN6.jpg",
+      "first_air_date": "2026-12-10",
+      "softcore": false,
+      "vote_average": 6.8,
+      "vote_count": 5,
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "genre_ids": [
+        53
+      ],
+      "id": 1623160,
+      "title": "Від чужого імені",
+      "original_language": "es",
+      "original_title": "En nombre de otro",
+      "overview": "Чоловік приходить до поліції із зізнанням, але згодом розкриває масштабну змову із заплутаною грою, пов'язаною з неможливим убивством.",
+      "popularity": 2.8539,
+      "poster_path": "/gapsRHPfdsuj9QoC7aR6odsHA4R.jpg",
+      "release_date": "2026-12-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 1437511,
+      "title": "Як пограбувати банк",
+      "original_language": "en",
+      "original_title": "How to Rob a Bank",
+      "overview": "Серія зухвалих пограбувань набирає обертів, коли злочинці починають публікувати кадри своїх нальотів у соцмережах. Тепер поліція будь-що прагне вийти на їхній слід.",
+      "popularity": 122.206,
+      "poster_path": "/aItAqR9JoErIeaZjqQIkgWaRLHa.jpg",
+      "release_date": "2026-11-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.4,
+      "vote_count": 149,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "genre_ids": [
+        27,
+        53,
+        878
+      ],
+      "id": 1400940,
+      "title": "Глиноликий",
+      "original_language": "en",
+      "original_title": "Clayface",
+      "overview": "Історія розповідає про моторошне падіння чоловіка: від зірки Голлівуду до одержимого помстою монстра. Це оповідь про втрату ідентичності та людяності, руйнівне кохання і темний бік наукових амбіцій.",
+      "popularity": 233.1029,
+      "poster_path": "/1fgtW0HSA5YuUIYdAImy6PX0Jur.jpg",
+      "release_date": "2026-10-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.71,
+      "vote_count": 918,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "genre_ids": [
+        16,
+        12,
+        14
+      ],
+      "id": 791523,
+      "title": "Диволіс",
+      "original_language": "en",
+      "original_title": "Wildwood",
+      "overview": "У центрі історії — Прю МакКіл та її однокласник Кертіс Мелберг, які вирушають у небезпечну подорож до прихованого магічного лісу неподалік Портленда. Їхня мета — врятувати немовля Мака, брата Прю, якого викрали ворони під проводом загадкової жінки на ім’я Александра.",
+      "popularity": 110.4836,
+      "poster_path": "/uD4uFbafQqlMRwSnR8tUfWfhhna.jpg",
+      "release_date": "2026-10-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.297,
+      "vote_count": 395,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "id": 969681,
+      "title": "Людина-павук: Абсолютно новий день",
+      "original_language": "en",
+      "original_title": "Spider-Man: Brand New Day",
+      "overview": "Минуло чотири роки від подій «Додому шляху немає». Пітер подорослішав і живе в цілковитій самотності, добровільно стерши себе з пам’яті тих, кого любить. Продовжуючи боротися зі злочинністю у Нью-Йорку, який більше не знає його імені, він цілковито присвятив себе захисту міста. Та зі зростанням навантаження тиск на нього лише посилюється, спричиняючи несподівану фізичну трансформацію, що загрожує самому його існуванню. Водночас дивна нова хвиля злочинів призводить до появи одного з наймогутніших ворогів, з якими йому коли-небудь доводилося зіштовхнутися.",
+      "popularity": 209.0899,
+      "poster_path": "/jYctcX3t3sFqrqN6L0XLgvYjNzu.jpg",
+      "release_date": "2026-07-29",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.43,
+      "vote_count": 7506,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "genre_ids": [
+        80,
+        18,
+        9648
+      ],
+      "id": 259909,
+      "name": "Декстер: Воскресіння",
+      "original_language": "en",
+      "original_name": "Dexter: Resurrection",
+      "overview": "Після того як він пережив постріл від свого сина Гаррісона, Декстер прокидається з коми й дізнається, що той зник. У пошуках примирення він вирушає до Нью-Йорка, але поява Батісти повертає привиди минулого. Батько й син мають разом подолати свою темряву, щоб вибратися.",
+      "popularity": 82.1682,
+      "poster_path": "/9AnIXpMp1OsP253eLvYlgIJ3uUR.jpg",
+      "first_air_date": "2025-07-13",
+      "softcore": false,
+      "vote_average": 8.539,
+      "vote_count": 813,
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+      "genre_ids": [
+        12,
+        28,
+        14
+      ],
+      "id": 1368337,
+      "title": "Одіссея",
+      "original_language": "en",
+      "original_title": "The Odyssey",
+      "overview": "Екранізація однойменного епічного твору Гомера, яка описує небезпечну подорож Одіссея додому після Троянської війни, демонструючи його зустрічі з Поліфемом, Сиренами та Цирцеєю і завершуючись возз’єднанням із дружиною Пенелопою.",
+      "popularity": 250.5652,
+      "poster_path": "/zgquGem3SzaeXFtaHxEhVTZSUnJ.jpg",
+      "release_date": "2026-07-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.045,
+      "vote_count": 5962,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "genre_ids": [
+        18,
+        80
+      ],
+      "id": 336108,
+      "name": "Махлярі",
+      "original_language": "pt",
+      "original_name": "Rauls",
+      "overview": "Ґабріель, якому набридли бідність і сімейні борги, піддається спокусі й приєднується до друзів-махлярів, які живуть на широку ногу завдяки онлайн-аферам.",
+      "popularity": 38.8783,
+      "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+      "first_air_date": "2026-12-09",
+      "softcore": false,
+      "vote_average": 4,
+      "vote_count": 4,
+      "media_type": "tv",
+      "origin_country": [
+        "BR"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "genre_ids": [
+        878,
+        18
+      ],
+      "id": 858035,
+      "title": "Клара і Сонце",
+      "original_language": "en",
+      "original_title": "Klara and the Sun",
+      "overview": "Коли Клара знайомиться з Джозі, між ними одразу виникає особливий зв’язок. Джозі має непрості стосунки з матір’ю, а їхню родину переслідує біль втрати. Та щирість, допитливість і безмежна відданість Клари поступово допомагають зцілити сімейні рани та наповнити світ Джозі надією і світлом.",
+      "popularity": 62.8685,
+      "poster_path": "/kwLsznm73qCzvjIdJmHkY1jw0wI.jpg",
+      "release_date": "2026-10-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.949,
+      "vote_count": 68,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+      "genre_ids": [
+        35,
+        28,
+        10751,
+        878
+      ],
+      "id": 1401586,
+      "title": "Їжак Сонік 4",
+      "original_language": "en",
+      "original_title": "Sonic the Hedgehog 4",
+      "overview": "Коли життя в Ґрін-Гіллз, здавалося б, остаточно налагодилось, з’являється загадкова їжачиха Емі, озброєна молотом, із тривожним попередженням: заклятий ворог Соніка, доктор Роботнік, досі живий і має намір переписати історію, щоб захопити світ. Тепер Соніку та його друзям, за підтримки Шедоу, належить вирушити в захопливу й сповнену небезпек подорож крізь час, аби зупинити Роботніка та його нове, на перший погляд непереможне творіння — Метал Соніка!",
+      "popularity": 55.938,
+      "poster_path": "/AeQM6qqlMqloviODrh1X3SRySBF.jpg",
+      "release_date": "2027-03-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "genre_ids": [
+        80,
+        9648,
+        10765,
+        18
+      ],
+      "id": 64840,
+      "name": "시그널",
+      "original_language": "ko",
+      "original_name": "시그널",
+      "overview": "",
+      "popularity": 50.9341,
+      "poster_path": "/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+      "first_air_date": "2016-01-22",
+      "softcore": false,
+      "vote_average": 8.1,
+      "vote_count": 217,
+      "media_type": "tv",
+      "origin_country": [
+        "KR"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 338215,
+      "name": "Бунт",
+      "original_language": "pl",
+      "original_name": "Bunt",
+      "overview": "1989 рік, Польща щойно стала демократичною. Загартований в’язень й амбітний політик мають відвернути кровопролиття у в’язниці в Мроках, де міцно вкорінилися старі порядки.",
+      "popularity": 26.7101,
+      "poster_path": "/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+      "first_air_date": "2026-12-09",
+      "softcore": false,
+      "vote_average": 6.9,
+      "vote_count": 8,
+      "media_type": "tv",
+      "origin_country": [
+        "PL"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/aEk9boVHUed1tnewX2LL2TRXI01.jpg",
+      "genre_ids": [
+        14,
+        10751,
+        28,
+        12
+      ],
+      "id": 1458319,
+      "title": "Як приборкати дракона 2",
+      "original_language": "en",
+      "original_title": "How to Train Your Dragon 2",
+      "overview": "Минуло два роки відтоді, як Гикавка та Беззубик об’єднали людей і драконів, подарувавши острову Берк довгоочікуваний мир. Та прагнення Гикавки досліджувати незвідані землі приводить його до несподіваного відкриття — зустрічі з матір’ю, яку він давно вважав втраченою. Тим часом новий небезпечний ворог збирає військо, щоб зруйнувати встановлений порядок. Тепер Гикавка, Беззубик та їхні друзі стають на захист рідного дому і мають зробити усе, щоб не допустити нової війни між людьми та драконами.",
+      "popularity": 13.666,
+      "poster_path": "/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
+      "release_date": "2027-06-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+      "genre_ids": [
+        80,
+        18
+      ],
+      "id": 331480,
+      "name": "Хто, в біса, такий Гаміш?",
+      "original_language": "en",
+      "original_name": "Who the Hell Is Hamish?",
+      "overview": "В основі серіалу — реальна історія спритного шахрая та його численних жертв, які зрештою вирішили дати йому відсіч. Чарівний і вихований Гаміш обирає новою мішенню Бек — нещодавно розлучену матір трьох синів, яка має доступ до чималого сімейного трастового фонду. Однак жінка починає помічати нестиковки в його розповідях і дивності в поведінці. Те, що спершу здається лише особистими підозрами, поступово переростає у викриття масштабної шахрайської схеми, що охоплює кілька континентів. За попередніми оцінками, її жертвам завдано збитків на понад 70 мільйонів доларів.",
+      "popularity": 11.0843,
+      "poster_path": "/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+      "first_air_date": "2026-12-10",
+      "softcore": false,
+      "vote_average": 5.5,
+      "vote_count": 2,
+      "media_type": "tv",
+      "origin_country": [
+        "AU",
+        "US"
+      ]
+    }
+  ],
+  "total_pages": 500,
+  "total_results": 10000
+}

@@ -1,0 +1,445 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
+      "genre_ids": [
+        10766
+      ],
+      "id": 206559,
+      "origin_country": [
+        "ZA"
+      ],
+      "original_language": "af",
+      "original_name": "Binnelanders",
+      "overview": "",
+      "popularity": 442.1764,
+      "poster_path": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
+      "first_air_date": "2005-10-13",
+      "softcore": false,
+      "name": "Binnelanders",
+      "vote_average": 5.443,
+      "vote_count": 115
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5APjn4LnV5wWk5DXq7ZewT6zzP1.jpg",
+      "genre_ids": [
+        10766
+      ],
+      "id": 291,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "Coronation Street",
+      "overview": "Серіал фокусується на повсякденному житті людей робітничого класу у Везерфілді.",
+      "popularity": 342.1313,
+      "poster_path": "/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
+      "first_air_date": "1960-12-09",
+      "softcore": false,
+      "name": "Вулиця коронації",
+      "vote_average": 5.3,
+      "vote_count": 122
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/c6nAwZgiMobI3HrmZR78wpIjSnr.jpg",
+      "genre_ids": [
+        80,
+        18,
+        10766
+      ],
+      "id": 72879,
+      "origin_country": [
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_name": "Demain nous appartient",
+      "overview": "",
+      "popularity": 319.1717,
+      "poster_path": "/zd4wQCN8rOC8zNd12IU2PLiRACx.jpg",
+      "first_air_date": "2017-07-17",
+      "softcore": false,
+      "name": "Demain nous appartient",
+      "vote_average": 6.154,
+      "vote_count": 78
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg",
+      "genre_ids": [
+        10766
+      ],
+      "id": 81329,
+      "origin_country": [
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_name": "Un si grand soleil",
+      "overview": "Жінка, звинувачена у вбивстві, повинна довести свою невинність, викриваючи таємниці свого минулого.",
+      "popularity": 290.5426,
+      "poster_path": "/dhEN7hDJ3TR86JK36VyySEoPFok.jpg",
+      "first_air_date": "2018-08-27",
+      "softcore": false,
+      "name": "Хроніки сонця",
+      "vote_average": 6.5,
+      "vote_count": 130
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/55tcKzl0gZ0lR1q7TrVJm0h9lkT.jpg",
+      "genre_ids": [
+        10764,
+        10751
+      ],
+      "id": 2912,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Jeopardy!",
+      "overview": "",
+      "popularity": 240.2027,
+      "poster_path": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+      "first_air_date": "1984-09-10",
+      "softcore": false,
+      "name": "Jeopardy!",
+      "vote_average": 6.9,
+      "vote_count": 171
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vgeDRVpSUa4Hvovg4C6dgm4dfUW.jpg",
+      "genre_ids": [
+        10766,
+        18
+      ],
+      "id": 112470,
+      "origin_country": [
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_name": "Ici tout commence",
+      "overview": "",
+      "popularity": 239.3067,
+      "poster_path": "/v7nXPo2zdaIOfeIaERiOuTEt89N.jpg",
+      "first_air_date": "2020-11-02",
+      "softcore": false,
+      "name": "Ici tout commence",
+      "vote_average": 6.8,
+      "vote_count": 93
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+      "genre_ids": [
+        10767
+      ],
+      "id": 2221,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The View",
+      "overview": "",
+      "popularity": 234.1488,
+      "poster_path": "/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
+      "first_air_date": "1997-08-11",
+      "softcore": false,
+      "name": "Погляд",
+      "vote_average": 4.275,
+      "vote_count": 120
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
+      "genre_ids": [
+        10764
+      ],
+      "id": 65282,
+      "origin_country": [
+        "KR"
+      ],
+      "original_language": "ko",
+      "original_name": "나 혼자 산다",
+      "overview": "Південнокорейський реалістичний серіал документального стилю, який слідкує за членами самосформованого клубу під назвою \"Веселка\", до якого входять знаменитості, які одинокі і живуть поодинці.",
+      "popularity": 214.4733,
+      "poster_path": "/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg",
+      "first_air_date": "2013-03-22",
+      "softcore": false,
+      "name": "Я живу один",
+      "vote_average": 7.2,
+      "vote_count": 19
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "genre_ids": [
+        80,
+        18,
+        35
+      ],
+      "id": 153312,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Tulsa King",
+      "overview": "Історія італійського мафіозі Двайта «Генерала» Манфреді, якого, після тривалого ув’язнення, глава клану відправляє в богом забуту Талсу, штат Оклахома, щоб відновити там злочинну мережу, не надіючись на хоч якийсь позитивний результат. Це швидше схоже на заслання, щоб прибрати його подалі від впливових керівних посад. Але несподівано Двайт досягає там неймовірних успіхів.",
+      "popularity": 199.6017,
+      "poster_path": "/11Zu9w5heCOhzNIjQVjAnpiVa9W.jpg",
+      "first_air_date": "2022-11-13",
+      "softcore": false,
+      "name": "Король Талси",
+      "vote_average": 8.321,
+      "vote_count": 3006
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/eNjzPQsNNPd8zluKTpv7Axhk8p4.jpg",
+      "genre_ids": [
+        10767
+      ],
+      "id": 1900,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "LIVE with Kelly and Mark",
+      "overview": "",
+      "popularity": 186.0423,
+      "poster_path": "/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
+      "first_air_date": "1988-09-05",
+      "softcore": false,
+      "name": "Наживо з Келлі та Раяном",
+      "vote_average": 5.644,
+      "vote_count": 52
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
+      "genre_ids": [
+        35,
+        10767
+      ],
+      "id": 1220,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "The Graham Norton Show",
+      "overview": "",
+      "popularity": 175.9722,
+      "poster_path": "/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
+      "first_air_date": "2007-02-22",
+      "softcore": false,
+      "name": "Шоу Ґрема Нортона",
+      "vote_average": 7.183,
+      "vote_count": 301
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vXOuULT4bESULFUkE7npIOSt777.jpg",
+      "genre_ids": [
+        10767
+      ],
+      "id": 67824,
+      "origin_country": [
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_name": "Quotidien",
+      "overview": "",
+      "popularity": 155.808,
+      "poster_path": "/xhnbC13om5cMjt9niELHcZE1FEx.jpg",
+      "first_air_date": "2016-09-12",
+      "softcore": false,
+      "name": "Quotidien",
+      "vote_average": 5.1,
+      "vote_count": 22
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/pvOI0jUuBVigqNTXClGGhIK2dSk.jpg",
+      "genre_ids": [
+        10764
+      ],
+      "id": 154770,
+      "origin_country": [
+        "CN"
+      ],
+      "original_language": "zh",
+      "original_name": "你好，星期六",
+      "overview": "",
+      "popularity": 141.6279,
+      "poster_path": "/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
+      "first_air_date": "2022-01-01",
+      "softcore": false,
+      "name": "你好，星期六",
+      "vote_average": 6.25,
+      "vote_count": 12
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg",
+      "genre_ids": [
+        10766,
+        18
+      ],
+      "id": 2527,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "Emmerdale",
+      "overview": "Серіал розповідає про життя 17-и фермерських сімей, що живуть в цьому маленькому селі під назвою \"Емердейл\". Більшість акторів буквально виросли на знімальному майданчику. Персонажі народжуються, дорослішають, закохуються, одружуються, розлучаються і помирають на наших очах, проживають своє життя.",
+      "popularity": 134.6719,
+      "poster_path": "/4elMyMe6W782VxXr5R1BmWDoqSg.jpg",
+      "first_air_date": "1972-10-16",
+      "softcore": false,
+      "name": "Ферма Емердейл",
+      "vote_average": 4.3,
+      "vote_count": 100
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/pnTYmGcsJBgQyI6qB8wHyvbuHBW.jpg",
+      "genre_ids": [
+        35,
+        10751,
+        10767
+      ],
+      "id": 55216,
+      "origin_country": [
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_name": "Scènes de ménages",
+      "overview": "",
+      "popularity": 124.2048,
+      "poster_path": "/3pWAyqQWXqIFrwrnrRCg0CkBIH5.jpg",
+      "first_air_date": "2009-11-09",
+      "softcore": false,
+      "name": "Scènes de ménages",
+      "vote_average": 5.8,
+      "vote_count": 34
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nG2im8JKKNB6dXg9ZmVTuiYqFJI.jpg",
+      "genre_ids": [
+        10766,
+        18
+      ],
+      "id": 14610,
+      "origin_country": [
+        "FI"
+      ],
+      "original_language": "fi",
+      "original_name": "Salatut elämät",
+      "overview": "",
+      "popularity": 122.2701,
+      "poster_path": "/ugYAGyxwajuplDUUYT8Bzbj8eNR.jpg",
+      "first_air_date": "1999-01-25",
+      "softcore": false,
+      "name": "Salatut elämät",
+      "vote_average": 4.2,
+      "vote_count": 24
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/aqjNyP1wSPcMau2rCqwNfFeLR3V.jpg",
+      "genre_ids": [
+        10765,
+        10759,
+        35,
+        18
+      ],
+      "id": 254002,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Critical Role",
+      "overview": "",
+      "popularity": 120.4044,
+      "poster_path": "/keSNwdzmSgQzluKmqTI6kwDOFa7.jpg",
+      "first_air_date": "2015-03-12",
+      "softcore": false,
+      "name": "Critical Role",
+      "vote_average": 8.2,
+      "vote_count": 26
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
+      "genre_ids": [
+        10764
+      ],
+      "id": 1549,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "WWE Friday Night SmackDown",
+      "overview": "",
+      "popularity": 120.3273,
+      "poster_path": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
+      "first_air_date": "1999-04-29",
+      "softcore": false,
+      "name": "WWE Friday Night SmackDown",
+      "vote_average": 7.4,
+      "vote_count": 198
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nAqm5z6Rnbd97mCj25AyDkUy5q2.jpg",
+      "genre_ids": [
+        10767,
+        10763
+      ],
+      "id": 93449,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Tamron Hall Show",
+      "overview": "",
+      "popularity": 120.2913,
+      "poster_path": "/5KQ9UvKcT3dtJqu06Vxc20k7JeA.jpg",
+      "first_air_date": "2019-09-09",
+      "softcore": false,
+      "name": "The Tamron Hall Show",
+      "vote_average": 4.7,
+      "vote_count": 20
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cchlQWYrnMPyl1EbjZWCzeAz8l5.jpg",
+      "genre_ids": [
+        18,
+        35,
+        10751,
+        10766
+      ],
+      "id": 36361,
+      "origin_country": [
+        "CZ"
+      ],
+      "original_language": "cs",
+      "original_name": "Ulice",
+      "overview": "",
+      "popularity": 117.434,
+      "poster_path": "/zBEHcmVe87YjfI8SmIYkiDtX35I.jpg",
+      "first_air_date": "2005-09-05",
+      "softcore": false,
+      "name": "Вулиця",
+      "vote_average": 4.816,
+      "vote_count": 38
+    }
+  ],
+  "total_pages": 21,
+  "total_results": 405
+}

@@ -29,10 +29,10 @@ test.describe('title template', () => {
     test('page with its own title overrides the root one', async ({ page, baseURL }) => {
         await page.goto('/e2e-titled');
 
-        await expect(page).toHaveTitle('Filmoteka | Movies');
+        await expect(page).toHaveTitle('Movies | Filmoteka');
         await expect(page.locator('head title')).toHaveCount(1);
         await expect(meta(page, 'property="og:title"')).toHaveCount(1);
-        await expect(meta(page, 'property="og:title"')).toHaveAttribute('content', 'Filmoteka | Movies');
+        await expect(meta(page, 'property="og:title"')).toHaveAttribute('content', 'Movies | Filmoteka');
         // Дочірній роут не задає og:image — лишається кореневий (design.md, D8).
         await expect(meta(page, 'property="og:image"')).toHaveCount(1);
         await expect(meta(page, 'property="og:image"')).toHaveAttribute('content', `${ baseURL }/og.png`);

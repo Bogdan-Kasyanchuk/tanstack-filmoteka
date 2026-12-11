@@ -16,7 +16,7 @@ HTML-документ, який сервер віддає на будь-який
 
 ### Requirement: Title template
 
-Заголовок документа SHALL мати вигляд `Filmoteka | <назва сторінки>`. Сторінка без власної назви MUST мати заголовок `Filmoteka`.
+Заголовок документа SHALL мати вигляд `<назва сторінки> | Filmoteka`. Сторінка без власної назви MUST мати заголовок `Filmoteka`.
 
 #### Scenario: Page without its own title
 - **WHEN** відкрито `/`
@@ -24,7 +24,7 @@ HTML-документ, який сервер віддає на будь-який
 
 #### Scenario: Page with its own title
 - **WHEN** відкрито сторінку, яка задає назву «Movies»
-- **THEN** `<title>` дорівнює `Filmoteka | Movies`
+- **THEN** `<title>` дорівнює `Movies | Filmoteka`
 
 ### Requirement: Closed from search indexing
 

@@ -2381,6 +2381,43 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tanstack/query-core@npm:5.108.7, @tanstack/query-core@npm:^5.108.7":
+  version: 5.108.7
+  resolution: "@tanstack/query-core@npm:5.108.7"
+  checksum: 10c0/9205cbd14ecd24cdfa2efd7b3a849d4718d636588f0ee5f6c35a329535335021305a708a5b09bdb72ada636cf55d834594541c07897e1dd9e6ee6945c3543aa7
+  languageName: node
+  linkType: hard
+
+"@tanstack/react-query@npm:^5.108.7":
+  version: 5.108.7
+  resolution: "@tanstack/react-query@npm:5.108.7"
+  dependencies:
+    "@tanstack/query-core": "npm:5.108.7"
+  peerDependencies:
+    "@types/react": ^18 || ^19
+    react: ^18 || ^19
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+  checksum: 10c0/43890f46444d0da6f26cd310b5acca50b4c2678e80657621097f1a7f0a75e82b6a59bc7281ed8f0c4561f1cca3f22b9fe47c54f5fe5088c250bd184bd269ed66
+  languageName: node
+  linkType: hard
+
+"@tanstack/react-router-ssr-query@npm:^1.167.3":
+  version: 1.167.3
+  resolution: "@tanstack/react-router-ssr-query@npm:1.167.3"
+  dependencies:
+    "@tanstack/router-ssr-query-core": "npm:1.169.3"
+  peerDependencies:
+    "@tanstack/query-core": ">=5.102.0"
+    "@tanstack/react-query": ">=5.102.0"
+    "@tanstack/react-router": ">=1.170.33"
+    react: ">=18.0.0 || >=19.0.0"
+    react-dom: ">=18.0.0 || >=19.0.0"
+  checksum: 10c0/242a1f98660d8b9d6d474a5177234b26c24a87de015ab8592654581f9b49538f1010e15183d94491680d00a6a7627ac345c9b38c5420d5dba50ca8ddc7d39a38
+  languageName: node
+  linkType: hard
+
 "@tanstack/react-router@npm:1.171.0, @tanstack/react-router@npm:^1.171.0":
   version: 1.171.0
   resolution: "@tanstack/react-router@npm:1.171.0"
@@ -2558,6 +2595,16 @@ __metadata:
     webpack:
       optional: true
   checksum: 10c0/d06a73966e34e09cde225c61e9168fc7c62c35a2da2fa7cfa8218647f07eed298545186d1c2381ed251b091409d9591f9e0915262ac9543ea930d7a2566e4418
+  languageName: node
+  linkType: hard
+
+"@tanstack/router-ssr-query-core@npm:1.169.3":
+  version: 1.169.3
+  resolution: "@tanstack/router-ssr-query-core@npm:1.169.3"
+  peerDependencies:
+    "@tanstack/query-core": ">=5.102.0"
+    "@tanstack/router-core": ">=1.171.28"
+  checksum: 10c0/c5e77b2ac7697d8f35b1515e2f8a29526aecde48ff23aa00a70f43970cb6b02887c9e034eadb91c9d405d87ecf88a53595c0e42a342411bb64d5ddce1a808860
   languageName: node
   linkType: hard
 
@@ -8688,7 +8735,10 @@ __metadata:
     "@tailwindcss/vite": "npm:^4.3.5"
     "@tanstack/eslint-plugin-query": "npm:^5.108.7"
     "@tanstack/eslint-plugin-router": "npm:^1.163.0"
+    "@tanstack/query-core": "npm:^5.108.7"
+    "@tanstack/react-query": "npm:^5.108.7"
     "@tanstack/react-router": "npm:^1.171.0"
+    "@tanstack/react-router-ssr-query": "npm:^1.167.3"
     "@tanstack/react-start": "npm:^1.170.1"
     "@testing-library/dom": "npm:^10.4.2"
     "@testing-library/jest-dom": "npm:^8.0.0"

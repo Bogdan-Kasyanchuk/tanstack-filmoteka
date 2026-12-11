@@ -11,7 +11,10 @@ import { z } from 'zod';
 
 const schema = z.object({
     TMDB_API_KEY: z.string().min(1),
-    APP_URL: z.url()
+    APP_URL: z.url(),
+    // Лише для e2e: dev-сервер ходить у локальний мок TMDB (design.md, D11).
+    // У .env і на Netlify не задається.
+    TMDB_API_URL: z.url().default('https://api.themoviedb.org/3')
 });
 
 export type Env = z.infer<typeof schema>;

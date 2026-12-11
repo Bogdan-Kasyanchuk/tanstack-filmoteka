@@ -1,11 +1,18 @@
-import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router';
+import type { QueryClient } from '@tanstack/react-query';
+import { HeadContent, Scripts, createRootRouteWithContext } from '@tanstack/react-router';
 import type { ReactNode } from 'react';
 
 import { getAppUrl } from '@/lib/appUrl';
 import { seo } from '@/lib/seo';
 import appCss from '@/styles/app.css?url';
 
-export const Route = createRootRoute({
+// Контекст роутера — QueryClient поточного запиту (src/router.tsx): loader'и
+// беруть його як `context.queryClient` для `ensureQueryData`.
+type RouterContext = {
+    queryClient: QueryClient
+};
+
+export const Route = createRootRouteWithContext<RouterContext>()({
     loader: () => getAppUrl(),
     staleTime: Infinity,
     head: ({ loaderData }) => ({

@@ -1,0 +1,3156 @@
+{
+  "adult": false,
+  "also_known_as": [
+    "Michael John Edward Fassbender"
+  ],
+  "biography": "Michael Fassbender (German pronunciation:[ˈmɪçaːʔeːl 'fasbɛndɐ]; born 2 April 1977) is a German-Irish actor. His accolades include nominations for two Academy Awards, four British Academy Film Awards and three Golden Globe Awards. In 2020, he was listed at number nine on The Irish Times list of Ireland's greatest film actors.\n\nAfter studying at the Drama Centre London, Fassbender made his feature film debut in 300 (2006). Early roles include the HBO miniseries Band of Brothers (2001) and the Sky One fantasy drama Hex (2004–2005). He first came to prominence playing Bobby Sands in the drama Hunger (2008). Subsequent roles include the 2009 films Fish Tank and Inglourious Basterds, and the 2011 films Jane Eyre and A Dangerous Method. He gained mainstream success for playing Erik Lehnsherr / Magneto in the X-Men series, and David 8 and Walter One in Prometheus (2012), and its sequel, Alien: Covenant (2017).\n\nFor his portrayal of a sex addict in Steve McQueen's drama Shame (2011), he won the Volpi Cup for Best Actor. His portrayals of Edwin Epps in the historical drama 12 Years a Slave (2013) and the title role in biographical drama Steve Jobs (2015), respectively, earned him nominations for the Academy Award for Best Supporting Actor and Best Actor. Following further roles in the films The Counselor (2013), Frank (2014), and Macbeth (2015), he took an eight-year hiatus, during which he began competing in auto racing.\n\nAfter driving for Proton Competition in the European Le Mans Series in 2023, Fassbender made a return to acting with the action films The Killer (2023) and Black Bag (2025). Married to Swedish actress Alicia Vikander since 2017, he has two children.\n\nDescription above from the Wikipedia article Michael Fassbender, licensed under CC-BY-SA, full list of contributors on Wikipedia.",
+  "birthday": "1977-04-02",
+  "deathday": null,
+  "gender": 2,
+  "homepage": null,
+  "id": 17288,
+  "imdb_id": "nm1055413",
+  "known_for_department": "Acting",
+  "name": "Michael Fassbender",
+  "place_of_birth": "Heidelberg, Baden-Württemberg, West Germany [now Germany]",
+  "popularity": 5.5168,
+  "profile_path": "/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg",
+  "combined_credits": {
+    "cast": [
+      {
+        "adult": false,
+        "backdrop_path": "/lgBZlJ1LHQel5nneNQMoesmvc7l.jpg",
+        "genre_ids": [
+          28,
+          12,
+          10752
+        ],
+        "id": 1271,
+        "title": "300",
+        "original_language": "en",
+        "original_title": "300",
+        "overview": "A story very loosely based the 480 B.C. Battle of Thermopylae, where the King of Sparta led his army against the advancing Persians.",
+        "popularity": 14.4984,
+        "poster_path": "/h7Lcio0c9ohxPhSZg42eTlKIVVY.jpg",
+        "release_date": "2007-03-07",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.214,
+        "vote_count": 15398,
+        "character": "Stelios",
+        "credit_id": "52fe42ecc3a36847f802d27d",
+        "order": 5,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/34N9iKlR8FdXiu8r8pSpKcyFUVh.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 10360,
+        "title": "Hunger",
+        "original_language": "en",
+        "original_title": "Hunger",
+        "overview": "The story of Bobby Sands, the IRA member who led the 1981 hunger strike during The Troubles in which Irish Republican prisoners tried to win political status.",
+        "popularity": 2.7291,
+        "poster_path": "/84HdTM39G2MzyTl8N9R0wVU9I5b.jpg",
+        "release_date": "2008-05-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.206,
+        "vote_count": 1291,
+        "character": "Bobby Sands",
+        "credit_id": "52fe43609251416c7500df73",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eY9Xp7OMrBKKJHT0mxaWbSyJHmj.jpg",
+        "genre_ids": [
+          37,
+          14,
+          53
+        ],
+        "id": 20533,
+        "title": "Jonah Hex",
+        "original_language": "en",
+        "original_title": "Jonah Hex",
+        "overview": "Gunslinger Jonah Hex is appointed by President Ulysses Grant to track down terrorist Quentin Turnbull, a former Confederate officer determined on unleashing hell on earth. Jonah not only secures freedom by accepting this task, he also gets revenge on the man who slew his wife and child.",
+        "popularity": 5.0112,
+        "poster_path": "/xwAdu0lOO2Y5sXjK87glhJg3c6r.jpg",
+        "release_date": "2010-06-18",
+        "softcore": false,
+        "video": false,
+        "vote_average": 4.982,
+        "vote_count": 1619,
+        "character": "Burke",
+        "credit_id": "52fe43ebc3a368484e006025",
+        "order": 3,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oFAwGYk2SIAnNiHjRiTFONE14kI.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 30685,
+        "title": "Blood Creek",
+        "original_language": "en",
+        "original_title": "Blood Creek",
+        "overview": "A man and his brother on a mission of revenge become trapped in a harrowing occult experiment dating back to the Third Reich.",
+        "popularity": 1.9039,
+        "poster_path": "/3qlC48rdEac3w5STSLayC5X8rhP.jpg",
+        "release_date": "2009-10-09",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.323,
+        "vote_count": 319,
+        "character": "Richard Wirth",
+        "credit_id": "52fe44329251416c910081cd",
+        "order": 2,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/idcccRSENk7fv4aRMHo7BY6jHoo.jpg",
+        "genre_ids": [
+          12,
+          28,
+          18
+        ],
+        "id": 23759,
+        "title": "Centurion",
+        "original_language": "en",
+        "original_title": "Centurion",
+        "overview": "Britain, A.D. 117. Quintus Dias, the sole survivor of a Pictish raid on a Roman frontier fort, marches north with General Virilus' legendary Ninth Legion, under orders to wipe the Picts from the face of the Earth and destroy their leader, Gorlacon.",
+        "popularity": 4.3639,
+        "poster_path": "/9ZdfrcP2QCqoRSk7JF06tDWtrhP.jpg",
+        "release_date": "2010-02-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.241,
+        "vote_count": 1657,
+        "character": "Centurion Quintus Dias",
+        "credit_id": "52fe4475c3a368484e0244ed",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4VgiVdd2I3AktHkOpCeSjtP4t8b.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 24469,
+        "title": "Fish Tank",
+        "original_language": "en",
+        "original_title": "Fish Tank",
+        "overview": "Fifteen-year-old Mia is in a constant state of war with her family and the world around her. When she meets her party-girl mother’s charming new boyfriend Connor, she is amazed to find he returns her attention, and believes he might help her start to make sense of her life.",
+        "popularity": 2.9717,
+        "poster_path": "/rI3MKBDsWzQHi9PWDAMKkgmYcff.jpg",
+        "release_date": "2009-09-11",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.941,
+        "vote_count": 1005,
+        "character": "Connor O'Reily",
+        "credit_id": "52fe4497c3a368484e02b889",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/s9v1QZMVhwShQ7415jPhtfqzyjG.jpg",
+        "genre_ids": [
+          27,
+          53
+        ],
+        "id": 13510,
+        "title": "Eden Lake",
+        "original_language": "en",
+        "original_title": "Eden Lake",
+        "overview": "When a young couple goes to a remote wooded lake for a romantic getaway, their quiet weekend is shattered by an aggressive group of local kids. Rowdiness quickly turns to rage as the teens terrorize the couple in unimaginable ways, and a weekend outing becomes a bloody battle for survival.",
+        "popularity": 5.8131,
+        "poster_path": "/tOg6ElTe1mJwaCFN0172U4oso22.jpg",
+        "release_date": "2008-09-12",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.831,
+        "vote_count": 2275,
+        "character": "Steve",
+        "credit_id": "52fe45739251416c75056ffd",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+        "genre_ids": [
+          878,
+          9648,
+          28
+        ],
+        "id": 1058424,
+        "title": "Hope",
+        "original_language": "ko",
+        "original_title": "호프",
+        "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+        "popularity": 64.9734,
+        "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+        "release_date": "2026-07-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.044,
+        "vote_count": 982,
+        "character": "Ma'veyyo",
+        "credit_id": "642460be960cde00bdbacfef",
+        "order": 4,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hNO5wNF2OFI2TSfexjJsFvuI9Cb.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 38684,
+        "title": "Jane Eyre",
+        "original_language": "en",
+        "original_title": "Jane Eyre",
+        "overview": "After a bleak childhood, Jane Eyre goes out into the world to become a governess. As she lives happily in her new position at Thornfield Hall, she meets the dark, cold, and abrupt master of the house, Edward Rochester. Jane and her employer grow close in friendship and she soon finds herself falling in love with him. Happiness seems to have found Jane at last, but could Rochester's terrible secret be about to destroy it forever?",
+        "popularity": 5.5682,
+        "poster_path": "/3Cn7D0wEaxnvm8kTta1osNu3QJv.jpg",
+        "release_date": "2011-03-11",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.2,
+        "vote_count": 1625,
+        "character": "Edward Rochester",
+        "credit_id": "52fe46d09251416c91060a09",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+        "genre_ids": [
+          18,
+          53,
+          10752
+        ],
+        "id": 16869,
+        "title": "Inglourious Basterds",
+        "original_language": "en",
+        "original_title": "Inglourious Basterds",
+        "overview": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
+        "popularity": 49.0691,
+        "poster_path": "/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+        "release_date": "2009-08-02",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8.217,
+        "vote_count": 25346,
+        "character": "LT. Archie Hicox",
+        "credit_id": "52fe46f29251416c75088c87",
+        "order": 4,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/iGMz1vJEVZNdBafpE7vrHIj1Quo.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 48231,
+        "title": "A Dangerous Method",
+        "original_language": "en",
+        "original_title": "A Dangerous Method",
+        "overview": "Seduced by the challenge of an impossible case, the driven Dr. Carl Jung takes the unbalanced yet beautiful Sabina Spielrein as his patient. Jung’s weapon is the method of his master, the renowned Sigmund Freud. Both men fall under Sabina’s spell.",
+        "popularity": 4.1772,
+        "poster_path": "/7TPYtzq9ABkfED1JB0tRASamL4z.jpg",
+        "release_date": "2011-09-30",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.347,
+        "vote_count": 2326,
+        "character": "Carl Jung",
+        "credit_id": "52fe475bc3a36847f8131229",
+        "order": 2,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/yhp5Pt4GugkCs5mz63qWz5khHXe.jpg",
+        "genre_ids": [
+          28,
+          878,
+          12
+        ],
+        "id": 49538,
+        "title": "X-Men: First Class",
+        "original_language": "en",
+        "original_title": "X-Men: First Class",
+        "overview": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+        "popularity": 0.8158,
+        "poster_path": "/hNEokmUke0dazoBhttFN0o3L7Xv.jpg",
+        "release_date": "2011-06-01",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.31,
+        "vote_count": 14150,
+        "character": "Erik Lehnsherr",
+        "credit_id": "52fe479bc3a36847f813ecbf",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/r5bLJXXwUMp2MO5hkn4KYXIR4eO.jpg",
+        "genre_ids": [
+          28,
+          18,
+          53
+        ],
+        "id": 70435,
+        "title": "Haywire",
+        "original_language": "en",
+        "original_title": "Haywire",
+        "overview": "A black ops soldier seeks payback after she is betrayed and left for dead.",
+        "popularity": 6.1092,
+        "poster_path": "/c9fJ0dYC30NnE9k2p61c0dqlZqW.jpg",
+        "release_date": "2011-11-01",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.704,
+        "vote_count": 1566,
+        "character": "Paul",
+        "credit_id": "52fe47f8c3a368484e0e32cd",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/6xGxoirKbAq3LIdwHWT4MjqJzxV.jpg",
+        "genre_ids": [
+          878,
+          9648,
+          27
+        ],
+        "id": 70981,
+        "title": "Prometheus",
+        "original_language": "en",
+        "original_title": "Prometheus",
+        "overview": "A team of explorers discover a clue to the origins of mankind on Earth, leading them on a journey to the darkest corners of the universe. There, they must fight a terrifying battle to save the future of the human race.",
+        "popularity": 11.5919,
+        "poster_path": "/twTmUKjBBOs9y9ifsKpWbcGOQIz.jpg",
+        "release_date": "2012-05-30",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.615,
+        "vote_count": 13900,
+        "character": "David",
+        "credit_id": "52fe481dc3a368484e0e9d6b",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rKVqCSqy6jfjpeUCs4Ka6DSITzR.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 76025,
+        "title": "Shame",
+        "original_language": "en",
+        "original_title": "Shame",
+        "overview": "Brandon, a thirty-something man living in New York, eludes intimacy with women but feeds his deepest desires with a compulsive addiction to sex. When his younger sister temporarily moves into his apartment, stirring up bitter memories of their shared painful past, Brandon's life, like his fragile mind, gets out of control.",
+        "popularity": 7.573,
+        "poster_path": "/cAWLz9kFv4xc6IsEXTj2DrcqD55.jpg",
+        "release_date": "2011-10-02",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.921,
+        "vote_count": 3597,
+        "character": "Brandon",
+        "credit_id": "52fe4923c3a368484e11c189",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4Bb1kMIfrT2tYRZ9M6Jhqy6gkeF.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 76203,
+        "title": "12 Years a Slave",
+        "original_language": "en",
+        "original_title": "12 Years a Slave",
+        "overview": "In the pre-Civil War United States, Solomon Northup, a free black man from upstate New York, is abducted and sold into slavery. Facing cruelty as well as unexpected kindnesses Solomon struggles not only to stay alive, but to retain his dignity. In the twelfth year of his unforgettable odyssey, Solomon’s chance meeting with a Canadian abolitionist will forever alter his life.",
+        "popularity": 12.7874,
+        "poster_path": "/xdANQijuNrJaw1HA61rDccME4Tm.jpg",
+        "release_date": "2013-10-18",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.927,
+        "vote_count": 12438,
+        "character": "Edwin Epps",
+        "credit_id": "52fe492cc3a368484e11df9f",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/e29oMyfzzlWbhRlCBrzmZhlsw2m.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 121856,
+        "title": "Assassin's Creed",
+        "original_language": "en",
+        "original_title": "Assassin's Creed",
+        "overview": "Through a technology that unlocks the genetic memories of his ancestor in 15th century Spain, Callum Lynch discovers he is a descendant of an ancient line of Assassins and amasses lethal skills to take on the oppressive Templar Order.",
+        "popularity": 6.4897,
+        "poster_path": "/kDXewoEcvbn0pUvJ8W3vfkuWgHw.jpg",
+        "release_date": "2016-12-21",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.449,
+        "vote_count": 8368,
+        "character": "Callum Lynch / Aguilar de Nerha",
+        "credit_id": "52fe4a6fc3a368484e153177",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pnfJrwm84aSWpXAO6tYJY7wKKHI.jpg",
+        "genre_ids": [
+          53,
+          80,
+          18
+        ],
+        "id": 109091,
+        "title": "The Counselor",
+        "original_language": "en",
+        "original_title": "The Counselor",
+        "overview": "A lawyer finds himself in far over his head when he attempts to get involved in drug trafficking.",
+        "popularity": 5.4252,
+        "poster_path": "/aNiLkGnzVb5CorZHKk16w9S4COt.jpg",
+        "release_date": "2013-10-25",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.303,
+        "vote_count": 2080,
+        "character": "The Counselor",
+        "credit_id": "52fe4aaac3a36847f81db479",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/agdo4KNe15yYQWyieUITpp4hppC.jpg",
+        "genre_ids": [
+          27,
+          878
+        ],
+        "id": 126889,
+        "title": "Alien: Covenant",
+        "original_language": "en",
+        "original_title": "Alien: Covenant",
+        "overview": "The crew of the colony ship Covenant, bound for a remote planet on the far side of the galaxy, discovers what they think is an uncharted paradise but is actually a dark, dangerous world.",
+        "popularity": 14.2552,
+        "poster_path": "/zecMELPbU5YMQpC81Z8ImaaXuf9.jpg",
+        "release_date": "2017-05-09",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.196,
+        "vote_count": 9885,
+        "character": "David / Walter",
+        "credit_id": "52fe4ae9c3a368484e16d6c5",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3czpqXzFy5UcNuD1AubecRLWkwD.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 127585,
+        "title": "X-Men: Days of Future Past",
+        "original_language": "en",
+        "original_title": "X-Men: Days of Future Past",
+        "overview": "The ultimate X-Men ensemble fights a war for the survival of the species across two time periods as they join forces with their younger selves in an epic battle that must change the past – to save our future.",
+        "popularity": 22.0679,
+        "poster_path": "/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
+        "release_date": "2014-05-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.541,
+        "vote_count": 17009,
+        "character": "Erik Lehnsherr",
+        "credit_id": "52fe4affc3a368484e172003",
+        "order": 2,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aOxNeKrqPfzE1xAlAoJVYtlOP3s.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 116065,
+        "title": "Pitch Black Heist",
+        "original_language": "en",
+        "original_title": "Pitch Black Heist",
+        "overview": "Liam and Michael are professional safe crackers who meet on a simple job to relieve an office safe from its contents. The catch is a light activated alarm system impelling the men to embark on a pitch black heist.",
+        "popularity": 0.8492,
+        "poster_path": "/cRlNDFlRSLeiqZ0X4YOEO0WtuqG.jpg",
+        "release_date": "2012-04-18",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 27,
+        "character": "Michael",
+        "credit_id": "52fe4b83c3a36847f82075ad",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jBkKw0GSAOTBsnar5RstD7MzkmL.jpg",
+        "genre_ids": [
+          35,
+          18,
+          9648
+        ],
+        "id": 171372,
+        "title": "Frank",
+        "original_language": "en",
+        "original_title": "Frank",
+        "overview": "A young wannabe musician discovers he has bitten off more than he can chew when he joins an eccentric pop band led by the mysterious and enigmatic Frank.",
+        "popularity": 2.7474,
+        "poster_path": "/mGzqs4CHW8LomreoPATnyrTXk7j.jpg",
+        "release_date": "2014-05-09",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.839,
+        "vote_count": 1812,
+        "character": "Frank",
+        "credit_id": "52fe4d0ac3a36847f824b69b",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/HQES024QzKwPBO8YcKPCrgbF3Z.jpg",
+        "genre_ids": [
+          37,
+          18,
+          12,
+          10749,
+          53
+        ],
+        "id": 223485,
+        "title": "Slow West",
+        "original_language": "en",
+        "original_title": "Slow West",
+        "overview": "In the Old West, a 17-year-old Scottish boy teams up with a mysterious gunman to find the woman with whom he is infatuated.",
+        "popularity": 2.5854,
+        "poster_path": "/j3PmbRZvf5KpNbapSjn8b0CpD6a.jpg",
+        "release_date": "2015-05-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.692,
+        "vote_count": 1102,
+        "character": "Silas",
+        "credit_id": "52fe4e159251416c7514ad05",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/224f3zy21srh9WnBLFU2z3axIFA.jpg",
+        "genre_ids": [
+          10402,
+          35,
+          18
+        ],
+        "id": 1180629,
+        "title": "Kneecap",
+        "original_language": "ga",
+        "original_title": "Kneecap",
+        "overview": "When fate brings Belfast teacher JJ into the orbit of self-confessed 'low life scum' Naoise and Liam Óg, the needle drops on a hip-hop act like no other. Rapping in their native Irish, they lead a movement to save their mother tongue.",
+        "popularity": 3.8051,
+        "poster_path": "/gEbQi5QWUg3CQ9R5dwvPBvbOX17.jpg",
+        "release_date": "2024-08-02",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.331,
+        "vote_count": 346,
+        "character": "Arló",
+        "credit_id": "65099a4a42d8a57e9c154d21",
+        "order": 8,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gkJkemR5EUFYRrO6YFZFFMKZIru.jpg",
+        "genre_ids": [
+          18,
+          10752
+        ],
+        "id": 225728,
+        "title": "Macbeth",
+        "original_language": "en",
+        "original_title": "Macbeth",
+        "overview": "Macbeth, the Thane of Glamis, receives a prophecy from a trio of witches that one day he will become King of Scotland. Consumed by ambition and spurred to action by his wife, Macbeth murders his king and takes the throne for himself.",
+        "popularity": 3.7293,
+        "poster_path": "/a5NEpil29Uns1wEYF8k99qVgj1T.jpg",
+        "release_date": "2015-09-22",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.433,
+        "vote_count": 1573,
+        "character": "Macbeth",
+        "credit_id": "52fe4e679251416c751555ed",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7v5OAruBWfppcGtBbjbZoz1dXKc.jpg",
+        "genre_ids": [
+          28,
+          80,
+          18
+        ],
+        "id": 256569,
+        "title": "Trespass Against Us",
+        "original_language": "en",
+        "original_title": "Trespass Against Us",
+        "overview": "Three generations of the rowdy Cutler family live as outlaws in some of Britain's richest countryside – hunting hares, ram-raiding stately homes, and taunting the police. Struggling to retain a way of life fast becoming extinct, Chad Cutler ends up caught between his father's archaic principles and trying to do right by his kids, whilst the full force of the law is finally catching up with him.",
+        "popularity": 3.0693,
+        "poster_path": "/qrzFIhudK8sjigTFVlCpYJXwjOt.jpg",
+        "release_date": "2016-10-14",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.788,
+        "vote_count": 359,
+        "character": "Chad Cutler",
+        "credit_id": "53075f7dc3a36878010002e6",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/s72jkxT7xPbfGxnE1lETq5OywvY.jpg",
+        "genre_ids": [
+          18,
+          10749
+        ],
+        "id": 283552,
+        "title": "The Light Between Oceans",
+        "original_language": "en",
+        "original_title": "The Light Between Oceans",
+        "overview": "A lighthouse keeper and his wife living off the coast of Western Australia raise a baby they rescue from an adrift rowboat.",
+        "popularity": 3.8872,
+        "poster_path": "/c9S6VKZPllNgdxBUuI3GYJiqcKO.jpg",
+        "release_date": "2016-09-02",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.058,
+        "vote_count": 1465,
+        "character": "Tom Sherbourne",
+        "credit_id": "53d1295d0e0a265e0100cb39",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/q6ijy4x5aidhUFRtE2ofNMDduLq.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 282256,
+        "title": "Goldfish",
+        "original_language": "en",
+        "original_title": "Goldfish",
+        "overview": "Two couples, in the same room, try to keep it together. The human couple fare differently to the pair of Goldfish in their fish tank. An artful piece exploring choice in life and love. The humour is derived from the wistful musings, in Cantonese, of the male fish and narrator.",
+        "popularity": 0.6046,
+        "poster_path": "/iEos2UIUZz2WRvNYiy5CByO21HG.jpg",
+        "release_date": "2008-04-01",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 5,
+        "character": "Christian",
+        "credit_id": "53c6b2e10e0a267ffb0025e7",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
+        "genre_ids": [
+          878,
+          14,
+          28
+        ],
+        "id": 246655,
+        "title": "X-Men: Apocalypse",
+        "original_language": "en",
+        "original_title": "X-Men: Apocalypse",
+        "overview": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
+        "popularity": 15.2182,
+        "poster_path": "/ikA8UhYdTGpqbatFa93nIf6noSr.jpg",
+        "release_date": "2016-05-18",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.532,
+        "vote_count": 14386,
+        "character": "Erik Lehnsherr / Magneto",
+        "credit_id": "541f8b19c3a3687988001069",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xj49X22pmh61fWBsveCkHtVtOBS.jpg",
+        "genre_ids": [
+          18,
+          36
+        ],
+        "id": 321697,
+        "title": "Steve Jobs",
+        "original_language": "en",
+        "original_title": "Steve Jobs",
+        "overview": "Set backstage at three iconic product launches and ending in 1998 with the unveiling of the iMac, Steve Jobs takes us behind the scenes of the digital revolution to paint an intimate portrait of the brilliant man at its epicenter.",
+        "popularity": 4.4981,
+        "poster_path": "/ljiRO29Y9khEERRqMluptUYunJ9.jpg",
+        "release_date": "2015-10-09",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.774,
+        "vote_count": 4541,
+        "character": "Steve Jobs",
+        "credit_id": "54c84a54c3a3687006000e4b",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9ctmJLf3uUngYkwHbRttukm2n5l.jpg",
+        "genre_ids": [
+          9648,
+          53
+        ],
+        "id": 1233575,
+        "title": "Black Bag",
+        "original_language": "en",
+        "original_title": "Black Bag",
+        "overview": "When intelligence agent Kathryn Woodhouse is suspected of betraying the nation, her husband – also a legendary agent – faces the ultimate test of whether to be loyal to his marriage, or his country.",
+        "popularity": 11.2331,
+        "poster_path": "/hHPovtU4b96LHcoeEwRkGHI5btw.jpg",
+        "release_date": "2025-03-12",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.378,
+        "vote_count": 1494,
+        "character": "George Woodhouse",
+        "credit_id": "65ab0a42c433ea00c874b39c",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/rfBUlspOpxPavxrhkhvzlBlwfD8.jpg",
+        "genre_ids": [
+          80,
+          53,
+          9648,
+          27
+        ],
+        "id": 372343,
+        "title": "The Snowman",
+        "original_language": "en",
+        "original_title": "The Snowman",
+        "overview": "Detective Harry Hole investigates the disappearance of a woman whose pink scarf is found wrapped around an ominous looking snowman.",
+        "popularity": 6.9838,
+        "poster_path": "/mKsQ8KMOk0VBX26Ev0Lj6EmfGJu.jpg",
+        "release_date": "2017-08-24",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.215,
+        "vote_count": 2460,
+        "character": "Harry Hole",
+        "credit_id": "566cd8a6c3a36834c1009ee9",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4fj9pWyIA3I2TxXXfXFRfIPbX0a.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 330947,
+        "title": "Song to Song",
+        "original_language": "en",
+        "original_title": "Song to Song",
+        "overview": "In this modern love story set against the Austin, Texas music scene, two entangled couples — struggling songwriters Faye and BV, and music mogul Cook and the waitress whom he ensnares — chase success through a rock ‘n’ roll landscape of seduction and betrayal.",
+        "popularity": 3.5734,
+        "poster_path": "/itmaNi14GyWguTOywZ0mMzyScW9.jpg",
+        "release_date": "2017-03-17",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.493,
+        "vote_count": 950,
+        "character": "Cook",
+        "credit_id": "5787d69992514131c700167b",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1314392,
+        "title": "Entering Hades",
+        "original_language": "en",
+        "original_title": "Entering Hades",
+        "overview": "“Entering Hades” is about Jack Unterweger, a celebrated Austrian journalist and best-selling author who led a double life investigating murders by day and killing by night – amassing a body count of 11 people across multiple continents.",
+        "popularity": 0.3623,
+        "poster_path": null,
+        "release_date": "",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Jack Unterweger",
+        "credit_id": "668c2df9e91d2a5e4546d886",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/pcqAQ8EERxjKQDgbDcD4RJRUQFZ.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1320751,
+        "title": "Children of the Atom - Filming X-Men: First Class",
+        "original_language": "en",
+        "original_title": "Children of the Atom - Filming X-Men: First Class",
+        "overview": "An eight-part behind-the-scenes featurette, charting the film from pre-production through post-production, including visual effects techniques and cataloguing “X-Men” transformations through prosthetic make up and costume design",
+        "popularity": 1.5473,
+        "poster_path": "/hNA65uwugNwCuhuxhEtYnNVJ8yi.jpg",
+        "release_date": "2011-09-09",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8,
+        "vote_count": 4,
+        "character": "Self",
+        "credit_id": "66a0d7ecbd234f17fd0be9d5",
+        "order": 2,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/j9ZV0UOagjQ4seR8Hd5N6JfwdTP.jpg",
+        "genre_ids": [
+          878,
+          28,
+          12
+        ],
+        "id": 320288,
+        "title": "Dark Phoenix",
+        "original_language": "en",
+        "original_title": "Dark Phoenix",
+        "overview": "The X-Men face their most formidable and powerful foe when one of their own, Jean Grey, starts to spiral out of control. During a rescue mission in outer space, Jean is nearly killed when she's hit by a mysterious cosmic force. Once she returns home, this force not only makes her infinitely more powerful, but far more unstable. The X-Men must now band together to save her soul and battle aliens that want to use Grey's new abilities to rule the galaxy.",
+        "popularity": 14.0026,
+        "poster_path": "/cCTJPelKGLhALq3r51A9uMonxKj.jpg",
+        "release_date": "2019-06-05",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.956,
+        "vote_count": 7490,
+        "character": "Erik Lensherr / Magneto",
+        "credit_id": "59353a229251417e03033bba",
+        "order": 4,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/cJXkDG2DTYkZVu1M8Llfdljgk9m.jpg",
+        "genre_ids": [
+          10749,
+          18
+        ],
+        "id": 11801,
+        "title": "Angel",
+        "original_language": "en",
+        "original_title": "Angel",
+        "overview": "Edwardian England. A precocious girl from a poor background with aspirations to being a novelist finds herself swept to fame and fortune when her tasteless romances hit the best seller lists. Her life changes in unexpected ways when she encounters an aristocratic brother and sister, both of whom have cultural ambitions, and both of whom fall in love with her.",
+        "popularity": 2.1124,
+        "poster_path": "/iWJKPVsTvQK04TAZxErMymfEiyB.jpg",
+        "release_date": "2007-02-17",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.5,
+        "vote_count": 147,
+        "character": "Esmé",
+        "credit_id": "59e392e79251410b67000001",
+        "order": 2,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/av3wawycT7eSW2MHN1nKFfQuK4d.jpg",
+        "genre_ids": [
+          9648,
+          80,
+          10770
+        ],
+        "id": 15722,
+        "title": "Sherlock Holmes and the Case of the Silk Stocking",
+        "original_language": "en",
+        "original_title": "Sherlock Holmes and the Case of the Silk Stocking",
+        "overview": "The corpse of a shabbily dressed young woman has been discovered in the mud flats of the Thames at low tide. Police assume she's a prostitute, but Dr. Watson suspects something more and goes to his old friend Holmes, now retired and at very loose ends.",
+        "popularity": 1.4753,
+        "poster_path": "/jsl7wdtyzhU3KdTyPtiZNCcTIda.jpg",
+        "release_date": "2004-12-26",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.4,
+        "vote_count": 45,
+        "character": "Charles Allen",
+        "credit_id": "59e392e89251410b6700000b",
+        "order": 7,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10770
+        ],
+        "id": 371052,
+        "title": "Our Hidden Lives",
+        "original_language": "en",
+        "original_title": "Our Hidden Lives",
+        "overview": "Based on the best-selling book by award-winning writer Simon Garfield, four stories from Britain's 'lost decade' (1945 - 1955) are presented from the diaries of four very distinct people. In his book, Garfield selected some of the most expressive diarists, and focused on the post-war years giving a vivid portrait of how Britain coped in the post-war years and how little, or how much, attitudes have changed over the past 60 years.  The stories touch on homosexuality, single women making their way in life post-war and a housewife handling the less than welcome return of her husband.",
+        "popularity": 0.5841,
+        "poster_path": null,
+        "release_date": "2005-10-03",
+        "softcore": false,
+        "video": false,
+        "vote_average": 4.6,
+        "vote_count": 5,
+        "character": "B. Charles",
+        "credit_id": "59e392e89251410b67000015",
+        "order": 5,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/xJbPsz8b6JTEBmON4J0xrH0CRVP.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 138741,
+        "title": "The Furious Gods: Making Prometheus",
+        "original_language": "en",
+        "original_title": "The Furious Gods: Making Prometheus",
+        "overview": "An in-depth documentary on the making of Ridley Scott's \"Prometheus,\" featuring cast and crew interviews, outtakes and behind-the-scenes footage. Released on the 4-disc Collector's Edition Blu-ray set.",
+        "popularity": 1.4283,
+        "poster_path": "/zOZefBJjLo8c8Gln9A9MukywIZe.jpg",
+        "release_date": "2012-10-11",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7,
+        "vote_count": 15,
+        "character": "Self",
+        "credit_id": "59e392e89251410b67000005",
+        "order": 17,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10749
+        ],
+        "id": 416273,
+        "title": "Things I Notice, Things You See",
+        "original_language": "en",
+        "original_title": "Things I Notice, Things You See",
+        "overview": "The Stage, a launderette. Tom and Maggie meet and flirt, all because of a red thong.",
+        "popularity": 0.3526,
+        "poster_path": null,
+        "release_date": "2003-05-01",
+        "softcore": false,
+        "video": false,
+        "vote_average": 2,
+        "vote_count": 1,
+        "character": "Tom",
+        "credit_id": "59e392e89251410b67000017",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 460224,
+        "title": "Truth of the Situation: Making 'The Counselor'",
+        "original_language": "en",
+        "original_title": "Truth of the Situation: Making 'The Counselor'",
+        "overview": "A 13-segment documentary examining production aspects of \"The Counselor.\"",
+        "popularity": 0.9316,
+        "poster_path": null,
+        "release_date": "2014-02-11",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.7,
+        "vote_count": 7,
+        "character": "Self",
+        "credit_id": "59e392e89251410b67000021",
+        "order": 3,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nPqDbXYaMhR2XKQ9IU8bkX7YgO7.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 217316,
+        "title": "1",
+        "original_language": "en",
+        "original_title": "1",
+        "overview": "Set in the golden era of Grand Prix Racing '1' tells the story of a generation of charismatic drivers who raced on the edge, risking their lives during Formula 1's deadliest period, and the men who stood up and changed the sport forever.",
+        "popularity": 1.5343,
+        "poster_path": "/nIHvkb3M1B9TnaiaABsfTzmFMYP.jpg",
+        "release_date": "2013-09-30",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.622,
+        "vote_count": 374,
+        "character": "Narrator",
+        "credit_id": "59e392e79251410b67000003",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          53,
+          10770
+        ],
+        "id": 183043,
+        "title": "Carla",
+        "original_language": "en",
+        "original_title": "Carla",
+        "overview": "The meeting of the quiet Helen North and the charismatic Carla on a beautiful Greek island leads to tragic consequences.",
+        "popularity": 0.7058,
+        "poster_path": "/2Gok0bYNgzDeQIb5yEZvDOoBlv2.jpg",
+        "release_date": "2003-09-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 4.3,
+        "vote_count": 3,
+        "character": "Rob",
+        "credit_id": "59e392e89251410b6700001f",
+        "order": 4,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/AoyWbIC1QBHCWk7pJmeWJY3Z1KG.jpg",
+        "genre_ids": [
+          18,
+          10751,
+          10770
+        ],
+        "id": 73416,
+        "title": "A Bear Named Winnie",
+        "original_language": "en",
+        "original_title": "A Bear Named Winnie",
+        "overview": "Based on the true story of a Canadian soldier, enroute to World War I from Winnipeg, who adopts an orphaned bear cub at White River Ontario. It is namned Winnie (for Winnipeg) and eventually ends up at the London Zoo where it became the inspiration for A.A.Milne's Winnie The Pooh stories.",
+        "popularity": 1.5939,
+        "poster_path": "/5AM32ouIdUFTk2NzyuKTEM5k3Oq.jpg",
+        "release_date": "2004-12-12",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.6,
+        "vote_count": 31,
+        "character": "Harry Colebourn",
+        "credit_id": "59e392e89251410b6700000f",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 340743,
+        "title": "Man on a Motorcycle",
+        "original_language": "en",
+        "original_title": "Man on a Motorcycle",
+        "overview": "Michael Fassbender stars in this 'day in the life' of a London motorcycle courier at breaking point in his profession and his life.",
+        "popularity": 0.6509,
+        "poster_path": null,
+        "release_date": "2009-10-26",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6,
+        "vote_count": 2,
+        "character": "Man on a Motorcycle",
+        "credit_id": "59e392e89251410b6700001b",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/hbJHqvo8jlVuaCxRwc6mftRcFyW.jpg",
+        "genre_ids": [
+          18,
+          35,
+          10770
+        ],
+        "id": 80545,
+        "title": "Wedding Belles",
+        "original_language": "en",
+        "original_title": "Wedding Belles",
+        "overview": "A darkly humorous look at the lives and loves of four modern women, each with their own remarkable, intriguing and often tragic stories.",
+        "popularity": 0.8028,
+        "poster_path": "/tknrlVT364CgcSDADWSoQPdC6Un.jpg",
+        "release_date": "2007-03-29",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.2,
+        "vote_count": 11,
+        "character": "Barney",
+        "credit_id": "59e392e89251410b6700001d",
+        "order": 13,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/upORt1oHWmSmJtKUJ2UOgp8eTY1.jpg",
+        "genre_ids": [
+          28,
+          35,
+          878
+        ],
+        "id": 412012,
+        "title": "Kung Fury 2",
+        "original_language": "en",
+        "original_title": "Kung Fury 2",
+        "overview": "1985. Miami is kept safe under the watchful eye of Kung Fury and his Thundercops, the ultimate police force assembled from across history to defeat the villainous Kung Fuhrer, Adolf Hitler. After the tragic death of a Thundercop sees the group disband, a mysterious villain emerges from the shadows to aid in the Fuhrer's quest to attain the ultimate weapon. Kung Fury must travel through space and time to save his friends, defend the prestigious Miami Kung Fu Academy and defeat evil once and for all.",
+        "popularity": 1.4015,
+        "poster_path": "/dI7Md8i5HXmQ30Lmqu5ZnybdJEe.jpg",
+        "release_date": "",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Colt Magnum",
+        "credit_id": "5a836891925141758d004742",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 627362,
+        "title": "SLOW WEST in SUPER EIGHT",
+        "original_language": "en",
+        "original_title": "SLOW WEST in SUPER EIGHT",
+        "overview": "Footage from the making of the film 'Slow West'",
+        "popularity": 0.5313,
+        "poster_path": null,
+        "release_date": "2015-11-02",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Self",
+        "credit_id": "5d69bf127776f0001072e257",
+        "order": 2,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/j4TnCy7lNPrE8mX5n5ydCoLA7xW.jpg",
+        "genre_ids": [
+          35
+        ],
+        "id": 621587,
+        "title": "Next Goal Wins",
+        "original_language": "en",
+        "original_title": "Next Goal Wins",
+        "overview": "Dutch coach Thomas Rongen attempts the nearly impossible task of turning the American Samoa soccer team from perennial losers into winners.",
+        "popularity": 3.6083,
+        "poster_path": "/xTQCL1zGugIck8MgvJ2lXSrxENR.jpg",
+        "release_date": "2023-11-16",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.437,
+        "vote_count": 635,
+        "character": "Thomas Rongen",
+        "credit_id": "5d7c30a8069f0e0ea331b7a4",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 761706,
+        "title": "Four Photographic Sonatas Starring Michael Fassbender",
+        "original_language": "en",
+        "original_title": "Four Photographic Sonatas Starring Michael Fassbender",
+        "overview": "Four-part short starring Irish actor Michael Fassbender.",
+        "popularity": 0.4845,
+        "poster_path": "/urajsqu4OGX9bKKk42Etais3JcX.jpg",
+        "release_date": "2015-09-16",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7,
+        "vote_count": 1,
+        "character": "",
+        "credit_id": "5fa7228ea579f9003d780bad",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f9Atch0jlzcOT9RbF8UccqfNOpd.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 800158,
+        "title": "The Killer",
+        "original_language": "en",
+        "original_title": "The Killer",
+        "overview": "After a fateful miss, an assassin battles his employers, and himself, on an international manhunt he insists isn't personal.",
+        "popularity": 9.0405,
+        "poster_path": "/e7Jvsry47JJQruuezjU2X1Z6J77.jpg",
+        "release_date": "2023-10-25",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.58,
+        "vote_count": 3166,
+        "character": "The Killer",
+        "credit_id": "60369061e62719003f285a58",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 835868,
+        "title": "Gina Carano in Training",
+        "original_language": "en",
+        "original_title": "Gina Carano in Training",
+        "overview": "",
+        "popularity": 0.5923,
+        "poster_path": null,
+        "release_date": "2012-05-01",
+        "softcore": false,
+        "video": false,
+        "vote_average": 8,
+        "vote_count": 1,
+        "character": "",
+        "credit_id": "60b683a7a06645002a5671dc",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/zXVledoXBJnYyrwdSLvnYmhgJXy.jpg",
+        "genre_ids": [
+          99,
+          10770
+        ],
+        "id": 691677,
+        "title": "X-Men: First Class 35mm Special",
+        "original_language": "en",
+        "original_title": "X-Men: First Class 35mm Special",
+        "overview": "TV special about the making of \"X-Men: First Class\".",
+        "popularity": 1.1935,
+        "poster_path": "/gionQv04AWnRaDMNvBF24uJMSTf.jpg",
+        "release_date": "2012-06-05",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.8,
+        "vote_count": 32,
+        "character": "Self",
+        "credit_id": "611c2f3c6c19ea007fb61416",
+        "order": 1,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/q33mNMedBcHK5yIZJ3AW3m9vwCn.jpg",
+        "genre_ids": [
+          878,
+          27
+        ],
+        "id": 1471626,
+        "title": "Alien: Covenant - Prologue: Phobos",
+        "original_language": "en",
+        "original_title": "Alien: Covenant - Prologue: Phobos",
+        "overview": "A darkly twisted psychological drama, ‘Phobos’ is a short film set before the events of ‘Alien: Covenant’. The film follows the crew of the ill-fated colony ship Covenant, on what amounts to a highly unorthodox job ‘interview’ for their upcoming mission, masterminded by their employer, the Weyland Yutani Corporation.",
+        "popularity": 1.5913,
+        "poster_path": "/67Q7oOF4W6tDmQcCZx3ysBsa6R4.jpg",
+        "release_date": "2017-07-19",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.75,
+        "vote_count": 18,
+        "character": "Walter",
+        "credit_id": "680e21d3f97f5cb6b8eaead2",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          37,
+          9648
+        ],
+        "id": 1402029,
+        "title": "The Origin of the World",
+        "original_language": "en",
+        "original_title": "The Origin of the World",
+        "overview": "Set mainly in 1970s America, the story explores American mysticism and the occult. It spans 150 years, tracing Chinese immigration to California and the evolution of cult-like belief systems.",
+        "popularity": 1.2066,
+        "poster_path": null,
+        "release_date": "",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "",
+        "credit_id": "6a0862fb9dc6b5a87767932e",
+        "order": 2,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4SYrZvlI7ZaoeYDGMvvQTKNsdGZ.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1634433,
+        "title": "Road to Le Mans – The Film",
+        "original_language": "de",
+        "original_title": "Road to Le Mans – The Film",
+        "overview": "The story of Michael Fassbender's dream to race against the best teams and drivers in the world at the 24 Hours of Le Mans.",
+        "popularity": 0.7068,
+        "poster_path": "/feENGr5b8gBXhTbifpV3jFqRJkc.jpg",
+        "release_date": "2023-11-17",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7,
+        "vote_count": 1,
+        "character": "Self",
+        "credit_id": "6a17ae5b162190b051ead7dd",
+        "order": 0,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lkLkrEsoCxw5q5TkxRZ2jweNjVT.jpg",
+        "genre_ids": [
+          99
+        ],
+        "id": 1717650,
+        "title": "Double Take: Xavier & Magneto",
+        "original_language": "en",
+        "original_title": "Double Take: Xavier & Magneto",
+        "overview": "This making-of piece focuses on the quartet playing these characters at different ages: Sir Patrick Stewart, Sir Ian McKellen, James McAvoy and Michael Fassbender",
+        "popularity": 0.9217,
+        "poster_path": "/ocy7debTiimCWrcrSUgZIkActzb.jpg",
+        "release_date": "2014-10-14",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Self",
+        "credit_id": "6a359698dfe36e0812d47e00",
+        "order": 4,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          878,
+          18
+        ],
+        "id": 1725854,
+        "title": "Alien: Covenant – Crew Messages",
+        "original_language": "en",
+        "original_title": "Alien: Covenant – Crew Messages",
+        "overview": "A series of five transmissions recorded by members of the Covenant's crew—Daniels, Oram, Rosenthal, Lopé, and Tennessee—for broadcast home to their families.",
+        "popularity": 0.911,
+        "poster_path": "/lmlPjKFQiI30T7vA9FSrtNzOB1o.jpg",
+        "release_date": "2017-04-20",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "David",
+        "credit_id": "6a492f24b4fad7e2723dd384",
+        "order": 3,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1826932,
+        "title": "Mutant vs. Machine: The Making of 'X-Men: Days of Future Past'",
+        "original_language": "en",
+        "original_title": "Mutant vs. Machine: The Making of 'X-Men: Days of Future Past'",
+        "overview": "A nine-part making-of documentary that has cast and crew look at story/character areas and the original comics, what Singer brings to the film, cast and performances, costumes, sets and production design, photography and shooting 3D, music, editing, and sound design, various effects, aspects of the \"Rogue Cut\", the film's reception and what to expect from the next movie.",
+        "popularity": 1.4078,
+        "poster_path": null,
+        "release_date": "2015-07-14",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Self",
+        "credit_id": "6afa2564688d50e46648a84d",
+        "order": 7,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99
+        ],
+        "id": 1826936,
+        "title": "X-Men: Unguarded",
+        "original_language": "en",
+        "original_title": "X-Men: Unguarded",
+        "overview": "The all-star cast of 'X-Men: Days of Future Past' joins director Bryan Singer and screenwriter Simon Kinberg to share their favorite stories from the set.",
+        "popularity": 0.8126,
+        "poster_path": null,
+        "release_date": "2015-07-14",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Self",
+        "credit_id": "6afa2733ae7d9814a0272cbf",
+        "order": 3,
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+        "genre_ids": [
+          10763,
+          35
+        ],
+        "id": 2224,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Daily Show",
+        "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+        "popularity": 507.9822,
+        "poster_path": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+        "first_air_date": "1996-07-22",
+        "softcore": false,
+        "name": "The Daily Show",
+        "vote_average": 6.432,
+        "vote_count": 688,
+        "character": "Self",
+        "credit_id": "52572b52760ee3776a2da2f9",
+        "episode_count": 1,
+        "first_credit_air_date": "2012-06-06",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5XGlfB967TwCXDdNWFqYxZML9hA.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 13791,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "The Devil's Whore",
+        "overview": "The Devil's Whore is a four-part television drama serial produced by Company Pictures for Channel 4, broadcast from 19 November to 10 December 2008.\n\nAs the English Civil War rages, when both politics and religion divide the nation, spirited aristocrat Angelica Fanshawe is drawn to the anti-monarchist cause. She tells the story as England dares to execute its king and search for an alternative means of government.",
+        "popularity": 6.1216,
+        "poster_path": "/xWUF0cERovge3CrTI646FX0CQbp.jpg",
+        "first_air_date": "2008-11-19",
+        "softcore": false,
+        "name": "The Devil's Whore",
+        "vote_average": 6.808,
+        "vote_count": 52,
+        "character": "Thomas Rainsborough",
+        "credit_id": "52582ab7760ee36aaa86a40a",
+        "episode_count": 4,
+        "first_credit_air_date": "2008-11-19",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18
+        ],
+        "id": 14235,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "William and Mary",
+        "overview": "William and Mary is an ITV romantic comedy drama set in London, England, starring Martin Clunes as William Shawcross, an undertaker, and Julie Graham as Mary Gilcrest, a midwife. Its title refers to its two principal characters and is a cultural reference to the reign of the English monarchs William and Mary. It was shown in three six-part series in 2003-2005. It was also screened on Seven's best of-Scottish and English-oriented 7TWO.",
+        "popularity": 4.6685,
+        "poster_path": "/H1lsT2LilFYI9BOcV95unbtkFJ.jpg",
+        "first_air_date": "2003-03-23",
+        "softcore": false,
+        "name": "William and Mary",
+        "vote_average": 6.7,
+        "vote_count": 6,
+        "character": "Lukasz",
+        "credit_id": "54aee212c3a3687744000abc",
+        "episode_count": 1,
+        "first_credit_air_date": "2005-05-01",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/oD5bYHyF6TKo192iJHyymFJ2Or1.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 13406,
+        "origin_country": [
+          "CA",
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Gunpowder, Treason & Plot",
+        "overview": "Mini series depicting the turbulent and bloody reigns of Scottish monarchs Mary, Queen of Scots and her son King James VI of Scotland who became King James I of England and foiled the Gunpowder Plot.",
+        "popularity": 3.5952,
+        "poster_path": "/sLLsFyV0Ok4BWuga9C09pT1OACz.jpg",
+        "first_air_date": "2004-03-14",
+        "softcore": false,
+        "name": "Gunpowder, Treason & Plot",
+        "vote_average": 6.1,
+        "vote_count": 30,
+        "character": "Guy Fawkes",
+        "credit_id": "556e8fc1c3a3680e86001e96",
+        "episode_count": 2,
+        "first_credit_air_date": "2004-03-14",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
+        "genre_ids": [
+          10767,
+          35
+        ],
+        "id": 61818,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Late Night with Seth Meyers",
+        "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has established a reputation for sharp wit and perfectly timed comedy, and has gained fame for his spot-on jokes and satire. Meyers takes his departure from \"SNL\" to his new post at \"Late Night,\" as Jimmy Fallon moves to \"The Tonight Show\".",
+        "popularity": 465.32,
+        "poster_path": "/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+        "first_air_date": "2014-02-25",
+        "softcore": false,
+        "name": "Late Night with Seth Meyers",
+        "vote_average": 5.112,
+        "vote_count": 143,
+        "character": "Self - Guest",
+        "credit_id": "619b35ed63536a002a807066",
+        "episode_count": 2,
+        "first_credit_air_date": "2014-08-08",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
+        "genre_ids": [
+          35,
+          10767
+        ],
+        "id": 1220,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "The Graham Norton Show",
+        "overview": "Each week celebrity guests join Irish comedian Graham Norton to discuss what's being going on around the world that week. The guests poke fun and share their opinions on the main news stories. Graham is often joined by a band or artist to play the show out.",
+        "popularity": 175.9722,
+        "poster_path": "/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
+        "first_air_date": "2007-02-22",
+        "softcore": false,
+        "name": "The Graham Norton Show",
+        "vote_average": 7.183,
+        "vote_count": 301,
+        "character": "Self - Guest",
+        "credit_id": "59608c38c3a3680d5908b752",
+        "episode_count": 7,
+        "first_credit_air_date": "2013-02-08",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/634Ie2lnbFlLMknu0mDid8vJVvT.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 78086,
+        "origin_country": [
+          "DE"
+        ],
+        "original_language": "de",
+        "original_name": "Late Night Berlin",
+        "overview": "",
+        "popularity": 21.8566,
+        "poster_path": "/5UzINIlr6eHJtmuKpuxbJC04Zg8.jpg",
+        "first_air_date": "2018-03-12",
+        "softcore": false,
+        "name": "Late Night Berlin",
+        "vote_average": 5.167,
+        "vote_count": 6,
+        "character": "Self",
+        "credit_id": "6265a1a07fcab3116983ea88",
+        "episode_count": 1,
+        "first_credit_air_date": "2019-05-20",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/x2ZQvq2Numv8y5xHwuJ55xn7Fxp.jpg",
+        "genre_ids": [
+          10763
+        ],
+        "id": 111979,
+        "origin_country": [
+          "DE"
+        ],
+        "original_language": "de",
+        "original_name": "Leute heute",
+        "overview": "",
+        "popularity": 179.2333,
+        "poster_path": "/rBEubndY8hd8BBsqkNJMTGKesPf.jpg",
+        "first_air_date": "1997-07-23",
+        "softcore": false,
+        "name": "Leute heute",
+        "vote_average": 5.2,
+        "vote_count": 5,
+        "character": "Self",
+        "credit_id": "656741c6a8b2ca012c14b4c7",
+        "episode_count": 1,
+        "first_credit_air_date": "2019-06-05",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
+        "genre_ids": [
+          35,
+          10767
+        ],
+        "id": 59941,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Tonight Show Starring Jimmy Fallon",
+        "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
+        "popularity": 578.8488,
+        "poster_path": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+        "first_air_date": "2014-02-17",
+        "softcore": false,
+        "name": "The Tonight Show Starring Jimmy Fallon",
+        "vote_average": 5.777,
+        "vote_count": 410,
+        "character": "Self",
+        "credit_id": "659ed44c713ed400ee29b404",
+        "episode_count": 3,
+        "first_credit_air_date": "2014-05-08",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/riAGbIUpWdLJckBdI8McejwqLG5.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 105197,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Variety Studio: Actors on Actors",
+        "overview": "PBS SoCal and Variety take you inside the biggest movies and TV shows of the past year through candid conversations with today's hottest actors. Hosted by Variety Film Awards Editor Clayton Davis and Variety Chief Correspondent Elizabeth Wagmeister, each episode brings together pairs of actors engaging in intimate one-on-one discussions about their craft and work.",
+        "popularity": 44.2815,
+        "poster_path": "/pgWZXYG0gTKkwRH9pTxoscFmq4H.jpg",
+        "first_air_date": "2014-12-21",
+        "softcore": false,
+        "name": "Variety Studio: Actors on Actors",
+        "vote_average": 4.2,
+        "vote_count": 13,
+        "character": "Self",
+        "credit_id": "65cb7b39e194b001844e61ed",
+        "episode_count": 1,
+        "first_credit_air_date": "2024-01-11",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 219971,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Agency",
+        "overview": "Covert CIA agent Martian is ordered to abandon his undercover life and return to London Station. When the love he left behind unexpectedly reappears, their romance reignites, pitting his career, his real identity and his mission against his heart while hurling them both into a deadly game of international intrigue and espionage.",
+        "popularity": 35.778,
+        "poster_path": "/zoLZbm5gtTQurjMxp5VOdHIpMmz.jpg",
+        "first_air_date": "2024-12-01",
+        "softcore": false,
+        "name": "The Agency",
+        "vote_average": 7.285,
+        "vote_count": 328,
+        "character": "Brandon 'Martian' Colby / Paul Lewis",
+        "credit_id": "6679d074d736001a20dcba5a",
+        "episode_count": 20,
+        "first_credit_air_date": "2024-12-01",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/jB3CQHS4zBzD00yZG936WmsH6P4.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 790,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Agatha Christie's Poirot",
+        "overview": "From England to Egypt, accompanied by his elegant and trustworthy sidekicks, the intelligent yet eccentrically-refined Belgian detective Hercule Poirot pits his wits against a collection of first class deceptions.",
+        "popularity": 80.7774,
+        "poster_path": "/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+        "first_air_date": "1989-01-08",
+        "softcore": false,
+        "name": "Agatha Christie's Poirot",
+        "vote_average": 8.194,
+        "vote_count": 609,
+        "character": "George Abernethie",
+        "credit_id": "5f3ed3f6e942ee003448f3e7",
+        "episode_count": 1,
+        "first_credit_air_date": "2006-03-26",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bJROfBstoARn6vOqqPylYLpGYDH.jpg",
+        "genre_ids": [
+          10764,
+          10767
+        ],
+        "id": 45,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Top Gear",
+        "overview": "This fast-paced and stunt-filled motor show tests whether cars, both mundane and extraordinary, live up to their manufacturers' claims. The long-running show travels to locations around the world, performing extreme stunts and challenges to see what the featured cars are capable of doing. The current hosts are Paddy McGuinness, Chris Harris and Andrew \"Freddie\" Flintoff.",
+        "popularity": 85.8051,
+        "poster_path": "/aqM6QnuhSXzjHlKbXyKUqxaGiWu.jpg",
+        "first_air_date": "2002-10-20",
+        "softcore": false,
+        "name": "Top Gear",
+        "vote_average": 7.606,
+        "vote_count": 955,
+        "character": "Self",
+        "credit_id": "67179c9545cd676223589bd2",
+        "episode_count": 1,
+        "first_credit_air_date": "2012-02-19",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          10763,
+          10767
+        ],
+        "id": 37288,
+        "origin_country": [
+          "DE"
+        ],
+        "original_language": "de",
+        "original_name": "Morgenmagazin",
+        "overview": "",
+        "popularity": 246.068,
+        "poster_path": "/aJlCBcmAE4xvLGR1xFMMB3rd1GI.jpg",
+        "first_air_date": "1992-07-19",
+        "softcore": false,
+        "name": "Morgenmagazin",
+        "vote_average": 5,
+        "vote_count": 4,
+        "character": "Self",
+        "credit_id": "67290f6047311eb8990b7609",
+        "episode_count": 1,
+        "first_credit_air_date": "2017-01-06",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bk7QdAIUqkGpZO5GUX4AMB2AZIB.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 82873,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Kelly Clarkson Show",
+        "overview": "Kelly Clarkson presents the biggest newsmakers and names in film, television and music; as well as emerging new talent and everyday people who are beacons of hope in their communities.",
+        "popularity": 328.2715,
+        "poster_path": "/sBix25bie9UQFzbarN51DpFO5ky.jpg",
+        "first_air_date": "2019-09-09",
+        "softcore": false,
+        "name": "The Kelly Clarkson Show",
+        "vote_average": 6.195,
+        "vote_count": 77,
+        "character": "Self",
+        "credit_id": "679a35b0b09359e5cca9797d",
+        "episode_count": 2,
+        "first_credit_air_date": "2024-12-19",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gMMnf8VRg3Z98WaFmOLr9Jk8pIs.jpg",
+        "genre_ids": [
+          35,
+          10767
+        ],
+        "id": 63770,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Late Show with Stephen Colbert",
+        "overview": "Stephen Colbert brings his signature satire and comedy to The Late Show with Stephen Colbert, the #1 show in late night, where he talks with an eclectic mix of guests about what is new and relevant in the worlds of politics, entertainment, business, music, technology, and more. Featuring bandleader Jon Batiste with his band Stay Human, the Emmy Award-nominated show is broadcast from the historic Ed Sullivan Theater.",
+        "popularity": 464.3527,
+        "poster_path": "/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
+        "first_air_date": "2015-09-08",
+        "softcore": false,
+        "name": "The Late Show with Stephen Colbert",
+        "vote_average": 6.103,
+        "vote_count": 379,
+        "character": "Self - Guest",
+        "credit_id": "67cbe70e05adfb9eb95b9d09",
+        "episode_count": 1,
+        "first_credit_air_date": "2025-03-12",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2yDV0xLyqW88dn5qE7YCRnoYmfy.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 4613,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Band of Brothers",
+        "overview": "Drawn from interviews with survivors of Easy Company, as well as their journals and letters, Band of Brothers chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participants in the Battle of the Bulge, and witness to the horrors of war, the men of Easy knew extraordinary bravery and extraordinary fear - and became the stuff of legend. Based on Stephen E. Ambrose's acclaimed book of the same name.",
+        "popularity": 37.794,
+        "poster_path": "/eLdcio9HBKzsdIJGeD80oObDfkr.jpg",
+        "first_air_date": "2001-09-09",
+        "softcore": false,
+        "name": "Band of Brothers",
+        "vote_average": 8.618,
+        "vote_count": 4537,
+        "character": "Burton P. (Pat) Christenson",
+        "credit_id": "682102f9224cbe8d27863e51",
+        "episode_count": 7,
+        "first_credit_air_date": "2001-09-09",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nnGghQqogfHQnkKYHqBE0RRe8hv.jpg",
+        "genre_ids": [
+          18,
+          10768
+        ],
+        "id": 311947,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Kennedy",
+        "overview": "Long before a Kennedy lived in the White House, Joe Sr., his wife Rose, and their nine children begin to capture the attention of a nation in the 1930s. Follow the titular brood through the romances and rivalries that molded them — and American culture's very DNA.",
+        "popularity": 4.5875,
+        "poster_path": null,
+        "first_air_date": "2027-03-25",
+        "softcore": false,
+        "name": "Kennedy",
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Joe Kennedy, Sr.",
+        "credit_id": "697036f32516993f6d813ae5",
+        "episode_count": 8,
+        "first_credit_air_date": "2027-03-25",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/wVA9YbKbH7qbSpsESHoUXJVWRO0.jpg",
+        "genre_ids": [
+          80,
+          9648,
+          18
+        ],
+        "id": 6204,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Murphy's Law",
+        "overview": "Detective Sergeant Tommy Murphy is a maverick cop with a dark past. After failing a psychiatric assessment, he's given one last chance by his boss and given a dangerous undercover assignment. A loner with little to lose and dealing with everything on his own terms, this time around, however, Murphy has an ally in Detective Inspector Annie Guthrie.",
+        "popularity": 12.357,
+        "poster_path": "/ujGg6IKiEoE5aqkddHepSWPfqXb.jpg",
+        "first_air_date": "2001-09-24",
+        "softcore": false,
+        "name": "Murphy's Law",
+        "vote_average": 7.579,
+        "vote_count": 19,
+        "character": "Caz Miller",
+        "credit_id": "69ae588a8c167be13b4eb31b",
+        "episode_count": 4,
+        "first_credit_air_date": "2005-05-26",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2Ib8kvWa9gGhJrAfGlhIvbmtbWn.jpg",
+        "genre_ids": [
+          10767,
+          35,
+          10763
+        ],
+        "id": 32415,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Conan",
+        "overview": "A late night television talk show hosted by  Conan O'Brien.",
+        "popularity": 308.396,
+        "poster_path": "/oQxrvUhP3ycwnlxIrIMQ9Z3kleq.jpg",
+        "first_air_date": "2010-11-08",
+        "softcore": false,
+        "name": "Conan",
+        "vote_average": 7.158,
+        "vote_count": 279,
+        "character": "Self - Guest",
+        "credit_id": "69ae9d148d4a4cb3ec450698",
+        "episode_count": 1,
+        "first_credit_air_date": "2015-07-11",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
+        "genre_ids": [
+          10767,
+          35
+        ],
+        "id": 1489,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Jimmy Kimmel Live!",
+        "overview": "Jimmy Kimmel Live! is an American late-night talk show, created and hosted by Jimmy Kimmel and broadcast on ABC.",
+        "popularity": 197.0294,
+        "poster_path": "/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
+        "first_air_date": "2003-01-26",
+        "softcore": false,
+        "name": "Jimmy Kimmel Live!",
+        "vote_average": 5.2,
+        "vote_count": 233,
+        "character": "Self - Guest",
+        "credit_id": "69c06aa3a8130b8205b33884",
+        "episode_count": 1,
+        "first_credit_air_date": "2019-06-04",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bihkhvuMZ510JnsUIgmzUTSqiLF.jpg",
+        "genre_ids": [
+          10765,
+          18
+        ],
+        "id": 2603,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Hex",
+        "overview": "Shy college student Cassie Hughes only wants to be accepted by others, but is only truly loved by her best friend Thelma Bates. Cassie later discovers that she possesses dangerous powers, and is being drawn into a world far beyond her control. And the man that she should fear the most manages to find a way into her heart.",
+        "popularity": 9.3617,
+        "poster_path": "/tly4HEw1PEBHdtzNsDmQBxthUvR.jpg",
+        "first_air_date": "2004-10-17",
+        "softcore": false,
+        "name": "Hex",
+        "vote_average": 6.4,
+        "vote_count": 68,
+        "character": "Azazeal",
+        "credit_id": "69c72fd05d82cc68c79d4884",
+        "episode_count": 13,
+        "first_credit_air_date": "2004-10-17",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/325dnurnp0ECzj2GjZvDxf1LYY8.jpg",
+        "genre_ids": [],
+        "id": 324062,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Movies with Ali Plumb",
+        "overview": "Radio 1's film critic Ali Plumb in conversation with the biggest movie stars in the world.",
+        "popularity": 5.4768,
+        "poster_path": "/41CQ9ajUoV7qiLTQxKOrm9zCCBW.jpg",
+        "first_air_date": "2016-05-20",
+        "softcore": false,
+        "name": "Movies with Ali Plumb",
+        "vote_average": 6,
+        "vote_count": 1,
+        "character": "Self",
+        "credit_id": "6a19b2408788dab4ec985dae",
+        "episode_count": 1,
+        "first_credit_air_date": "2017-01-04",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/plrnPJDhgt9C6xFxrDKIpdYEcki.jpg",
+        "genre_ids": [
+          10767
+        ],
+        "id": 319525,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "TFI Unplugged",
+        "overview": "Chris Evans returns to Channel 4 with his iconic show... but this time he's unplugged! Enjoy unfiltered conversations with the biggest stars and the latest bands performing intimate sets.",
+        "popularity": 5.9944,
+        "poster_path": "/psIhxnqrfjF1KSoHPzKUeenkpNg.jpg",
+        "first_air_date": "2026-04-17",
+        "softcore": false,
+        "name": "TFI Unplugged",
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "",
+        "credit_id": "6ad0c3bd4ba25e199af8bdf4",
+        "episode_count": 1,
+        "first_credit_air_date": "2026-06-12",
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          99,
+          80,
+          18
+        ],
+        "id": 18636,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Julian Fellowes Investigates: A Most Mysterious Murder",
+        "overview": "Actor, Oscar-winning screenwriter, and 'historical detective' Julian Fellowes guides the audience through dramatised accounts of five distinct unsolved murders from British history.",
+        "popularity": 3.6699,
+        "poster_path": "/pUvwBGrXBfFtUBMnx74FyjiXMPO.jpg",
+        "first_air_date": "2004-10-16",
+        "softcore": false,
+        "name": "Julian Fellowes Investigates: A Most Mysterious Murder",
+        "vote_average": 0,
+        "vote_count": 0,
+        "character": "Charles Bravo",
+        "credit_id": "6b10123b85bb3a643bac7385",
+        "episode_count": 1,
+        "first_credit_air_date": "2004-10-16",
+        "media_type": "tv"
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "backdrop_path": "/eF7MPvR0mlXTDJkNTGwcjCjwDKl.jpg",
+        "genre_ids": [
+          878,
+          53,
+          18,
+          12,
+          35
+        ],
+        "id": 956262,
+        "title": "The Kitchen",
+        "original_language": "en",
+        "original_title": "The Kitchen",
+        "overview": "Izi's close to escaping The Kitchen, one of London's last remaining housing estates. But when young Benji enters his life, he faces some hard decisions.",
+        "popularity": 3.0746,
+        "poster_path": "/tV0hK1BiqYrYlehChv4WJXIWgmZ.jpg",
+        "release_date": "2023-10-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 4.798,
+        "vote_count": 203,
+        "credit_id": "624465272cde980047e9ec6b",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35
+        ],
+        "id": 497322,
+        "title": "Love Pool",
+        "original_language": "en",
+        "original_title": "Love Pool",
+        "overview": "After leaving a dinner party with his loved up friends, a single man has a chance encounter with a mystery woman that changes his view of love forever...",
+        "popularity": 0.557,
+        "poster_path": "/4jpO11zM7lZyEnAgp5VvTHleJ9D.jpg",
+        "release_date": "2019-11-16",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "credit_id": "60a6875b4b0c630078d2964e",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/e29oMyfzzlWbhRlCBrzmZhlsw2m.jpg",
+        "genre_ids": [
+          28,
+          12,
+          878
+        ],
+        "id": 121856,
+        "title": "Assassin's Creed",
+        "original_language": "en",
+        "original_title": "Assassin's Creed",
+        "overview": "Through a technology that unlocks the genetic memories of his ancestor in 15th century Spain, Callum Lynch discovers he is a descendant of an ancient line of Assassins and amasses lethal skills to take on the oppressive Templar Order.",
+        "popularity": 6.4897,
+        "poster_path": "/kDXewoEcvbn0pUvJ8W3vfkuWgHw.jpg",
+        "release_date": "2016-12-21",
+        "softcore": false,
+        "video": false,
+        "vote_average": 5.449,
+        "vote_count": 8368,
+        "credit_id": "52fe4a6fc3a368484e153173",
+        "department": "Production",
+        "job": "Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8VwWeOAgVZDgWYzmOeLswRGqIcg.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 935906,
+        "title": "Scrapper",
+        "original_language": "en",
+        "original_title": "Scrapper",
+        "overview": "A resourceful 12-year-old, who secretly lives alone in her flat in a working-class suburb of London, makes money stealing bikes with her best friend Ali and keeps the social workers off her back by pretending to live with an uncle. But when her estranged father turns up out of the blue, she's forced to confront reality.",
+        "popularity": 1.8023,
+        "poster_path": "/fezRPcjrd4whodnVVcFRCgDpK11.jpg",
+        "release_date": "2023-08-25",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.655,
+        "vote_count": 203,
+        "credit_id": "62714cf172d8551a4b2e6ca9",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/HQES024QzKwPBO8YcKPCrgbF3Z.jpg",
+        "genre_ids": [
+          37,
+          18,
+          12,
+          10749,
+          53
+        ],
+        "id": 223485,
+        "title": "Slow West",
+        "original_language": "en",
+        "original_title": "Slow West",
+        "overview": "In the Old West, a 17-year-old Scottish boy teams up with a mysterious gunman to find the woman with whom he is infatuated.",
+        "popularity": 2.5854,
+        "poster_path": "/j3PmbRZvf5KpNbapSjn8b0CpD6a.jpg",
+        "release_date": "2015-05-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.692,
+        "vote_count": 1102,
+        "credit_id": "55a3d3b6925141297d005a43",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/7QFjhacXWKylFgExrnxjkRk1lbE.jpg",
+        "genre_ids": [
+          18,
+          878
+        ],
+        "id": 365065,
+        "title": "Zero",
+        "original_language": "en",
+        "original_title": "Zero",
+        "overview": "A boy and his father are emotionally and physically separated on the day earth intermittently loses gravity.",
+        "popularity": 0.7243,
+        "poster_path": null,
+        "release_date": "2015-09-03",
+        "softcore": false,
+        "video": false,
+        "vote_average": 4.8,
+        "vote_count": 6,
+        "credit_id": "562a563e9251412857002505",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [],
+        "id": 1235167,
+        "title": "Karavidhe",
+        "original_language": "en",
+        "original_title": "Karavidhe",
+        "overview": "After a day's work doesn't end as planned, Dee finds a creative way of feeding his inexperienced colleague, and entertains them in the process. An immigrant story with a piano and shellfish.",
+        "popularity": 0.2965,
+        "poster_path": "/n7tH96iCwLZEKhOd3IzQQLhGYub.jpg",
+        "release_date": "2024-10-09",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "credit_id": "65afe850bd588b010b5e30d5",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/gurN4f1nhogNMxBE71C6p0ncrEi.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 574396,
+        "title": "Calm with Horses",
+        "original_language": "en",
+        "original_title": "Calm with Horses",
+        "overview": "In darkest rural Ireland, ex-boxer Douglas 'Arm' Armstrong has become the feared enforcer for the drug-dealing Devers family, whilst also trying to be a good father to his autistic five-year-old son, Jack. Torn between these two families, Arm's loyalties are truly tested when he is asked to kill for the first time.",
+        "popularity": 1.7788,
+        "poster_path": "/svqlPJDCaKGSRFDk8a3zp19xjwf.jpg",
+        "release_date": "2020-03-13",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.246,
+        "vote_count": 169,
+        "credit_id": "5c38bb41c3a36826715d95ef",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          53
+        ],
+        "id": 624967,
+        "title": "This Is the Winter",
+        "original_language": "en",
+        "original_title": "This Is the Winter",
+        "overview": "2023 – A separatist movement has ignited civil war in the North of England. The UK government has built a wall dividing the country to protect the people of the South. Trapped in a refugee camp north of the border, a teenage girl has to choose between loyalty to her father and her growing political ideology.",
+        "popularity": 0.7152,
+        "poster_path": "/hEbf9VIRB7CRkZLhwFAy3e7WJvh.jpg",
+        "release_date": "2019-09-22",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "credit_id": "5de893f311386c0016576b72",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aOxNeKrqPfzE1xAlAoJVYtlOP3s.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 116065,
+        "title": "Pitch Black Heist",
+        "original_language": "en",
+        "original_title": "Pitch Black Heist",
+        "overview": "Liam and Michael are professional safe crackers who meet on a simple job to relieve an office safe from its contents. The catch is a light activated alarm system impelling the men to embark on a pitch black heist.",
+        "popularity": 0.8492,
+        "poster_path": "/cRlNDFlRSLeiqZ0X4YOEO0WtuqG.jpg",
+        "release_date": "2012-04-18",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.5,
+        "vote_count": 27,
+        "credit_id": "66ee4525d4a8ac49678d07ec",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9ctmJLf3uUngYkwHbRttukm2n5l.jpg",
+        "genre_ids": [
+          9648,
+          53
+        ],
+        "id": 1233575,
+        "title": "Black Bag",
+        "original_language": "en",
+        "original_title": "Black Bag",
+        "overview": "When intelligence agent Kathryn Woodhouse is suspected of betraying the nation, her husband – also a legendary agent – faces the ultimate test of whether to be loyal to his marriage, or his country.",
+        "popularity": 11.2331,
+        "poster_path": "/hHPovtU4b96LHcoeEwRkGHI5btw.jpg",
+        "release_date": "2025-03-12",
+        "softcore": false,
+        "video": false,
+        "vote_average": 6.378,
+        "vote_count": 1494,
+        "credit_id": "67ee921a03540cf8e562bc7b",
+        "department": "Production",
+        "job": "Associate Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/le25CWz6PgfQwYEWnXroS26L5jo.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 1567483,
+        "title": "The Arrival",
+        "original_language": "en",
+        "original_title": "The Arrival",
+        "overview": "When long-lost brothers Raheem and Tom meet for the first time, the feeling is miraculous. But as they grow closer, their lives start to unravel.",
+        "popularity": 0.9666,
+        "poster_path": null,
+        "release_date": "",
+        "softcore": false,
+        "video": false,
+        "vote_average": 0,
+        "vote_count": 0,
+        "credit_id": "68fa3995b2cc5e60e885332e",
+        "department": "Production",
+        "job": "Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/k13za3wUhd8uejKJ2v9XQsRjxaw.jpg",
+        "genre_ids": [
+          80,
+          53
+        ],
+        "id": 1285669,
+        "title": "LifeHack",
+        "original_language": "en",
+        "original_title": "LifeHack",
+        "overview": "A thrill-seeking gang of teen hackers must pull off their riskiest heist yet when a woman blackmails them into targeting her crypto-billionaire father.",
+        "popularity": 2.0339,
+        "poster_path": "/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg",
+        "release_date": "2026-05-15",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.212,
+        "vote_count": 33,
+        "credit_id": "69afe37b549c67bce44ebc70",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bU0HygAbCjOnT8HAEBhPu7b3PeG.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 712360,
+        "title": "Good Thanks, You?",
+        "original_language": "en",
+        "original_title": "Good Thanks, You?",
+        "overview": "In the aftermath of an attack, Amy is left voiceless, trapped in a whirlwind of incompetence. She must find a way to confront what has happened, in order to save what matters to her most.",
+        "popularity": 0.5764,
+        "poster_path": "/6sOtnclm8w6jybHA2x5UjXtk3KE.jpg",
+        "release_date": "2020-10-07",
+        "softcore": false,
+        "video": false,
+        "vote_average": 7.1,
+        "vote_count": 16,
+        "credit_id": "6a0cb9e0843a8aeed90e17b5",
+        "department": "Production",
+        "job": "Executive Producer",
+        "media_type": "movie"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 219971,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Agency",
+        "overview": "Covert CIA agent Martian is ordered to abandon his undercover life and return to London Station. When the love he left behind unexpectedly reappears, their romance reignites, pitting his career, his real identity and his mission against his heart while hurling them both into a deadly game of international intrigue and espionage.",
+        "popularity": 35.778,
+        "poster_path": "/zoLZbm5gtTQurjMxp5VOdHIpMmz.jpg",
+        "first_air_date": "2024-12-01",
+        "softcore": false,
+        "name": "The Agency",
+        "vote_average": 7.285,
+        "vote_count": 328,
+        "credit_id": "6679d087eec0345211652239",
+        "department": "Production",
+        "episode_count": 20,
+        "first_credit_air_date": "2024-12-01",
+        "job": "Executive Producer",
+        "media_type": "tv"
+      }
+    ]
+  },
+  "external_ids": {
+    "freebase_mid": "/m/08qxx9",
+    "freebase_id": "/en/michael_fassbender",
+    "imdb_id": "nm1055413",
+    "tvrage_id": null,
+    "wikidata_id": "Q57147",
+    "facebook_id": null,
+    "instagram_id": null,
+    "tiktok_id": null,
+    "twitter_id": null,
+    "youtube_id": null
+  },
+  "images": {
+    "profiles": [
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xvbnUiB2ZBR3QIt595OzNy657Vw.jpg",
+        "vote_average": 6.722,
+        "vote_count": 6,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/e7SxBHtAxTyNE4GdOrHD7kqkukm.jpg",
+        "vote_average": 6.042,
+        "vote_count": 12,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1108,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/44HPVHj1DijOuUe0zYuQfSZujKH.jpg",
+        "vote_average": 5.476,
+        "vote_count": 21,
+        "width": 739
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/swLsyCePi1MQbgzv2O6wH55Nnv0.jpg",
+        "vote_average": 5.25,
+        "vote_count": 10,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1170,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mCKionLpKNcYj6zpMSEH6kmIpCQ.jpg",
+        "vote_average": 4.722,
+        "vote_count": 9,
+        "width": 780
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AaEfdglbUSLgdmPHWNGxDpravzg.jpg",
+        "vote_average": 4.458,
+        "vote_count": 12,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hWhql45QGT7f33fLjYvjCAgeHSz.jpg",
+        "vote_average": 2.278,
+        "vote_count": 3,
+        "width": 720
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/cmnzgWwPBLLgb9mQzavY4KH6QYD.jpg",
+        "vote_average": 1.35,
+        "vote_count": 10,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 900,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/eLG7nQcDOObYqQRcRhsmbo2VoCA.jpg",
+        "vote_average": 0.904,
+        "vote_count": 7,
+        "width": 600
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2AyLRdCdhjKL3jyQ1EaLRgG6bkq.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 500
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1200,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/juiXy0pOhvkdySkp6lZW8Jiylzk.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 1500,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xo4MJRZsJNVE5ORcOtGEhK6TKb6.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 2103,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/5U8fLLzHetjsRLq5INpeWhSLBXZ.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 1401
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1021,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/yVp92ZO5bEIWaefVE7D2uEhLZB9.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 680
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1021,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/mUhPkkaX9ZhnGlgtPNsd16JM2vN.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 680
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 2399,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xxYExzBmbi2bUeOrEpgrzzRQmLj.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 1599
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 961,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/4YQ2YhsSx1zuuKE4bg03traXMew.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 641
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 1202,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/jnAtWy9bUAqJY1BcG5yNJChq1L9.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 800
+      },
+      {
+        "aspect_ratio": 0.667,
+        "height": 751,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/hJt9N4NknBqyrh34vQB2AvNdmkX.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 501
+      },
+      {
+        "aspect_ratio": 0.666,
+        "height": 781,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2NGxMsoWB5GXe9FNBUZcDoutqw1.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 520
+      },
+      {
+        "aspect_ratio": 0.665,
+        "height": 750,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/k35LZNRxPoj6myVWneAt3yVLTBX.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 499
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "biography": "Michael Fassbender (German pronunciation:[ˈmɪçaːʔeːl 'fasbɛndɐ]; born 2 April 1977) is a German-Irish actor. His accolades include nominations for two Academy Awards, four British Academy Film Awards and three Golden Globe Awards. In 2020, he was listed at number nine on The Irish Times list of Ireland's greatest film actors.\n\nAfter studying at the Drama Centre London, Fassbender made his feature film debut in 300 (2006). Early roles include the HBO miniseries Band of Brothers (2001) and the Sky One fantasy drama Hex (2004–2005). He first came to prominence playing Bobby Sands in the drama Hunger (2008). Subsequent roles include the 2009 films Fish Tank and Inglourious Basterds, and the 2011 films Jane Eyre and A Dangerous Method. He gained mainstream success for playing Erik Lehnsherr / Magneto in the X-Men series, and David 8 and Walter One in Prometheus (2012), and its sequel, Alien: Covenant (2017).\n\nFor his portrayal of a sex addict in Steve McQueen's drama Shame (2011), he won the Volpi Cup for Best Actor. His portrayals of Edwin Epps in the historical drama 12 Years a Slave (2013) and the title role in biographical drama Steve Jobs (2015), respectively, earned him nominations for the Academy Award for Best Supporting Actor and Best Actor. Following further roles in the films The Counselor (2013), Frank (2014), and Macbeth (2015), he took an eight-year hiatus, during which he began competing in auto racing.\n\nAfter driving for Proton Competition in the European Le Mans Series in 2023, Fassbender made a return to acting with the action films The Killer (2023) and Black Bag (2025). Married to Swedish actress Alicia Vikander since 2017, he has two children.\n\nDescription above from the Wikipedia article Michael Fassbender, licensed under CC-BY-SA, full list of contributors on Wikipedia.",
+          "name": "Michael Fassbender",
+          "primary": true
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "biography": "Michael Fassbender (Heidelberg, 2 de abril de 1977) é um ator alemão-irlandês, criado desde sua infância na Irlanda, conhecido pela sua participação em filmes como X-Men: First Class e as suas seqüências no papel de Magneto, Inglourious Basterds e Prometheus. Foi indicado por duas vezes ao Oscar: em 2014 por \"12 Anos de escravidão\" e em 2016 por \"Steve Jobs\". Michael é o fundador e um dos donos da empresa de produção cinematográfica DMC Films. Michael é católico e foi acólito na igreja que a família frequentava durante a infância. Ele tem uma irmã, Catherine, que é neuropsicóloga na Universidade da Califórnia.",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "biography": "💥Майкл Фассбендер. Родился в 1977-ом году в Хайдельберге, Германия. Рос в семье со старшей сестрой. Отец работал шеф-поваром, а мать занималась религиозным образованием. Учился в Лондонской академии музыки и драматического искусства. Работает актёром, продюсером и автогонщиком. С 2017-го женат на актрисе Алисии Викандер, у пары 2-ое детей: сын и дочь, имена которых, не раскрываются\n\n🏆Главные награды🏆: Венецианский кинофестиваль (2011) [Стыд], Европейская киноакадемия (2011) [Стыд], British Independent Film (2008) [Голод]\n\n🎬Главные проекты🎬: «Стыд» (2011), «12 лет рабства» (2013), «Люди Икс: Первый класс» (2011), «Стив Джобс» (2015), «Убийца» (2023), «Голод» (2008)\n\n⭐Интересный факт⭐: Майкл профессионально участвует в автогонках и выступает в серии «European Le Mans»",
+          "name": "Майкл Фассбендер",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "biography": "Michael Fassbender, actor y productor de cine. Nacido en Heidelberg, Alemania, el 2 de abril de 1977. Nacionalidad irlandesa.\n\nDebutó en el cine en 2007, en el filme 300. Su primer papel protagonista fue en la película Hunger en 2008, con buenas críticas. A partir de 2009 empezó a tener protagonismo en filmes de bastante prestigio y empezó a labrarse una carrera de actuaciones de calidad acompañadas por buenas críticas especializadas. En 2009 participó en Fish Tank de Andrea Arnold y Malditos Bastardos de Tarantino.  En 2011 despegó su carrera con actuaciones memorables y muy bien aceptadas por la crítica, como Jane Eyre la cual está basada en la aclamada novela homónima de Charlotte Brontë; X-Men: Primera Generación en la cual interpretó uno de sus papeles más emblemáticos, al famoso villano Magneto de la franquicia X-Men, Un método peligroso y Shame (2011) por la cual obtuvo múltiples nominaciones a prestigiosos premios incluyendo el Globo de Oro y los premios BAFTA.\n\nEn 2012 actuó en la precuela de la saga de alien Prometheus. Con 12 años de esclavitud (en 2013), obtuvo su primera nominación a los premios Oscar, en la categoría de actor de reparto, al interpretar al esclavista Edwin Epps. Nuevamente fue nominado a los Premios Oscar en 2015, pero esta vez en la categoría de mejor actor principal por su papel en la película Steve Jobs. También interpretó al rey Macbeth en la adaptación de 2015 de la obra homónima de William Shakespeare, ganándose numerosas críticas positivas. En 2016 interpretó por tercera vez a Magneto en el filme X-Men: Apocalipsis y participó como protagonista en la película Assassin's Creed en el papel de Callum Lynch y su antepasado Aguilar.\n\n(Información basada en la recogida en la Wikipedia)",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "biography": "Michael Fassbender (* 2. April 1977 in Heidelberg) ist ein irischer Schauspieler mit deutschen Wurzeln.\n\nFassbender wurde als Sohn eines deutschen Vaters und einer irischen Mutter in Heidelberg geboren und wuchs ab seinem zweiten Lebensjahr in Killarney im südwestlichen Irland auf.\n\nSeine erste größere Rolle hatte er 2001 in der Fernsehserie Band of Brothers. In den nächsten vier Jahren spielte Fassbender in verschiedenen englischen Fernsehproduktionen, darunter eine wiederkehrende Gastrolle in Murphy’s Law. 2004 und 2005 mimte er den gefallenen Engel Azazeal in der Fernsehserie Hex und im Jahr darauf übernahm er die Rolle des Stelios in der Comicverfilmung 300.\n\n2008 brachte Fassbender seine erste Hauptrolle in Steve McQueens Drama Hunger eine Nominierung für den Europäischen Filmpreis 2008 als Bester Darsteller ein. Noch größere Bekanntheit bescherte ihm eine Rolle in Quentin Tarantinos Film Inglourious Basterds. 2010 folgten Haupt- und wichtige Nebenrollen in Filmen wie Jonah Hex, Jane Eyre und X-Men: Erste Entscheidung.\n\nSeine Darstellung eines Sexsüchtigen in Steve McQueens Shame brachte ihm 2011 zahlreiche Auszeichnungen ein, darunter den Darstellerpreis der 68. Internationalen Filmfestspiele von Venedig, den British Independent Film Award, den Los Angeles Film Critics Association Award, den London Critics’ Circle Film Award sowie Nominierungen für den Golden Globe Award, den BAFTA Award und den Europäischen Filmpreis. 2012 spielte er in Ridley Scotts Science-Fiction-Film Prometheus – Dunkle Zeichen den Androiden David.\n\nFür seine Rolle im britischen Kinofilm 12 Years a Slave von Steve McQueen wurde Fassbender 2014 in der Kategorie bester Schauspieler in einer Nebenrolle für den Oscar nominiert, der jedoch an Jared Leto ging. Danach folgte eine erneute Zusammenarbeit mit Ridley Scott für den Thriller The Counselor. 2014 übernahm er in der Comicverfilmung X-Men: Zukunft ist Vergangenheit wieder die Rolle des Mutanten Magneto.\n\n2015 übernahm Fassbender die Rolle des Macbeth in der gleichnamigen Realverfilmung von William Shakespeares Tragödie. Im selben Jahr übernahm er in der Filmbiografie des Apple-Gründers Steve Jobs die Titelrolle und wurde für seine Darstellung in der Kategorie bester Hauptdarsteller für einen Oscar nominiert. In der Realverfilmung des Computerspiels Assassin’s Creed, die im Dezember 2016 in die Kinos kam, spielt Fassbender die Hauptrolle des Callum Lynch.\n\n2017 erfolgte die Veröffentlichung von Tomas Alfredsons Verfilmung des Romans Schneemann von Jo Nesbø, in der Fassbender die Rolle des Harry Hole übernahm.\n\nQuelle: Wikipedia",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "biography": "",
+          "name": "마이클 패스벤더",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "biography": "Ο Μάικλ Φασμπέντερ (Michael Fassbender) είναι Ιρλανδός/Γερμανός ηθοποιός. Γεννήθηκε στη Χαϊδελβέργη της Γερμανίας. Η μητέρα του, Αντέλ, είναι Ιρλανδή και ο πατέρας του, Τζόσεφ, Γερμανός. Όταν ήταν δύο χρονών, οι γονείς του μετακόμισαν στο Κιλάρνεϊ της Ιρλανδίας, όπου ο πατέρας του δούλευε ως σεφ σε ένα εστιατόριο.  Είναι περισσότερο γνωστός για το ρόλο του υπολοχαγού Άρτσι Κοξ στην ταινία Άδωξοι Μπάσταρδη (Inglourious Basterds, 2009) του Κουέντιν Ταραντίνο και του Magneto στην ταινία X-Men: Η Πρώτη Γενιά (X-Men: First Class, 2011). Άλλες ταινίες στις οποίες έχει συμμετάσχει είναι οι 300 (2007), Fish Tank (2009), Τζέιν Έιρ (Jane Eyre, 2011), Μια Επικίνδυνη Μέθοδος (A Dangerous Method, 2011) καθώς και οι ταινίες Hunger (2008), Shame (2011) και 12 Χρόνια Σκλάβος (12 Years a Slave, 2013) σε σκηνοθεσία Στιβ Μακ Κουίν. Για το Shame κέρδισε το βραβείο Καλύτερου Ηθοποιού στο Φεστιβάλ Βενετίας του 2011 και έλαβε υποψηφιότητα για Χρυσή Σφαίρα Ανδρικής Ερμηνείας σε Δράμα ενώ για το 12 Χρόνια Σκλάβος έλαβε την πρώτη του υποψηφιότητα για Όσκαρ Β' Ανδρικού Ρόλου.",
+          "name": "Μάικλ Φασμπέντερ",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "biography": "Révélé par le drame indépendant Hunger, de Steve McQueen en 2008, il confirme l'année suivante sous la direction de Quentin Tarantino pour Inglourious Basterds et Andrea Arnold pour Fish Tank. Mais c'est McQueen qui l'impose auprès de la critique avec ses deux films suivants : le drame indépendant Shame (2011) puis la production hollywoodienne Twelve Years a Slave (2013). Ses performances lui valent d'abord la Coupe Volpi 2011 puis une nomination à l'Oscar du meilleur acteur dans un second rôle 2014.\n\nEn 2015, il joue le rôle-titre du film biographique Steve Jobs, qui lui vaut une nouvelle nomination aux Oscars, cette fois-ci dans la catégorie du Meilleur Acteur.\n\nParallèlement, il participe à deux sagas prestigieuses du cinéma hollywoodien : entre 2011 et 2019, il prêta ses traits au mutant Magnéto dans la tétralogie préquelle de la franchise X-Men. Et, depuis 2012, il incarne l'androïde David dans la prélogie de la saga Alien, sous la direction de Ridley Scott.",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "biography": "Майкл Фассбендер — ірландський актор німецького походження. Відомий ролями у фільмах «Безславні виродки» та «Люди Ікс: Перший клас». Також зіграв помітні ролі у стрічках «Небезпечний метод», «Центуріон», «Джейн Ейр», «300 спартанців», «Голод».\n\nУ 2011 р. отримав кубок Вольпі на Венеційському кінофестивалі за найкращу чоловічу роль у фільмі «Сором». Також за роль у цьому фільмі став номінантом на премії «Золотий глобус» (2012) і BAFTA (2012).",
+          "name": "Майкл Фассбендер",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "biography": "Michael Fassbender (ur. 2 kwietnia 1977 w Heidelbergu) to niemiecko-irlandzki aktor, producent filmowy i kierowca wyścigowy, dwukrotnie nominowany do Oscara, znany m.in. z serii X-Men (jako Magneto), filmów Wstyd, Zniewolony, Steve Jobs oraz roli androidów Davida i Waltera w uniwersum Obcego (Prometeusz, Obcy: Przymierze).\n\nŻyciorys i edukacja\n\n• Pochodzenie i dzieciństwo. Urodził się w Niemczech Zachodnich jako syn Niemca (Josefa) i Irlandki (Adele). Gdy miał dwa lata, rodzina przeprowadziła się do malowniczego Killarney w południowo-zachodniej Irlandii, gdzie rodzice prowadzili restaurację West End House (ojciec pracował w niej jako szef kuchni). Ma starszą siostrę Catherine, która została neuropsychologiem.\n\n• Edukacja i trudne początki. Dorastał w Irlandii, ale wakacje spędzał w Niemczech, dzięki czemu biegle mówi po angielsku i niemiecku. W wieku 19 lat wyjechał do Londynu, aby studiować aktorstwo w prestiżowej szkole Drama Centre London. Porzucił jednak uczelnię przed ukończeniem ostatniego roku, aby dołączyć do objazdowego zespołu teatralnego Oxford Stage Company (występował w sztuce Trzy siostry).\n\nKariera zawodowa\n\n• Przełom u Steve’a McQueena. Na ekranie zadebiutował w miniserialu HBO Kompania braci (2001). Światowy rozgłos przyniosły mu występy w 300 (2006) oraz Bękartach wojny (2009) Quentina Tarantino. Prawdziwą pozycję w czołówce Hollywood zbudował dzięki współpracy z reżyserem Steve’em McQueenem: za rolę głodującego bojownika IRA w filmie Głód (2008) zebrał entuzjastyczne recenzje, za dramat Wstyd (2011) zdobył Puchar Volpiego w Wenecji, a kreacja okrutnego plantatora w nagrodzonym Oscarem dramacie Zniewolony (2013) przyniosła mu pierwszą nominację do Oscara.\n\n• Ikoniczne role kinowe. Drugą nominację do Oscara otrzymał za tytułową rolę w filmie Steve Jobs (2015). Masowej widowni dał się poznać jako młody Erik Lehnsherr / Magneto w czterech częściach serii X-Men (2011–2019) oraz jako dwuznaczny moralnie android David 8 (i Walter) w filmach Ridleya Scotta Prometeusz (2012) i Obcy: Przymierze (2017).\n\n• Przerwa na wyścigi i wielki powrót. Po 2019 roku zrobił sobie czteroletnią przerwę od aktorstwa, by realizować swoją pasję w profesjonalnych wyścigach samochodowych (startował m.in. w serii European Le Mans Series oraz słynnym 24-godzinnym wyścigu Le Mans za kierownicą Porsche). Na ekrany wrócił w świetnej formie w thrillerze Davida Finchera Zabójca (2023), komedii Pierwszy gol (2023), serialu szpiegowskim Agencja (The Agency, 2024–2026) oraz filmie Stevena Soderbergha Szpiedzy (Black Bag, 2025), w którym zagrał u boku swojej żony.\n\nŻycie prywatne\n\n• Małżeństwo z Alicią Vikander. W 2014 roku na planie melodramatu Światło między oceanami poznał szwedzką aktorkę, laureatkę Oscara Alicię Vikander. Para pobrała się podczas kameralnej ceremonii na Ibizie w październiku 2017 roku.\n\n• Dzieci i życie rodzinne. Małżeństwo ma dwóch synów (pierwszy urodził się w 2021 roku, a drugi w 2024 roku). Para niezwykle chroni swoją prywatność – nie publikują zdjęć dzieci w sieci i rzadko opowiadają o życiu rodzinnym w mediach. Na co dzień mieszkają w Lizbonie w Portugalii.\n\n• Zainteresowania. Poza kinem i sportami motorowymi Fassbender jest wielkim fanem muzyki rockowej i metalowej (w młodości grał na gitarze w zespole heavymetalowym) oraz surfingu.",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "biography": "",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "biography": "مایکل فسبندر، بازیگر و تهیه کننده ایرلندی آلمانی‌تبار، متولد ۲ آوریل ۱۹۷۷ در هایدلبرگ است. وی از سال ۲۰۰۱ فعالیت حرفه ای خود را در عرصه بازیگری آغاز نمود. از جمله افتخارات مایکل فسبندر می‌توان به نامزدی دریافت دو جایزه اسکار، سه جایزه گلدن گلوب و چهار جایزه بفتا اشاره کرد.\n\nمایکل فسبندر، سابقه نقش آفرینی در آثاری همچون ۳۰۰، دریاچه بهشت، پست ‌فطرت‌های لعنتی، سنتوریون، مردان ایکس: کلاس اول، یک روش خطرناک، شرم، بی‌استفاده، پرومتئوس، ۱۲ سال بردگی، مردان ایکس: روزهای گذشته آینده، غرب آهسته، مکبث، استیو جابز، مردان ایکس: آپوکالیپس، نور میان اقیانوس‌ها، فرقه اساسین ها، بیگانه: کاوننت، آدم‌برفی و ققنوس سیاه را در کارنامه هنری خود دارد.",
+          "name": "مایکل فاسبندر",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "biography": "迈克尔·法斯宾德（Michael Fassbender，1977年4月2日-），爱尔兰演员。他获得了各种荣誉，包括美国演员工会奖、评论家选择电影奖，以及两项奥斯卡金像奖、四项英国电影学院奖和三项金球奖的提名。\n\n法斯宾德出生于海德堡，在基拉尼长大，在奇幻战争史诗《300》（2006 年）中作为斯巴达战士首次亮相。他早期的角色包括各种舞台作品，以及在电视上担任主演，例如 HBO 迷你剧《兄弟连》（2001 年）和 Sky One 奇幻剧《六角星》（2004-05 年）。他因在《饥饿》（2008 年）中饰演爱尔兰共和军志愿者鲍比·桑兹而声名鹊起，并因此获得了英国独立电影奖。随后的角色包括独立电影《鱼缸》（2009 年）、《无耻混蛋》（2009 年）中的皇家海军陆战队中尉、2011 年改编电影《简爱》中的爱德华·罗切斯特、《危险方法》（2011 年）中的卡尔·荣格、雷德利·斯科特的《普罗米修斯》（2012 年）及其续集《异形：盟约》（2017 年）中的有知觉的机器人大卫 8 号，以及在音乐喜剧《弗兰克》（2014 年）中饰演一位受弗兰克·西德巴顿启发的古怪音乐家。\n\n这位演员的前女友苏纳温“莱西”安德鲁斯说，她是 2009 年法斯宾德家庭虐待的受害者。安德鲁斯于2010年3月提出限制令，要求法斯宾德与她和她的两个孩子保持至少100码的距离。她还要求支付24,000美元来支付医疗费用，她说这是在法斯宾德多次虐待她后遭受的伤害造成的。\n\n据称，一起虐待事件发生在法斯宾德和安德鲁斯与朋友在一家餐馆共进晚餐之后。法庭文件称，法斯宾德在她的一位前男友来到他们的桌子上打招呼后对安德鲁斯生气。演员的愤怒延续到了回家的车上。\n\n“我去了医院，左脚踝扭伤，左膝盖骨破裂，卵巢囊肿破裂，”安德鲁斯的文件写道。“大量内出血。”\n\n据报道，第二起虐待事件发生在2009年7月的一个电影节上。法斯宾德开派对到很晚，和一个朋友一起回到酒店房间，两人试图和安德鲁斯上床。她说她最终入住了另一个房间，这样她就可以避开这两个人。第二天早上，安德鲁斯发现法斯宾德“睡在尿液中”，当她试图叫醒他时，据称他把她扔在椅子上并打断了她的鼻子。",
+          "name": "迈克尔·法斯宾德",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "biography": "",
+          "name": "מייקל פסבנדר",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "biography": "Michael Fassbender (Heidelberg, 1977. április 2.) Golden Globe-díjra jelölt ír-német színész.",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "biography": "米高·法斯賓達（Michael Fassbender，1977 年 4 月 2 日-），愛爾蘭演員。他獲得了各種榮譽，包括美國演員工會獎、評論家選擇電影獎，以及兩項奧斯卡金像獎、四項英國電影學院獎和三項金球獎的提名。\n\n法斯賓達出生於海德堡，在基拉尼長大，在奇幻戰爭史詩《300》（2006 年）中作為斯巴達戰士首次亮相。他早期的角色包括各種舞台作品，以及在電視上擔任主演，例如 HBO 迷你劇《兄弟聯》（2001 年）和 Sky One 奇幻劇《六角星》（2004-05 年）。他因在《大絕食》（2008 年）中飾演愛爾蘭共和軍志願者鮑比·桑茲而聲名鵲起，並因此獲得了英國獨立電影獎。隨後的角色包括獨立電影《90 後．少女．性起義》（2009 年）、《希魔撞正殺人狂》（2009 年）中的皇家海軍陸戰隊中尉、2011 年改編電影《簡愛》中的愛德華·羅切斯特、《危險方法》（2011 年）中的卡爾·榮格、雷德利·斯科特的《普羅米修斯》（2012 年）及其續集《異形：盟約》（2017 年）中的有知覺的機器人大衞 8 號，以及在音樂喜劇《弗蘭克》（2014 年）中飾演一位受弗蘭克·西德巴頓啟發的古怪音樂家。\n\n這位演員的前女友蘇納温“萊西”安德魯斯説，她是 2009 年法斯賓達家庭虐待的受害者。安德魯斯於 2010 年 3 月提出限制令，要求法斯賓達與她和她的兩個孩子保持至少 100 碼的距離。她還要求支付 24, 000 美元來支付醫療費用，她説這是在法斯賓達多次虐待她後遭受的傷害造成的。\n\n據稱，一起虐待事件發生在法斯賓達和安德魯斯與朋友在一家餐館共進晚餐之後。法庭文件稱，法斯賓達在她的一位前男友來到他們的桌子上打招呼後對安德魯斯生氣。演員的憤怒延續到了回家的車上。\n\n“我去了醫院，左腳踝扭傷，左膝蓋骨破裂，卵巢囊腫破裂，”安德魯斯的文件寫道。“大量內出血。”\n\n據報道，第二起虐待事件發生在 2009 年 7 月的一個電影節上。法斯賓達開派對到很晚，和一個朋友一起回到酒店房間，兩人試圖和安德魯斯上牀。她説她最終入住了另一個房間，這樣她就可以避開這兩個人。第二天早上，安德魯斯發現法斯賓達“睡在尿液中”，當她試圖叫醒他時，據稱他把她扔在椅子上並打斷了她的鼻子。",
+          "name": "米高·法斯賓達",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "biography": "",
+          "name": "麥可法斯賓達",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "PK",
+        "iso_639_1": "ur",
+        "name": "اردو",
+        "english_name": "Urdu",
+        "data": {
+          "biography": "",
+          "name": "مائیکل فاسبینڈر",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "MK",
+        "iso_639_1": "mk",
+        "name": "Македонски",
+        "english_name": "Macedonian",
+        "data": {
+          "biography": "",
+          "name": "Мајкл Фасбендер",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "biography": "",
+          "name": "მაიკლ ფასბენდერი",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "BD",
+        "iso_639_1": "bn",
+        "name": "বাংলা",
+        "english_name": "Bengali",
+        "data": {
+          "biography": "",
+          "name": "মাইকেল ফাসবেন্ডার",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "BY",
+        "iso_639_1": "be",
+        "name": "Беларуская",
+        "english_name": "Belarusian",
+        "data": {
+          "biography": "",
+          "name": "Майкл Фасбендэр",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "biography": "",
+          "name": "Мајкл Фасбендер",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "KZ",
+        "iso_639_1": "kk",
+        "name": "қазақ",
+        "english_name": "Kazakh",
+        "data": {
+          "biography": "",
+          "name": "Майкл Фассбендер",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "AZ",
+        "iso_639_1": "az",
+        "name": "Azərbaycan türkçəsi",
+        "english_name": "Azerbaijani",
+        "data": {
+          "biography": "",
+          "name": "Maykl Fassbender",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "biography": "",
+          "name": "Майкъл Фасбендър",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "biography": "",
+          "name": "มิชชาเอล ฟัสเบ็นเดอร์",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "biography": "父はドイツ人、母は北アイルランド出身。ドイツに生まれ、アイルランド・キラーニーで育ち、英ロンドン大学セントラル・スクール・スピーチ・アンド・ドラマで演技を学ぶ。スティーブン・スピルバーグ＆トム・ハンクス制作のTVドラマ「バンド・オブ・ブラザース」（01）に出演して注目を集め、その後は英TVシリーズを中心に活動。2007年のザック・スナイダー監督作「300 スリーハンドレッド」で映画初出演を果たし、スティーブ・マックイーン監督の「HUNGER ハンガー」（08）などで評価を高め、クエンティン・タランティーノ監督の「イングロリアス・バスターズ」（09）で主要キャストのヒコックス中尉役に抜てきされる。再びマックイーン監督と組んだ主演作「SHAME シェイム」（11）ではベネチア国際映画祭の男優賞を受賞。以降、「X-MEN」シリーズで第4弾「ファースト・ジェネレーション」（11）からマグニートー役を演じる他、「プロメテウス」（12）などのハリウッド大作に引っ張りだことなり、デビッド・クローネンバーグやスティーブン・ソダーバーグなど有名監督の作品でも活躍。マックイーン監督と3度目のコラボとなる「それでも夜は明ける」（13）でアカデミー助演男優賞に初ノミネートされ、アップル社の創設者スティーブ・ジョブズの伝記映画「スティーブ・ジョブズ」（15）で同主演男優賞の候補となった。",
+          "name": "マイケル・ファスベンダー",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "mr",
+        "name": "मराठी",
+        "english_name": "Marathi",
+        "data": {
+          "biography": "",
+          "name": "मायकेल फॅसबेंडर",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "biography": "",
+          "name": "مايكل فاسبندر",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "biography": "",
+          "name": "மைக்கல் பாஸ்பெந்தர்",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "KG",
+        "iso_639_1": "ky",
+        "name": "??????",
+        "english_name": "Kyrgyz",
+        "data": {
+          "biography": "",
+          "name": "Майкл Фассбендер",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "biography": "",
+          "name": "Maikls Fasbenders",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "biography": "",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "biography": "Michael Fassbender è un attore tedesco-irlandese. Ha ricevuto vari riconoscimenti, tra cui nomination per due Academy Awards, quattro BAFTA Awards e tre Golden Globe Awards. Nel 2020 è stato inserito al nono posto nella lista dei più grandi attori cinematografici irlandesi dell'Irish Times.\n\nNato in Germania da madre nordirlandese e padre tedesco, Fassbender si trasferì in Irlanda all'età di due anni. Ha debuttato nel lungometraggio nel 2006. I primi ruoli includono nella miniserie HBO Band of Brothers (2001) e nel dramma fantasy di Sky One Hex (2004-2005). Fassbender è salito alla ribalta per la prima volta interpretando Bobby Sandsin Hunger (2008), per il quale ha vinto un British Independent Film Award. I ruoli successivi includono i film del 2009 Fish Tank e Bastardi senza gloria e i film del 2011 Jane Eyre e A Dangerous Method. Ha ottenuto il successo mainstream per aver interpretato Erik Lehnsherr/Magneto in X-Men: L'inizio (2011), X-Men: Giorni di un futuro passato (2014) e X-Men: Apocalisse (2016), e David 8 e Walter One in Prometheus (2012) e il suo sequel, Alien: Covenant (2017).\n\nPer la sua interpretazione di un dipendente dal sesso nel film drammatico di Steve McQueen Shame (2011), Fassbender ha vinto la Coppa Volpi come miglior attore ed è stato nominato per i Golden Globe e i BAFTA Awards. La sua interpretazione di Edwin Epps in 12 anni schiavo (2013) gli è valsa una nomination all'Oscar come miglior attore non protagonista. Ha anche recitato in The Counsellor (2013), Frank (2014), Macbeth e Steve Jobs (entrambi nel 2015). Fassbender ha ricevuto un'altra nomination all'Oscar per la sua interpretazione del ruolo del protagonista in quest'ultimo. Dopo una pausa, ha recitato nel film thriller d'azione The Killer (2023).\n\nFassbender ha iniziato a gareggiare nelle corse automobilistiche nel 2017 con il Ferrari Challenge. A partire dal 2023 corre nella European Le Mans Series, guidando per la Proton Competition. Ha sposato l'attrice svedese Alicia Vikander nel 2017.",
+          "name": "",
+          "primary": false
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "biography": "Michael Fassbender, 2 Nisan 1977 tarihinde Heidelberg, Batı Almanya'da dünyaya gelmiştir. İrlandalı bir anne ve Alman bir babanın oğlu olan Fassbender, iki yaşındayken ailesiyle birlikte Killarney, İrlanda'ya taşındı ve çocukluğunu burada geçirdi. Oyunculuğa olan ilgisi genç yaşlarda başlayan Fassbender, Drama Centre London'da eğitim aldı. Kariyerinin ilk yıllarında \"Band of Brothers\" (2001) ve \"Hex\" (2004-2005) gibi televizyon dizilerinde rol alarak dikkatleri üzerine çekti. Sinemadaki ilk önemli çıkışını ise Zack Snyder'ın yönettiği çizgi roman uyarlaması \"300\" (2006) filmindeki Stelios karakteriyle yaptı.\n\nFassbender'in kariyerindeki asıl kırılma noktası ve onu eleştirmenlerin favorisi haline getiren yapım, yönetmen Steve McQueen ile ilk işbirliği olan \"Açlık\" (Hunger) (2008) filmi oldu. İrlandalı cumhuriyetçi Bobby Sands'i canlandırmak için uyguladığı zorlu fiziksel dönüşüm ve sergilediği yoğun performans ona büyük övgü getirdi. Bu başarının ardından Quentin Tarantino'nun \"Soysuzlar Çetesi\" (Inglourious Basterds) (2009) filmindeki Teğmen Archie Hicox rolüyle uluslararası alanda geniş bir kitle tarafından tanındı.\n\n2011 yılı, Fassbender için tam anlamıyla bir altın çağ oldu. \"X-Men: Birinci Sınıf\" (X-Men: First Class) filminde genç Magneto (Erik Lehnsherr) karakterini canlandırarak dev bir evrenin yüzlerinden biri haline geldi ve bu rolü serinin devam filmlerinde de başarıyla sürdürdü. Aynı yıl içinde Cary Fukunaga'nın \"Jane Eyre\" (2011), David Cronenberg'in \"Tehlikeli İlişki\" (A Dangerous Method) (2011) filmlerinde rol aldı ve Steve McQueen ile yeniden bir araya geldiği \"Utanç\" (Shame) (2011) filmindeki seks bağımlısı Brandon karakteriyle Venedik Film Festivali'nde En İyi Erkek Oyuncu ödülünü (Volpi Cup) kazandı.\n\nMcQueen ile üçüncü işbirliği olan \"12 Yıllık Esaret\" (12 Years a Slave) (2013) filmindeki zalim köle sahibi Edwin Epps rolü ona ilk Akademi Ödülü (Oscar) adaylığını getirdi. İkinci Oscar adaylığını ise Danny Boyle'un yönettiği \"Steve Jobs\" (2015) filminde ikonik teknoloji dehası Steve Jobs'a hayat verdiği performansıyla kazandı. Ridley Scott'ın \"Prometheus\" (2012) ve \"Yaratık: Covenant\" (Alien: Covenant) (2017) filmlerinde canlandırdığı android David karakteriyle bilimkurgu türündeki ustalığını da kanıtladı.\n\nBir dönem sinemaya ara veren Fassbender, 2023 yılında David Fincher'ın \"Yaratıcı\" (The Killer) filmindeki soğukkanlı suikastçı rolü ve Taika Waititi'nin \"Atılan Goller\" (Next Goal Wins) filmleriyle başarılı bir dönüş yaptı. Oyunculuk kariyerinin yanı sıra tutkulu bir motorsporları sporcusu olan Fassbender, 2017 yılından itibaren profesyonel olarak otomobil yarışlarına katılmakta olup Avrupa Le Mans Serisi gibi önemli organizasyonlarda yarışmaktadır.",
+          "name": "",
+          "primary": false
+        }
+      }
+    ]
+  }
+}

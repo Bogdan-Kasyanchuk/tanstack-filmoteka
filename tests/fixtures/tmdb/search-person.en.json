@@ -1,0 +1,1434 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 5726,
+      "known_for_department": "Acting",
+      "name": "Cedric the Entertainer",
+      "original_name": "Cedric the Entertainer",
+      "popularity": 2.3376,
+      "profile_path": "/s6UrY5uofyxXsU5PydWBoLFReK0.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/tyVAGH1vw9JDgxPyTUQPn91nIYc.jpg",
+          "id": 425,
+          "title": "Ice Age",
+          "original_title": "Ice Age",
+          "overview": "Manny the mammoth, Sid the loquacious sloth, and Diego the sabre-toothed tiger go on a comical quest to return a human baby back to his father, across a world on the brink of an ice age.",
+          "poster_path": "/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            35,
+            10751,
+            12
+          ],
+          "popularity": 20.4289,
+          "release_date": "2002-03-14",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.389,
+          "vote_count": 14922
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/tPaurpIUskVji5vwV0dhy9pq4Vs.jpg",
+          "id": 953,
+          "title": "Madagascar",
+          "original_title": "Madagascar",
+          "overview": "Four animal friends get a taste of the wild life when they break out of captivity at the Central Park Zoo and wash ashore on the island of Madagascar.",
+          "poster_path": "/zMpJY5CJKUufG9OTw0In4eAFqPX.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            16,
+            35,
+            10751
+          ],
+          "popularity": 16.6406,
+          "release_date": "2005-05-25",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.935,
+          "vote_count": 12248
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg",
+          "id": 10527,
+          "title": "Madagascar: Escape 2 Africa",
+          "original_title": "Madagascar: Escape 2 Africa",
+          "overview": "Alex, Marty, and other zoo animals find a way to escape from Madagascar when the penguins reassemble a wrecked airplane. The precariously repaired craft stays airborne just long enough to make it to the African continent. There the New Yorkers encounter members of their own species for the first time. Africa proves to be a wild place, but Alex and company wonder if it is better than their Central Park home.",
+          "poster_path": "/agRbLOHgN46TQO4YdKR462iR7To.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            16,
+            35,
+            10751
+          ],
+          "popularity": 12.3717,
+          "release_date": "2008-10-30",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.539,
+          "vote_count": 7760
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 6549508,
+      "known_for_department": "Directing",
+      "name": "The",
+      "original_name": "The",
+      "popularity": 0.0282,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/gTqWQ2EHOkVs546mDGz3fcOoDYO.jpg",
+          "id": 1797488,
+          "title": "She Looks Like Latte",
+          "original_title": "She Looks Like Latte",
+          "overview": "After a dog named Latte mysteriously disappears, a filmmaker pieces together recovered footage and audio diaries to reconstruct the events surrounding the disappearance. The search for answers uncovers something unsettling about the neighborhood cats, and the dog that came back.",
+          "poster_path": "/hE8866RCeJKtEZXvawOyeHa0QBN.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            9648
+          ],
+          "popularity": 0.1694,
+          "release_date": "2026-11-10",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 82426,
+      "known_for_department": "Acting",
+      "name": "The Edge",
+      "original_name": "The Edge",
+      "popularity": 0.7376,
+      "profile_path": "/xPg1WGuLLCKzXhzzgd0r57d8GG5.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/45veMV65tfHjRRa5tdjdrkysf8z.jpg",
+          "id": 22492,
+          "title": "It Might Get Loud",
+          "original_title": "It Might Get Loud",
+          "overview": "A documentary on the electric guitar from the point of view of three significant rock musicians: the Edge, Jimmy Page and Jack White.",
+          "poster_path": "/86gtHYU7vRnTBcnOu0YxdZuDGhM.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10402
+          ],
+          "popularity": 1.4444,
+          "release_date": "2008-09-05",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.182,
+          "vote_count": 209
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/bIbDsyTnapNycfvkbeOPpIZmMDN.jpg",
+          "id": 18161,
+          "title": "U2: Rattle and Hum",
+          "original_title": "U2: Rattle and Hum",
+          "overview": "A concert movie on an unprecedented scale, Rattle And Hum captures U2 - on and off the stage - during their triumphant Joshua Tree tour. From the giant technicolour stadium celebrations to the black-and-white intensity of the indoor shows, this is U2 at their best. Follow the group across America, exploring new influences, playing with the legendary B.B. King from Dublin to Graceland.",
+          "poster_path": "/h78np6cU2cZCs9YPpvP5vz0SA7f.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402,
+            99
+          ],
+          "popularity": 1.6388,
+          "release_date": "1988-11-03",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.1,
+          "vote_count": 83
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/ceWWWWtOnGjH0E7xZVVdT0G4OIa.jpg",
+          "id": 78056,
+          "title": "U2: From the Sky Down",
+          "original_title": "U2: From the Sky Down",
+          "overview": "This documentary film is about the making of U2's Achtung Baby. In 2011, U2 returned to Hansa Studios in Berlin to discuss the making of Achtung Baby. This film is directed by Davis Guggenheim. Screened in the UK as part of the BBC's Imagine series, this film was the first ever documentary to open the prestigious Toronto International Film Festival. Included is bonus footage of \"So Cruel,\" \"Love is Blindness,\" and \"The Fly\" shot in May 2010 during the band's visit to Hansa Studios to mark the 20th anniversary of Achtung Baby. Also included is a Q&A with Bono, The Edge, and Davis Guggenheim filmed at the Toronto International Film Festival in September 2011.",
+          "poster_path": "/n7musOiqw5rCV5LZ7tVUKGqwhAR.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10402
+          ],
+          "popularity": 1.216,
+          "release_date": "2011-10-29",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.5,
+          "vote_count": 22
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 142423,
+      "known_for_department": "Acting",
+      "name": "The Rev",
+      "original_name": "The Rev",
+      "popularity": 0.7556,
+      "profile_path": "/b8MgDfbiR3kLzY7WQcCfsUhlyNn.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/uKNEkUu6rIuqp1alLrlRxrZMAr0.jpg",
+          "id": 49549,
+          "title": "Avenged Sevenfold: Live in the LBC",
+          "original_title": "Avenged Sevenfold: Live in the LBC",
+          "overview": "Live in the LBC & Diamonds in the Rough is the first live album and DVD package released on September 16, 2008 by Avenged Sevenfold from Warner Bros. Records. The live DVD features the band's April 10, 2008 hometown show at Long Beach Arena headlining the Rockstar Taste of Chaos tour, while the CD contains previously unreleased B-sides that were recorded during the making of Avenged Sevenfold, plus various covers, and other never-before-heard material. The DVD was directed by Core Entertainment's Rafa Alcantara, who also worked on the band's critically acclaimed 2007 road documentary All Excess. On August 15, 2008, a trailer was released by Avenged Sevenfold on their YouTube channel. On September 5, 2008, Avenged Sevenfold released the live version of \"Seize the Day\" from the DVD through their imeem account. \"Unholy Confessions\" and \"Scream\" were later streamed before the release as well.",
+          "poster_path": "/4s2SSkQnpOfrm4tYQq4Dz9oefEJ.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.8337,
+          "release_date": "2008-09-16",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.5,
+          "vote_count": 13
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 84241,
+          "title": "Avenged Sevenfold: All Excess",
+          "original_title": "Avenged Sevenfold: All Excess",
+          "overview": "All Excess is Avenged Sevenfold's first DVD which was released on July 17, 2007. The DVD includes a documentary with footage dating back to 1999, four live performances, along with four music videos, and several out-takes.  The DVD was created to portray how Avenged Sevenfold started in a unique way different from typical mainstream band DVDs. This was done by giving the viewer a look into the thoughts of, the relationships between, and the background of the band.",
+          "poster_path": "/uANKQdsA7uh3NkzJwhZni4T88Ac.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.7136,
+          "release_date": "2007-07-17",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.917,
+          "vote_count": 6
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/91cTQeEKxpV6ysdPO3VWn66pehc.jpg",
+          "id": 7166,
+          "name": "The Mighty Boosh",
+          "original_name": "The Mighty Boosh",
+          "overview": "A British comic fantasy containing humour and pop-culture references.  Episodes often featured elaborate musical numbers in different genres, such as electro, heavy metal, funk, and rap. The show has been known for popularising a style called \"crimping\"; short acappella songs which are present throughout all three series.",
+          "poster_path": "/dKlYEo7mc1XLN2PutYlRuTLUXlC.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            10765
+          ],
+          "popularity": 18.7804,
+          "first_air_date": "2004-05-18",
+          "softcore": false,
+          "vote_average": 7.593,
+          "vote_count": 183,
+          "origin_country": [
+            "GB"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 5294810,
+      "known_for_department": "Acting",
+      "name": "The Rizzler",
+      "original_name": "The Rizzler",
+      "popularity": 0.4499,
+      "profile_path": "/wbBZGxFhP51T7lKowlkIjiBp3qE.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg",
+          "id": 1336166,
+          "title": "Rolling Loud: The Movie",
+          "original_title": "Rolling Loud: The Movie",
+          "overview": "Desperate to reconnect with his 13-year-old son, Hank secretly takes him to Rolling Loud against his wife's wishes. When Zion disappears inside the massive festival, Hank teams with two unlikely allies and plunges into an increasingly insane search.",
+          "poster_path": "/nLQwi4N8rAD450TscJirYe4pVhG.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            35
+          ],
+          "popularity": 5.3408,
+          "release_date": "2026-10-02",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.2,
+          "vote_count": 9
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
+          "id": 125935,
+          "name": "Abbott Elementary",
+          "original_name": "Abbott Elementary",
+          "overview": "In this workplace comedy, a group of dedicated, passionate teachers — and a slightly tone-deaf principal — are brought together in a Philadelphia public school where, despite the odds stacked against them, they are determined to help their students succeed in life. Though these incredible public servants may be outnumbered and underfunded, they love what they do — even if they don’t love the school district’s less-than-stellar attitude toward educating children.",
+          "poster_path": "/zk2aNVIHoapdWKOcaYp7PhX9SxD.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35
+          ],
+          "popularity": 77.1765,
+          "first_air_date": "2021-12-07",
+          "softcore": false,
+          "vote_average": 7.539,
+          "vote_count": 376,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
+          "id": 59941,
+          "name": "The Tonight Show Starring Jimmy Fallon",
+          "original_name": "The Tonight Show Starring Jimmy Fallon",
+          "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
+          "poster_path": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            10767
+          ],
+          "popularity": 578.8488,
+          "first_air_date": "2014-02-17",
+          "softcore": false,
+          "vote_average": 5.786,
+          "vote_count": 409,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 2420816,
+      "known_for_department": "Acting",
+      "name": "The Vivienne",
+      "original_name": "The Vivienne",
+      "popularity": 0.6406,
+      "profile_path": "/2lyoerFOEXCSmQGuwrg3Im2SFwx.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/b24Tidne1KYD4rQJoRIzZfEPuad.jpg",
+          "id": 101750,
+          "name": "The Vivienne Takes On Hollywood",
+          "original_name": "The Vivienne Takes On Hollywood",
+          "overview": "The Vivienne, UK's first RuPaul's Drag Race Superstar, is joined by her celebrity friends to see what it takes to make it in Hollywood.",
+          "poster_path": "/rJnBtT2wUEIGglrD32TvAmUKFeV.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10764,
+            35
+          ],
+          "popularity": 2.3258,
+          "first_air_date": "2020-04-09",
+          "softcore": false,
+          "vote_average": 4,
+          "vote_count": 3,
+          "origin_country": [
+            "GB"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/7kWBwCwr2XRD5piMGatp3w6uIHG.jpg",
+          "id": 1443911,
+          "title": "Dear Viv",
+          "original_title": "Dear Viv",
+          "overview": "A tribute to drag superstar, The Vivienne. Friends and family share touching stories of the RuPaul's Drag Race UK winner and her legacy. Her spirit lives on through unreleased footage, showcasing her unique personality and how her passion for entertaining left a mark in the world. Interviews with her dearest drag sisters Baga Chipz, Michael Marouli, Danny Beard, Tia Kofi, Cheryl Hole and more.",
+          "poster_path": "/48YxVKYAX8FuYJLT8fG3arsczod.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99
+          ],
+          "popularity": 0.7487,
+          "release_date": "2025-08-28",
+          "softcore": false,
+          "video": false,
+          "vote_average": 9,
+          "vote_count": 1
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/6GTb77sDdEHcZl3OzE7dOPq07jl.jpg",
+          "id": 2598,
+          "name": "Dancing on Ice",
+          "original_name": "Dancing on Ice",
+          "overview": "Dancing on Ice is a British television show in which celebrities and their professional partners figure skate in front of a panel of judges consisting of Christopher Dean, Jayne Torvill, Oti Mabuse, and Ashley Banjo.\n\nPresented by: Holly Willoughby (S1–7, S10–) and Stephen Mulhern (S16–).\n\nFormer presented by: Philip Schofield (S1–S15), Christine Bleakley (S8–S9)\n\nJudged by: Christopher Dean (S10-), Jayne Torvill (S10-), Oti Mabuse (S14-), Ashley Banjo (S10–)\n\nFormer judged by: Karen Barber (S1–5. S8-S9), Robin Cousins (S1-9), Jason Gardiner (S1-6, S8-11), Nicky Slater (S1-5), Karen Kresge (S1), Natalie Bestemianova (S2), Ruthie Henshall (S3–4), Emma Bunton (S5-6), Louie Spence (S7), Katarina Witt (S7), Ashley Roberts (S8–9), John Barrowman (S12-13)",
+          "poster_path": "/el97jvNC9QEkjmfdTW7NbX4x2k9.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 36.4548,
+          "first_air_date": "2006-01-14",
+          "softcore": false,
+          "vote_average": 5.3,
+          "vote_count": 15,
+          "origin_country": [
+            "GB"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 1133834,
+      "known_for_department": "Acting",
+      "name": "Tyler, The Creator",
+      "original_name": "Tyler, The Creator",
+      "popularity": 1.6141,
+      "profile_path": "/xZj0YBXwS5qYhDqA3pG8oQYsn6j.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+          "id": 1317288,
+          "title": "Marty Supreme",
+          "original_title": "Marty Supreme",
+          "overview": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
+          "poster_path": "/lYWEXbQgRTR4ZQleSXAgRbxAjvq.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            53
+          ],
+          "popularity": 16.5635,
+          "release_date": "2025-12-19",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.35,
+          "vote_count": 2505
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/f2J8DpT5bqV0AiI9VVcfiuqKo5l.jpg",
+          "id": 656663,
+          "title": "Jackass Forever",
+          "original_title": "Jackass Forever",
+          "overview": "The Jackass crew, along with some newcomers, returns for one more round of hilarious, absurd, and dangerous stunts.",
+          "poster_path": "/ruHDFumJfW7F2vEqTZEQQ9xT7CA.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            35,
+            99
+          ],
+          "popularity": 2.9948,
+          "release_date": "2022-02-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.81,
+          "vote_count": 1015
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/42975nYxawMHta0yoAtwm6ZPy0L.jpg",
+          "id": 828853,
+          "title": "Jackass 4.5",
+          "original_title": "Jackass 4.5",
+          "overview": "Through outrageous, never-before-seen footage, witness the making of the Jackass crew's last go at wild stunts.",
+          "poster_path": "/bl686OSeMQOvs90IQAgt8QipCsB.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            28,
+            99
+          ],
+          "popularity": 2.6896,
+          "release_date": "2022-05-20",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.425,
+          "vote_count": 441
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 1897264,
+      "known_for_department": "Acting",
+      "name": "THE 8",
+      "original_name": "디에잇",
+      "popularity": 1.7868,
+      "profile_path": "/uAMjVzGM0jK8fyR0S4l1KdWrgUZ.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/68TgOQwBd7RWab8c8hkOn9zbMPx.jpg",
+          "id": 74225,
+          "name": "GOING SEVENTEEN",
+          "original_name": "GOING SEVENTEEN",
+          "overview": "GOING SEVENTEEN is a variety show by SEVENTEEN. The show is all about SEVENTEEN doing activities, challenges and everything else.",
+          "poster_path": "/qQZvkevnkCWlfOg7fn6rHcqu5yC.jpg",
+          "media_type": "tv",
+          "original_language": "ko",
+          "genre_ids": [
+            10764,
+            35,
+            10767
+          ],
+          "popularity": 38.1304,
+          "first_air_date": "2017-06-05",
+          "softcore": false,
+          "vote_average": 9.8,
+          "vote_count": 12,
+          "origin_country": [
+            "KR"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1727558,
+          "title": "VERNON x THE8 [V8 LIVE] in Goyang",
+          "original_title": "VERNON x THE8 [V8 LIVE] in Goyang",
+          "overview": "V8 LIVE was held both offline and online through live streaming at Kintex Hall 1 on July 11 and 12, 2026.",
+          "poster_path": "/bZyTbwASucXI1AlbfgzCphWC1W6.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.5281,
+          "release_date": "2026-07-11",
+          "softcore": false,
+          "video": false,
+          "vote_average": 5,
+          "vote_count": 1
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/gAqaLrRUc0Imj1YYlTkaywTV0iB.jpg",
+          "id": 97884,
+          "name": "Seventeen Project : Debut Big Plan",
+          "original_name": "세븐틴 프로젝트 - 데뷔 대작전",
+          "overview": "Seventeen Project: Debut Big Plan  is a 2015 reality show created by  Pledis Entertainment and Mnet. It is a male idol debut project with the concept of winning the \"trainees versus Pledis\" survival.",
+          "poster_path": "/bBezRff3Z5cI2Yg6fbSAv96Oxlz.jpg",
+          "media_type": "tv",
+          "original_language": "ko",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 4.0867,
+          "first_air_date": "2015-05-02",
+          "softcore": false,
+          "vote_average": 8.8,
+          "vote_count": 5,
+          "origin_country": [
+            "KR"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 1249819,
+      "known_for_department": "Sound",
+      "name": "The Angel",
+      "original_name": "The Angel",
+      "popularity": 0.2567,
+      "profile_path": "/ajFtvVxcMygApnC0CCLz6yTDvsx.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/A96CVXbTNfhqw3jkUlyfFnGe8i3.jpg",
+          "id": 14181,
+          "title": "Boiler Room",
+          "original_title": "Boiler Room",
+          "overview": "A college dropout gets a job as a broker for a suburban investment firm and is on the fast track to success—but the job might not be as legitimate as it sounds.",
+          "poster_path": "/jFB5uvCZ3HXF00liAEAuOruCPs6.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            80,
+            18,
+            53
+          ],
+          "popularity": 3.885,
+          "release_date": "2000-02-18",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.704,
+          "vote_count": 785
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/x2iXE5hOePEoV8ZlUNlAZftKqp0.jpg",
+          "id": 13185,
+          "title": "Kidulthood",
+          "original_title": "Kidulthood",
+          "overview": "A day in the life of a group of troubled 15-year-olds growing up in west London.",
+          "poster_path": "/uEZSnTcwBm445NGh8QtVLvPbX9b.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 2.2178,
+          "release_date": "2006-03-03",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.282,
+          "vote_count": 209
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/esvu1XRoW7XbzDVkInUFbAYhLe4.jpg",
+          "id": 5146,
+          "name": "The First 48",
+          "original_name": "The First 48",
+          "overview": "The First 48 follows detectives from around the country during these first critical hours as they race against time to find the suspect. Gritty and fast-paced, it takes viewers behind the scenes of real-life investigations with unprecedented access to crime scenes, autopsies, forensic processing, and interrogations.",
+          "poster_path": "/i6bSut4XPepaJ5VC6oG303iGKQU.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            18,
+            80
+          ],
+          "popularity": 24.1445,
+          "first_air_date": "2004-06-03",
+          "softcore": false,
+          "vote_average": 7.887,
+          "vote_count": 106,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 2104381,
+      "known_for_department": "Acting",
+      "name": "The Alchemist",
+      "original_name": "The Alchemist",
+      "popularity": 0.4275,
+      "profile_path": "/kzk7bScqkruXz9nkQf1EoYSviMb.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/mg8OCqAE81EPGJegNt0lh5JJo2X.jpg",
+          "id": 24988,
+          "title": "Eminem: Live from New York City",
+          "original_title": "Eminem: Live from New York City",
+          "overview": "This concert was filmed at Madison Square Garden in New York in 2005 at the culmination of his farewell tour prior to his retirement. It’s a spectacular show with multi-level staging, amazing lighting and guest appearances from D12, Obie Trice and Stat Quo. Originally filmed for US TV station Showtime the show is now available on Blu-ray for the first time and gives us Eminem at his charismatic best.",
+          "poster_path": "/p2616zMUE6H7SgdGcQajvNF4v1b.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 1.02,
+          "release_date": "2005-05-23",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.3,
+          "vote_count": 47
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/ckqqh8EjvVyaP23SBxv0ZsGZN51.jpg",
+          "id": 541715,
+          "title": "Traveling the Stars: Ancient Aliens with Action Bronson and Friends - 420 Special",
+          "original_title": "Traveling the Stars: Ancient Aliens with Action Bronson and Friends - 420 Special",
+          "overview": "4/20 special of Action Bronson and friends getting high on the holiday watching his favorite show.",
+          "poster_path": "/biSWYZENgrKztu8A5qa58GM3QUy.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            35
+          ],
+          "popularity": 0.5211,
+          "release_date": "2016-04-20",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.8,
+          "vote_count": 4
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/5J9BXyVGCKdcHNJitG4GtJYUTX2.jpg",
+          "id": 1634372,
+          "title": "Alfredo: The Movie",
+          "original_title": "Alfredo: The Movie",
+          "overview": "The Alchemist manages to convince a withdrawn Freddie Gibbs to return to Tokyo. Once there, the two of them take on roles as partners, operating in the city’s criminal underworld.",
+          "poster_path": "/rYyNZ2VcqDK0LAtkE6khEBz7THr.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            80,
+            18,
+            10402
+          ],
+          "popularity": 0.4522,
+          "release_date": "2025-07-17",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.5,
+          "vote_count": 2
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 170469,
+      "known_for_department": "Acting",
+      "name": "The Enigma",
+      "original_name": "The Enigma",
+      "popularity": 0.422,
+      "profile_path": "/aAz9vTjX6nSSsBviJnmCCoqOMoZ.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/Yp1d0RSu4mMFuLLceNznvFa8G2.jpg",
+          "id": 39193,
+          "title": "Firecracker",
+          "original_title": "Firecracker",
+          "overview": "A tale of murder in small-town Kansas. When Jimmy is lured away from his abusive family by a traveling sideshow carnival, he encounters Sandra, one of the main attractions. The happiness they find together causes them to confront the darkness in their lives",
+          "poster_path": "/ajOQNjOBpJLiCdVxXnOBGkR99ap.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            9648,
+            53
+          ],
+          "popularity": 0.8345,
+          "release_date": "2005-10-11",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.1,
+          "vote_count": 16
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
+          "id": 4087,
+          "name": "The X-Files",
+          "original_name": "The X-Files",
+          "overview": "The exploits of FBI Special Agents Fox Mulder and Dana Scully who investigate X-Files: marginalized, unsolved cases involving paranormal phenomena. Mulder believes in the existence of aliens and the paranormal while Scully, a skeptic, is assigned to make scientific analyses of Mulder's discoveries that debunk Mulder's work and thus return him to mainstream cases.",
+          "poster_path": "/rcBx0p8h51LHceyhquYMxbspJQu.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            9648,
+            10765,
+            80
+          ],
+          "popularity": 142.8417,
+          "first_air_date": "1993-09-10",
+          "softcore": false,
+          "vote_average": 8.37,
+          "vote_count": 3828,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/8utcpWcp4WKGowBPaIC083vpyKi.jpg",
+          "id": 243,
+          "name": "Penn & Teller: Bull!",
+          "original_name": "Penn & Teller: Bullshit!",
+          "overview": "This daring original series stars postmodern bad boys of magic Penn & Teller as they question many of our culture's most cherished and widely held beliefs. From the truth about palm readings and TV psychics to the reality behind Feng Shui and Ouija boards, the archly comic masters of misdirection host this eye-opening analysis of the middle-ground between perception and reality.",
+          "poster_path": "/b2jEQ2XhsUnCLSyGu6QT4bTtRCO.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            99
+          ],
+          "popularity": 16.2997,
+          "first_air_date": "2003-01-24",
+          "softcore": false,
+          "vote_average": 7.603,
+          "vote_count": 136,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 2643307,
+      "known_for_department": "Acting",
+      "name": "The Vixen",
+      "original_name": "The Vixen",
+      "popularity": 0.2824,
+      "profile_path": "/4mf4J5LRQHNoObGG7eotHN0YWAL.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/FNeJtRUd5XID186SHzjNNneP3f.jpg",
+          "id": 61733,
+          "name": "Empire",
+          "original_name": "Empire",
+          "overview": "A powerful family drama about the head of a music empire whose three sons and ex-wife all battle for his throne.",
+          "poster_path": "/gTrzYR6gWMhQ8yINW9JCLeoJHvf.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            10766
+          ],
+          "popularity": 50.0007,
+          "first_air_date": "2015-01-07",
+          "softcore": false,
+          "vote_average": 7.131,
+          "vote_count": 782,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/v3ZTzwwVo3vvP4EE9tfuRI7RPc2.jpg",
+          "id": 463173,
+          "title": "Couleé-D",
+          "original_title": "Couleé-D",
+          "overview": "Shea Couleé's debut visual album",
+          "poster_path": "/e7psyswRMKqIm4qz2IkU4vVWF1I.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.4752,
+          "release_date": "2017-06-23",
+          "softcore": false,
+          "video": false,
+          "vote_average": 10,
+          "vote_count": 1
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/c6c7RyX97X3Pr2MgI50QdLeVmbE.jpg",
+          "id": 8514,
+          "name": "RuPaul's Drag Race",
+          "original_name": "RuPaul's Drag Race",
+          "overview": "Join RuPaul, the world's most famous drag queen, as the host, mentor and judge for the ultimate in drag queen competitions. The top drag queens in the U.S. will vie for drag stardom as RuPaul, in full glamazon drag, will reign supreme in all judging and eliminations while helping guide the contestants as they prepare for each challenge.",
+          "poster_path": "/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 115.4585,
+          "first_air_date": "2009-02-02",
+          "softcore": false,
+          "vote_average": 7.4,
+          "vote_count": 304,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 2613684,
+      "known_for_department": "Acting",
+      "name": "The Kooks",
+      "original_name": "The Kooks",
+      "popularity": 0.1287,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/umKKV4W9SnfmAFfq50UZ1ZcKFQX.jpg",
+          "id": 571450,
+          "title": "Live from Abbey Road: Best of Season 1",
+          "original_title": "Live from Abbey Road: Best of Season 1",
+          "overview": "Features highlights from the first season of the Channel 4 show LIVE FROM ABBEY ROAD, which saw various musical artists perform live at the legendary Abbey Road Studios.  The show took the artists into the hallowed studios, and with the only audience being the TV cameras and technicians, they recorded a selection of songs later broadcast in the twelve hour-long episodes. Augmented with interviews, the shows cut through the normal visual effects and studio trickery to showcase the music itself.  The 2-disc DVD brings together some of the best performances from the whole series, along with some additional goodies.",
+          "poster_path": "/95PiJaGctruBeMAhkaanRT2Mt64.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.971,
+          "release_date": "2006-11-25",
+          "softcore": false,
+          "video": true,
+          "vote_average": 0,
+          "vote_count": 0
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/kHYpPCIdDRpDdl6nC2ZH3CnSlq6.jpg",
+          "id": 1651250,
+          "title": "The Kooks @ Columbia Theater, Berlin",
+          "original_title": "The Kooks Columbia Theater, Berlin",
+          "overview": "Every year ARTE organises a concert during the Berlin Film Festival. This year British indie band The kooks are invited to perform at the Columbia Theater, a converted cinema. They play old favourites and tracks from the seventh studio album, Never/Know.",
+          "poster_path": "/wj31FG0FOg1sxqGG3yO41gX1ECN.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.1792,
+          "release_date": "2026-03-07",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 15897,
+      "known_for_department": "Acting",
+      "name": "Larry the Cable Guy",
+      "original_name": "Larry the Cable Guy",
+      "popularity": 1.3575,
+      "profile_path": "/34pX2sQj9DddaQWRBGukSWYdXxS.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/robYRZk9LxJTwD7GlZCginji5k.jpg",
+          "id": 49013,
+          "title": "Cars 2",
+          "original_title": "Cars 2",
+          "overview": "Star race car Lightning McQueen and his pal Mater head overseas to compete in the World Grand Prix race. But the road to the championship becomes rocky as Mater gets caught up in an intriguing adventure of his own: international espionage.",
+          "poster_path": "/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            10751,
+            12,
+            35
+          ],
+          "popularity": 17.5764,
+          "release_date": "2011-06-11",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.203,
+          "vote_count": 8897
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+          "id": 920,
+          "title": "Cars",
+          "original_title": "Cars",
+          "overview": "Lightning McQueen, a hotshot rookie race car driven to succeed, discovers that life is about the journey, not the finish line, when he finds himself unexpectedly detoured in the sleepy Route 66 town of Radiator Springs. On route across the country to the big Piston Cup Championship in California to compete against two seasoned pros, McQueen gets to know the town's offbeat characters.",
+          "poster_path": "/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            12,
+            35,
+            10751
+          ],
+          "popularity": 12.8983,
+          "release_date": "2006-06-08",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.067,
+          "vote_count": 15818
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
+          "id": 260514,
+          "title": "Cars 3",
+          "original_title": "Cars 3",
+          "overview": "Blindsided by a new generation of blazing-fast racers, the legendary Lightning McQueen finds himself pushed to the brink—and suddenly, the champion who once ruled the track is fighting just to stay in the race. With his career hanging in the balance, McQueen must turn to an ambitious young race technician with a plan of her own, draw strength from the legacy of the late Fabulous Hudson Hornet, and risk everything on one last shot at glory.",
+          "poster_path": "/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            18,
+            10751,
+            12,
+            35
+          ],
+          "popularity": 23.8826,
+          "release_date": "2017-06-15",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.865,
+          "vote_count": 6734
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 211634,
+      "known_for_department": "Writing",
+      "name": "Denise Thé",
+      "original_name": "Denise Thé",
+      "popularity": 0.7495,
+      "profile_path": "/zjfQ523SyguaY3G6YjyG9VnMSyk.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/rX5hvSRB2k4YoIvRg6Zky52rWk0.jpg",
+          "id": 63247,
+          "name": "Westworld",
+          "original_name": "Westworld",
+          "overview": "A dark odyssey about the dawn of artificial consciousness and the evolution of sin. Set at the intersection of the near future and the reimagined past, it explores a world in which every human appetite, no matter how noble or depraved, can be indulged.",
+          "poster_path": "/8MfgyFHf7XEboZJPZXCIDqqiz6e.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10765,
+            37
+          ],
+          "popularity": 84.1331,
+          "first_air_date": "2016-10-02",
+          "softcore": false,
+          "vote_average": 8.009,
+          "vote_count": 6545,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/rbDFI2I1nMyJtX4Y3jJ4H1QRdRX.jpg",
+          "id": 60708,
+          "name": "Gotham",
+          "original_name": "Gotham",
+          "overview": "Everyone knows the name Commissioner Gordon. He is one of the crime world's greatest foes, a man whose reputation is synonymous with law and order. But what is known of Gordon's story and his rise from rookie detective to Police Commissioner? What did it take to navigate the multiple layers of corruption that secretly ruled Gotham City, the spawning ground of the world's most iconic villains? And what circumstances created them – the larger-than-life personas who would become Catwoman, The Penguin, The Riddler, Two-Face and The Joker?",
+          "poster_path": "/zLpSNnVoL2bjQdc1PcaHUPUzttP.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            80,
+            10765
+          ],
+          "popularity": 83.0428,
+          "first_air_date": "2014-09-22",
+          "softcore": false,
+          "vote_average": 7.6,
+          "vote_count": 3875,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/efeMgQn6iRALsOqDa2cqlf6Pw5O.jpg",
+          "id": 1411,
+          "name": "Person of Interest",
+          "original_name": "Person of Interest",
+          "overview": "John Reese, former CIA paramilitary operative, is presumed dead and teams up with reclusive billionaire Finch to prevent violent crimes in New York City by initiating their own type of justice. With the special training that Reese has had in Covert Operations and Finch's genius software inventing mind, the two are a perfect match for the job that they have to complete. With the help of surveillance equipment, they work \"outside the law\" and get the right criminal behind bars. ",
+          "poster_path": "/f8aIvYk5h7Z8EP3dinCmVgQFYow.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10759,
+            80,
+            10765,
+            18,
+            9648
+          ],
+          "popularity": 107.1763,
+          "first_air_date": "2011-09-22",
+          "softcore": false,
+          "vote_average": 8.1,
+          "vote_count": 2263,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 4777128,
+      "known_for_department": "Acting",
+      "name": "The Hives",
+      "original_name": "The Hives",
+      "popularity": 0.4705,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/q9unI9oHyLUNK97RQPYAGjFs4Xu.jpg",
+          "id": 4573,
+          "name": "Late Night with Conan O'Brien",
+          "original_name": "Late Night with Conan O'Brien",
+          "overview": "Stepping into the late-late slot vacated by David Letterman, Conan O'Brien stars in a show that far outdoes its competition in sheer strangeness. Along with the celebrity interviews and musical numbers typical of late-night talk shows, this program make frequent use of odd walk-on characters and frequent \"visits\" from celebrity guests.",
+          "poster_path": "/gJZ1rhLLFpatuAeylJoUI82DKC7.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            10767
+          ],
+          "popularity": 118.0951,
+          "first_air_date": "1993-09-13",
+          "softcore": false,
+          "vote_average": 7.319,
+          "vote_count": 174,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/pq4FnTwHqXvN93lsziw94KjtuGw.jpg",
+          "id": 270462,
+          "name": "La Revuelta",
+          "original_name": "La Revuelta",
+          "overview": "David Broncano, along with Jorge Ponce, Ricardo Castella and his other collaborators, lead La Revuelta, a comedy show that includes multiple sections and interviews from the Teatro Príncipe Gran Vía in Madrid.",
+          "poster_path": "/d0zSgj4gZkMGE6NEJIkCdulvfR2.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            35,
+            10767
+          ],
+          "popularity": 56.39,
+          "first_air_date": "2024-09-09",
+          "softcore": false,
+          "vote_average": 3.8,
+          "vote_count": 5,
+          "origin_country": [
+            "ES"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1305084,
+          "title": "Punxploitation",
+          "original_title": "Punxploitation",
+          "overview": "Documentary with interviews and clips of bands from Epitaph and Burning Heart.",
+          "poster_path": "/eU6ibfBTkheM5sNirC6DFpV7ffQ.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10402
+          ],
+          "popularity": 0.4332,
+          "release_date": "2000-01-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 1199905,
+      "known_for_department": "Acting",
+      "name": "Chance the Rapper",
+      "original_name": "Chance the Rapper",
+      "popularity": 0.6023,
+      "profile_path": "/cXlzPkVu1T1g9mMnXRCOrEgERB5.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/1TUg5pO1VZ4B0Q1amk3OlXvlpXV.jpg",
+          "id": 420818,
+          "title": "The Lion King",
+          "original_title": "The Lion King",
+          "overview": "Simba idolizes his father, King Mufasa, and takes to heart his own royal destiny. But not everyone in the kingdom celebrates the new cub's arrival. Scar, Mufasa's brother—and former heir to the throne—has plans of his own. The battle for Pride Rock is ravaged with betrayal, tragedy and drama, ultimately resulting in Simba's exile. With help from a curious pair of newfound friends, Simba will have to figure out how to grow up and take back what is rightfully his.",
+          "poster_path": "/dzBtMocZuJbjLOXvrl4zGYigDzh.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            18,
+            10751,
+            16
+          ],
+          "popularity": 17.0773,
+          "release_date": "2019-07-12",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.088,
+          "vote_count": 11058
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/ymjOGuWAe1yv1ZUR5XFTbmDWBOR.jpg",
+          "id": 347392,
+          "title": "Slice",
+          "original_title": "Slice",
+          "overview": "In a spooky small town, when a slew of pizza delivery boys are slain on the job, two daring survivors set out to catch the culprits behind the cryptic crime spree.",
+          "poster_path": "/bznkSqWqj43DhzHrbLehsr6ncb0.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            14,
+            27
+          ],
+          "popularity": 1.8751,
+          "release_date": "2018-09-10",
+          "softcore": false,
+          "video": false,
+          "vote_average": 4.438,
+          "vote_count": 130
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/bffxv4SSJefy3CdgSqVTlWbRiOt.jpg",
+          "id": 584962,
+          "title": "Between Two Ferns: The Movie",
+          "original_title": "Between Two Ferns: The Movie",
+          "overview": "Galifianakis dreamed of becoming a star. But when Will Ferrell discovered his public access TV show, 'Between Two Ferns' and uploaded it to Funny or Die, Zach became a viral laughing stock. Now Zach and his crew are taking a road trip to complete a series of high-profile celebrity interviews and restore his reputation.",
+          "poster_path": "/cHxc8v1GkzdjjhF2qnpG6wdXrOT.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            35
+          ],
+          "popularity": 3.3073,
+          "release_date": "2019-09-20",
+          "softcore": false,
+          "video": false,
+          "vote_average": 5.925,
+          "vote_count": 997
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 2575276,
+      "known_for_department": "Creator",
+      "name": "The Katydids",
+      "original_name": "The Katydids",
+      "popularity": 0.264,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/xFqG3dJeBhUWjxk8OWuovzJpxZW.jpg",
+          "id": 64435,
+          "name": "Teachers",
+          "original_name": "Teachers",
+          "overview": "Written by and starring acclaimed comedy troupe The Katydids, Teachers shows their hilariously warped perspective as six elementary school teachers trying to mold young minds, even though their own lives aren’t really together.",
+          "poster_path": "/rpHSszz8xR6OAJAYPmEFwr8tQWK.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35
+          ],
+          "popularity": 19.0004,
+          "first_air_date": "2016-01-13",
+          "softcore": false,
+          "vote_average": 5.57,
+          "vote_count": 43,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 3175279,
+      "known_for_department": "Acting",
+      "name": "The Countess",
+      "original_name": "Tom 'The Countess' Haegens",
+      "popularity": 0.1281,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/3CudbxhICvHHn4BwFBesmBl9ThO.jpg",
+          "id": 108934,
+          "name": "Drag Race Holland",
+          "original_name": "Drag Race Holland",
+          "overview": "In the Dutch version of RuPaul's Drag Race, drag queens compete for the title of Holland's Next Drag Superstar.",
+          "poster_path": "/zFdjJiZER6ZU3okzj2VFFgj5uhG.jpg",
+          "media_type": "tv",
+          "original_language": "nl",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 3.822,
+          "first_air_date": "2020-09-18",
+          "softcore": false,
+          "vote_average": 5.6,
+          "vote_count": 15,
+          "origin_country": [
+            "NL"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/itXflVdTNEIbDylfuL6uwhkaEml.jpg",
+          "id": 286231,
+          "name": "Heels in the Hay",
+          "original_name": "Hakken over de Sloot",
+          "overview": "Twelve city influencers trade their luxurious urban lives for the harsh reality of the Dutch countryside. No filters and no oat milk cappuccinos - just early mornings, dirty hands, and fierce competition. They discover that farm life holds more hidden challenges than they ever imagined. Which city dweller will hold their ground? One thing is certain: it won’t be a picture-perfect scene...",
+          "poster_path": "/qA9oAPqqLGW5j2Lw0UdVd5i5S39.jpg",
+          "media_type": "tv",
+          "original_language": "nl",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 2.7349,
+          "first_air_date": "2025-04-24",
+          "softcore": false,
+          "vote_average": 6,
+          "vote_count": 5,
+          "origin_country": [
+            "NL"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 3489675,
+      "known_for_department": "Acting",
+      "name": "The Macarena",
+      "original_name": "The Macarena",
+      "popularity": 0.2837,
+      "profile_path": "/sZaeP5DQ6Rg8iXp80LL4fxh7rXG.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/Tqw1rqhMr0pOgm0MJTlNVULtMn.jpg",
+          "id": 196630,
+          "name": "Sí lo digo",
+          "original_name": "Sí lo digo",
+          "overview": "Samantha Ballentines and a lineup of stellar drag guests react to and dish on the latest drama from the new season. Unfiltered, surprising, and hilarious—the queens hold nothing back!",
+          "poster_path": "/l51guY4TupMoFnU0IGFhz0TT8KT.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            10767,
+            10764
+          ],
+          "popularity": 2.9236,
+          "first_air_date": "2022-03-30",
+          "softcore": false,
+          "vote_average": 4.333,
+          "vote_count": 3,
+          "origin_country": [
+            "ES"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/bHjlnAV7uzCKGUsf02hr0BGRLCX.jpg",
+          "id": 124045,
+          "name": "Drag Race España",
+          "original_name": "Drag Race España",
+          "overview": "On the Spanish version of RuPaul's Drag Race, Supremme de Luxe presides as Spain's most talented queens compete to be crowned Spain's Next Drag Superstar.",
+          "poster_path": "/dbkZ73dWB0bF9o8o9GtatzmkmJE.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 20.8712,
+          "first_air_date": "2021-05-30",
+          "softcore": false,
+          "vote_average": 7.24,
+          "vote_count": 25,
+          "origin_country": [
+            "ES"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/msydlUsiNwgwTOCJ4DPEiwiiuXK.jpg",
+          "id": 153229,
+          "name": "Gran Hotel de las Reinas",
+          "original_name": "Gran Hotel de las Reinas",
+          "overview": "",
+          "poster_path": "/d5nMWruZe6amiBQpAFgDCYJSxNx.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            10764,
+            35
+          ],
+          "popularity": 1.3395,
+          "first_air_date": "2021-12-26",
+          "softcore": false,
+          "vote_average": 7,
+          "vote_count": 4,
+          "origin_country": [
+            "ES"
+          ]
+        }
+      ]
+    }
+  ],
+  "total_pages": 500,
+  "total_results": 10000
+}

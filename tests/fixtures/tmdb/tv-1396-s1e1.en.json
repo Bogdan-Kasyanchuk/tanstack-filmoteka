@@ -1,0 +1,1726 @@
+{
+  "id": 62085,
+  "air_date": "2008-01-20",
+  "crew": [
+    {
+      "department": "Directing",
+      "job": "Director",
+      "credit_id": "52542275760ee313280006e8",
+      "adult": false,
+      "gender": 2,
+      "id": 66633,
+      "known_for_department": "Writing",
+      "name": "Vince Gilligan",
+      "original_name": "Vince Gilligan",
+      "popularity": 2.7668,
+      "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+    },
+    {
+      "department": "Writing",
+      "job": "Writer",
+      "credit_id": "52542275760ee313280006ce",
+      "adult": false,
+      "gender": 2,
+      "id": 66633,
+      "known_for_department": "Writing",
+      "name": "Vince Gilligan",
+      "original_name": "Vince Gilligan",
+      "popularity": 2.7668,
+      "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+    },
+    {
+      "job": "Editor",
+      "department": "Editing",
+      "credit_id": "52b702ea19c2955402183a66",
+      "adult": false,
+      "gender": 1,
+      "id": 1280071,
+      "known_for_department": "Editing",
+      "name": "Lynne Willingham",
+      "original_name": "Lynne Willingham",
+      "popularity": 0.1929,
+      "profile_path": null
+    },
+    {
+      "job": "Director of Photography",
+      "department": "Camera",
+      "credit_id": "52b7029219c29533d00dd2c1",
+      "adult": false,
+      "gender": 2,
+      "id": 2483,
+      "known_for_department": "Camera",
+      "name": "John Toll",
+      "original_name": "John Toll",
+      "popularity": 0.6854,
+      "profile_path": "/cfL9A6tC7L5Ps5fq1o3WpVKGMb1.jpg"
+    },
+    {
+      "job": "Art Direction",
+      "department": "Art",
+      "credit_id": "62feade5cf4a640080998241",
+      "adult": false,
+      "gender": 2,
+      "id": 1018092,
+      "known_for_department": "Art",
+      "name": "James F. Oberlander",
+      "original_name": "James F. Oberlander",
+      "popularity": 0.2263,
+      "profile_path": null
+    },
+    {
+      "job": "Associate Producer",
+      "department": "Production",
+      "credit_id": "6418a04de7414600b96bf1bd",
+      "adult": false,
+      "gender": 1,
+      "id": 1808170,
+      "known_for_department": "Production",
+      "name": "Gina Scheerer",
+      "original_name": "Gina Scheerer",
+      "popularity": 0.2107,
+      "profile_path": null
+    },
+    {
+      "job": "Property Master",
+      "department": "Art",
+      "credit_id": "690e579da5ef06b8d24c7498",
+      "adult": false,
+      "gender": 2,
+      "id": 2054474,
+      "known_for_department": "Art",
+      "name": "Paul Breuninger",
+      "original_name": "Paul Breuninger",
+      "popularity": 0.2425,
+      "profile_path": null
+    }
+  ],
+  "episode_number": 1,
+  "episode_type": "standard",
+  "guest_stars": [
+    {
+      "character": "Steven Gomez",
+      "credit_id": "5271b489760ee35b3e0881a7",
+      "order": 8,
+      "adult": false,
+      "gender": 2,
+      "id": 61535,
+      "known_for_department": "Acting",
+      "name": "Steven Michael Quezada",
+      "original_name": "Steven Michael Quezada",
+      "popularity": 1.1175,
+      "profile_path": "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg"
+    },
+    {
+      "character": "Jock",
+      "credit_id": "52542275760ee313280006b4",
+      "order": 500,
+      "adult": false,
+      "gender": 2,
+      "id": 1216132,
+      "known_for_department": "Acting",
+      "name": "Aaron Hill",
+      "original_name": "Aaron Hill",
+      "popularity": 1.0498,
+      "profile_path": "/rNp31SeoVqSQU6OZWxZUhGwAgyq.jpg"
+    },
+    {
+      "character": "Dr. Belknap",
+      "credit_id": "52725cb1760ee3044d0b9984",
+      "order": 502,
+      "adult": false,
+      "gender": 2,
+      "id": 161591,
+      "known_for_department": "Acting",
+      "name": "Gregory Chase",
+      "original_name": "Gregory Chase",
+      "popularity": 0.349,
+      "profile_path": "/gNdodev00CROpXuAh5EFmkWTVOo.jpg"
+    },
+    {
+      "character": "Krazy-8",
+      "credit_id": "52725845760ee3046b09426e",
+      "order": 504,
+      "adult": false,
+      "gender": 2,
+      "id": 1046460,
+      "known_for_department": "Acting",
+      "name": "Max Arciniega",
+      "original_name": "Max Arciniega",
+      "popularity": 1.3207,
+      "profile_path": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg"
+    },
+    {
+      "character": "Bogdan Wolynetz",
+      "credit_id": "5272587a760ee3045009ddec",
+      "order": 575,
+      "adult": false,
+      "gender": 2,
+      "id": 1223197,
+      "known_for_department": "Acting",
+      "name": "Marius Stan",
+      "original_name": "Marius Stan",
+      "popularity": 0.3374,
+      "profile_path": "/zX8fpNkyKEtQX3zTvks1hVhrOz7.jpg"
+    },
+    {
+      "character": "Carmen Molina",
+      "credit_id": "52542273760ee31328000676",
+      "order": 643,
+      "adult": false,
+      "gender": 1,
+      "id": 115688,
+      "known_for_department": "Acting",
+      "name": "Carmen Serano",
+      "original_name": "Carmen Serano",
+      "popularity": 0.9511,
+      "profile_path": "/nzJEe2UqvvMIBJZP1aeFEj4EunN.jpg"
+    },
+    {
+      "character": "Chad's Girlfriend",
+      "credit_id": "56846abbc3a36836280008d4",
+      "order": 651,
+      "adult": false,
+      "gender": 1,
+      "id": 1223192,
+      "known_for_department": "Art",
+      "name": "Roberta Marquez Seret",
+      "original_name": "Roberta Marquez Seret",
+      "popularity": 0.3734,
+      "profile_path": null
+    },
+    {
+      "character": "Chad",
+      "credit_id": "63012a1a33a376007a442d63",
+      "order": 675,
+      "adult": false,
+      "gender": 0,
+      "id": 3670896,
+      "known_for_department": "Acting",
+      "name": "Evan Bobrick",
+      "original_name": "Evan Bobrick",
+      "popularity": 0.2471,
+      "profile_path": null
+    },
+    {
+      "character": "E.M.T",
+      "credit_id": "63012a3d97eab4007d00192b",
+      "order": 676,
+      "adult": false,
+      "gender": 2,
+      "id": 36135,
+      "known_for_department": "Acting",
+      "name": "Christopher Dempsey",
+      "original_name": "Christopher Dempsey",
+      "popularity": 0.4344,
+      "profile_path": "/pTngvks30p74j40TaniMkg4tbhn.jpg"
+    },
+    {
+      "character": "Irving",
+      "credit_id": "63012a5c33a376007f87247b",
+      "order": 677,
+      "adult": false,
+      "gender": 0,
+      "id": 2969089,
+      "known_for_department": "Acting",
+      "name": "Allan Pacheco",
+      "original_name": "Allan Pacheco",
+      "popularity": 0.1707,
+      "profile_path": null
+    },
+    {
+      "character": "Chemistry Student",
+      "credit_id": "63012a655f4b73007faa4261",
+      "order": 678,
+      "adult": false,
+      "gender": 0,
+      "id": 3670897,
+      "known_for_department": "Acting",
+      "name": "Jason Byrd",
+      "original_name": "Jason Byrd",
+      "popularity": 0.1904,
+      "profile_path": null
+    },
+    {
+      "character": "Sexy Neighbor",
+      "credit_id": "63012a7e33a376007f872481",
+      "order": 679,
+      "adult": false,
+      "gender": 0,
+      "id": 219124,
+      "known_for_department": "Acting",
+      "name": "Linda Speciale",
+      "original_name": "Linda Speciale",
+      "popularity": 0.3562,
+      "profile_path": null
+    },
+    {
+      "character": "Jock's Friend #1",
+      "credit_id": "63012a8bfb5299007d660bc8",
+      "order": 680,
+      "adult": false,
+      "gender": 0,
+      "id": 3212534,
+      "known_for_department": "Acting",
+      "name": "Jesús Ramírez",
+      "original_name": "Jesús Ramírez",
+      "popularity": 0.1498,
+      "profile_path": "/1EfPZxdFNNi3LFLR9laLcVROAko.jpg"
+    },
+    {
+      "character": "Jock's Friend #2",
+      "credit_id": "63012ac4c2f44b007d249b54",
+      "order": 681,
+      "adult": false,
+      "gender": 0,
+      "id": 3670906,
+      "known_for_department": "Acting",
+      "name": "Joshua S. Patton",
+      "original_name": "Joshua S. Patton",
+      "popularity": 0.2033,
+      "profile_path": null
+    },
+    {
+      "character": "Emilio Koyama",
+      "credit_id": "631aff1f62f335007ed32cb3",
+      "order": 703,
+      "adult": false,
+      "gender": 2,
+      "id": 92495,
+      "known_for_department": "Acting",
+      "name": "John Koyama",
+      "original_name": "John Koyama",
+      "popularity": 0.9807,
+      "profile_path": "/AwtHbt8qO7D3EFonG5lqml8xgwb.jpg"
+    },
+    {
+      "character": "DEA Agent #1 (uncredited)",
+      "credit_id": "655bb4fa10923000ab494163",
+      "order": 848,
+      "adult": false,
+      "gender": 2,
+      "id": 1335375,
+      "known_for_department": "Crew",
+      "name": "Ed Duran",
+      "original_name": "Ed Duran",
+      "popularity": 0.4039,
+      "profile_path": "/mzPJkVKg7ve3whmvyf2TyDIuewr.jpg"
+    },
+    {
+      "character": "Student on Bus (uncredited)",
+      "credit_id": "698ac427bb7da9dcd0822f4c",
+      "order": 853,
+      "adult": false,
+      "gender": 1,
+      "id": 1223199,
+      "known_for_department": "Production",
+      "name": "Melissa Bernstein",
+      "original_name": "Melissa Bernstein",
+      "popularity": 0.5657,
+      "profile_path": "/rSztwqMUIko8RkmwjxBse1XDW3g.jpg"
+    }
+  ],
+  "name": "Pilot",
+  "overview": "When an unassuming high school chemistry teacher discovers he has a rare form of lung cancer, he decides to team up with a former student and create a top of the line crystal meth in a used RV, to provide for his family once he is gone.",
+  "production_code": "",
+  "runtime": 59,
+  "season_number": 1,
+  "still_path": "/ydlY3iPfeOAvu8gVqrxPoMvzNCn.jpg",
+  "vote_average": 8.513,
+  "vote_count": 589,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17419,
+        "known_for_department": "Acting",
+        "name": "Bryan Cranston",
+        "original_name": "Bryan Cranston",
+        "popularity": 3.9319,
+        "profile_path": "/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg",
+        "character": "Walter White",
+        "credit_id": "52542282760ee313280017f9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84497,
+        "known_for_department": "Acting",
+        "name": "Aaron Paul",
+        "original_name": "Aaron Paul",
+        "popularity": 3.7695,
+        "profile_path": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg",
+        "character": "Jesse Pinkman",
+        "credit_id": "52542282760ee31328001845",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 134531,
+        "known_for_department": "Acting",
+        "name": "Anna Gunn",
+        "original_name": "Anna Gunn",
+        "popularity": 3.6701,
+        "profile_path": "/adppyeu1a4REN3khtgmXusrapFi.jpg",
+        "character": "Skyler White",
+        "credit_id": "52542282760ee3132800181b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 209674,
+        "known_for_department": "Acting",
+        "name": "RJ Mitte",
+        "original_name": "RJ Mitte",
+        "popularity": 2.5881,
+        "profile_path": "/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg",
+        "character": "Walter White Jr.",
+        "credit_id": "52542284760ee313280018a9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14329,
+        "known_for_department": "Acting",
+        "name": "Dean Norris",
+        "original_name": "Dean Norris",
+        "popularity": 4.1873,
+        "profile_path": "/mKRrEbsxAX3ro700HsViFArRM7l.jpg",
+        "character": "Hank Schrader",
+        "credit_id": "52542283760ee3132800187b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1217934,
+        "known_for_department": "Acting",
+        "name": "Betsy Brandt",
+        "original_name": "Betsy Brandt",
+        "popularity": 1.8337,
+        "profile_path": "/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg",
+        "character": "Marie Schrader",
+        "credit_id": "52542283760ee31328001891",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "department": "Directing",
+        "job": "Director",
+        "credit_id": "52542275760ee313280006e8",
+        "adult": false,
+        "gender": 2,
+        "id": 66633,
+        "known_for_department": "Writing",
+        "name": "Vince Gilligan",
+        "original_name": "Vince Gilligan",
+        "popularity": 2.7668,
+        "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+      },
+      {
+        "department": "Writing",
+        "job": "Writer",
+        "credit_id": "52542275760ee313280006ce",
+        "adult": false,
+        "gender": 2,
+        "id": 66633,
+        "known_for_department": "Writing",
+        "name": "Vince Gilligan",
+        "original_name": "Vince Gilligan",
+        "popularity": 2.7668,
+        "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+      },
+      {
+        "job": "Editor",
+        "department": "Editing",
+        "credit_id": "52b702ea19c2955402183a66",
+        "adult": false,
+        "gender": 1,
+        "id": 1280071,
+        "known_for_department": "Editing",
+        "name": "Lynne Willingham",
+        "original_name": "Lynne Willingham",
+        "popularity": 0.1929,
+        "profile_path": null
+      },
+      {
+        "job": "Director of Photography",
+        "department": "Camera",
+        "credit_id": "52b7029219c29533d00dd2c1",
+        "adult": false,
+        "gender": 2,
+        "id": 2483,
+        "known_for_department": "Camera",
+        "name": "John Toll",
+        "original_name": "John Toll",
+        "popularity": 0.6854,
+        "profile_path": "/cfL9A6tC7L5Ps5fq1o3WpVKGMb1.jpg"
+      },
+      {
+        "job": "Art Direction",
+        "department": "Art",
+        "credit_id": "62feade5cf4a640080998241",
+        "adult": false,
+        "gender": 2,
+        "id": 1018092,
+        "known_for_department": "Art",
+        "name": "James F. Oberlander",
+        "original_name": "James F. Oberlander",
+        "popularity": 0.2263,
+        "profile_path": null
+      },
+      {
+        "job": "Associate Producer",
+        "department": "Production",
+        "credit_id": "6418a04de7414600b96bf1bd",
+        "adult": false,
+        "gender": 1,
+        "id": 1808170,
+        "known_for_department": "Production",
+        "name": "Gina Scheerer",
+        "original_name": "Gina Scheerer",
+        "popularity": 0.2107,
+        "profile_path": null
+      },
+      {
+        "job": "Property Master",
+        "department": "Art",
+        "credit_id": "690e579da5ef06b8d24c7498",
+        "adult": false,
+        "gender": 2,
+        "id": 2054474,
+        "known_for_department": "Art",
+        "name": "Paul Breuninger",
+        "original_name": "Paul Breuninger",
+        "popularity": 0.2425,
+        "profile_path": null
+      }
+    ],
+    "guest_stars": [
+      {
+        "character": "Steven Gomez",
+        "credit_id": "5271b489760ee35b3e0881a7",
+        "order": 8,
+        "adult": false,
+        "gender": 2,
+        "id": 61535,
+        "known_for_department": "Acting",
+        "name": "Steven Michael Quezada",
+        "original_name": "Steven Michael Quezada",
+        "popularity": 1.1175,
+        "profile_path": "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg"
+      },
+      {
+        "character": "Jock",
+        "credit_id": "52542275760ee313280006b4",
+        "order": 500,
+        "adult": false,
+        "gender": 2,
+        "id": 1216132,
+        "known_for_department": "Acting",
+        "name": "Aaron Hill",
+        "original_name": "Aaron Hill",
+        "popularity": 1.0498,
+        "profile_path": "/rNp31SeoVqSQU6OZWxZUhGwAgyq.jpg"
+      },
+      {
+        "character": "Dr. Belknap",
+        "credit_id": "52725cb1760ee3044d0b9984",
+        "order": 502,
+        "adult": false,
+        "gender": 2,
+        "id": 161591,
+        "known_for_department": "Acting",
+        "name": "Gregory Chase",
+        "original_name": "Gregory Chase",
+        "popularity": 0.349,
+        "profile_path": "/gNdodev00CROpXuAh5EFmkWTVOo.jpg"
+      },
+      {
+        "character": "Krazy-8",
+        "credit_id": "52725845760ee3046b09426e",
+        "order": 504,
+        "adult": false,
+        "gender": 2,
+        "id": 1046460,
+        "known_for_department": "Acting",
+        "name": "Max Arciniega",
+        "original_name": "Max Arciniega",
+        "popularity": 1.3207,
+        "profile_path": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg"
+      },
+      {
+        "character": "Bogdan Wolynetz",
+        "credit_id": "5272587a760ee3045009ddec",
+        "order": 575,
+        "adult": false,
+        "gender": 2,
+        "id": 1223197,
+        "known_for_department": "Acting",
+        "name": "Marius Stan",
+        "original_name": "Marius Stan",
+        "popularity": 0.3374,
+        "profile_path": "/zX8fpNkyKEtQX3zTvks1hVhrOz7.jpg"
+      },
+      {
+        "character": "Carmen Molina",
+        "credit_id": "52542273760ee31328000676",
+        "order": 643,
+        "adult": false,
+        "gender": 1,
+        "id": 115688,
+        "known_for_department": "Acting",
+        "name": "Carmen Serano",
+        "original_name": "Carmen Serano",
+        "popularity": 0.9511,
+        "profile_path": "/nzJEe2UqvvMIBJZP1aeFEj4EunN.jpg"
+      },
+      {
+        "character": "Chad's Girlfriend",
+        "credit_id": "56846abbc3a36836280008d4",
+        "order": 651,
+        "adult": false,
+        "gender": 1,
+        "id": 1223192,
+        "known_for_department": "Art",
+        "name": "Roberta Marquez Seret",
+        "original_name": "Roberta Marquez Seret",
+        "popularity": 0.3734,
+        "profile_path": null
+      },
+      {
+        "character": "Chad",
+        "credit_id": "63012a1a33a376007a442d63",
+        "order": 675,
+        "adult": false,
+        "gender": 0,
+        "id": 3670896,
+        "known_for_department": "Acting",
+        "name": "Evan Bobrick",
+        "original_name": "Evan Bobrick",
+        "popularity": 0.2471,
+        "profile_path": null
+      },
+      {
+        "character": "E.M.T",
+        "credit_id": "63012a3d97eab4007d00192b",
+        "order": 676,
+        "adult": false,
+        "gender": 2,
+        "id": 36135,
+        "known_for_department": "Acting",
+        "name": "Christopher Dempsey",
+        "original_name": "Christopher Dempsey",
+        "popularity": 0.4344,
+        "profile_path": "/pTngvks30p74j40TaniMkg4tbhn.jpg"
+      },
+      {
+        "character": "Irving",
+        "credit_id": "63012a5c33a376007f87247b",
+        "order": 677,
+        "adult": false,
+        "gender": 0,
+        "id": 2969089,
+        "known_for_department": "Acting",
+        "name": "Allan Pacheco",
+        "original_name": "Allan Pacheco",
+        "popularity": 0.1707,
+        "profile_path": null
+      },
+      {
+        "character": "Chemistry Student",
+        "credit_id": "63012a655f4b73007faa4261",
+        "order": 678,
+        "adult": false,
+        "gender": 0,
+        "id": 3670897,
+        "known_for_department": "Acting",
+        "name": "Jason Byrd",
+        "original_name": "Jason Byrd",
+        "popularity": 0.1904,
+        "profile_path": null
+      },
+      {
+        "character": "Sexy Neighbor",
+        "credit_id": "63012a7e33a376007f872481",
+        "order": 679,
+        "adult": false,
+        "gender": 0,
+        "id": 219124,
+        "known_for_department": "Acting",
+        "name": "Linda Speciale",
+        "original_name": "Linda Speciale",
+        "popularity": 0.3562,
+        "profile_path": null
+      },
+      {
+        "character": "Jock's Friend #1",
+        "credit_id": "63012a8bfb5299007d660bc8",
+        "order": 680,
+        "adult": false,
+        "gender": 0,
+        "id": 3212534,
+        "known_for_department": "Acting",
+        "name": "Jesús Ramírez",
+        "original_name": "Jesús Ramírez",
+        "popularity": 0.1498,
+        "profile_path": "/1EfPZxdFNNi3LFLR9laLcVROAko.jpg"
+      },
+      {
+        "character": "Jock's Friend #2",
+        "credit_id": "63012ac4c2f44b007d249b54",
+        "order": 681,
+        "adult": false,
+        "gender": 0,
+        "id": 3670906,
+        "known_for_department": "Acting",
+        "name": "Joshua S. Patton",
+        "original_name": "Joshua S. Patton",
+        "popularity": 0.2033,
+        "profile_path": null
+      },
+      {
+        "character": "Emilio Koyama",
+        "credit_id": "631aff1f62f335007ed32cb3",
+        "order": 703,
+        "adult": false,
+        "gender": 2,
+        "id": 92495,
+        "known_for_department": "Acting",
+        "name": "John Koyama",
+        "original_name": "John Koyama",
+        "popularity": 0.9807,
+        "profile_path": "/AwtHbt8qO7D3EFonG5lqml8xgwb.jpg"
+      },
+      {
+        "character": "DEA Agent #1 (uncredited)",
+        "credit_id": "655bb4fa10923000ab494163",
+        "order": 848,
+        "adult": false,
+        "gender": 2,
+        "id": 1335375,
+        "known_for_department": "Crew",
+        "name": "Ed Duran",
+        "original_name": "Ed Duran",
+        "popularity": 0.4039,
+        "profile_path": "/mzPJkVKg7ve3whmvyf2TyDIuewr.jpg"
+      },
+      {
+        "character": "Student on Bus (uncredited)",
+        "credit_id": "698ac427bb7da9dcd0822f4c",
+        "order": 853,
+        "adult": false,
+        "gender": 1,
+        "id": 1223199,
+        "known_for_department": "Production",
+        "name": "Melissa Bernstein",
+        "original_name": "Melissa Bernstein",
+        "popularity": 0.5657,
+        "profile_path": "/rSztwqMUIko8RkmwjxBse1XDW3g.jpg"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0959621",
+    "freebase_mid": "/m/03mb620",
+    "freebase_id": null,
+    "tvdb_id": 349232,
+    "tvrage_id": 637041,
+    "wikidata_id": "Q14625947"
+  },
+  "images": {
+    "stills": [
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ydlY3iPfeOAvu8gVqrxPoMvzNCn.jpg",
+        "vote_average": 6.088,
+        "vote_count": 18,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/u90Ryx8OztC5OeVTXHPcZ8fnKoA.jpg",
+        "vote_average": 5.25,
+        "vote_count": 8,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/88Z0fMP8a88EpQWMCs1593G0ngu.jpg",
+        "vote_average": 4.792,
+        "vote_count": 16,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.776,
+        "height": 563,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/iUH9ZpAZxgxdk88Frxh1oAqM8P5.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1000
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/kdvMh2q0iexchzBwnaN3o0ZpxrC.jpg",
+        "vote_average": 2.066,
+        "vote_count": 5,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 720,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/890KI9fMOPnYKAf4WZz0slCqA6p.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1280
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/y8k6YqDswiEt3pVdWq17PO3wIsG.jpg",
+        "vote_average": 1.75,
+        "vote_count": 2,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.777,
+        "height": 1078,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/3wUnUCoGVe5WaVoivutj1YuYXEC.jpg",
+        "vote_average": 0.166,
+        "vote_count": 1,
+        "width": 1916
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/37TsVQ1YU7nkfuqD1iES6EzIQcw.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/ghHflA0I4sBpfDKos8MOJBBnKqv.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/9m0V9JxoYTYsRFUBABMAAPxoCe8.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/pip6hg0QDrYVlqX2d87nV4jCx4M.jpg",
+        "vote_average": 0,
+        "vote_count": 0,
+        "width": 1920
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walt's First Day As A Cook Goes Wrong - Pilot",
+        "key": "NIFuNtReMrA",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "66c53c8f1742a4e306713a93",
+        "published_at": "2024-08-20T15:30:04.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Breaking Bad Title Reference - Pilot",
+        "key": "yz0qzMEPFhw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63f591b425b95500dd93f5a9",
+        "published_at": "2023-02-21T16:00:40.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Cooking Is Art\" - Pilot",
+        "key": "40tX4s5Ecwc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63efd4f0a24c5000d4e2c30d",
+        "published_at": "2023-02-17T16:00:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walter's Proposition To Jesse - Pilot",
+        "key": "84sBclbvp98",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63ec02a1699fb700cee10882",
+        "published_at": "2023-02-14T16:00:03.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Cancer Diagnosis - Pilot",
+        "key": "MX7bG7CjCZk",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63eae5ec1b7294007c4938e0",
+        "published_at": "2023-02-11T16:00:13.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jesse Falls Off The Roof - Pilot",
+        "key": "ZD4pm-4_wzs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63eae5e6813cb60096a9a6f0",
+        "published_at": "2023-02-10T17:15:02.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hank's Drug Bust - Pilot",
+        "key": "mgYpJ-2slg0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63dd6440e55937009ffda8a6",
+        "published_at": "2023-02-03T18:45:19.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walter White's First Chemistry Lesson - Pilot",
+        "key": "NDPad7BIQpU",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "63d97702a6c10400d4ca2f93",
+        "published_at": "2023-01-31T18:06:08.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walt Thinks He and Jesse Are Caught - Pilot",
+        "key": "U_T4gRlPkd4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff7a9262f335017d51e0bd",
+        "published_at": "2018-01-25T19:14:34.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Pilot (Recap)",
+        "key": "VotBYq50Prc",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Recap",
+        "official": true,
+        "id": "65ff7a63b84cdd0164f4b4c1",
+        "published_at": "2018-01-21T19:24:45.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walt and Jesse Decide To Buy an RV - Pilot",
+        "key": "NbxK5MvNH8c",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff7a5360620a017c2be1e2",
+        "published_at": "2018-01-19T18:00:39.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walt Stands Up For His Son - Pilot",
+        "key": "kqo1WScQqUw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff7a447f6c8d017c715d9a",
+        "published_at": "2018-01-17T22:22:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "And So It Begins (Teaser) - Pilot",
+        "key": "yAAphfWE3Vs",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65ff7a37770700017c0d1e87",
+        "published_at": "2018-01-17T02:32:29.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walt and Jesse Escape in the RV - Pilot",
+        "key": "yE9UXdJEnss",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff79e50c1255017e0efaa8",
+        "published_at": "2018-01-17T02:32:00.000Z"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "name": "Pilot",
+          "overview": "When an unassuming high school chemistry teacher discovers he has a rare form of lung cancer, he decides to team up with a former student and create a top of the line crystal meth in a used RV, to provide for his family once he is gone."
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "name": "Der Einstieg",
+          "overview": "Ein Chemielehrer mit Lungenkrebs im Endstadium entschließt sich, Methamphetamin herzustellen und zu verkaufen, um seine Familie über die Runden zu bringen."
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "name": "Chute libre",
+          "overview": "Atteint d'un cancer en phase terminale, un prof de chimie se lance dans la fabrication et la vente de méthamphétamines pour assurer l'avenir financier de sa famille."
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "name": "Pilot",
+          "overview": "Een terminale longkankerlijder en scheikundedocent waagt zich aan het maken en verkopen van methamphetamine om voor zijn gezin te kunnen zorgen."
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "name": "Pilot Bölüm",
+          "overview": "Ölümcül akciğer kanseri teşhisi konan bir lise kimya öğretmeni, ailesini geçindirmek için metamfetamin yapıp satmaya başlar."
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "name": "Cudzie nešťastie",
+          "overview": "Keď nenápadný stredoškolský učiteľ chémie zistí, že má zriedkavú formu rakoviny pľúc, rozhodne sa spojiť s bývalým študentom a v ojazdenom obytnom aute vyrábať pervitín najvyššej kvality, aby zabezpečil svoju rodinu, keď už tu nebude."
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "name": "Пилот",
+          "overview": "На очередной день рождения судьба преподносит пожилому школьному учителю Уолтеру Уайту страшный сюрприз — рак лёгких в последней стадии, дающий ему ещё лишь пару лет жизни. Решив перестать влачить жалкое существование на двух нелюбимых работах, Уолтер пользуется подвернувшимся случаем, а также своими познаниями в химии для начала новой жизни, полной криминала, денег и наркотиков. Однако вписаться в эту жизнь оказывается не так-то просто."
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "name": "A lúzer",
+          "overview": "Miután végzetes tüdőrákkal diagnosztizálják, a középiskolai kémiatanár metamfetamint kezd el készíteni és árulni, hogy biztosítsa családja megélhetését."
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "向导",
+          "overview": "当一位谦逊的高中化学老师发现自己患有一种罕见的肺癌时，他决定与一名以前的学生合作，在一辆二手房车中制造顶级冰毒，以便在他离开后养家糊口。"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "name": "Piloto",
+          "overview": "Walter White, profesor de química en un instituto, descubre que tiene cáncer de pulmón y decide trabajar junto con un ex-alumno elaborando metanfetamina de alta calidad para poder ganar dinero para que su familia se mantenga."
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "name": "Επεισόδιο-πιλότος",
+          "overview": "Ένας καθηγητής χημείας με καρκίνο στους πνεύμονες σε τελικό στάδιο καταφεύγει στην παραγωγή και στην πώληση μεθαμφεταμίνης, για να συντηρήσει την οικογένειά του."
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "name": "Piloto",
+          "overview": "Diagnosticado com cancro de pulmão terminal, um professor de secundário decide \"cozinhar\" e vender metanfetaminas para sustentar a sua família."
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "name": "Questione di chimica",
+          "overview": "Dopo la diagnosi di cancro terminale ai polmoni, un insegnante di chimica del liceo si dà alla produzione di metanfetamine per garantire la sopravvivenza della famiglia."
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "name": "Pilot",
+          "overview": "Diagnosticat cu cancer la plămâni în fază terminală, un profesor de chimie de la liceu recurge la prepararea și comercializarea metamfetaminei ca să-și întrețină familia."
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "name": "화학 선생과 하이젠버그",
+          "overview": "폐암 말기 진단을 받은 한 고등학교 화학 교사는 자신의 가족을 부양하기 위해 필로폰을 추출해서 판매한다."
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "name": "פיילוט",
+          "overview": "מורה לכימיה בתיכון מאובחן כחולה בסרטן ריאות סופני, ופונה לייצור ולמכירה של מתאמפטמינים כדי לפרנס את משפחתו."
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "name": "Pilot",
+          "overview": "Nauczyciel chemii w szkole średniej dowiaduje się, że ma nieuleczalnego raka płuc. Aby zapewnić byt rodzinie, bierze się za produkcję i rozprowadzanie metamfetaminy."
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "name": "Pilot",
+          "overview": "Kemilæreren Walter White har rundet 50 og har sine bedste år bag sig, så da han får at vide, at han har kræft og kun kort tid tilbage at leve i, tager han en drastisk beslutning."
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "name": "Pilotní díl",
+          "overview": "Středoškolský učitel chemie, kterému byla diagnostikována rakovina plic v konečném stádiu, se rozhodne vařit a prodávat amfetaminy, aby zaopatřil rodinu."
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "name": "化学教師 ウォルター・ホワイト",
+          "overview": "地味で冴えない高校の化学教師が末期の肺ガンと宣告される。家族のためにお金を残したいと思いついたのは、麻薬を精製し売りさばくことだった。"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "name": "Пілотна серія",
+          "overview": "Коли скромний учитель хімії в середній школі виявляє, що у нього рідкісна форма раку легенів, він вирішує об’єднатися з колишнім учнем і створювати першокласний кристалічний метамфетамін у вживаному автофургоні, щоб забезпечити сім’ю, коли його не стане."
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "name": "Pilot",
+          "overview": "En kemilärare på high school börjar sälja droger för att försörja sin familj."
+        }
+      },
+      {
+        "iso_3166_1": "BS",
+        "iso_639_1": "bs",
+        "name": "Bosanski",
+        "english_name": "Bosnian",
+        "data": {
+          "name": "Pilot",
+          "overview": "Walter White (Bryan Cranston) svojedobno je bio uspješan kemičar i radio u prestižnom državnom laboratoriju. No završio je kao predavač apatičnim srednjoškolcima u Albuquerqueju te obavlja dopunski posao u praonici automobila kako bi spojio kraj s krajem. Sa suprugom Skyler (Anna Gunn), koja je ostvarila pristojnu karijeru prodajući i kupujući stvari na eBayu, odgaja sina Waltera Ml.( RJ Mitte), tvrdoglavog sedamnaestogodišnjaka s čijom se cerebralnom paralizom bori cijela obitelj. No sve su to sitni problemi u odnosu na najnovije Walterovo otkriće. Dan nakon proslave pedesetog rođendana, na kojoj su glavna atrakcija anegdote o žustroj borbe protiv droga njegova šogora policajca za narkotike, Hanka Welda, Walteru odjednom pozli. Završava na hitnoj službi gdje mu dijagnosticiraju rak i procjenjuju da mu je ostalo još dvije godine života. On zadržava tu vijest za sebe. Razmišljajući ponajprije o budućnosti vlastite obitelji, Walter prihvaća poziv da se pridruži Hanku na raciji jednog laboratorija za meth. Nakon što gotovo svjedoči uhićenju svoga bivšeg učenika Jesseja Leeja Pinkmana u trošnom narkolaboratoriju, prisjeti se Hankovih priča o količinama droge zaplijenjenim na racijama. Walter prilazi skeptičnom Jesseu s ponudom da postanu partneri. Nakon što iz škole ukrade nešto vrhunske opreme, uzima ušteđevinu i kupuje rabljeno kampersko vozilo koje će koristiti kao pokretni laboratorij koji će djelovati izvan vidokruga radoznalih susjeda, konkurencije i policije"
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "name": "",
+          "overview": "Nekoć uspješan kemičar u vladinom laboratoriju, Walter White mora podučavati srednjoškolce u Albuquerqueu dok radi na pola radnog vremena u autopraonici kako bi spojio kraj s krajem. Sa suprugom Skyler, koja ima skromnu karijeru kupnje i prodaje artikala na eBayu, odgaja Waltera Jr., 17-g. čija je cerebralna paraliza izazov za obitelj. Sve te poteškoće blijede u usporedbi s Walterovim otkrićem."
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "name": "حلقة تجريبية",
+          "overview": "عندما يكتشف مدرس كيمياء متواضع في المدرسة الثانوية أنه مصاب بنوع نادر من سرطان الرئة ، قرر أن يتعاون مع طالب سابق ويصنع أعلى مستوى من الميثامفيتامين الكريستالي في عربة سكن متنقلة مستعملة ، لإعالة أسرته بمجرد رحيله."
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "name": "سربرنامه",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "name": "Kaidalta polulta",
+          "overview": "Walter White saa tietää sairastavansa parantumatonta keuhkosyöpää. Perheen taloudellisen tulevaisuuden turvaaminen on Waltille tärkeintä, joten hän kehittää rahakkaan suunnitelman. Valitettavasti kaikki ei vain suju aivan toivotulla tavalla."
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "name": "ตอนนำร่อง",
+          "overview": "เมื่อได้รับการวินิจฉัยว่าเป็นมะเร็งปอดระยะสุดท้าย ครูโรงเรียนมัธยมจึงเลือกผลิตและขายยาไอซ์เพื่อหาเงินมาจุนเจือครอบครัว"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "name": "Piloto",
+          "overview": "Um professor de química do ensino médio decide vender drogas a fim de sustentar sua família."
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "name": "Pilote",
+          "overview": "Atteint d'un cancer en phase terminale, un prof de chimie se lance dans la fabrication et la vente de méthamphétamines pour assurer l'avenir financier de sa famille."
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "name": "Principio del fin",
+          "overview": "Un profesor de química de escuela secundaria recurre a la venta de drogas para mantener a su familia."
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "name": "",
+          "overview": "Када наизглед обичан средњошколски професор хемије сазна да има редак облик рака плућа, одлучује да се удружи са бившим учеником. У половном камперу, њих двојица почињу да производе кристални мет врхунског квалитета, како би он могао да обезбеди породицу када га више не буде."
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "化學的藝術（試播集）",
+          "overview": "一名高中化學老師被診斷出肺癌末期後，為了養家活口，決定挺而走險，開始製作並販售冰毒。"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "name": "Tập thử nghiệm",
+          "overview": "Bị chẩn đoán mắc ung thư phổi giai đoạn cuối, một giáo viên dạy hóa ở trường trung học phải viện đến cách chế biến và bán ma túy đá để nuôi gia đình."
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "name": "Pilotepisode",
+          "overview": "En kjemilærer på videregående tyr til narkotikasalg for å kunne forsørge familien."
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "name": "Pilot",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "化學的藝術（試播集）",
+          "overview": "一名高中化學老師被診斷出肺癌末期後，為了養家活口，決定挺而走險，開始製作並販售冰毒。"
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "my",
+        "name": "",
+        "english_name": "Burmese",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "UZ",
+        "iso_639_1": "uz",
+        "name": "ozbek",
+        "english_name": "Uzbek",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "AE",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "name": "حلقة تجريبية",
+          "overview": "بعد أن تم تشخيص إصابته بسرطان الرئة المميت، يلجأ مدرس كيمياء في مدرسة ثانوية إلى طهي وبيع عقار \"الميث\" لإعالة أسرته."
+        }
+      },
+      {
+        "iso_3166_1": "SG",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "试播集",
+          "overview": "一位高中化学老师被诊断出患了晚期肺癌，为了养家，他开始制造和销售毒品。"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "hi",
+        "name": "हिंदी",
+        "english_name": "Hindi",
+        "data": {
+          "name": "पायलट",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "ms",
+        "name": "Bahasa melayu",
+        "english_name": "Malay",
+        "data": {
+          "name": "Rintis",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "PH",
+        "iso_639_1": "tl",
+        "name": "",
+        "english_name": "Tagalog",
+        "data": {
+          "name": "Pilot",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "AZ",
+        "iso_639_1": "az",
+        "name": "Azərbaycan türkçəsi",
+        "english_name": "Azerbaijani",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "BY",
+        "iso_639_1": "be",
+        "name": "Беларуская",
+        "english_name": "Belarusian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "BD",
+        "iso_639_1": "bn",
+        "name": "বাংলা",
+        "english_name": "Bengali",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "ku",
+        "name": "",
+        "english_name": "Kurdish",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "AM",
+        "iso_639_1": "hy",
+        "name": "",
+        "english_name": "Armenian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "KZ",
+        "iso_639_1": "kk",
+        "name": "қазақ",
+        "english_name": "Kazakh",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "kn",
+        "name": "ಕನ್ನಡ",
+        "english_name": "Kannada",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "KG",
+        "iso_639_1": "ky",
+        "name": "??????",
+        "english_name": "Kyrgyz",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "MK",
+        "iso_639_1": "mk",
+        "name": "Македонски",
+        "english_name": "Macedonian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ml",
+        "name": "മലയാളം",
+        "english_name": "Malayalam",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "NP",
+        "iso_639_1": "ne",
+        "name": "",
+        "english_name": "Nepali",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "pa",
+        "name": "ਪੰਜਾਬੀ",
+        "english_name": "Punjabi",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "LK",
+        "iso_639_1": "si",
+        "name": "සිංහල",
+        "english_name": "Sinhala",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "TT",
+        "iso_639_1": "tt",
+        "name": "",
+        "english_name": "Tatar",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "UG",
+        "iso_639_1": "ug",
+        "name": "",
+        "english_name": "Uighur",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "PK",
+        "iso_639_1": "ur",
+        "name": "اردو",
+        "english_name": "Urdu",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "BE",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      }
+    ]
+  }
+}

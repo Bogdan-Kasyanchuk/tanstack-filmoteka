@@ -1,0 +1,58 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, test } from 'vitest';
+
+import { TMDB_NOT_FOUND, fixtureManifest, lookup } from './lookup';
+
+const DETAILS_APPEND = 'credits,external_ids,videos,recommendations,similar,translations';
+
+function params(entries: Record<string, string>) {
+    return new URLSearchParams(entries);
+}
+
+describe('lookup', () => {
+    test('a known request gets its fixture in the requested language', () => {
+        const en = lookup('movie/550', params({ language: 'en-US', append_to_response: DETAILS_APPEND }));
+        const uk = lookup('movie/550', params({ language: 'uk-UA', append_to_response: DETAILS_APPEND }));
+
+        expect(en).toMatchObject({ status: 200, body: { id: 550, title: 'Fight Club' } });
+        expect(uk).toMatchObject({ status: 200, body: { id: 550, title: 'Бійцівський клуб' } });
+    });
+
+    test('append_to_response tells the show apart from its season', () => {
+        const show = lookup('tv/1396', params({ language: 'en-US', append_to_response: DETAILS_APPEND }));
+        const season = lookup('tv/1396', params({ language: 'en-US', append_to_response: 'season/1' }));
+
+        expect(show.body).toHaveProperty('credits');
+        expect(show.body).not.toHaveProperty([ 'season/1' ]);
+        expect(season.body).toHaveProperty([ 'season/1', 'episodes' ]);
+    });
+
+    test('the key and other params do not affect the match', () => {
+        const result = lookup('/movie/popular/', params({ language: 'en-US', page: '1', api_key: 'whatever' }));
+
+        expect(result).toMatchObject({ status: 200, body: { page: 1 } });
+    });
+
+    test('a request without a language matches a fixture recorded without one', () => {
+        expect(lookup('tv/1396/season/1/translations', params({})).status).toBe(200);
+    });
+
+    test('an unknown path is the TMDB 404', () => {
+        expect(lookup('movie/99999999', params({ language: 'en-US' })))
+            .toEqual({ status: 404, body: TMDB_NOT_FOUND });
+    });
+
+    test('a known path in an unrecorded language is a 404 too', () => {
+        expect(lookup('movie/popular', params({ language: 'de-DE' })).status).toBe(404);
+    });
+});
+
+test('every manifest entry points to an existing file', () => {
+    const missing = fixtureManifest()
+        .map(entry => entry.file)
+        .filter(file => !existsSync(join(import.meta.dirname, file)));
+
+    expect(fixtureManifest().length).toBeGreaterThan(0);
+    expect(missing).toEqual([]);
+});

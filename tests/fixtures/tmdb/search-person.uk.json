@@ -1,0 +1,1257 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 5726,
+      "known_for_department": "Acting",
+      "name": "Седрік «Розважальник»",
+      "original_name": "Cedric the Entertainer",
+      "popularity": 2.3376,
+      "profile_path": "/s6UrY5uofyxXsU5PydWBoLFReK0.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/tyVAGH1vw9JDgxPyTUQPn91nIYc.jpg",
+          "id": 425,
+          "title": "Льодовиковий період",
+          "original_title": "Ice Age",
+          "overview": "20 тисяч років тому. Щоб уникнути холоду від настання Льодовикового періоду, тварини мігрують на південь. Проте деякі з них усе-таки вирішують залишитися — самотній, похмурий мамонт Манфред, а також відчайдушний лінивець Сід.  Випадково ця парочка натрапляє на людське дитинча. Вони наважуються повернути його людям і вирушають у подорож. Дорогою вони зустрічають шаблезубого хитрого тигра. І тепер на цю дивну компанію чекають веселі та небезпечні пригоди!",
+          "poster_path": "/keAWDpizAa2Se0Lb3x0bScfQZnU.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            35,
+            10751,
+            12
+          ],
+          "popularity": 20.4289,
+          "release_date": "2002-03-14",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.389,
+          "vote_count": 14922
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/tPaurpIUskVji5vwV0dhy9pq4Vs.jpg",
+          "id": 953,
+          "title": "Мадагаскар",
+          "original_title": "Madagascar",
+          "overview": "Після корабельної аварії лев, зебра, жираф і бегемот із зоопарку опиняються на острові Мадагаскар, заселеному дуже дивними створіннями.",
+          "poster_path": "/cVnrNqjDsQ94ytXvPAiCP1JCpIT.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            16,
+            35,
+            10751
+          ],
+          "popularity": 16.6406,
+          "release_date": "2005-05-25",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.935,
+          "vote_count": 12248
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg",
+          "id": 10527,
+          "title": "Мадагаскар 2: Втеча до Африки",
+          "original_title": "Madagascar: Escape 2 Africa",
+          "overview": "Повне небезпек життя на Мадагаскарі не виправдало очікувань тварин, які звикли до комфорту Нью-Йоркського зоопарку, - лева Алекса, зебри Марті, жирафа Мелмана й бегемотихи Глорії - і друзі вирішують утекти з острова. По випадковості, всю компанію заносить в Африку, де Алекс зустрічає свою родину, з якою він був розлучений у дитинстві. Зненацька для себе Алекс розуміє, що після життя в зоопарку в нього набагато менше спільного з родичами, ніж йому хотілося б...",
+          "poster_path": "/nvNpLpsQrMd9yPCAYtyXh2npVXF.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            16,
+            35,
+            10751
+          ],
+          "popularity": 12.3717,
+          "release_date": "2008-10-30",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.539,
+          "vote_count": 7760
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 6549508,
+      "known_for_department": "Directing",
+      "name": "The",
+      "original_name": "The",
+      "popularity": 0.0282,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/gTqWQ2EHOkVs546mDGz3fcOoDYO.jpg",
+          "id": 1797488,
+          "title": "She Looks Like Latte",
+          "original_title": "She Looks Like Latte",
+          "overview": "",
+          "poster_path": "/hE8866RCeJKtEZXvawOyeHa0QBN.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            9648
+          ],
+          "popularity": 0.1694,
+          "release_date": "2026-11-10",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 82426,
+      "known_for_department": "Acting",
+      "name": "The Edge",
+      "original_name": "The Edge",
+      "popularity": 0.7376,
+      "profile_path": "/xPg1WGuLLCKzXhzzgd0r57d8GG5.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/45veMV65tfHjRRa5tdjdrkysf8z.jpg",
+          "id": 22492,
+          "title": "Приготуйтеся, буде голосно",
+          "original_title": "It Might Get Loud",
+          "overview": "Документальний фільм про електрогітару з точки зору трьох видатних рок-музикантів: Еджа, Джиммі Пейджа та Джека Вайта.",
+          "poster_path": "/q8YOrozqCNzfSXDKTMMDzTOC3HU.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10402
+          ],
+          "popularity": 1.4444,
+          "release_date": "2008-09-05",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.182,
+          "vote_count": 209
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/bIbDsyTnapNycfvkbeOPpIZmMDN.jpg",
+          "id": 18161,
+          "title": "U2: Rattle and Hum",
+          "original_title": "U2: Rattle and Hum",
+          "overview": "",
+          "poster_path": "/h78np6cU2cZCs9YPpvP5vz0SA7f.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402,
+            99
+          ],
+          "popularity": 1.6388,
+          "release_date": "1988-11-03",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.1,
+          "vote_count": 83
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/ceWWWWtOnGjH0E7xZVVdT0G4OIa.jpg",
+          "id": 78056,
+          "title": "U2: From the Sky Down",
+          "original_title": "U2: From the Sky Down",
+          "overview": "",
+          "poster_path": "/n7musOiqw5rCV5LZ7tVUKGqwhAR.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10402
+          ],
+          "popularity": 1.216,
+          "release_date": "2011-10-29",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.5,
+          "vote_count": 22
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 142423,
+      "known_for_department": "Acting",
+      "name": "The Rev",
+      "original_name": "The Rev",
+      "popularity": 0.7556,
+      "profile_path": "/b8MgDfbiR3kLzY7WQcCfsUhlyNn.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/uKNEkUu6rIuqp1alLrlRxrZMAr0.jpg",
+          "id": 49549,
+          "title": "Avenged Sevenfold: Live in the LBC",
+          "original_title": "Avenged Sevenfold: Live in the LBC",
+          "overview": "",
+          "poster_path": "/4s2SSkQnpOfrm4tYQq4Dz9oefEJ.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.8337,
+          "release_date": "2008-09-16",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.5,
+          "vote_count": 13
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 84241,
+          "title": "Avenged Sevenfold: All Excess",
+          "original_title": "Avenged Sevenfold: All Excess",
+          "overview": "",
+          "poster_path": "/uANKQdsA7uh3NkzJwhZni4T88Ac.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.7136,
+          "release_date": "2007-07-17",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.917,
+          "vote_count": 6
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/91cTQeEKxpV6ysdPO3VWn66pehc.jpg",
+          "id": 7166,
+          "name": "The Mighty Boosh",
+          "original_name": "The Mighty Boosh",
+          "overview": "",
+          "poster_path": "/dKlYEo7mc1XLN2PutYlRuTLUXlC.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            10765
+          ],
+          "popularity": 18.7804,
+          "first_air_date": "2004-05-18",
+          "softcore": false,
+          "vote_average": 7.593,
+          "vote_count": 183,
+          "origin_country": [
+            "GB"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 5294810,
+      "known_for_department": "Acting",
+      "name": "The Rizzler",
+      "original_name": "The Rizzler",
+      "popularity": 0.4499,
+      "profile_path": "/xxoZJbHRO4FtNPsJusrQ6BJaQ0P.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/eQC3h5fyEjNhSULe7yQlFaDkSub.jpg",
+          "id": 1336166,
+          "title": "Роллінґ Лауд",
+          "original_title": "Rolling Loud: The Movie",
+          "overview": "Батько ухвалює невдале батьківське рішення, взявши маленького сина на шалений хіп-хоп-фестиваль. Це обертається хаосом, коли вони намагаються впоратися з натовпом, охороною та сімейними проблемами в компанії ексцентричних друзів.",
+          "poster_path": "/nLQwi4N8rAD450TscJirYe4pVhG.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            35
+          ],
+          "popularity": 5.3408,
+          "release_date": "2026-10-02",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.2,
+          "vote_count": 9
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/s3owzvmihtDrunVxB2DyGjn9iJt.jpg",
+          "id": 125935,
+          "name": "Початкова школа \"Ебботт\"",
+          "original_name": "Abbott Elementary",
+          "overview": "",
+          "poster_path": "/eqc95mrb9tHQGGqtyEixTtpVwLc.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35
+          ],
+          "popularity": 77.1765,
+          "first_air_date": "2021-12-07",
+          "softcore": false,
+          "vote_average": 7.539,
+          "vote_count": 376,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
+          "id": 59941,
+          "name": "Нічне шоу з Джиммі Феллоном",
+          "original_name": "The Tonight Show Starring Jimmy Fallon",
+          "overview": "",
+          "poster_path": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            10767
+          ],
+          "popularity": 578.8488,
+          "first_air_date": "2014-02-17",
+          "softcore": false,
+          "vote_average": 5.777,
+          "vote_count": 410,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 2420816,
+      "known_for_department": "Acting",
+      "name": "The Vivienne",
+      "original_name": "The Vivienne",
+      "popularity": 0.6406,
+      "profile_path": "/2lyoerFOEXCSmQGuwrg3Im2SFwx.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/b24Tidne1KYD4rQJoRIzZfEPuad.jpg",
+          "id": 101750,
+          "name": "The Vivienne Takes On Hollywood",
+          "original_name": "The Vivienne Takes On Hollywood",
+          "overview": "",
+          "poster_path": "/rJnBtT2wUEIGglrD32TvAmUKFeV.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10764,
+            35
+          ],
+          "popularity": 2.3258,
+          "first_air_date": "2020-04-09",
+          "softcore": false,
+          "vote_average": 4,
+          "vote_count": 3,
+          "origin_country": [
+            "GB"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/7kWBwCwr2XRD5piMGatp3w6uIHG.jpg",
+          "id": 1443911,
+          "title": "Dear Viv",
+          "original_title": "Dear Viv",
+          "overview": "",
+          "poster_path": "/48YxVKYAX8FuYJLT8fG3arsczod.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99
+          ],
+          "popularity": 0.7487,
+          "release_date": "2025-08-28",
+          "softcore": false,
+          "video": false,
+          "vote_average": 9,
+          "vote_count": 1
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/6GTb77sDdEHcZl3OzE7dOPq07jl.jpg",
+          "id": 2598,
+          "name": "Dancing on Ice",
+          "original_name": "Dancing on Ice",
+          "overview": "",
+          "poster_path": "/el97jvNC9QEkjmfdTW7NbX4x2k9.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 36.4548,
+          "first_air_date": "2006-01-14",
+          "softcore": false,
+          "vote_average": 5.3,
+          "vote_count": 15,
+          "origin_country": [
+            "GB"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 1133834,
+      "known_for_department": "Acting",
+      "name": "Tyler, The Creator",
+      "original_name": "Tyler, The Creator",
+      "popularity": 1.6141,
+      "profile_path": "/xZj0YBXwS5qYhDqA3pG8oQYsn6j.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+          "id": 1317288,
+          "title": "Марті Супрім. Геній комбінацій",
+          "original_title": "Marty Supreme",
+          "overview": "Історія Марті Рейсмана - легендарного американського гравця в настільний теніс, відомого своєю яскравою грою та винятковими навичками. Рейсман взявся за ракетку в дуже ранньому віці і швидко став помітною фігурою у світі спорту, виграючи численні національні та міжнародні турніри.",
+          "poster_path": "/dSZxqGNDPWC5Fwe0sBdHNqNEbZS.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            53
+          ],
+          "popularity": 16.5635,
+          "release_date": "2025-12-19",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.35,
+          "vote_count": 2505
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/f2J8DpT5bqV0AiI9VVcfiuqKo5l.jpg",
+          "id": 656663,
+          "title": "Диваки форева",
+          "original_title": "Jackass Forever",
+          "overview": "Ексцентрична та нестримно-відчайдушна команда «Диваків» повертається! Для них не існує слова «ні». Їхня фішка – феєричні, шалені трюки без стопкранів. можливо розу приготуйтеся до нової, раніше небаченої, порції абсурдного гумору та незабутніх випробувань від справжніх шибайголів!",
+          "poster_path": "/pBIJIvgFxHaRHcrjXh6H2Nqpqwv.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            35,
+            99
+          ],
+          "popularity": 2.9948,
+          "release_date": "2022-02-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.81,
+          "vote_count": 1015
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/42975nYxawMHta0yoAtwm6ZPy0L.jpg",
+          "id": 828853,
+          "title": "Диваки 4.5",
+          "original_title": "Jackass 4.5",
+          "overview": "Кадри, що не потрапили до фільму «Диваки форева». Банда Диваків виконує небачені раніше трюки.",
+          "poster_path": "/x7GVYcMZlFWCAf1HdGTuj2BAXcx.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            28,
+            99
+          ],
+          "popularity": 2.6896,
+          "release_date": "2022-05-20",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.425,
+          "vote_count": 441
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 1249819,
+      "known_for_department": "Sound",
+      "name": "The Angel",
+      "original_name": "The Angel",
+      "popularity": 0.2567,
+      "profile_path": "/ajFtvVxcMygApnC0CCLz6yTDvsx.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/A96CVXbTNfhqw3jkUlyfFnGe8i3.jpg",
+          "id": 14181,
+          "title": "У топці",
+          "original_title": "Boiler Room",
+          "overview": "Чи цікавилися ви коли-небудь питанням, чому деякі люди виграють у лотерею мільйони доларів, а ви ні? Чому ви заробляєте 4 тис. доларів на рік, а секретарка з \"Майкрософт\" 140 тис. доларів? Чому якийсь бовдур роз'їжджає на новенькому \"Феррарі\", а ви працею накопичили на уживаний \"Вольво\"? Невже ці люди розумніші або кращі за вас?!.. Ці ж запитання ставив собі Сет Девіс — молодий шулер, який відкрив у своїй квартирі невелике підпільне казино. Доля була до нього прихильною і один з клієнтів, неймовірно багатий чоловік, пропонує йому працювати на якусь брокерську фірму, де місячна платня перевищує річний дохід від його казино. Сет щасливий, його мрія здійснюється, гроші ллються рікою, але незабаром він починає розуміти, що за все в житті доводиться розплачуватися...",
+          "poster_path": "/ytH0R1lmtoFpPr5VoqSb11VFeX3.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            80,
+            18,
+            53
+          ],
+          "popularity": 3.885,
+          "release_date": "2000-02-18",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.704,
+          "vote_count": 785
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/x2iXE5hOePEoV8ZlUNlAZftKqp0.jpg",
+          "id": 13185,
+          "title": "Kidulthood",
+          "original_title": "Kidulthood",
+          "overview": "",
+          "poster_path": "/uEZSnTcwBm445NGh8QtVLvPbX9b.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 2.2178,
+          "release_date": "2006-03-03",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.282,
+          "vote_count": 209
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/esvu1XRoW7XbzDVkInUFbAYhLe4.jpg",
+          "id": 5146,
+          "name": "The First 48",
+          "original_name": "The First 48",
+          "overview": "",
+          "poster_path": "/i6bSut4XPepaJ5VC6oG303iGKQU.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            18,
+            80
+          ],
+          "popularity": 24.1445,
+          "first_air_date": "2004-06-03",
+          "softcore": false,
+          "vote_average": 7.887,
+          "vote_count": 106,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 2104381,
+      "known_for_department": "Acting",
+      "name": "The Alchemist",
+      "original_name": "The Alchemist",
+      "popularity": 0.4275,
+      "profile_path": "/kzk7bScqkruXz9nkQf1EoYSviMb.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/mg8OCqAE81EPGJegNt0lh5JJo2X.jpg",
+          "id": 24988,
+          "title": "Eminem: Live from New York City",
+          "original_title": "Eminem: Live from New York City",
+          "overview": "",
+          "poster_path": "/p2616zMUE6H7SgdGcQajvNF4v1b.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 1.02,
+          "release_date": "2005-05-23",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.3,
+          "vote_count": 47
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/ckqqh8EjvVyaP23SBxv0ZsGZN51.jpg",
+          "id": 541715,
+          "title": "Traveling the Stars: Ancient Aliens with Action Bronson and Friends - 420 Special",
+          "original_title": "Traveling the Stars: Ancient Aliens with Action Bronson and Friends - 420 Special",
+          "overview": "",
+          "poster_path": "/biSWYZENgrKztu8A5qa58GM3QUy.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            35
+          ],
+          "popularity": 0.5211,
+          "release_date": "2016-04-20",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.8,
+          "vote_count": 4
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/5J9BXyVGCKdcHNJitG4GtJYUTX2.jpg",
+          "id": 1634372,
+          "title": "Alfredo: The Movie",
+          "original_title": "Alfredo: The Movie",
+          "overview": "",
+          "poster_path": "/rYyNZ2VcqDK0LAtkE6khEBz7THr.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            80,
+            18,
+            10402
+          ],
+          "popularity": 0.4522,
+          "release_date": "2025-07-17",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.5,
+          "vote_count": 2
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 170469,
+      "known_for_department": "Acting",
+      "name": "The Enigma",
+      "original_name": "The Enigma",
+      "popularity": 0.422,
+      "profile_path": "/aAz9vTjX6nSSsBviJnmCCoqOMoZ.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/Yp1d0RSu4mMFuLLceNznvFa8G2.jpg",
+          "id": 39193,
+          "title": "Firecracker",
+          "original_title": "Firecracker",
+          "overview": "",
+          "poster_path": "/ajOQNjOBpJLiCdVxXnOBGkR99ap.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            9648,
+            53
+          ],
+          "popularity": 0.8345,
+          "release_date": "2005-10-11",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.1,
+          "vote_count": 16
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
+          "id": 4087,
+          "name": "Цілком таємно",
+          "original_name": "The X-Files",
+          "overview": "У серіалі, спецагенти ФБР Фокс Малдер і Дейна Скаллі працюють у відділі \"X-Files\", який спеціалізується на дивних нерозкритих справах, що пов'язані з паранормальними явищами. Малдер вірить у існування іншопланетян і надприродних речей, а от Скаллі, котра за вдачею є скептиком, пропагує в усьому науковий підхід і часто-густо не погоджується з неймовірними теоріями свого напарника.",
+          "poster_path": "/3mYa5XNOFGqe62V7RRl33MlaI5h.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            9648,
+            10765,
+            80
+          ],
+          "popularity": 142.8417,
+          "first_air_date": "1993-09-10",
+          "softcore": false,
+          "vote_average": 8.37,
+          "vote_count": 3829,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/8utcpWcp4WKGowBPaIC083vpyKi.jpg",
+          "id": 243,
+          "name": "Penn & Teller: Bullshit!",
+          "original_name": "Penn & Teller: Bullshit!",
+          "overview": "",
+          "poster_path": "/b2jEQ2XhsUnCLSyGu6QT4bTtRCO.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            99
+          ],
+          "popularity": 16.2997,
+          "first_air_date": "2003-01-24",
+          "softcore": false,
+          "vote_average": 7.603,
+          "vote_count": 136,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 2643307,
+      "known_for_department": "Acting",
+      "name": "The Vixen",
+      "original_name": "The Vixen",
+      "popularity": 0.2824,
+      "profile_path": "/4mf4J5LRQHNoObGG7eotHN0YWAL.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/FNeJtRUd5XID186SHzjNNneP3f.jpg",
+          "id": 61733,
+          "name": "Імперія",
+          "original_name": "Empire",
+          "overview": "Історія про голову музичної імперії, який дізнається про те, що він невиліковно хворий і що жити йому залишилося всього три роки. Він бажає, щоб його імперія продовжувала жити після нього, тому вирішує вибрати спадкоємця. Його троє синів і колишня дружина починають боротьбу за «трон».",
+          "poster_path": "/gTrzYR6gWMhQ8yINW9JCLeoJHvf.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            10766
+          ],
+          "popularity": 50.0007,
+          "first_air_date": "2015-01-07",
+          "softcore": false,
+          "vote_average": 7.131,
+          "vote_count": 782,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/v3ZTzwwVo3vvP4EE9tfuRI7RPc2.jpg",
+          "id": 463173,
+          "title": "Couleé-D",
+          "original_title": "Couleé-D",
+          "overview": "",
+          "poster_path": "/e7psyswRMKqIm4qz2IkU4vVWF1I.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.4752,
+          "release_date": "2017-06-23",
+          "softcore": false,
+          "video": false,
+          "vote_average": 10,
+          "vote_count": 1
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/c6c7RyX97X3Pr2MgI50QdLeVmbE.jpg",
+          "id": 8514,
+          "name": "RuPaul's Drag Race",
+          "original_name": "RuPaul's Drag Race",
+          "overview": "",
+          "poster_path": "/5uJqA1IwhY1z9MEyGWBOiMiKODp.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 115.4585,
+          "first_air_date": "2009-02-02",
+          "softcore": false,
+          "vote_average": 7.4,
+          "vote_count": 304,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 2613684,
+      "known_for_department": "Acting",
+      "name": "The Kooks",
+      "original_name": "The Kooks",
+      "popularity": 0.1287,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/umKKV4W9SnfmAFfq50UZ1ZcKFQX.jpg",
+          "id": 571450,
+          "title": "Live from Abbey Road: Best of Season 1",
+          "original_title": "Live from Abbey Road: Best of Season 1",
+          "overview": "",
+          "poster_path": "/95PiJaGctruBeMAhkaanRT2Mt64.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.971,
+          "release_date": "2006-11-25",
+          "softcore": false,
+          "video": true,
+          "vote_average": 0,
+          "vote_count": 0
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/kHYpPCIdDRpDdl6nC2ZH3CnSlq6.jpg",
+          "id": 1651250,
+          "title": "The Kooks Columbia Theater, Berlin",
+          "original_title": "The Kooks Columbia Theater, Berlin",
+          "overview": "",
+          "poster_path": "/wj31FG0FOg1sxqGG3yO41gX1ECN.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.1792,
+          "release_date": "2026-03-07",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 4777128,
+      "known_for_department": "Acting",
+      "name": "The Hives",
+      "original_name": "The Hives",
+      "popularity": 0.4705,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/q9unI9oHyLUNK97RQPYAGjFs4Xu.jpg",
+          "id": 4573,
+          "name": "Пізня ніч із Конаном О'Браєном",
+          "original_name": "Late Night with Conan O'Brien",
+          "overview": "Популярне вечірнє телешоу каналу NBC.",
+          "poster_path": "/gJZ1rhLLFpatuAeylJoUI82DKC7.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            10767
+          ],
+          "popularity": 118.0951,
+          "first_air_date": "1993-09-13",
+          "softcore": false,
+          "vote_average": 7.319,
+          "vote_count": 174,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/pq4FnTwHqXvN93lsziw94KjtuGw.jpg",
+          "id": 270462,
+          "name": "La Revuelta",
+          "original_name": "La Revuelta",
+          "overview": "",
+          "poster_path": "/d0zSgj4gZkMGE6NEJIkCdulvfR2.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            35,
+            10767
+          ],
+          "popularity": 56.39,
+          "first_air_date": "2024-09-09",
+          "softcore": false,
+          "vote_average": 3.8,
+          "vote_count": 5,
+          "origin_country": [
+            "ES"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1305084,
+          "title": "Punxploitation",
+          "original_title": "Punxploitation",
+          "overview": "",
+          "poster_path": "/eU6ibfBTkheM5sNirC6DFpV7ffQ.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10402
+          ],
+          "popularity": 0.4332,
+          "release_date": "2000-01-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 2575276,
+      "known_for_department": "Creator",
+      "name": "The Katydids",
+      "original_name": "The Katydids",
+      "popularity": 0.264,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/xFqG3dJeBhUWjxk8OWuovzJpxZW.jpg",
+          "id": 64435,
+          "name": "Teachers",
+          "original_name": "Teachers",
+          "overview": "",
+          "poster_path": "/rpHSszz8xR6OAJAYPmEFwr8tQWK.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35
+          ],
+          "popularity": 19.0004,
+          "first_air_date": "2016-01-13",
+          "softcore": false,
+          "vote_average": 5.57,
+          "vote_count": 43,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 3489675,
+      "known_for_department": "Acting",
+      "name": "The Macarena",
+      "original_name": "The Macarena",
+      "popularity": 0.2837,
+      "profile_path": "/sZaeP5DQ6Rg8iXp80LL4fxh7rXG.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/Tqw1rqhMr0pOgm0MJTlNVULtMn.jpg",
+          "id": 196630,
+          "name": "Sí lo digo",
+          "original_name": "Sí lo digo",
+          "overview": "",
+          "poster_path": "/l51guY4TupMoFnU0IGFhz0TT8KT.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            10767,
+            10764
+          ],
+          "popularity": 2.9236,
+          "first_air_date": "2022-03-30",
+          "softcore": false,
+          "vote_average": 4.333,
+          "vote_count": 3,
+          "origin_country": [
+            "ES"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/bHjlnAV7uzCKGUsf02hr0BGRLCX.jpg",
+          "id": 124045,
+          "name": "Drag Race España",
+          "original_name": "Drag Race España",
+          "overview": "",
+          "poster_path": "/d9KWJiUpoaQDoafjxfEIv6kGlvF.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 20.8712,
+          "first_air_date": "2021-05-30",
+          "softcore": false,
+          "vote_average": 7.24,
+          "vote_count": 25,
+          "origin_country": [
+            "ES"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/msydlUsiNwgwTOCJ4DPEiwiiuXK.jpg",
+          "id": 153229,
+          "name": "Gran Hotel de las Reinas",
+          "original_name": "Gran Hotel de las Reinas",
+          "overview": "",
+          "poster_path": "/d5nMWruZe6amiBQpAFgDCYJSxNx.jpg",
+          "media_type": "tv",
+          "original_language": "es",
+          "genre_ids": [
+            10764,
+            35
+          ],
+          "popularity": 1.3395,
+          "first_air_date": "2021-12-26",
+          "softcore": false,
+          "vote_average": 7,
+          "vote_count": 4,
+          "origin_country": [
+            "ES"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 4262987,
+      "known_for_department": "Acting",
+      "name": "The Blossoms",
+      "original_name": "The Blossoms",
+      "popularity": 0.1605,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1176107,
+          "title": "Phil Spector: He's a Rebel",
+          "original_title": "Phil Spector: He's a Rebel",
+          "overview": "",
+          "poster_path": "/1I8AmLqT4nWOCO7eVZ1fzCp3osL.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10770
+          ],
+          "popularity": 0.536,
+          "release_date": "1982-01-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1709067,
+          "title": "...& Beautiful",
+          "original_title": "...& Beautiful",
+          "overview": "",
+          "poster_path": "/e9LN2gmnUsjycKUyTn1GntQm2Hc.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [],
+          "popularity": 0.991,
+          "release_date": "1969-09-02",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 3999132,
+      "known_for_department": "Acting",
+      "name": "The Family",
+      "original_name": "The Family",
+      "popularity": 0.1214,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/yS0UZQ5XlusmjWm2CuzXOKnJJlf.jpg",
+          "id": 673307,
+          "title": "I Am A Town",
+          "original_title": "I Am A Town",
+          "overview": "",
+          "poster_path": "/Ah8I0t07LmMaDlEJQJvkXZlWKxv.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99
+          ],
+          "popularity": 0.7017,
+          "release_date": "2020-10-09",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 5606684,
+      "known_for_department": "Sound",
+      "name": "The Swingles",
+      "original_name": "The Swingles",
+      "popularity": 0.1457,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1525244,
+          "title": "The Swingles con l'Orchestra Rai",
+          "original_title": "The Swingles con l'Orchestra Rai",
+          "overview": "",
+          "poster_path": "/mrrDyLdHiRpawpMXBzlF3xMTY3I.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.5425,
+          "release_date": "2017-01-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 0,
+          "vote_count": 0
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 2628855,
+      "known_for_department": "Acting",
+      "name": "The Goofers",
+      "original_name": "The Goofers",
+      "popularity": 0.0546,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 171900,
+          "title": "Bop Girl Goes Calypso",
+          "original_title": "Bop Girl Goes Calypso",
+          "overview": "",
+          "poster_path": "/vjxolsih5g7ErgllefPDKAC2GBm.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402
+          ],
+          "popularity": 0.8798,
+          "release_date": "1957-07-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 5.2,
+          "vote_count": 6
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 4535750,
+      "known_for_department": "Acting",
+      "name": "The Pharcyde",
+      "original_name": "The Pharcyde",
+      "popularity": 0.1476,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/q9EkbdWY4xYRunDCuWJ48KbASJL.jpg",
+          "id": 1216282,
+          "title": "A GRAMMY Salute to 50 Years of Hip-Hop",
+          "original_title": "A GRAMMY Salute to 50 Years of Hip-Hop",
+          "overview": "",
+          "poster_path": "/6RCzfiknWEqw2PkpZBtei4OZ7si.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            10402,
+            99
+          ],
+          "popularity": 1.2388,
+          "release_date": "2023-12-10",
+          "softcore": false,
+          "video": false,
+          "vote_average": 9,
+          "vote_count": 3
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1598305,
+          "title": "Cydeways: The Best of The Pharcyde",
+          "original_title": "Cydeways: The Best of The Pharcyde",
+          "overview": "",
+          "poster_path": "/e1cjk68AygtztwJnZAgKzN637bP.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            99,
+            10402
+          ],
+          "popularity": 0.7249,
+          "release_date": "2002-09-10",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7,
+          "vote_count": 1
+        }
+      ]
+    }
+  ],
+  "total_pages": 500,
+  "total_results": 10000
+}

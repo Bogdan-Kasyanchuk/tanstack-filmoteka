@@ -1,0 +1,339 @@
+[
+  {
+    "file": "movie-550.en.json",
+    "path": "movie/550",
+    "params": {
+      "language": "en-US",
+      "append_to_response": "credits,external_ids,videos,recommendations,similar,translations",
+      "include_video_language": "en,null"
+    }
+  },
+  {
+    "file": "movie-550.uk.json",
+    "path": "movie/550",
+    "params": {
+      "language": "uk-UA",
+      "append_to_response": "credits,external_ids,videos,recommendations,similar,translations",
+      "include_video_language": "uk,en,null"
+    }
+  },
+  {
+    "file": "movie-550-recommendations-p2.en.json",
+    "path": "movie/550/recommendations",
+    "params": {
+      "language": "en-US",
+      "page": "2"
+    }
+  },
+  {
+    "file": "movie-550-recommendations-p2.uk.json",
+    "path": "movie/550/recommendations",
+    "params": {
+      "language": "uk-UA",
+      "page": "2"
+    }
+  },
+  {
+    "file": "movie-550-similar-p2.en.json",
+    "path": "movie/550/similar",
+    "params": {
+      "language": "en-US",
+      "page": "2"
+    }
+  },
+  {
+    "file": "movie-550-similar-p2.uk.json",
+    "path": "movie/550/similar",
+    "params": {
+      "language": "uk-UA",
+      "page": "2"
+    }
+  },
+  {
+    "file": "movie-550-reviews.en.json",
+    "path": "movie/550/reviews",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "tv-1396.en.json",
+    "path": "tv/1396",
+    "params": {
+      "language": "en-US",
+      "append_to_response": "credits,external_ids,videos,recommendations,similar,translations",
+      "include_video_language": "en,null"
+    }
+  },
+  {
+    "file": "tv-1396.uk.json",
+    "path": "tv/1396",
+    "params": {
+      "language": "uk-UA",
+      "append_to_response": "credits,external_ids,videos,recommendations,similar,translations",
+      "include_video_language": "uk,en,null"
+    }
+  },
+  {
+    "file": "tv-1396-season-1.en.json",
+    "path": "tv/1396",
+    "params": {
+      "language": "en-US",
+      "append_to_response": "season/1"
+    }
+  },
+  {
+    "file": "tv-1396-season-1.uk.json",
+    "path": "tv/1396",
+    "params": {
+      "language": "uk-UA",
+      "append_to_response": "season/1"
+    }
+  },
+  {
+    "file": "tv-1396-season-1-translations.json",
+    "path": "tv/1396/season/1/translations",
+    "params": {}
+  },
+  {
+    "file": "tv-1396-s1e1.en.json",
+    "path": "tv/1396/season/1/episode/1",
+    "params": {
+      "language": "en-US",
+      "append_to_response": "credits,external_ids,images,videos,translations",
+      "include_image_language": "en,null",
+      "include_video_language": "en,null"
+    }
+  },
+  {
+    "file": "tv-1396-s1e1.uk.json",
+    "path": "tv/1396/season/1/episode/1",
+    "params": {
+      "language": "uk-UA",
+      "append_to_response": "credits,external_ids,images,videos,translations",
+      "include_image_language": "uk,en,null",
+      "include_video_language": "uk,en,null"
+    }
+  },
+  {
+    "file": "person-17288.en.json",
+    "path": "person/17288",
+    "params": {
+      "language": "en-US",
+      "append_to_response": "combined_credits,external_ids,images,translations"
+    }
+  },
+  {
+    "file": "person-17288.uk.json",
+    "path": "person/17288",
+    "params": {
+      "language": "uk-UA",
+      "append_to_response": "combined_credits,external_ids,images,translations"
+    }
+  },
+  {
+    "file": "company-508.en.json",
+    "path": "company/508",
+    "params": {
+      "language": "en-US"
+    }
+  },
+  {
+    "file": "company-508.uk.json",
+    "path": "company/508",
+    "params": {
+      "language": "uk-UA"
+    }
+  },
+  {
+    "file": "network-174.en.json",
+    "path": "network/174",
+    "params": {
+      "language": "en-US"
+    }
+  },
+  {
+    "file": "network-174.uk.json",
+    "path": "network/174",
+    "params": {
+      "language": "uk-UA"
+    }
+  },
+  {
+    "file": "movie-popular.en.json",
+    "path": "movie/popular",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "movie-popular.uk.json",
+    "path": "movie/popular",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "tv-popular.en.json",
+    "path": "tv/popular",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "tv-popular.uk.json",
+    "path": "tv/popular",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "tv-airing-today.en.json",
+    "path": "tv/airing_today",
+    "params": {
+      "language": "en-US",
+      "page": "1",
+      "timezone": "Europe/Kyiv"
+    }
+  },
+  {
+    "file": "tv-airing-today.uk.json",
+    "path": "tv/airing_today",
+    "params": {
+      "language": "uk-UA",
+      "page": "1",
+      "timezone": "Europe/Kyiv"
+    }
+  },
+  {
+    "file": "person-popular.en.json",
+    "path": "person/popular",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "person-popular.uk.json",
+    "path": "person/popular",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-all-day.en.json",
+    "path": "trending/all/day",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-all-day.uk.json",
+    "path": "trending/all/day",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-multi.en.json",
+    "path": "search/multi",
+    "params": {
+      "language": "en-US",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-multi.uk.json",
+    "path": "search/multi",
+    "params": {
+      "language": "uk-UA",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-movie.en.json",
+    "path": "search/movie",
+    "params": {
+      "language": "en-US",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-movie.uk.json",
+    "path": "search/movie",
+    "params": {
+      "language": "uk-UA",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-tv.en.json",
+    "path": "search/tv",
+    "params": {
+      "language": "en-US",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-tv.uk.json",
+    "path": "search/tv",
+    "params": {
+      "language": "uk-UA",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-person.en.json",
+    "path": "search/person",
+    "params": {
+      "language": "en-US",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "search-person.uk.json",
+    "path": "search/person",
+    "params": {
+      "language": "uk-UA",
+      "query": "the",
+      "include_adult": "false",
+      "page": "1"
+    }
+  },
+  {
+    "file": "genre-movie-list.en.json",
+    "path": "genre/movie/list",
+    "params": {
+      "language": "en-US"
+    }
+  },
+  {
+    "file": "genre-movie-list.uk.json",
+    "path": "genre/movie/list",
+    "params": {
+      "language": "uk-UA"
+    }
+  }
+]

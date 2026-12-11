@@ -1,0 +1,415 @@
+{
+  "page": 2,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/oSU2icznEh9clWbL5jksJxJHbxu.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 1249173,
+      "title": "我的朋友安德烈",
+      "original_language": "zh",
+      "original_title": "我的朋友安德烈",
+      "overview": "",
+      "popularity": 1.2261,
+      "poster_path": "/dQA5fw9n9ioUu1u7Og2oVY122PI.jpg",
+      "release_date": "2026-01-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6,
+      "vote_count": 4
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/r2Le4uxaKXxvg1Sf3nod6MQIMqM.jpg",
+      "genre_ids": [
+        18,
+        35
+      ],
+      "id": 1249202,
+      "title": "Trust Me, I'm a Doctor",
+      "original_language": "en",
+      "original_title": "Trust Me, I'm a Doctor",
+      "overview": "",
+      "popularity": 4.2776,
+      "poster_path": "/gUJezWJqMeeTH6rH91j9lzUfwPH.jpg",
+      "release_date": "2026-10-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.625,
+      "vote_count": 4
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dSbXXdDcnQFimUf1mhkPk5dkQU3.jpg",
+      "genre_ids": [
+        28,
+        53,
+        878
+      ],
+      "id": 10045,
+      "title": "13-й район",
+      "original_language": "fr",
+      "original_title": "Banlieue 13",
+      "overview": "Париж, недалеке майбутнє. Його найнебезпечніші околиці оточені охоронною стіною і практично перетворені в гетто, де закон і владу правлять жорстокі банди. У розпорядження однієї з банд потрапляє наймогутніша зброя масового знищення, а знешкодити бомбу доручено офіцерові спецназу Дамієну.",
+      "popularity": 4.3265,
+      "poster_path": "/1W0rqjs3a0eERBTEvqvvTFggOAI.jpg",
+      "release_date": "2004-11-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.823,
+      "vote_count": 2107
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
+      "genre_ids": [
+        18,
+        36,
+        10752
+      ],
+      "id": 467244,
+      "title": "Зона інтересу",
+      "original_language": "en",
+      "original_title": "The Zone of Interest",
+      "overview": "Чоловік із дружиною будують оселю мрії — з затишним садом, дорогими пожитками, родинними вечорами за читанням із дітьми. І тільки високий паркан нагадує, що поруч з їхнім райським куточком стоїть концтабір, де чоловік працює комендантом.",
+      "popularity": 12.5124,
+      "poster_path": "/5tlvcz9CHzxJ6AUUaTNaoLdDxb4.jpg",
+      "release_date": "2023-12-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.014,
+      "vote_count": 2888
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/av1KWNYxKoogl06sqtkLpPIQQy2.jpg",
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "id": 655559,
+      "title": "කන්දක් සේමා",
+      "original_language": "si",
+      "original_title": "කන්දක් සේමා",
+      "overview": "",
+      "popularity": 0.6408,
+      "poster_path": "/pUueZdwj4klRPQnASzaQi0J07Fw.jpg",
+      "release_date": "2023-11-02",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/mNqvnibENHf6fKMiuV2aHXqWQUw.jpg",
+      "genre_ids": [
+        10752,
+        18
+      ],
+      "id": 467529,
+      "title": "Námestie svätej Alžbety",
+      "original_language": "sk",
+      "original_title": "Námestie svätej Alžbety",
+      "overview": "",
+      "popularity": 0.4495,
+      "poster_path": "/GOjkCvwDidwFIvHVmwu6pvm9Nc.jpg",
+      "release_date": "1966-01-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 9,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cYkofKDoIjtUK3mBhjOo7J56Wvh.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 467425,
+      "title": "Korparna",
+      "original_language": "sv",
+      "original_title": "Korparna",
+      "overview": "",
+      "popularity": 0.679,
+      "poster_path": "/AdLwiscL8O1QrxV4Qj9cR5lnHTY.jpg",
+      "release_date": "2017-10-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6,
+      "vote_count": 15
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/79SBe1bU30Dy6QPwJ2KQ3LTr1lr.jpg",
+      "genre_ids": [
+        18,
+        27,
+        53
+      ],
+      "id": 10234,
+      "title": "Веселі ігри",
+      "original_language": "de",
+      "original_title": "Funny Games",
+      "overview": "Заможна австрійська сім'я - чоловік Ґеорґ і дружина Анна з маленьким сином Ґеорґом - приїжджає влітку на дачу. Незабаром до оселі прийшов молодик Пітер і просить чотири яйця для сусідки.",
+      "popularity": 4.2168,
+      "poster_path": "/pnxGJSR4ZD6jKEj61GfJaaeZVzR.jpg",
+      "release_date": "1997-09-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.314,
+      "vote_count": 2249
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7mRpaVetpIde0f3Ebk2ipCAqDls.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 10236,
+      "title": "Якими ми були",
+      "original_language": "en",
+      "original_title": "The Way We Were",
+      "overview": "Кеті - проста, нічим не примітна дівчина, яка виросла в бідній єврейській родині. Габл - найпопулярніший хлопець у коледжі з багатої і впливової сім’ї. Двоє цілковито протилежних людей познайомилися в навчальному закладі, і між ними спалахнули почуття. Однак доля розпорядилася так, що їхні дороги розійшлися. Під час Другої світової війни молоді люди зустрілися знову. Тепер їхні почуття дозволяють їм дивитися один на одного інакше, але через війну їхні шляхи не завжди рухаються в одному напрямку...",
+      "popularity": 4.4612,
+      "poster_path": "/o5x563ze56iI4iNsCBxTnDkt28i.jpg",
+      "release_date": "1973-10-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.979,
+      "vote_count": 545
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gkXL5ka6ciU4A4KYSvLIAXtvh7k.jpg",
+      "genre_ids": [
+        27,
+        53
+      ],
+      "id": 10242,
+      "title": "Що сталося з Бебі Джейн?",
+      "original_language": "en",
+      "original_title": "What Ever Happened to Baby Jane?",
+      "overview": "",
+      "popularity": 5.1014,
+      "poster_path": "/msGYzyWwtjAaA3DScdgmvJ5MReG.jpg",
+      "release_date": "1962-10-31",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.893,
+      "vote_count": 1228
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kQVe1fh6H3q5bCMM5nXt1tKS0hv.jpg",
+      "genre_ids": [
+        12,
+        18
+      ],
+      "id": 10243,
+      "title": "Політ Фенікса",
+      "original_language": "en",
+      "original_title": "The Flight of the Phoenix",
+      "overview": "Невеликий вантажний літак, потрапивши в найсильнішу піщану бурю, зазнає аварії посеред пустелі. Розуміючи, що допомога не прийде, команда приймає рішення самостійно побудувати новий літак з уламків літака, що розбився. Командир корабля Френк Таунс і штурман Лью Моран ведуть людей до спасіння, незважаючи на наростаючу напругу у відносинах між членами команди ...",
+      "popularity": 3.1448,
+      "poster_path": "/1OU437L678AdCOw6DWjZgvPVGRj.jpg",
+      "release_date": "1965-12-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.232,
+      "vote_count": 401
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dl6fWX816xuKYw7vZRcFaKotBaw.jpg",
+      "genre_ids": [
+        35,
+        18,
+        10749
+      ],
+      "id": 10247,
+      "title": "He Was a Quiet Man",
+      "original_language": "en",
+      "original_title": "He Was a Quiet Man",
+      "overview": "",
+      "popularity": 2.0781,
+      "poster_path": "/dZiQLBDum5SjlNmLlkHd61RKVLV.jpg",
+      "release_date": "2007-11-23",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.414,
+      "vote_count": 394
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/h8hGolw2YRm2ylYypA4Wr86v3rn.jpg",
+      "genre_ids": [
+        18,
+        27,
+        53
+      ],
+      "id": 1451211,
+      "title": "The New Flesh",
+      "original_language": "pt",
+      "original_title": "The New Flesh",
+      "overview": "",
+      "popularity": 0.3156,
+      "poster_path": "/i2C9voVh0Sb4JYwjFCAhYWZoDRm.jpg",
+      "release_date": "2025-10-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18
+      ],
+      "id": 853888,
+      "title": "Jennie Gerhardtová",
+      "original_language": "sk",
+      "original_title": "Jennie Gerhardtová",
+      "overview": "",
+      "popularity": 0.3678,
+      "poster_path": null,
+      "release_date": "1980-01-07",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/phJnPutSg663Xc9lSa3UNp9C5zg.jpg",
+      "genre_ids": [
+        28,
+        12,
+        878,
+        53
+      ],
+      "id": 10049,
+      "title": "Ударна сила",
+      "original_language": "en",
+      "original_title": "Attack Force",
+      "overview": "Маршал Лосон втрачає свою команду при загадкових обставинах. Після цього він починає розслідування вбивств. Незабаром він виходить на слід CTX Majestic - секретної військової організації. Рішучий і серйозно налаштований Маршал починає операцію проти торговців наркотиками, які таємно фінансувалися вищими органами збройних сил.",
+      "popularity": 2.0662,
+      "poster_path": "/pcd5EzwGMF4247BvtfEbz3bUpPU.jpg",
+      "release_date": "2006-12-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 4.217,
+      "vote_count": 120
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/rSoWawQFVINi3yMyeMfq4aCny0U.jpg",
+      "genre_ids": [
+        878,
+        9648,
+        53
+      ],
+      "id": 10153,
+      "title": "Сфера",
+      "original_language": "en",
+      "original_title": "Sphere",
+      "overview": "Глибоко під водою був виявлений невпізнаний космічний корабель, який, за підрахунками військових, пролежав на дні більше трьохсот років. І все б нічого, але щось всередині корабля подає ознаки життя. У великому поспіху армія сполучених штатів збирає команду вчених, які повинні вступити в контакт з інопланетним розумом і переконати його в своїх мирних намірах ...",
+      "popularity": 5.4115,
+      "poster_path": "/zsRdHiEerkweJUkIGnbZONhtXtO.jpg",
+      "release_date": "1998-02-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.135,
+      "vote_count": 1976
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/i7ClLxhjClTCXGBt3FLC4hbEvU.jpg",
+      "genre_ids": [
+        12,
+        28,
+        35,
+        53
+      ],
+      "id": 10159,
+      "title": "Скарб Амазонки",
+      "original_language": "en",
+      "original_title": "The Rundown",
+      "overview": "Найманець Бек погоджується виконати доручення — розшукати в джунглях Амазонки втікача Тревіса. Знайшовши юнака, той дізнається, що Тревіс вирушив на пошуки древніх скарбів Ельдорадо. Захопившись ідеєю знайти скарб, Бек вирушає разом з Тревісом, не підозрюючи, що вони переходять дорогу місцевій мафії, котра також не проти озолотитись.",
+      "popularity": 5.5279,
+      "poster_path": "/etHrrbkDItLDUHGqfIiYXxtbYtN.jpg",
+      "release_date": "2003-09-26",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.434,
+      "vote_count": 2296
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vPdb3zCAS4nxdRkc5S2hp1zh4pQ.jpg",
+      "genre_ids": [
+        18,
+        53,
+        10749
+      ],
+      "id": 10170,
+      "title": "Російський відділ",
+      "original_language": "en",
+      "original_title": "The Russia House",
+      "overview": "Росіянка Катя і британець Барлі стають головними героями шпигунської драми, яка розігрується через рукописи радянського вченого між британською та американською розвідками та контррозвідкою КДБ СРСР. Героям необхідно зробити складний моральний вибір між особистими перевагами і вірністю своїй батьківщині.",
+      "popularity": 3.7084,
+      "poster_path": "/fFvwQGcpEdXkuPJaS15Xtl6h6P4.jpg",
+      "release_date": "1990-12-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.074,
+      "vote_count": 351
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kJSZsEzhvEOs2lKk9GCqvQ2c3r7.jpg",
+      "genre_ids": [
+        10749,
+        18
+      ],
+      "id": 10171,
+      "title": "Homo Faber",
+      "original_language": "de",
+      "original_title": "Homo Faber",
+      "overview": "",
+      "popularity": 1.3955,
+      "poster_path": "/o5bo5iL8dOLtiOab6xQisWpYOpr.jpg",
+      "release_date": "1991-03-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.2,
+      "vote_count": 59
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dAUPKVE0K7XPC02IepwrMduvYYa.jpg",
+      "genre_ids": [
+        53,
+        878
+      ],
+      "id": 10133,
+      "title": "Кодер",
+      "original_language": "en",
+      "original_title": "Cypher",
+      "overview": "Морґан Салліван, утомлений від занудного життя і своєї дружини, охоче погоджується займатися шпигунством для могутньої корпорації «Діджікорп». Він отримує нове ім'я і насолоджується новим, таємним життям, але випадкова зустріч із загадковою Ритою вселяє в нього страх і підозри. За словами Рити, нудні збори всього лише ширма для зловісних операцій «Діджікорпа», що перетворює своїх «шпигунів» на слухняних маріонеток, які втратили своє «я» ...",
+      "popularity": 2.6952,
+      "poster_path": "/Aq2Vu6GeDATHFITzAcCCi7LQ892.jpg",
+      "release_date": "2002-10-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.636,
+      "vote_count": 690
+    }
+  ],
+  "total_pages": 1001,
+  "total_results": 20001
+}

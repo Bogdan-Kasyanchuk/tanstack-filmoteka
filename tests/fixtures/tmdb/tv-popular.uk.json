@@ -1,0 +1,454 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "genre_ids": [
+        80,
+        18,
+        9648
+      ],
+      "id": 2734,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Law & Order: Special Victims Unit",
+      "overview": "Кримінальний  телесеріал, який є першим спін-оффом серіалу «Закон і порядок». Серіал розповідає про «Спеціальний корпус» поліції, який займається розслідуваннями злочинів на сексуальному ґрунті і зазіхань на дітей. Дія серіалу розгортається в Нью-Йорку. Головними персонажами серіалу є працівники спеціального корпусу. Через особливу жорстокість злочинів працівники відділу постійно знаходяться на межі нервового зриву, що позначається на їх особистому житті, а також на взаєминах один з одним.",
+      "popularity": 2097.2695,
+      "poster_path": "/rIWub763p6iklvPzlJczrDyBDpU.jpg",
+      "first_air_date": "1999-09-20",
+      "softcore": false,
+      "name": "Закон і порядок: Спеціальний корпус",
+      "vote_average": 8,
+      "vote_count": 4442
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
+      "genre_ids": [
+        16,
+        35
+      ],
+      "id": 456,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Simpsons",
+      "overview": "Американський анімаційний серіал, створений Меттом Ґрейнінґом для компанії Fox. Мультсеріал — сатирична пародія на стиль життя середнього класу США, втілена в сім'ї Сімпсонів, яка складається з Гомера, Мардж, Барта, Ліси та Меґґі. Більшість подій відбуваються у вигаданому містечку Спрингфілді. Шоу висміює численні аспекти життя людей, американську культуру, суспільство, навіть американське телебачення.",
+      "popularity": 684.3162,
+      "poster_path": "/aNFV1eTckRkyGyCsXkWiEOSeM8X.jpg",
+      "first_air_date": "1989-12-17",
+      "softcore": false,
+      "name": "Сімпсони",
+      "vote_average": 8.031,
+      "vote_count": 11239
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+      "genre_ids": [
+        10767,
+        35
+      ],
+      "id": 22980,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Watch What Happens Live with Andy Cohen",
+      "overview": "Дивіться, що відбувається в прямому ефірі! з Енді Коеном — американське нічне ток-шоу, засноване на поп-культурі, яке веде Енді Коен.",
+      "popularity": 794.6813,
+      "poster_path": "/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "first_air_date": "2009-07-16",
+      "softcore": false,
+      "name": "Дивіться, що відбувається: у прямому ефірі",
+      "vote_average": 4.913,
+      "vote_count": 104
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wsHj4oHQJoe7DMYaqNFwVoyLiAh.jpg",
+      "genre_ids": [
+        35,
+        10764
+      ],
+      "id": 33238,
+      "origin_country": [
+        "KR"
+      ],
+      "original_language": "ko",
+      "original_name": "런닝맨",
+      "overview": "Людина, що біжить — це корейське телешоу, частина блоку Good Sunday на каналі SBS. Прем’єра відбулася 11 липня 2010 року, на даний момент сама довготермінова програма на каналі SBS. Шоу знято в жанрі «гонитва» — жанр різних шоу в міському середовищі. Ведучі та гості беруть участь у місіях на виживання щоб виграти гонку.",
+      "popularity": 786.4249,
+      "poster_path": "/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
+      "first_air_date": "2010-07-11",
+      "softcore": false,
+      "name": "Людина, що біжить",
+      "vote_average": 8.121,
+      "vote_count": 231
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg",
+      "genre_ids": [
+        10767
+      ],
+      "id": 2261,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Tonight Show Starring Johnny Carson",
+      "overview": "Американське вечірнє розважальне ток-шоу із знаменитим ведучим Джонні Карсоном.",
+      "popularity": 593.3573,
+      "poster_path": "/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+      "first_air_date": "1962-10-01",
+      "softcore": false,
+      "name": "«Сьогодні ввечері» з Джонні Карсоном",
+      "vote_average": 7.5,
+      "vote_count": 102
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/i4OYRb5V13BrOnTPJGdyXWg4r0J.jpg",
+      "genre_ids": [
+        35,
+        10767
+      ],
+      "id": 59941,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Tonight Show Starring Jimmy Fallon",
+      "overview": "",
+      "popularity": 578.8488,
+      "poster_path": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+      "first_air_date": "2014-02-17",
+      "softcore": false,
+      "name": "Нічне шоу з Джиммі Феллоном",
+      "vote_average": 5.786,
+      "vote_count": 409
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
+      "genre_ids": [
+        80,
+        18,
+        9648
+      ],
+      "id": 4057,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Criminal Minds",
+      "overview": "Вони не розплутують низки загадкових доказів. Вони не проводять час у криміналістичних лабораторіях. Вони рідко використовують пістолети. Адже їхня головна зброя - розум. Члени елітного підрозділу ФБР навчились мислити, як злочинці, й щодня рятують десятки людських життів. Замість ретельного вивчення доказів вони намагаються знайти та зрозуміти мотиви злочину, вникаючи в кожен крок злочинця і прагнучи мислити, як він. Працюючи на місці злочину, ці професіонали немов розслідують його зсередини, намагаючись зрозуміти думки злочинця, якими б темними вони не були.",
+      "popularity": 367.9868,
+      "poster_path": "/hdGsPySzgMG3TnFsso3k0QIoTUz.jpg",
+      "first_air_date": "2005-09-22",
+      "softcore": false,
+      "name": "Мислити як злочинець",
+      "vote_average": 8.3,
+      "vote_count": 4246
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg",
+      "genre_ids": [
+        10763,
+        35
+      ],
+      "id": 2224,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Daily Show",
+      "overview": "Американське вечірнє ток-шоу і новинна сатира. Іде з понеділка по четвер на телеканалі Comedy Central. Телепередача називає себе «фейковим випуском новин», а гумор і сатиру бере з поточних подій, політичних фігур, медіаорганізацій, а також часто використовує самовідносний гумор.",
+      "popularity": 507.9822,
+      "poster_path": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+      "first_air_date": "1996-07-22",
+      "softcore": false,
+      "name": "Щоденне шоу з Тревором Ноа",
+      "vote_average": 6.43,
+      "vote_count": 687
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "genre_ids": [
+        10759,
+        9648,
+        10765
+      ],
+      "id": 66732,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Stranger Things",
+      "overview": "У маленькому містечку зникає хлопчик, і містяни розкривають таємницю, пов’язану із секретними експериментами, жахливими надприродними силами й незвичайною дівчинкою.",
+      "popularity": 545.8793,
+      "poster_path": "/x04m6FF6qHpvMn24kQMpqsrDxVK.jpg",
+      "first_air_date": "2016-07-15",
+      "softcore": false,
+      "name": "Дивні дива",
+      "vote_average": 8.536,
+      "vote_count": 22278
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/c2oiRa7V3bQzof4wVGzLXtWJ5QU.jpg",
+      "genre_ids": [
+        10759,
+        16,
+        35,
+        10765,
+        10762,
+        10751
+      ],
+      "id": 65733,
+      "origin_country": [
+        "JP"
+      ],
+      "original_language": "ja",
+      "original_name": "ドラえもん",
+      "overview": "Нобіта Нобі -  учениця четвертого класу. Вона дурна, лінива і повільна, а тому все майбутнє покоління приречене! З шухляди її письмового столу з'являється пра-пра-пра-пра-правнук – синій кіт-робот на ім'я Дораемон, який має 4-вимірну кишеню, повну дивних гаджетів, що допоможуть їй на шляху до успіху, і з цього моменту все починає змінюватися.",
+      "popularity": 504.6156,
+      "poster_path": "/veNqOllaYqXaEz8cXT49gT5AbKn.jpg",
+      "first_air_date": "2005-04-22",
+      "softcore": false,
+      "name": "Дораемон",
+      "vote_average": 8.078,
+      "vote_count": 268
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/jWXrQstj7p3Wl5MfYWY6IHqRpDb.jpg",
+      "genre_ids": [
+        10763
+      ],
+      "id": 94722,
+      "origin_country": [
+        "DE"
+      ],
+      "original_language": "de",
+      "original_name": "Tagesschau",
+      "overview": "",
+      "popularity": 497.9971,
+      "poster_path": "/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
+      "first_air_date": "1952-12-26",
+      "softcore": false,
+      "name": "Tagesschau",
+      "vote_average": 6.8,
+      "vote_count": 256
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gMMnf8VRg3Z98WaFmOLr9Jk8pIs.jpg",
+      "genre_ids": [
+        35,
+        10767
+      ],
+      "id": 63770,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Late Show with Stephen Colbert",
+      "overview": "Американське нічне ток-шоу з ведучим Стівеном Кольбером, що виходить на каналі CBS з 8 вересня 2015 року. До Кольбера, 22 роки поспіль шоу вів відомий американський тележурналіст Девід Леттерман («Пізнє шоу з Девідом Леттерманом»).",
+      "popularity": 464.3527,
+      "poster_path": "/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
+      "first_air_date": "2015-09-08",
+      "softcore": false,
+      "name": "Пізнє шоу зі Стівеном Кольбером",
+      "vote_average": 6.098,
+      "vote_count": 378
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg",
+      "genre_ids": [
+        10767,
+        35
+      ],
+      "id": 61818,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Late Night with Seth Meyers",
+      "overview": "Ток-шоу відомого американського коміка і телеведучого Сета Маєрса.",
+      "popularity": 465.32,
+      "poster_path": "/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+      "first_air_date": "2014-02-25",
+      "softcore": false,
+      "name": "Пізньої ночі з Сетом Маєрсом",
+      "vote_average": 5.1,
+      "vote_count": 142
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7jEnft2CLNbILWAiBRIBrXNN7Qh.jpg",
+      "genre_ids": [
+        10767,
+        35
+      ],
+      "id": 498,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Late Show with David Letterman",
+      "overview": "Американська телепередача, нічне ток-шоу на телеканалі CBS, ведучим якого був відомий тележурналіст Девід Леттерман.",
+      "popularity": 478.6733,
+      "poster_path": "/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
+      "first_air_date": "1993-08-30",
+      "softcore": false,
+      "name": "Пізнє шоу з Девідом Леттерманом",
+      "vote_average": 6.43,
+      "vote_count": 178
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+      "genre_ids": [
+        10759,
+        18,
+        10765
+      ],
+      "id": 1402,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Walking Dead",
+      "overview": "Після страшної хвороби, яка перетворила жителів Землі в зомбі, невелика група поки ще живих людей день у день бореться за виживання в новому, ворожому світі. Під проводом колишнього поліцейського Ріка вони шукають безпечне для життя місце, але зомбі - це не найстрашніше, що їх чекає, основна небезпека - це жорстоке внутрішнє суперництво серед тих, що вижили.",
+      "popularity": 499.3587,
+      "poster_path": "/sP16aETD39NrVycRQsJ5rYjjgGa.jpg",
+      "first_air_date": "2010-10-31",
+      "softcore": false,
+      "name": "Ходячі мерці",
+      "vote_average": 8.076,
+      "vote_count": 18448
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 1416,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Grey's Anatomy",
+      "overview": "У центрі подій молода жінка-хірург, Мередіт Ґрей, що працює у міській лікарні Сіетла, і її колеги, такі ж лікарі-початківці, як вона. Несплячі в Сіетлі хірурги, не покладаючи рук, оперують і закохуються, заводять історії хвороби й службові романи, зберігають свої лікарські таємниці, борються з ускладненнями в пацієнтів і у власному особистому житті. І найчастіше відносини із протилежною статтю хвилюють їх не менше, ніж питання придбання ними професійного досвіду.",
+      "popularity": 348.9616,
+      "poster_path": "/hsLFbHAolt7msMzwLxvbjOYH8cZ.jpg",
+      "first_air_date": "2005-03-27",
+      "softcore": false,
+      "name": "Анатомія Ґрей",
+      "vote_average": 8.198,
+      "vote_count": 11165
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+      "genre_ids": [
+        80,
+        18,
+        35
+      ],
+      "id": 79744,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Rookie",
+      "overview": "Починати з чистого аркуша завжди нелегко, особливо для мешканця маленького містечка Джона Нолана. Після інциденту, який перевернув його життя, він вирішив здійснити давню мрію і приєднатися до поліції Лос-Анджелеса. Старого новачка зустрічають із зрозумілим скептицизмом, проте життєвий досвід, наполегливість та почуття гумору дають Джону перевагу.",
+      "popularity": 320.9498,
+      "poster_path": "/rN4jJz0OquSHAzNRZGRSa018dgx.jpg",
+      "first_air_date": "2018-10-16",
+      "softcore": false,
+      "name": "Новобранець",
+      "vote_average": 8.529,
+      "vote_count": 3667
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
+      "genre_ids": [
+        10766
+      ],
+      "id": 206559,
+      "origin_country": [
+        "ZA"
+      ],
+      "original_language": "af",
+      "original_name": "Binnelanders",
+      "overview": "",
+      "popularity": 442.1764,
+      "poster_path": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
+      "first_air_date": "2005-10-13",
+      "softcore": false,
+      "name": "Binnelanders",
+      "vote_average": 5.443,
+      "vote_count": 115
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
+      "genre_ids": [
+        10759,
+        18,
+        10765
+      ],
+      "id": 57243,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "Doctor Who",
+      "overview": "Після чергової регенерації тисячолітній прибулець, що називає себе Доктором, знову готовий прожити нове життя. Йому вкотре доведеться зустрітись зі старими ворогами, новими таємницями та заново познайомитись зі своїми друзями. Динозавр у центрі Лондону, мумія у космічному поїзді та рослинний апокаліпсис - чи готові ви до таких пригод?",
+      "popularity": 255.4048,
+      "poster_path": "/cGhMmADsgyiz2qBIrgSJthnXI5L.jpg",
+      "first_air_date": "2005-03-26",
+      "softcore": false,
+      "name": "Доктор Хто",
+      "vote_average": 7.6,
+      "vote_count": 3542
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7Vpk75SxS86Ai7o2iilJUz5rx4x.jpg",
+      "genre_ids": [
+        10766,
+        35,
+        18
+      ],
+      "id": 14424,
+      "origin_country": [
+        "BR"
+      ],
+      "original_language": "pt",
+      "original_name": "Malhação",
+      "overview": "",
+      "popularity": 409.2983,
+      "poster_path": "/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg",
+      "first_air_date": "1995-04-24",
+      "softcore": false,
+      "name": "Malhação",
+      "vote_average": 6.291,
+      "vote_count": 43
+    }
+  ],
+  "total_pages": 1001,
+  "total_results": 20001
+}

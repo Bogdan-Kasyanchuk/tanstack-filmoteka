@@ -26,11 +26,11 @@ describe('seo', () => {
         expect(contentOf(meta, 'og:title')).toBe('Filmoteka');
     });
 
-    test('page title goes after the template', () => {
+    test('page title goes before the brand', () => {
         const meta = seo({ appUrl, title: 'Movies' });
 
-        expect(titleOf(meta)).toBe('Filmoteka | Movies');
-        expect(contentOf(meta, 'og:title')).toBe('Filmoteka | Movies');
+        expect(titleOf(meta)).toBe('Movies | Filmoteka');
+        expect(contentOf(meta, 'og:title')).toBe('Movies | Filmoteka');
     });
 
     test('og:type is website', () => {
@@ -59,7 +59,7 @@ describe('seo', () => {
         // Сам тег, а не лише content: порожній og:image дочірнього роуту витіснив би кореневий.
         expect(tagOf(meta, 'og:image')).toBeUndefined();
         expect(tagOf(meta, 'twitter:image')).toBeUndefined();
-        expect(titleOf(meta)).toBe('Filmoteka | Movies');
+        expect(titleOf(meta)).toBe('Movies | Filmoteka');
     });
 
     test('relative image without appUrl cannot be made absolute, so there is no og:image', () => {

@@ -1,0 +1,2425 @@
+{
+  "adult": false,
+  "backdrop_path": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
+  "created_by": [
+    {
+      "id": 66633,
+      "credit_id": "52542286760ee31328001a7b",
+      "name": "Vince Gilligan",
+      "original_name": "Vince Gilligan",
+      "gender": 2,
+      "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+    }
+  ],
+  "episode_run_time": [],
+  "first_air_date": "2008-01-20",
+  "genres": [
+    {
+      "id": 18,
+      "name": "Drama"
+    },
+    {
+      "id": 80,
+      "name": "Crime"
+    }
+  ],
+  "homepage": "https://www.sonypictures.com/tv/breakingbad",
+  "id": 1396,
+  "in_production": false,
+  "languages": [
+    "en",
+    "de",
+    "es"
+  ],
+  "last_air_date": "2013-09-29",
+  "last_episode_to_air": {
+    "id": 62161,
+    "name": "Felina",
+    "overview": "All bad things must come to an end.",
+    "vote_average": 9.238,
+    "vote_count": 345,
+    "air_date": "2013-09-29",
+    "episode_number": 16,
+    "episode_type": "finale",
+    "production_code": "",
+    "runtime": 56,
+    "season_number": 5,
+    "show_id": 1396,
+    "still_path": "/pA0YwyhvdDXP3BEGL2grrIhq8aM.jpg"
+  },
+  "name": "Breaking Bad",
+  "next_episode_to_air": null,
+  "networks": [
+    {
+      "id": 174,
+      "logo_path": "/pmvRmATOCaDykE6JrVoeYxlFHw3.png",
+      "name": "AMC",
+      "origin_country": "US"
+    }
+  ],
+  "number_of_episodes": 62,
+  "number_of_seasons": 5,
+  "origin_country": [
+    "US"
+  ],
+  "original_language": "en",
+  "original_name": "Breaking Bad",
+  "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
+  "popularity": 262.7175,
+  "poster_path": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
+  "production_companies": [
+    {
+      "id": 11073,
+      "logo_path": "/wHs44fktdoj6c378ZbSWfzKsM2Z.png",
+      "name": "Sony Pictures Television",
+      "origin_country": "US"
+    },
+    {
+      "id": 33742,
+      "logo_path": "/2jdh2sEa0R6y6uT0F7g0IgA2WO8.png",
+      "name": "High Bridge Productions",
+      "origin_country": "US"
+    },
+    {
+      "id": 2605,
+      "logo_path": null,
+      "name": "Gran Via Productions",
+      "origin_country": "US"
+    }
+  ],
+  "production_countries": [
+    {
+      "iso_3166_1": "US",
+      "name": "United States"
+    }
+  ],
+  "seasons": [
+    {
+      "air_date": "2009-02-17",
+      "episode_count": 9,
+      "id": 3577,
+      "name": "Specials",
+      "overview": "",
+      "poster_path": "/4RaIvSQgHHHPfaI1jFqaMR8UJWM.jpg",
+      "season_number": 0,
+      "vote_average": 0
+    },
+    {
+      "air_date": "2008-01-20",
+      "episode_count": 7,
+      "id": 3572,
+      "name": "Season 1",
+      "overview": "High school chemistry teacher Walter White's life is suddenly transformed by a dire medical diagnosis. Street-savvy former student Jesse Pinkman \"teaches\" Walter a new trade.",
+      "poster_path": "/1BP4xYv9ZG4ZVHkL7ocOziBbSYH.jpg",
+      "season_number": 1,
+      "vote_average": 8.4
+    },
+    {
+      "air_date": "2009-03-08",
+      "episode_count": 13,
+      "id": 3573,
+      "name": "Season 2",
+      "overview": "Walt must deal with the chain reaction of his choice, as he and Jesse face new and severe consequences. When danger and suspicion around Walt escalate, he is pushed to new levels of desperation. Just how much higher will the stakes rise? How far is Walt willing to go to ensure his family's security? Will his grand plan spiral out of control?",
+      "poster_path": "/e3oGYpoTUhOFK0BJfloru5ZmGV.jpg",
+      "season_number": 2,
+      "vote_average": 8.5
+    },
+    {
+      "air_date": "2010-03-21",
+      "episode_count": 13,
+      "id": 3575,
+      "name": "Season 3",
+      "overview": "Walt continues to battle dueling identities: a desperate husband and father trying to provide for his family, and a newly appointed key player in the Albuquerque drug trade. As the danger around him escalates, Walt is now entrenched in the complex worlds of an angst-ridden family on the verge of dissolution, and the ruthless and unrelenting drug cartel.",
+      "poster_path": "/ffP8Q8ew048YofHRnFVM18B2fPG.jpg",
+      "season_number": 3,
+      "vote_average": 8.4
+    },
+    {
+      "air_date": "2011-07-17",
+      "episode_count": 13,
+      "id": 3576,
+      "name": "Season 4",
+      "overview": "Walt and Jesse must cope with the fallout of their previous actions, both personally and professionally. Tension mounts as Walt faces a true standoff with his employer, Gus, with neither side willing or able to back down. Walt must also adjust to a new relationship with Skyler, whom while still reconciling her relationship with Walt, is committed to properly laundering Walt’s money and ensuring her sister Marie and an ailing Hank are financially stable.",
+      "poster_path": "/5ewrnKp4TboU4hTLT5cWO350mHj.jpg",
+      "season_number": 4,
+      "vote_average": 8.6
+    },
+    {
+      "air_date": "2012-07-15",
+      "episode_count": 16,
+      "id": 3578,
+      "name": "Season 5",
+      "overview": "Walt is faced with the prospect of moving on in a world without his enemy. As the pressure of a criminal life starts to build, Skyler struggles to keep Walt’s terrible secrets. Facing resistance from sometime adversary and former Fring lieutenant Mike, Walt tries to keep his world from falling apart even as his DEA Agent brother in law, Hank, finds numerous leads that could blaze a path straight to Walt. ",
+      "poster_path": "/r3z70vunihrAkjILQKWHX0G2xzO.jpg",
+      "season_number": 5,
+      "vote_average": 8.9
+    }
+  ],
+  "softcore": false,
+  "spoken_languages": [
+    {
+      "english_name": "English",
+      "iso_639_1": "en",
+      "name": "English"
+    },
+    {
+      "english_name": "German",
+      "iso_639_1": "de",
+      "name": "Deutsch"
+    },
+    {
+      "english_name": "Spanish",
+      "iso_639_1": "es",
+      "name": "Español"
+    }
+  ],
+  "status": "Ended",
+  "tagline": "Change the equation.",
+  "type": "Scripted",
+  "vote_average": 8.96,
+  "vote_count": 19300,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17419,
+        "known_for_department": "Acting",
+        "name": "Bryan Cranston",
+        "original_name": "Bryan Cranston",
+        "popularity": 3.9319,
+        "profile_path": "/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg",
+        "character": "Walter White",
+        "credit_id": "52542282760ee313280017f9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84497,
+        "known_for_department": "Acting",
+        "name": "Aaron Paul",
+        "original_name": "Aaron Paul",
+        "popularity": 3.7695,
+        "profile_path": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg",
+        "character": "Jesse Pinkman",
+        "credit_id": "52542282760ee31328001845",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 134531,
+        "known_for_department": "Acting",
+        "name": "Anna Gunn",
+        "original_name": "Anna Gunn",
+        "popularity": 3.6701,
+        "profile_path": "/adppyeu1a4REN3khtgmXusrapFi.jpg",
+        "character": "Skyler White",
+        "credit_id": "52542282760ee3132800181b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 209674,
+        "known_for_department": "Acting",
+        "name": "RJ Mitte",
+        "original_name": "RJ Mitte",
+        "popularity": 2.5881,
+        "profile_path": "/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg",
+        "character": "Walter White Jr.",
+        "credit_id": "52542284760ee313280018a9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14329,
+        "known_for_department": "Acting",
+        "name": "Dean Norris",
+        "original_name": "Dean Norris",
+        "popularity": 4.1873,
+        "profile_path": "/mKRrEbsxAX3ro700HsViFArRM7l.jpg",
+        "character": "Hank Schrader",
+        "credit_id": "52542283760ee3132800187b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1217934,
+        "known_for_department": "Acting",
+        "name": "Betsy Brandt",
+        "original_name": "Betsy Brandt",
+        "popularity": 1.8337,
+        "profile_path": "/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg",
+        "character": "Marie Schrader",
+        "credit_id": "52542283760ee31328001891",
+        "order": 5
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 59410,
+        "known_for_department": "Acting",
+        "name": "Bob Odenkirk",
+        "original_name": "Bob Odenkirk",
+        "popularity": 4.037,
+        "profile_path": "/rF0Lb6SBhGSTvjRffmlKRSeI3jE.jpg",
+        "character": "Saul Goodman",
+        "credit_id": "5271b180760ee35afc09bb8d",
+        "order": 7
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 783,
+        "known_for_department": "Acting",
+        "name": "Jonathan Banks",
+        "original_name": "Jonathan Banks",
+        "popularity": 4.173,
+        "profile_path": "/lIZZPQLEstz7DkETN4Q9fHp7jjV.jpg",
+        "character": "Mike Ehrmantraut",
+        "credit_id": "5271b1e6760ee35af60941ad",
+        "order": 9
+      }
+    ],
+    "crew": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 24951,
+        "known_for_department": "Production",
+        "name": "Peter Gould",
+        "original_name": "Peter Gould",
+        "popularity": 1.3784,
+        "profile_path": "/a2dJSpUiXQ2NAxqSzztr6WsnhOJ.jpg",
+        "credit_id": "67ac7225f85f19913a9b8a2d",
+        "department": "Production",
+        "job": "Co-Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 103009,
+        "known_for_department": "Writing",
+        "name": "Thomas Schnauz",
+        "original_name": "Thomas Schnauz",
+        "popularity": 1.1638,
+        "profile_path": "/uMz5wsgv6QQAgFI809SgCCbwYn9.jpg",
+        "credit_id": "67ac7024f71a3783e1bb4ea5",
+        "department": "Production",
+        "job": "Co-Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1537674,
+        "known_for_department": "Costume & Make-Up",
+        "name": "Jennifer Bryan",
+        "original_name": "Jennifer Bryan",
+        "popularity": 0.34,
+        "profile_path": "/oA5QovyVfEG0SUIs0DIhGsriyok.jpg",
+        "credit_id": "6418a1a7a14bef00b815158a",
+        "department": "Costume & Make-Up",
+        "job": "Costume Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223193,
+        "known_for_department": "Writing",
+        "name": "George Mastras",
+        "original_name": "George Mastras",
+        "popularity": 0.7582,
+        "profile_path": "/2K0NELbA0Ow45ECudbO2eFc1Fe4.jpg",
+        "credit_id": "64189e9c6a2227008de8d158",
+        "department": "Production",
+        "job": "Co-Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1223202,
+        "known_for_department": "Production",
+        "name": "Diane Mercer",
+        "original_name": "Diane Mercer",
+        "popularity": 0.872,
+        "profile_path": "/giIfRTqeWPIS5n63DOHLz2z9k41.jpg",
+        "credit_id": "67ac74429ed73a4324b0952e",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17419,
+        "known_for_department": "Acting",
+        "name": "Bryan Cranston",
+        "original_name": "Bryan Cranston",
+        "popularity": 3.9319,
+        "profile_path": "/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg",
+        "credit_id": "5254228d760ee31328001cc7",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1930718,
+        "known_for_department": "Production",
+        "name": "Christian Diaz de Bedoya",
+        "original_name": "Christian Diaz de Bedoya",
+        "popularity": 0.335,
+        "profile_path": null,
+        "credit_id": "6449841d05a53304be1b880d",
+        "department": "Production",
+        "job": "Location Manager"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 3970747,
+        "known_for_department": "Production",
+        "name": "Andrew Ortner",
+        "original_name": "Andrew Ortner",
+        "popularity": 0.2865,
+        "profile_path": null,
+        "credit_id": "64189f7aa14bef0099c8395a",
+        "department": "Production",
+        "job": "Associate Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223194,
+        "known_for_department": "Writing",
+        "name": "Sam Catlin",
+        "original_name": "Sam Catlin",
+        "popularity": 0.9047,
+        "profile_path": "/xc9Ax2kpvQLayUaFL1d1NTUQ7df.jpg",
+        "credit_id": "64189e12a14bef00b81514a9",
+        "department": "Production",
+        "job": "Co-Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 29779,
+        "known_for_department": "Directing",
+        "name": "Michelle MacLaren",
+        "original_name": "Michelle MacLaren",
+        "popularity": 0.918,
+        "profile_path": "/3LcH5eNiysMWaepARllVrS4Dzn7.jpg",
+        "credit_id": "64189e5f6a2227008de8d147",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1223199,
+        "known_for_department": "Production",
+        "name": "Melissa Bernstein",
+        "original_name": "Melissa Bernstein",
+        "popularity": 0.5657,
+        "profile_path": "/rSztwqMUIko8RkmwjxBse1XDW3g.jpg",
+        "credit_id": "64189dcea14bef008100712b",
+        "department": "Production",
+        "job": "Co-Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 12706,
+        "known_for_department": "Art",
+        "name": "Mark S. Freeborn",
+        "original_name": "Mark S. Freeborn",
+        "popularity": 0.3408,
+        "profile_path": null,
+        "credit_id": "539980a1c3a3681d0d00148b",
+        "department": "Art",
+        "job": "Production Design"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 4065202,
+        "known_for_department": "Crew",
+        "name": "Richard J. Berry",
+        "original_name": "Richard J. Berry",
+        "popularity": 0.1538,
+        "profile_path": null,
+        "credit_id": "64634c54ef8b3200fe7e825f",
+        "department": "Crew",
+        "job": "Thanks"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1494529,
+        "known_for_department": "Art",
+        "name": "Mark Hansen",
+        "original_name": "Mark Hansen",
+        "popularity": 0.2776,
+        "profile_path": null,
+        "credit_id": "690e575cdc4f028746a0bd66",
+        "department": "Art",
+        "job": "Property Master"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1537675,
+        "known_for_department": "Production",
+        "name": "Russell Scott",
+        "original_name": "Russell Scott",
+        "popularity": 0.4152,
+        "profile_path": null,
+        "credit_id": "644465ffd38b580521114ec4",
+        "department": "Production",
+        "job": "Casting Associate"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1223200,
+        "known_for_department": "Production",
+        "name": "Stewart Lyons",
+        "original_name": "Stewart Lyons",
+        "popularity": 0.3687,
+        "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg",
+        "credit_id": "64189d12310325010151b7b7",
+        "department": "Production",
+        "job": "Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1330079,
+        "known_for_department": "Art",
+        "name": "Bjarne Sletteland",
+        "original_name": "Bjarne Sletteland",
+        "popularity": 0.2398,
+        "profile_path": null,
+        "credit_id": "539980c8c3a3681d0700143a",
+        "department": "Art",
+        "job": "Art Direction"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 6479,
+        "known_for_department": "Production",
+        "name": "Sharon Bialy",
+        "original_name": "Sharon Bialy",
+        "popularity": 0.64,
+        "profile_path": "/uOex6LpaQYncD0sQfVYD1frI5uJ.jpg",
+        "credit_id": "6444663ccee2f6049f36d7d3",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 959387,
+        "known_for_department": "Production",
+        "name": "Sherry Thomas",
+        "original_name": "Sherry Thomas",
+        "popularity": 0.405,
+        "profile_path": null,
+        "credit_id": "64446643cee2f604f336e877",
+        "department": "Production",
+        "job": "Casting"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1069688,
+        "known_for_department": "Sound",
+        "name": "Thomas Golubić",
+        "original_name": "Thomas Golubić",
+        "popularity": 0.4487,
+        "profile_path": "/umzkpmX3p3GdrSutAHFX7Rij0Sm.jpg",
+        "credit_id": "64634e45e3fa2f00e404a628",
+        "department": "Sound",
+        "job": "Music Supervisor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1537682,
+        "known_for_department": "Sound",
+        "name": "Nick Forshager",
+        "original_name": "Nick Forshager",
+        "popularity": 0.4492,
+        "profile_path": null,
+        "credit_id": "644986702fdec604e4a1236a",
+        "department": "Sound",
+        "job": "Supervising Sound Editor"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1537690,
+        "known_for_department": "Crew",
+        "name": "Al Goto",
+        "original_name": "Al Goto",
+        "popularity": 0.7648,
+        "profile_path": "/iH29BHKpmUO3iSKuhBSuj365VPl.jpg",
+        "credit_id": "6450485343501100ea397cba",
+        "department": "Crew",
+        "job": "Stunt Coordinator"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1280070,
+        "known_for_department": "Sound",
+        "name": "Dave Porter",
+        "original_name": "Dave Porter",
+        "popularity": 0.6396,
+        "profile_path": "/flRW9QknVtU8HG7lLjMvflbhl2a.jpg",
+        "credit_id": "52b7008819c29559eb03dd72",
+        "department": "Sound",
+        "job": "Original Music Composer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 5162,
+        "known_for_department": "Production",
+        "name": "Mark Johnson",
+        "original_name": "Mark Johnson",
+        "popularity": 0.9209,
+        "profile_path": "/gLuXkOQjqB81aHMGJ2OtYzEpHQu.jpg",
+        "credit_id": "52542287760ee31328001b69",
+        "department": "Production",
+        "job": "Executive Producer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 1440228,
+        "known_for_department": "Sound",
+        "name": "Eric Justen",
+        "original_name": "Eric Justen",
+        "popularity": 1.5312,
+        "profile_path": "/6XH9DhMhbWctzYRjMOHSXlNh9Es.jpg",
+        "credit_id": "68dc6b335afb57f2ce5315dd",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 143921,
+        "known_for_department": "Sound",
+        "name": "Jeffrey Perkins",
+        "original_name": "Jeffrey Perkins",
+        "popularity": 0.6248,
+        "profile_path": null,
+        "credit_id": "68dc79d76c365b970d5313ce",
+        "department": "Sound",
+        "job": "Sound Re-Recording Mixer"
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 66633,
+        "known_for_department": "Writing",
+        "name": "Vince Gilligan",
+        "original_name": "Vince Gilligan",
+        "popularity": 2.7668,
+        "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg",
+        "credit_id": "52542287760ee31328001af1",
+        "department": "Production",
+        "job": "Executive Producer"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt0903747",
+    "freebase_mid": "/m/03d34x8",
+    "freebase_id": "/en/breaking_bad",
+    "tvdb_id": 81189,
+    "tvrage_id": 18164,
+    "wikidata_id": "Q1079",
+    "facebook_id": "BreakingBad",
+    "instagram_id": "breakingbad",
+    "twitter_id": "BreakingBad"
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Breaking Bad - Full Series Trailer",
+        "key": "VFkjBy2b50Q",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Trailer",
+        "official": false,
+        "id": "6abec1d63b14b1600ae7400f",
+        "published_at": "2024-09-17T16:44:25.000Z"
+      }
+    ]
+  },
+  "recommendations": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/rfxryDIv8huejujg4JueDJx8zCz.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 60059,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Better Call Saul",
+        "overview": "Six years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and, often, against Jimmy, is “fixer” Mike Ehrmantraut. The series tracks Jimmy’s transformation into Saul Goodman, the man who puts “criminal” in “criminal lawyer\".",
+        "popularity": 84.8405,
+        "poster_path": "/fC2HDm5t0kHl7mTm7jxMR31b7by.jpg",
+        "first_air_date": "2015-02-08",
+        "softcore": false,
+        "name": "Better Call Saul",
+        "vote_average": 8.715,
+        "vote_count": 7178,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/64jEzC7YeKEpnn1YwjCGRo9ZvOX.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 80968,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Narcos: Mexico",
+        "overview": "See the rise of the Guadalajara Cartel as an American DEA agent learns the danger of targeting narcos in 1980s Mexico.",
+        "popularity": 33.9057,
+        "poster_path": "/aXwMx8OvRFMfI1RmkbJm6Bq1jVg.jpg",
+        "first_air_date": "2018-11-16",
+        "softcore": false,
+        "name": "Narcos: Mexico",
+        "vote_average": 7.9,
+        "vote_count": 1583,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eEXwPg7nIERmRHC1yJoBf3Q5C7k.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 71694,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Snowfall",
+        "overview": "Los Angeles. 1983. A storm is coming and its name is crack. Set against the infancy of the crack cocaine epidemic and its ultimate radical impact on the culture as we know it, the story follows numerous characters on a violent collision course.",
+        "popularity": 51.3754,
+        "poster_path": "/y7ntzl7msiaS6o7dvDbNG7XFYcR.jpg",
+        "first_air_date": "2017-07-05",
+        "softcore": false,
+        "name": "Snowfall",
+        "vote_average": 8.391,
+        "vote_count": 846,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/y9ekzkPFmWSqUU3Kj0wHmYUM8qu.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 63351,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Narcos",
+        "overview": "A gritty chronicle of the war against Colombia's infamously violent and powerful drug cartels.",
+        "popularity": 33.8939,
+        "poster_path": "/rTmal9fDbwh5F0waol2hq35U4ah.jpg",
+        "first_air_date": "2015-08-28",
+        "softcore": false,
+        "name": "Narcos",
+        "vote_average": 8.098,
+        "vote_count": 3603,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/eQJwfyMqSra10ck8HOoiCrbQR32.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 66025,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Animal Kingdom",
+        "overview": "17-year-old Joshua \"J\" Cody moves in with his freewheeling relatives in their Southern California beach town after his mother dies of a heroin overdose. Headed by boot-tough matriarch Janine \"Smurf\" Cody and her right-hand Baz, who runs the business and calls the shots, the clan also consists of Pope, the oldest and most dangerous of the Cody boys; Craig, the tough and fearless middle son; and Deran, the troubled, suspicious \"baby\" of the family.",
+        "popularity": 52.4047,
+        "poster_path": "/rzvdKrnSRKPFI0pgqMQknDPpRC9.jpg",
+        "first_air_date": "2016-06-14",
+        "softcore": false,
+        "name": "Animal Kingdom",
+        "vote_average": 7.792,
+        "vote_count": 590,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/3NVXTxrzxm5x7MBaQlzeLZk9pRD.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 66676,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Queen of the South",
+        "overview": "Teresa flees Mexico after her drug-runner boyfriend is murdered. Settling in Dallas, she looks to become the country's reigning drug smuggler and to avenge her lover's murder.",
+        "popularity": 27.8209,
+        "poster_path": "/rzdC5EHkkKJE6OPVdh6gT1pR1c9.jpg",
+        "first_air_date": "2016-06-23",
+        "softcore": false,
+        "name": "Queen of the South",
+        "vote_average": 7.622,
+        "vote_count": 487,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uNvpN37f9HbvsDBQFhHU5m2EnVo.jpg",
+        "genre_ids": [
+          18,
+          80,
+          9648
+        ],
+        "id": 128904,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Dark Winds",
+        "overview": "This psychological thriller follows two Navajo police officers, Leaphorn and Chee, in the 1970s Southwest as their search for clues in a grisly double murder case forces them to challenge their own spiritual beliefs and come to terms with the trauma of their pasts.",
+        "popularity": 26.8487,
+        "poster_path": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
+        "first_air_date": "2022-06-12",
+        "softcore": false,
+        "name": "Dark Winds",
+        "vote_average": 7.5,
+        "vote_count": 230,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mCwQJqyuCFlbFyJR5sWg3PqtHEN.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 40008,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Hannibal",
+        "overview": "Both a gift and a curse, Graham has the extraordinary ability to think like his prey—he sees what they see, feels what they feel. But while Graham is pursuing an especially troubling, cannibalistic murderer, Special Agent Jack Crawford teams him with a highly respected psychiatrist – a man with a taste for the criminal minded – Dr. Hannibal Lecter.",
+        "popularity": 44.4686,
+        "poster_path": "/pbV2eLnKSIm1epSZt473UYfqaeZ.jpg",
+        "first_air_date": "2013-04-04",
+        "softcore": false,
+        "name": "Hannibal",
+        "vote_average": 8.3,
+        "vote_count": 3171,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/2INMEKxee4z0mVYpHCS4AdPxgOb.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 81358,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Mr Inbetween",
+        "overview": "Ray Shoesmith is a father, ex-husband, boyfriend and best friend: tough roles to juggle in the modern age. Even harder when you’re a criminal for hire.",
+        "popularity": 16.4642,
+        "poster_path": "/1FkONly4j7hxi6Pz5CmuhRN1Ops.jpg",
+        "first_air_date": "2018-09-25",
+        "softcore": false,
+        "name": "Mr Inbetween",
+        "vote_average": 8.29,
+        "vote_count": 398,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 194764,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "The Penguin",
+        "overview": "With the city in peril following the seawall's collapse, Oswald \"Oz\" Cobb seeks to fill the power vacuum left by the death of Carmine Falcone and finally give his mother Francis the life he's always promised. But first, Oz must confront his enemies and his own demoralizing reputation as \"the Penguin.\"",
+        "popularity": 24.6677,
+        "poster_path": "/vOWcqC4oDQws1doDWLO7d3dh5qc.jpg",
+        "first_air_date": "2024-09-19",
+        "softcore": false,
+        "name": "The Penguin",
+        "vote_average": 8.357,
+        "vote_count": 1631,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/nj06Yo0yVzI7jx6novjyGOyNQKC.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 137893,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Griselda",
+        "overview": "Inspired by real events, this fictional dramatization shows Griselda Blanco's journey from Medellín to becoming \"the Godmother\" of Miami's drug empire.",
+        "popularity": 8.2401,
+        "poster_path": "/nhEtK1lJKb3kqBtDBDXynGr3hJL.jpg",
+        "first_air_date": "2024-01-25",
+        "softcore": false,
+        "name": "Griselda",
+        "vote_average": 7.235,
+        "vote_count": 437,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/csOIulXwQxsuCFp3ZZ9cYkJmCwH.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 71715,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Good Girls",
+        "overview": "Three \"good girl\" suburban wives and mothers suddenly find themselves in desperate circumstances and decide to stop playing it safe and risk everything to take their power back.",
+        "popularity": 34.8344,
+        "poster_path": "/wpgg6G3UHXepH2Zgpt4W60d6gxR.jpg",
+        "first_air_date": "2018-02-26",
+        "softcore": false,
+        "name": "Good Girls",
+        "vote_average": 7.784,
+        "vote_count": 742,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/f1Z5X3iCCKK5FGu5VvzPkXO7eOl.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 64199,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Sneaky Pete",
+        "overview": "A con man on the run from a vicious gangster takes cover from his past by assuming the identity of his prison cellmate, Pete, “reuniting” with Pete’s estranged family, a colorful, dysfunctional group that threatens to drag him into a world just as dangerous as the one he’s trying to escape - and, just maybe, give him a taste of the loving family he’s never had.",
+        "popularity": 30.0146,
+        "poster_path": "/nNpcea9lLHI4iv8QpOIvHveVnT9.jpg",
+        "first_air_date": "2015-08-07",
+        "softcore": false,
+        "name": "Sneaky Pete",
+        "vote_average": 7.487,
+        "vote_count": 462,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/ojSWom4hbO8RAhMem8jITICrKlD.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 85385,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "L.A.'s Finest",
+        "overview": "Syd Burnett has left her complicated past behind to become an LAPD detective. Paired with a new partner, Nancy McKenna, a working mom with an equally complex past, Syd is pushed to examine whether her unapologetic lifestyle might be masking a greater personal secret. These two women don't agree on much, but they find common ground when it comes to taking on the most dangerous criminals in Los Angeles.",
+        "popularity": 21.2543,
+        "poster_path": "/pecfFki7ADklKNuqMrcBD7U9lWc.jpg",
+        "first_air_date": "2019-05-13",
+        "softcore": false,
+        "name": "L.A.'s Finest",
+        "vote_average": 6.857,
+        "vote_count": 269,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/n7dkSG7IbMfqoRoDf4HpC28R9nM.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 70168,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Too Old to Die Young",
+        "overview": "In one tragic night, Los Angeles County Sheriff's Deputy Martin Jones's life is blown apart, and he is forced into a deadly underground of Cartel soldiers, Yakuza assassins, and mysterious vigilantes. Soon he finds himself lost on a surreal odyssey of murder, mysticism and vengeance, as his past sins close in on him.",
+        "popularity": 9.9805,
+        "poster_path": "/xGBwXf02Mu2zzqxh6TomLC7xfk7.jpg",
+        "first_air_date": "2019-06-13",
+        "softcore": false,
+        "name": "Too Old to Die Young",
+        "vote_average": 7.4,
+        "vote_count": 201,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qdZCF4FXQwOgkd8PIIQelbDqAYO.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 100010,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Big Sky",
+        "overview": "Private detective Cassie Dewell partners with ex-cop Jenny Hoyt on a search for two sisters who have been kidnapped by a truck driver on a remote highway in Montana. When they discover that these are not the only girls who have disappeared in the area, they must race against the clock to stop the perpetrator before another woman is taken.",
+        "popularity": 31.9375,
+        "poster_path": "/4CUK42x0TvcWvuRXfjAFQlCeRdf.jpg",
+        "first_air_date": "2020-11-17",
+        "softcore": false,
+        "name": "Big Sky",
+        "vote_average": 7.159,
+        "vote_count": 311,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dffs8IiPXyo8lcd1Y1ObqiJG35T.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 54650,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Power",
+        "overview": "A successful New York entrepreneur lives a double life as the head of a drug empire that serves only the rich and influential, all while wanting to escape the underworld and keep his family safe.",
+        "popularity": 55.1166,
+        "poster_path": "/ctftzvyj8b0odco7EoS9VfJhf7K.jpg",
+        "first_air_date": "2014-06-07",
+        "softcore": false,
+        "name": "Power",
+        "vote_average": 7.691,
+        "vote_count": 1330,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/vNCNUxNHHgP0WsA19hxztUsG3yG.jpg",
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 225171,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Pluribus",
+        "overview": "The most miserable person on Earth must save the world from happiness.",
+        "popularity": 22.2608,
+        "poster_path": "/z7Nga7Q9IGFWs5OEduY2gGFxnX3.jpg",
+        "first_air_date": "2025-11-06",
+        "softcore": false,
+        "name": "Pluribus",
+        "vote_average": 7.925,
+        "vote_count": 1262,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/lAsz5DYQpXcOONSVuZdZIrtZoIv.jpg",
+        "genre_ids": [
+          9648,
+          18,
+          80
+        ],
+        "id": 4920,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Damages",
+        "overview": "Damages is an American legal thriller television series created by the writing and production trio of Daniel Zelman and brothers Glenn and Todd A. Kessler. The plot revolves around the brilliant, ruthless lawyer Patty Hewes and her protégée, recent law school graduate Ellen Parsons. Each season features a major case that Hewes and her firm take on, while also examining a chapter of the complicated relationship between Ellen and Patty. The first two seasons center around the law firm Hewes & Associates. Later seasons center more on Patty and Ellen's relationship as Ellen begins to distance herself from Hewes & Associates and begins an independent career.",
+        "popularity": 53.2419,
+        "poster_path": "/bowEbW8Q3Oc02BvHBKTL5gWv9Nx.jpg",
+        "first_air_date": "2007-07-24",
+        "softcore": false,
+        "name": "Damages",
+        "vote_average": 7.496,
+        "vote_count": 256,
+        "media_type": "tv"
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/is3ZdGCPEKTW7IyDe0khvE1nc6R.jpg",
+        "genre_ids": [
+          18,
+          80
+        ],
+        "id": 225634,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Monsters: The Lyle and Erik Menendez Story",
+        "overview": "The story of the Menéndez brothers, who were convicted in 1996 of murdering their parents José and Mary Louise \"Kitty\" Menéndez.",
+        "popularity": 27.3291,
+        "poster_path": "/x9YC2rpXHUFMqI1hCekKDm9UE4w.jpg",
+        "first_air_date": "2024-09-19",
+        "softcore": false,
+        "name": "Monsters: The Lyle and Erik Menendez Story",
+        "vote_average": 7.6,
+        "vote_count": 591,
+        "media_type": "tv"
+      }
+    ],
+    "total_pages": 44,
+    "total_results": 869
+  },
+  "similar": {
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/isIMJZCEFmH3EUVAMSPhVEmvB1Y.jpg",
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 95173,
+        "origin_country": [
+          "PK"
+        ],
+        "original_language": "ur",
+        "original_name": "Ishq Zahe Naseeb",
+        "overview": "Story follows Sameer, a troubled man living with dissociative identity disorder, whose hidden past and alternate personality complicate his relationships. As Ghazal grows closer to him, she uncovers painful secrets involving trauma, love, and family—forcing them to confront whether understanding and compassion can overcome his psychological struggles.",
+        "popularity": 1.418,
+        "poster_path": "/rwszgUxvKDxm2GBJD3mpzPtTaM7.jpg",
+        "first_air_date": "2019-06-21",
+        "softcore": false,
+        "name": "Ishq Zahe Naseeb",
+        "vote_average": 9,
+        "vote_count": 3
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/inlHKLsoijlxuEKoRTTbtV6lOQX.jpg",
+        "genre_ids": [
+          9648,
+          80
+        ],
+        "id": 60716,
+        "origin_country": [
+          "IT"
+        ],
+        "original_language": "it",
+        "original_name": "Nero Wolfe",
+        "overview": "Interesting modern actualization made by Italian broadcasting service (RAI) of immortal, well-known characters created by the genial American novelist Rex Stout.",
+        "popularity": 5.5628,
+        "poster_path": "/vnO0ENIAGaAirWXi4tEeUuWdG3P.jpg",
+        "first_air_date": "2012-04-05",
+        "softcore": false,
+        "name": "Nero Wolfe",
+        "vote_average": 8.3,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/dmZsCcUODXWKnuL4dTN9BFvKGXS.jpg",
+        "genre_ids": [
+          18,
+          10759,
+          9648
+        ],
+        "id": 95041,
+        "origin_country": [
+          "TH"
+        ],
+        "original_language": "th",
+        "original_name": "เคว้ง",
+        "overview": "Trapped on an island destroyed by a tsunami, the students of an elite school try to hold on to hope. But mysterious forces seem to work against them.",
+        "popularity": 4.1716,
+        "poster_path": "/2FSIccV9zK9mVeNmOdxGVNoSsRP.jpg",
+        "first_air_date": "2019-11-14",
+        "softcore": false,
+        "name": "The Stranded",
+        "vote_average": 6.7,
+        "vote_count": 65
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/kMXhioNDWQ2fvcC2QHVtEVIrVzC.jpg",
+        "genre_ids": [
+          18
+        ],
+        "id": 95044,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "余生，请多指教",
+        "overview": "On the brink of graduation, Lin Zhixiao’s life unravels—her father falls seriously ill, she loses a key job opportunity, and her relationship ends. Amid the turmoil, she meets Gu Wei, her father’s compassionate doctor. As they navigate heartbreak, misunderstandings, and life’s challenges, they slowly discover a deep, unexpected love that proves they are meant for each other.",
+        "popularity": 6.7268,
+        "poster_path": "/bdTSCi05uJxfUyyQx2PgV0xIUkE.jpg",
+        "first_air_date": "2022-03-15",
+        "softcore": false,
+        "name": "The Oath of Love",
+        "vote_average": 6.724,
+        "vote_count": 29
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/8v2hM6n6TuITPfT5Mhb66hpBQFL.jpg",
+        "genre_ids": [
+          18,
+          10751
+        ],
+        "id": 60803,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Chasing Life",
+        "overview": "April, an aspiring journalist, is balancing her ambitious career with her family and a new office romance. In an unexpected twist of fate, April learns that she has leukemia.",
+        "popularity": 16.021,
+        "poster_path": "/divzwWoDznYdqn0FtwyPuQfacg6.jpg",
+        "first_air_date": "2014-06-10",
+        "softcore": false,
+        "name": "Chasing Life",
+        "vote_average": 7.224,
+        "vote_count": 58
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uNvpN37f9HbvsDBQFhHU5m2EnVo.jpg",
+        "genre_ids": [
+          18,
+          80,
+          9648
+        ],
+        "id": 128904,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Dark Winds",
+        "overview": "This psychological thriller follows two Navajo police officers, Leaphorn and Chee, in the 1970s Southwest as their search for clues in a grisly double murder case forces them to challenge their own spiritual beliefs and come to terms with the trauma of their pasts.",
+        "popularity": 26.8487,
+        "poster_path": "/kDlrMN0P9ByrEH2GoRbBFeZHbcf.jpg",
+        "first_air_date": "2022-06-12",
+        "softcore": false,
+        "name": "Dark Winds",
+        "vote_average": 7.5,
+        "vote_count": 230
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/e5HUXN7l8WUApAcnhGg80Nc5JKa.jpg",
+        "genre_ids": [
+          80,
+          18
+        ],
+        "id": 60622,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Fargo",
+        "overview": "A close-knit anthology series dealing with stories involving malice, violence and murder based in and around Minnesota.",
+        "popularity": 80.3755,
+        "poster_path": "/a3VW6khsyUVKrG0GBCWFG3NzWPX.jpg",
+        "first_air_date": "2014-04-15",
+        "softcore": false,
+        "name": "Fargo",
+        "vote_average": 8.292,
+        "vote_count": 3577
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/fFi7yMB4ylHYRfn4o8idbhgnoRK.jpg",
+        "genre_ids": [
+          80,
+          10765,
+          18
+        ],
+        "id": 60626,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "From Dusk Till Dawn: The Series",
+        "overview": "The horror and crime thriller genres collide in this new original series from Robert Rodriguez, based on his cult grindhouse classic about bank-robbing brothers on the run, a lawman bent on bringing them to justice, the devout family caught in the cross-fire, and an ancient evil eager to feast on them all.",
+        "popularity": 16.4213,
+        "poster_path": "/pAfTOb7lHvRlTa86jw99nM8iU3K.jpg",
+        "first_air_date": "2014-03-11",
+        "softcore": false,
+        "name": "From Dusk Till Dawn: The Series",
+        "vote_average": 6.436,
+        "vote_count": 401
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/40GC5powBaJz9JfEsqPFFc79RzF.jpg",
+        "genre_ids": [
+          16,
+          35,
+          18
+        ],
+        "id": 292,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Moral Orel",
+        "overview": "Orel is an 11-year-old boy who loves church. His unbridled enthusiasm for piousness and his misinterpretation of religious morals often lead to disastrous results, including self-mutilation and crack addiction. No matter how much trouble he gets into, his reverence always keeps him cheery.",
+        "popularity": 15.5854,
+        "poster_path": "/1OSdgNEIYzCDYDmvJcGGBXgsAnR.jpg",
+        "first_air_date": "2005-12-12",
+        "softcore": false,
+        "name": "Moral Orel",
+        "vote_average": 8,
+        "vote_count": 112
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/uCM3uuVGTRBCIuyGdPRqWfpZald.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 60748,
+        "origin_country": [
+          "KR"
+        ],
+        "original_language": "ko",
+        "original_name": "갑동이",
+        "overview": "20 years ago Moo-Yeom’s father was a suspect in the \"Gap Dong” serial murder case. Because of the detectives’ oppressive investigation, Moo-Yeom’s father killed himself. Now, Moo-Yeom is a detective and works to capture the killer Gap Dong. The statue of limitations has expired for the serial murder case and Moo-Yeom resigns to the belief that Gap Dong is dead. New clues though for Gap Dong appears in front of Moo-Yeom and he sets out to catch him once and for all.",
+        "popularity": 8.815,
+        "poster_path": "/mlZ37WoiTlxjpGGsT7Z8CdUEL9B.jpg",
+        "first_air_date": "2014-04-11",
+        "softcore": false,
+        "name": "Gap Dong",
+        "vote_average": 6.346,
+        "vote_count": 13
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/aPtygCQY7FOBO0Ns3bKhafR9HrI.jpg",
+        "genre_ids": [
+          80,
+          18,
+          9648
+        ],
+        "id": 60605,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "cy",
+        "original_name": "Y Gwyll",
+        "overview": "Tom Mathias comes to Aberystwyth having abandoned his life in London. He's a brilliant but troubled man. Despite his faults he is an excellent detective, who knows that the key to solving the crime lies not in where you look for truth, but how you look.",
+        "popularity": 8.3367,
+        "poster_path": "/5embjatUwLawjCYNKKhwnJwmO3p.jpg",
+        "first_air_date": "2013-10-29",
+        "softcore": false,
+        "name": "Hinterland",
+        "vote_average": 7.224,
+        "vote_count": 116
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/qS46u0uZlVL7ylBELwh2djGX0oQ.jpg",
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 60616,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "My Mad Fat Diary",
+        "overview": "Set in 1996 in Lincolnshire, the show tells the tragic and humorous story of a very troubled young girl Rae, who has just left a psychiatric hospital, where she has spent four months after attempting suicide, begins to reconnect with her best friend Chloe and her group, who are unaware of Rae's mental health and body image problems, believing she was in France for the past four months.",
+        "popularity": 7.2408,
+        "poster_path": "/nxAaKVzxnGeXSrMjHMtzo523DaC.jpg",
+        "first_air_date": "2013-01-14",
+        "softcore": false,
+        "name": "My Mad Fat Diary",
+        "vote_average": 7.9,
+        "vote_count": 160
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          9648
+        ],
+        "id": 212312,
+        "origin_country": [
+          "IN"
+        ],
+        "original_language": "hi",
+        "original_name": "Mintoo",
+        "overview": "Mintoo is the tale of an fearless girl but fear becomes her best friend in her journey of life where she will face the mental and physical challenges. Will she be a winner ? or fear will takeover ?",
+        "popularity": 1.008,
+        "poster_path": "/1BuL3XumQu77mBEyy1MuorIdD4u.jpg",
+        "first_air_date": "2022-10-18",
+        "softcore": false,
+        "name": "Mintoo",
+        "vote_average": 10,
+        "vote_count": 1
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/mPEcxn3ebNueDK7Ii6wWPb9OLHH.jpg",
+        "genre_ids": [
+          10759,
+          9648,
+          18
+        ],
+        "id": 212284,
+        "origin_country": [
+          "SG"
+        ],
+        "original_language": "en",
+        "original_name": "Mr. Midnight: Bacha na příšery",
+        "overview": "A once-average teen and his friends become paranormal detective and document their adventures in an online blog under the pseudonym “Mr. Midnight.”",
+        "popularity": 3.5417,
+        "poster_path": "/88Qguo88OKruv5REalqQAyf0jLS.jpg",
+        "first_air_date": "2022-10-24",
+        "softcore": false,
+        "name": "Mr. Midnight: Beware the Monsters",
+        "vote_average": 5.9,
+        "vote_count": 15
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          18,
+          10765
+        ],
+        "id": 282153,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "间客",
+        "overview": "",
+        "popularity": 0.4151,
+        "poster_path": null,
+        "first_air_date": "",
+        "softcore": false,
+        "name": "The Transcendent",
+        "vote_average": 0,
+        "vote_count": 0
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/b2L2tMt01dD2jFM80kpbZpXjiD5.jpg",
+        "genre_ids": [
+          16,
+          18
+        ],
+        "id": 29310,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "英國戀物語エマ",
+        "overview": "In 19th-century London, class lines are sharply drawn, and the social standing to which people are born dictates the path their lives will follow. Emma, an honest and hardworking young maid, never felt her place in life to be a burden. But then she met William, a member of the gentry and the eldest son of a wealthy family. His warm smile and earnest affection threaten to capture her heart... but can love truly conquer all?",
+        "popularity": 26.6126,
+        "poster_path": "/sbEsRPkypIVezOh6h5fZZN7LjUw.jpg",
+        "first_air_date": "2005-04-03",
+        "softcore": false,
+        "name": "Emma: A Victorian Romance",
+        "vote_average": 6,
+        "vote_count": 23
+      },
+      {
+        "adult": false,
+        "backdrop_path": null,
+        "genre_ids": [
+          35,
+          18
+        ],
+        "id": 89,
+        "origin_country": [
+          "US"
+        ],
+        "original_language": "en",
+        "original_name": "Titus",
+        "overview": "Titus is an American dark comedy sitcom that debuted on Fox in 2000. The series was created by its star, Christopher Titus, Jack Kenny, and Brian Hargrove. This sitcom was based on Christopher's stand-up comedy act, more specifically his one-man show Norman Rockwell is Bleeding, which was based loosely upon his real-life family; lines from Norman Rockwell is Bleeding were spoken by Titus as commentary. Titus plays an outwardly childish adult, who owns a custom car shop. The show follows him and his dimwitted halfbrother Dave, his girlfriend Erin with the \"heart of gold\", his goody-goody friend Tommy, and his arrogantly lewd, bigoted and multiple-divorced father Ken \"Papa\" Titus.",
+        "popularity": 17.7206,
+        "poster_path": "/Ab7WWSBFSYbZVXORydeEaPltG9K.jpg",
+        "first_air_date": "2000-03-20",
+        "softcore": false,
+        "name": "Titus",
+        "vote_average": 6.9,
+        "vote_count": 46
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/9FsIQ9q71GRRjzc1GqUDyN1XyCQ.jpg",
+        "genre_ids": [
+          80,
+          9648
+        ],
+        "id": 95101,
+        "origin_country": [
+          "JP"
+        ],
+        "original_language": "ja",
+        "original_name": "悪の波動 殺人分析班スピンオフ",
+        "overview": "In 2014, a series of murders targeting women takes place in Kawasaki City. All the victims have been killed as if they had hanged and these are dubbed the \"Hanging Murders\" in public. The police investigation runs into difficulties without clues on the murderer. However, Detective Iguchi from the First Investigation Division has his eye on a man whom he suspects to kill for pleasure. This man is Naoya Nogi. He lies about his identity, erases his traces in public, and lives as if he is holding his breath. Nogi is actually Masato Yaginuma, the victim in the sensational Akishima mother and son kidnapping case. He gets his neighbor, Yoshika, involved as he tries to escape the police dragnet but comes to realize some facts. What is his true motive?",
+        "popularity": 2.4594,
+        "poster_path": "/v0EL2dZHgklsgtUrZPdmfk6BlVK.jpg",
+        "first_air_date": "2019-10-06",
+        "softcore": false,
+        "name": "Evil's Wave",
+        "vote_average": 7.5,
+        "vote_count": 6
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/bj8IAfYI6S3rtDqZebxJfOXJxAe.jpg",
+        "genre_ids": [
+          18,
+          9648,
+          10759
+        ],
+        "id": 128712,
+        "origin_country": [
+          "CN"
+        ],
+        "original_language": "zh",
+        "original_name": "君子盟",
+        "overview": "A brilliant commoner and a mysterious minister team up to solve crimes and expose corruption in the royal court of ancient China.",
+        "popularity": 5.4148,
+        "poster_path": "/7uW1D3XuKDHfGPozPJO0FUr6InB.jpg",
+        "first_air_date": "2023-01-30",
+        "softcore": false,
+        "name": "A League of Nobleman",
+        "vote_average": 7.7,
+        "vote_count": 12
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/h61wnNwIg15qCc5XNfkGvEESFgB.jpg",
+        "genre_ids": [
+          18,
+          35
+        ],
+        "id": 407,
+        "origin_country": [
+          "GB"
+        ],
+        "original_language": "en",
+        "original_name": "Sugar Rush",
+        "overview": "Sugar Rush is an Emmy Award–winning British television comedy drama series developed by Shine Limited and broadcast by Channel 4, based on the Julie Burchill novel of the same name. It follows the trials and tribulations of teenager Kim Daniels, who is dealing with all the usual adolescent issues, plus one - she thinks she might be gay.  Her family has recently moved to Brighton from London, and she finds herself with a huge crush on her new best friend, Maria `Sugar' Sweet. Sugar has a bit of a wild side, and frequently gets Kim into trouble, though Kim can find trouble on her own as well. Despite attractions to other girls, and a few attempts at being interested in guys, Kim continues to long for Sugar.",
+        "popularity": 7.0784,
+        "poster_path": "/YEW7UwhDpVo6N1tpNHGmC9ZjNO.jpg",
+        "first_air_date": "2005-06-07",
+        "softcore": false,
+        "name": "Sugar Rush",
+        "vote_average": 7.078,
+        "vote_count": 45
+      }
+    ],
+    "total_pages": 1001,
+    "total_results": 20001
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "name": "",
+          "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
+          "homepage": "",
+          "tagline": "Change the equation."
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "name": "",
+          "overview": "Ein krebskranker Chemielehrer tut sich mit einem ehemaligen Schüler zusammen, um die Zukunft seiner Familie durch die Herstellung und den Verkauf von Meth zu sichern.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "name": "",
+          "overview": "Un professeur de chimie atteint d'un cancer s'associe à un ancien élève pour fabriquer et vendre de la méthamphétamine afin d'assurer l'avenir financier de sa famille.",
+          "homepage": "",
+          "tagline": "Souviens-toi de mon nom."
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "name": "",
+          "overview": "Walter White is scheikundeleraar. Op het moment dat zijn vrouw zwanger is van hun tweede kind, stort Walters wereld in. De dokter heeft namelijk vastgesteld dat hij terminaal ziek is. Walter heeft longkanker en lijkt niet lang meer te zullen leven. Om ervoor te zorgen dat zijn gezin na zijn dood niet in een financiële crisis belandt, besluit Walter over te schakelen naar een leven als crimineel. Met de hulp van Jesse Pinkman, een uitgevallen leerling die in zijn klas heeft gezeten, maakt en verkoopt hij de drug crystal meth.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "name": "",
+          "overview": "Kanserden öleceğini öğrenen bir kimya öğretmeni, ailesinin geleceğini garanti altına almak için metamfetamin üretip satmak üzere eski bir öğrencisiyle kafa kafaya verir.",
+          "homepage": "",
+          "tagline": "Tehlike benim!"
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "name": "Perníkový tatko",
+          "overview": "Stredoškolskému učiteľovi chémie je diagnostikovaná rakovina a tak sa rozhodne pred svojou smrťou zaopatriť výrobou metam­fetamínu svoju rodinu. Seriál vyniká úplne famóznou premenou hlavnej postavy z obyčajného človeka na kľúčovú postavu drogového obchodu a skutočného bossa.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "name": "Во все тяжкие",
+          "overview": "Школьный учитель химии Уолтер Уайт узнаёт, что болен раком лёгких. Учитывая сложное финансовое состояние дел семьи, а также перспективы, Уолтер решает заняться изготовлением метамфетамина. Для этого он привлекает своего бывшего ученика Джесси Пинкмана, когда-то исключённого из школы при активном содействии Уайта. Пинкман сам занимался варкой мета, но накануне, в ходе рейда УБН, он лишился подельника и лаборатории.",
+          "homepage": "",
+          "tagline": "«Запомните моё имя»"
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "name": "Totál szívás",
+          "overview": "Egy középiskolai kémiatanárnál rákot állapítanak meg. Családja jövőjének biztosítása érdekében összefog volt diákjával, hogy metamfetamint állítsanak elő és adjanak el.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "绝命毒师",
+          "overview": "高中化学教师沃尔特·怀特被诊断患有晚期癌症，为保障家人经济生活，他与学生杰西制毒贩毒，并逐渐坠落至万劫不复的深渊。",
+          "homepage": "",
+          "tagline": "改变这个方程。"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "name": "",
+          "overview": "Un profesor de química con cáncer terminal se asocia con un exalumno suyo para fabricar y vender metanfetamina a fin de que su familia no pase apuros económicos.",
+          "homepage": "",
+          "tagline": "Recuerda mi nombre"
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "name": "",
+          "overview": "Ένας καθηγητής που πάσχει από καρκίνο συνεργάζεται με έναν πρώην μαθητή για να εξασφαλίσει το μέλλον της οικογένειάς του, παρασκευάζοντας και πουλώντας μεθαμφεταμίνη.",
+          "homepage": "",
+          "tagline": "Να θυμάσαι το όνομά μου"
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "name": "",
+          "overview": "Um professor do secundário com cancro do pulmão terminal junta-se a um ex-aluno para fabricar e vender metanfetaminas como forma de garantir o futuro da sua família.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "name": "",
+          "overview": "Un insegnante di chimica con un cancro allo stadio terminale comincia a produrre e spacciare metanfetamina con un suo ex studente per assicurare un futuro alla famiglia.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "name": "В обувките на Сатаната",
+          "overview": "Обикновения и нехаризматичен учител по химия – Уолтър открива нова страст в живота си, след като разбира, че е болен от рак в последен стадий. Освен че е пожънал множество успехи в химията, Уолтър обучава апатични гимназисти и работи на непълен работен ден в една автомивка, за да издържа семейството си. Доходите на жена му са съвсем скромни, а синът им Уолтър младши - твърдоглав 17-годишен тийнейджър, страда от церебрална парализа. За да осигури прехраната на любимите си хора Уолтър си поставя нови цели и се отдава на вълнуващ престъпен живот.",
+          "homepage": "",
+          "tagline": "Запомнете името ми"
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "name": "",
+          "overview": "Dramă premiată cu două statuete Emmy de mare audiență, serialul spune povestea lui Walter, un profesor de chimie care, lovit în plin de criza de la mijlocul vieții - cea mai gravă criză din câte s-au văzut vreodată -, începe să încalce legea prin fapte de o gravitate din ce în ce mai mare.",
+          "homepage": "",
+          "tagline": "Amintește-ți numele meu."
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "name": "브레이킹 배드",
+          "overview": "2008년 1월 AMC에서 방영을 시작한 범죄 스릴러. Breaking Bad는 막가기를 뜻하는 미국 남부 지방의 속어이다. 한때 노벨화학상까지 바라 볼 정도로 뛰어난 과학자였던 고등학교 화학 교사 월터 화이트는 자신의 50세 생일 날에 폐암 3기 진단을 받는다. 어느 날 동서와 함께 마약 단속 현장을 참관한 그는 현장에서 달아나는 옛 제자 제시를 발견한다. 뇌성마비에 걸린 고등학생 아들과 임신한 아내를 위해 제시에게 동업을 제의한 월터는 자신의 화학지식을 이용해 전례없는 고순도 고품질의 메스암페타민을 제조한다.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "name": "שובר שורות",
+          "overview": "סדרת דרמה המתמקדת בוולטר וויט, מורה לכימיה בתיכון שסובל ממקרה חמור של משבר אמצע החיים, בנוסף הוא מתבשר שהינו גוסס ממחלה קשה. על מנת לממן את הטיפולים היקרים ולדאוג לעתיד משפחתו הוא חובר לתלמיד לשעבר והופך ליצרן וסוחר במתאמפטמין.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "name": "",
+          "overview": "Głównym bohaterem jest Walter White, nauczyciel chemii mieszkający w Nowym Meksyku wraz z żoną oraz nastoletnim synem cierpiącym na porażenie mózgowe. Kiedy u Waltera zostaje zdiagnozowany rak w trzecim stadium, lekarze rokują, że pozostały mu dwa lata życia. Dzięki tym prognozom Walter wyzbywa się wszelkich lęków i pragnąc zabezpieczyć swoją rodzinę finansowo decyduje się wkroczyć do niebezpiecznego świata narkotyków i zbrodni.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "name": "",
+          "overview": "Efter at være blevet diagnosticeret med kræft og givet blot to år tilbage at leve i forsøger kemilæreren Walter at sikre sin families fremtidige økonomiske situation ved at slå sig sammen med en tidligere studerende, Jesse, for at producere og sælge det ulovlige stof amfetamin. Mens Walter langsomt bygger sit imperium op, begynder hans kone Skyler at undre sig over hans uregelmæssige adfærd, og politiet sætter jagten ind på kvarterets nye bagmand.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "name": "Perníkový táta",
+          "overview": "Co se stane, když u středoškolského oceňovaného učitele chemie diagnostikují rakovinu plic v pokročilém stádiu? Dá se na kriminální dráhu jako drogový dealer, aby stihl vydělat co nejvíce peněz pro svou těhotnou ženu...",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "name": "ブレイキング・バッド",
+          "overview": "家族に金を残したい―。ガンで余命宣告された冴えない高校の化学教師が、元教え子と組みドラッグ精製と売買に手を染める。",
+          "homepage": "",
+          "tagline": "私の名は…"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "name": "Пуститися берега",
+          "overview": "Шкільний учитель хімії Волтер Вайт дізнається, що хворий на рак легенів. З огляду на складний фінансовий стан справ сім'ї, а також перспективи, Волтер вирішує зайнятися виготовленням метамфетаміну. Для цього він залучає свого колишнього учня Джессі Пінкмана, колись виключеного зі школи за активного сприяння Вайта. Пінкман сам займався «варінням мету», але напередодні, в ході рейду УБН, він позбувся напарника і лабораторії.",
+          "homepage": "",
+          "tagline": "Як далеко ти готовий зайти заради родини?"
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "name": "",
+          "overview": "En cancersjuk kemilärare slår sig ihop med en tidigare student för att tillverka och sälja metamfetamin för att trygga sin familjs framtid.",
+          "homepage": "",
+          "tagline": "Ändra ekvationen."
+        }
+      },
+      {
+        "iso_3166_1": "BS",
+        "iso_639_1": "bs",
+        "name": "Bosanski",
+        "english_name": "Bosnian",
+        "data": {
+          "name": "",
+          "overview": "Walter White je srednjovječni profesor kemije koji jednog dana doznaje da boluje od neizlječivog raka pluća, a prognoze nisu sjajne. Uz sve to, ima hendikepirano dijete i trudnu ženu. Prije nego umre, odlučuje da će se pobrinuti za svoju obitelj pa u podrumu stvori laboratorij za proizvodnju droge. Seriju je stvorio Vince Gilligan koji je radio i na „Dosjeima X“, omiljenoj seriji svih zaljubljenika u mistično i natprirodno. Mnogi kritičari pohvalili su odličnu glumu, a serija je općenito dobro prihvaćena i spada među favorite svih fanova pomaknutog humora.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "name": "Na putu prema dolje",
+          "overview": "'Na putu prema dolje' prati neobičan i opasan životni put nimalo karizmatičnog i isprva vrlo prosječnog profesora kemije, Waltera Whitea, čiji život se potpuno preokrene kada sazna da je obolio od karcinoma.",
+          "homepage": "",
+          "tagline": "Upamti moje ime."
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "name": "Bręstantis blogis",
+          "overview": "Chemijos mokytojas su žmona ir neįgaliu paaugliu sūnumi gyvena Naujojoje Meksikoje. Netikėtai jam nustatomas trečios stadijos vėžys, medikai teigia, kad gyventi beliko metai. Ši žinia ramų vyriškį išlaisvina iš bet kokių baimių ir visuomenės normų. Norėdamas užtikrinti šeimai gerą materialinę ateitį, jis pradeda gaminti aukščiausios kokybės amfetaminą. Mirtina diagnozė tykų namisėdą paverčia narkotikų pasaulio karaliuku.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "name": "Halvale teele",
+          "overview": "\"Halvale teele\" on huumorivarjundiga draamasari keemiaõpetaja Walter White'ist (rolli eest Emmy auhinna võitnud Bryan Cranston), keda on tabanud pingeline keskeakriis. Lisaks erivajadustega teismelisele pojale ja naisele, kes temasse külmalt suhtub, diagnoositakse tal ravimatu kopsuvähk. Jõudnud otsusele, et tema elu väärtus on äärmiselt kaheldav, otsustab ta oma endise õpilase, narkomaanist eluheidiku Jesse Pinkmaniga (Aaron Paul) hakata keetma metamfetamiini, ja kus oleks seda parem teha, kui keset kõrbe ja vagunelamus?",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "name": "",
+          "overview": "والتر وايت مدرس كيمياء موهوب يعيش حياة هادئة ومتواضعة مع عائلته، إلى أن يكتشف إصابته بالسرطان ويقرر تأمين مستقبل أسرته قبل فوات الأوان. يستعين بطالبه السابق جيسي بينكمان لدخول عالم تصنيع وبيع الميثامفيتامين، مستغلًا خبرته في الكيمياء لإنتاج مخدر عالي الجودة. ومع نجاحهما، ينغمس والتر تدريجيًا في عالم الجريمة وتجارة المخدرات، ويبدأ في بناء نفوذ متزايد يضعه في مواجهة تجار مخدرات خطرين وأجهزة إنفاذ القانون، بينما تتغير شخصيته وطموحاته مع ازدياد قوته واتساع إمبراطوريته الإجرامية.",
+          "homepage": "",
+          "tagline": "هايزنبرغ"
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "name": "بریکینگ بد",
+          "overview": "داستان سریال درباره یک معلم شیمی میانسال است که متوجه می‌شود که دارای سرطان ریه است و ۲ سال بیشتر وقت برای زندگی ندارد. او که وضع مالی خوبی ندارد و دارای همسر و پسری معلول می‌باشد، به این فکر می‌افتد که باید قبل از مردن زندگی خانواده خود را تامین کند. پس با توجه به آشناییش به علم شیمی، همراه با یکی از شاگردان سابقش شروع به ساخت و فروش مواد مخدر می‌کند…",
+          "homepage": "",
+          "tagline": "نام من را به خاطر بسپار"
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "name": "",
+          "overview": "Parhaan miespuolisen draamanäyttelijän Emmyn voittanut Bryan Cranston esittää Walter Whitea, taitavaa kemistiä, joka on päätynyt kohtalon oikuista opettajaksi ja osa-aikaiseksi autopesulatyöntekijäksi. Kaikki muuttuu, kun Walter kuulee sairastavansa parantumatonta syöpää. Hän miettii keinoja turvata perheensä toimeentulo jatkossakin ja keksii yllättävän ratkaisun: huumekaupan. Walter ottaa kemistintaitonsa käyttöön ja lähtee rikoksen poluille johtoajatuksenaan, ettei hänellä ole mitään hävittävää. Vaarallisiin huumekuvioihin sekaantuminen ei kuitenkaan tee kiltistä Walterista hirviötä, päinvastoin.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "name": "ดับเครื่องชน คนดีแตก",
+          "overview": "ครูสอนเคมีในโรงเรียนมัธยมซึ่งกำลังใกล้ตายด้วยโรคมะเร็งต้องมาร่วมมือกับอดีตนักเรียน เพื่อสร้างความมั่นคงให้กับครอบครัวก่อนที่เขาจะตายด้วยการผลิตยาไอซ์ขาย",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "name": "",
+          "overview": "Ao saber que tem câncer, um professor passa a fabricar metanfetamina pelo futuro da família, mudando o destino de todos.",
+          "homepage": "",
+          "tagline": "Se lembre do meu nome."
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "name": "Breaking Bad : Le chimiste",
+          "overview": "En phase terminale d'un cancer, un professeur de chimie s'allie à un ancien élève pour assurer l'avenir de sa famille en fabriquant et en vendant de la méthamphétamine.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "name": "",
+          "overview": "Un profesor de Química de secundaria con cáncer terminal se asocia a un exestudiante para asegurar el futuro de su familia al fabricar y vender metanfetamina.",
+          "homepage": "",
+          "tagline": "Vive libre o muere."
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "name": "Чиста хемија",
+          "overview": "Волтер Вајт је професор хемије у средњој школи, који се окреће другој страни закона да би прехранио трудну жену и сина са парализом, након што му је постављена дијагноза рака плућа у поодмаклој фази.",
+          "homepage": "",
+          "tagline": "Упамти моје име."
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "絕命毒師",
+          "overview": "一名即將死於癌症的高中化學老師與他過去的學生一起合作，透過製造及販賣冰毒保障他家人的未來。",
+          "homepage": "",
+          "tagline": "改變方程式。"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "name": "Tập làm người xấu",
+          "overview": "Một giáo viên dạy hóa ở trường trung học mắc bệnh ung thư bắt tay với một cựu học sinh để bảo vệ tương lai của gia đình bằng cách sản xuất và bán ma túy đá.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "name": "Breaking Bad",
+          "overview": "En kreftsyk kjemilærer slår seg sammen med en tidligere elev for å produsere og selge metamfetamin slik at han kan sikre familiens framtid.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "name": "Breaking Bad",
+          "overview": "Walter White és un aplicat professor d'institut, pare de Walter White Jr, un jove discapacitat i marit de Skyler White qui està embarassada. Quan la vida ja era prou complicada per a Walter, li diagnostiquen un càncer de pulmó terminal, i això el porta a infringir la llei tot instal·lant un laboratori de metamfetamina amb el seu antic estudiant Jesse Pinkman per així assegurar el benestar econòmic de la seva família quan ell ja no hi sigui.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "name": "",
+          "overview": "Ketika Walter White, seorang guru kimia New Mexico, didiagnosis dengan kanker stadium III dan diberi prognosis hanya dua tahun lagi untuk hidup. Dia dipenuhi dengan rasa tidak takut dan keinginan yang tak henti-hentinya untuk mengamankan masa depan keuangan keluarganya dengan biaya berapa pun ketika dia memasuki dunia narkoba dan kejahatan yang berbahaya.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "name": "Pārkāpt robežu",
+          "overview": "Valteram Vaitam, Ņūmeksikas štata ķīmijas skolotājam, tiek diagnosticēts III stadijas vēzis, un viņam tiek prognozēti tikai divi gadi līdz mūža beigām. Viņu pārņem bezbailības sajūta un nerimstoša vēlme par katru cenu nodrošināt ģimenes finansiālo nākotni, kas ved viņu iesaistīties bīstamajā narkotiku un noziedzības pasaulē.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "name": "მძიმე დანაშაული",
+          "overview": "უოლტერ უაიტი ქიმიის მასწავლებელია სკოლაში, რომელსაც ფილტვის სიმსივნე აღმოაჩნდა. იმ მიზნით რომ სიკვდილის შემდეგ ოჯახს კარგი ფინანსურ მდგომარეობა დაუტოვოს, იგი ცვლის საკუთარ ცხოვრებას - იწყებს მეტამფეტამინის წარმოებას და გაყიდვას, რაშიც მისი ყოფილი მოწაფე ჯესი პინკმენი ეხმარება.",
+          "homepage": "",
+          "tagline": "შეცვალე განტოლება."
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "name": "Kriva pota",
+          "overview": "Serija nam prikaže kako lahko usodna diagnoza vpliva na povsem običajnega, pridnega človeka in na njegovo moralo ter ga spremeni v glavnega akterja trgovine z mamili. Učitelj kemije Walter White živi s sinom najstnikom, ki ima cerebralno paralizo in ženo povsem običajno življenje v Novi Mehiki. Ko mu postavijo diagnozo 3. stopnje raka in napovejo le še dve leti življenja spozna, da nima več kaj za izgubiti. Odloči se, da bo pred smrtjo svoji družini zagotovil varno prihodnost, zato se Walt poda na pot drog in kriminala. Začne proizvajati in prodajati metamfetamin z enim od svojih nekdanjih študentov in kmalu se izkaže, da je v tem zanj novem svetu izjemno vešč...",
+          "homepage": "",
+          "tagline": "Spremenite enačbo."
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "絕命毒師",
+          "overview": "一位化學老師為了養家餬口，冒險深入毒品的世界。這部影集氣氛緊張，由布萊恩·克雷斯頓、亞倫·保羅、安娜·古恩主演。",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "my",
+        "name": "",
+        "english_name": "Burmese",
+        "data": {
+          "name": "",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "UZ",
+        "iso_639_1": "uz",
+        "name": "ozbek",
+        "english_name": "Uzbek",
+        "data": {
+          "name": "",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "AE",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "name": "",
+          "overview": "مدرس كيمياء في مدرسة ثانوية على وشك الوفاة بسبب السرطان، يشترك مع طالب سابق في صناعة وبيع عقار \"الميث\" لتأمين مستقبل أسرته.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "SG",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "绝命毒师",
+          "overview": "一位患有晚期肺癌的高中化学老师为了保证家人未来的生计，决定和以前的学生联手制作并贩卖冰毒。",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "hi",
+        "name": "हिंदी",
+        "english_name": "Hindi",
+        "data": {
+          "name": "",
+          "overview": "मौत की कगार पर खड़े हाईस्कूल के कैंसरग्रस्त केमिस्ट्री शिक्षक को अपने परिवार का भविष्य सुरक्षित करना है. वह नशीली दवा बनाने और बेचने के लिए एक पूर्व छात्र को साथ लेता है.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "ms",
+        "name": "Bahasa melayu",
+        "english_name": "Malay",
+        "data": {
+          "name": "",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "PH",
+        "iso_639_1": "tl",
+        "name": "",
+        "english_name": "Tagalog",
+        "data": {
+          "name": "",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "AZ",
+        "iso_639_1": "az",
+        "name": "Azərbaycan türkçəsi",
+        "english_name": "Azerbaijani",
+        "data": {
+          "name": "",
+          "overview": "Hekayə ağciyər xərçəngi diaqnozu qoyulan çalışqan kimya müəllimi Volter Vaytdan bəhs edir. Öldükdən sonra ailəsinə pul qoymaq istəyən Vayt keçmiş tələbəsi Cessi Pinkman ilə partner olur və metamfetamin istehsal edib pul qazanmaq qərarına gələrək kriminal dünyaya daxil olur.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "BY",
+        "iso_639_1": "be",
+        "name": "Беларуская",
+        "english_name": "Belarusian",
+        "data": {
+          "name": "На ўсе застаўкі",
+          "overview": "Настаўнік хіміі Уолтар Уайт з неаперабельным ракам лёгкіх аб’ядноўваецца з былым вучнем Джэсі Пінкманам, каб варыць і прадаваць метамфетамін.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "BD",
+        "iso_639_1": "bn",
+        "name": "বাংলা",
+        "english_name": "Bengali",
+        "data": {
+          "name": "ব্রেকিং ব্যাড",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "ku",
+        "name": "",
+        "english_name": "Kurdish",
+        "data": {
+          "name": "گۆڕانی خراپ",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "AM",
+        "iso_639_1": "hy",
+        "name": "",
+        "english_name": "Armenian",
+        "data": {
+          "name": "Ամբողջ ծանրությամբ",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "KZ",
+        "iso_639_1": "kk",
+        "name": "қазақ",
+        "english_name": "Kazakh",
+        "data": {
+          "name": "Бұзықтыққа салыну",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "kn",
+        "name": "ಕನ್ನಡ",
+        "english_name": "Kannada",
+        "data": {
+          "name": "ಬ್ರೇಕಿಂಗ್ ಬ್ಯಾಡ್",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "KG",
+        "iso_639_1": "ky",
+        "name": "??????",
+        "english_name": "Kyrgyz",
+        "data": {
+          "name": "Бардык жамандыкка барып",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "MK",
+        "iso_639_1": "mk",
+        "name": "Македонски",
+        "english_name": "Macedonian",
+        "data": {
+          "name": "Да станеш лош",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ml",
+        "name": "മലയാളം",
+        "english_name": "Malayalam",
+        "data": {
+          "name": "ബ്രേക്കിങ് ബാഡ്",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "NP",
+        "iso_639_1": "ne",
+        "name": "",
+        "english_name": "Nepali",
+        "data": {
+          "name": "ब्रेकिंग ब्याड",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "pa",
+        "name": "ਪੰਜਾਬੀ",
+        "english_name": "Punjabi",
+        "data": {
+          "name": "ਬਰੇਕਿੰਗ ਬੈਡ",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "LK",
+        "iso_639_1": "si",
+        "name": "සිංහල",
+        "english_name": "Sinhala",
+        "data": {
+          "name": "",
+          "overview": "නිව් මෙක්සිකෝවේ රසායන විද්‍යා ගුරුවරයෙකු වන වෝල්ටර් වයිට් හට, තුන්වන අදියරේ (Stage III) පිළිකාවක් ඇති බව හඳුනා ගැනෙන අතර, ඔහුට තවදුරටත් ජීවත් විය හැක්කේ වසර දෙකක් පමණක් බව වෛද්‍ය අනාවැකිය මගින් පවසයි. මත්ද්‍රව්‍ය සහ අපරාධවලින් පිරුණු භයානක ලෝකයට පිවිසෙන ඔහු, කිසිවකට බිය නොවන ස්වභාවයකින් මෙන්ම, කෙසේ හෝ තම පවුලේ මූල්‍ය අනාගතය සුරක්ෂිත කර දීමේ දැඩි අධිෂ්ඨානයකින් ද යුතුව කටයුතු කරයි.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "name": "பிரேக்கிங் பேட்",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "TT",
+        "iso_639_1": "tt",
+        "name": "",
+        "english_name": "Tatar",
+        "data": {
+          "name": "Кыек юлдан",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "UG",
+        "iso_639_1": "ug",
+        "name": "",
+        "english_name": "Uighur",
+        "data": {
+          "name": "ئەشەددى ئەبلەق",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "PK",
+        "iso_639_1": "ur",
+        "name": "اردو",
+        "english_name": "Urdu",
+        "data": {
+          "name": "بریکنگ بیڈ",
+          "overview": "",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "BE",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "name": "",
+          "overview": "Walter White is scheikundeleraar. Op het moment dat zijn vrouw zwanger is van hun tweede kind, stort Walters wereld in. De dokter heeft namelijk vastgesteld dat hij terminaal ziek is. Walter heeft longkanker en lijkt niet lang meer te zullen leven. Om ervoor te zorgen dat zijn gezin na zijn dood niet in een financiële crisis belandt, besluit Walter over te schakelen naar een leven als crimineel. Met de hulp van Jesse Pinkman, een uitgevallen leerling die in zijn klas heeft gezeten, maakt en verkoopt hij de drug crystal meth.",
+          "homepage": "",
+          "tagline": ""
+        }
+      }
+    ]
+  }
+}
