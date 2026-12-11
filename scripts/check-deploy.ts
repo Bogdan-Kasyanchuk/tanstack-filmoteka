@@ -1,0 +1,112 @@
+// Перевірка задеплоєного сайту (задача 9.1 tmdb-data-layer).
+//
+//   node scripts/check-deploy.ts https://develop--<сайт>.netlify.app
+//   node --env-file=.env scripts/check-deploy.ts <url>   # + пошук самого ключа
+//
+// Перевіряє те, чого не бачать ні Vitest, ні e2e на моку: справжній TMDB
+// за ключем з Netlify, CDN-кеш відповіді й закритість від індексації.
+// Виконує всі перевірки й виходить з кодом 1, якщо хоч одна не пройшла.
+
+// Модуль без імпортів — `export {}` дозволяє top-level await.
+export {};
+
+type Check = {
+    name: string,
+    run: () => Promise<string | null>
+};
+
+const base = process.argv[ 2 ]?.replace(/\/+$/, '');
+
+if (!base) {
+    throw new Error('Usage: node scripts/check-deploy.ts <url>');
+}
+
+// Свіжий HTML на кожну перевірку, крім кешу: там важливий саме порядок двох запитів.
+async function get(path: string) {
+    const response = await fetch(`${ base }${ path }`, { redirect: 'follow' });
+
+    return { response, body: await response.text() };
+}
+
+const checks: Check[] = [
+    {
+        name: '/robots.txt closes the site',
+        run: async () => {
+            const { body } = await get('/robots.txt');
+
+            return /^Disallow:\s*\/\s*$/m.test(body) ? null : 'no "Disallow: /"';
+        }
+    },
+    {
+        name: '<title> of / is Filmoteka',
+        run: async () => {
+            const { body } = await get('/');
+            const title = /<title>([^<]*)<\/title>/.exec(body)?.[ 1 ];
+
+            return title === 'Filmoteka' ? null : `title is ${ JSON.stringify(title) }`;
+        }
+    },
+    {
+        name: '/ shows popular movies from TMDB',
+        run: async () => {
+            const { body } = await get('/');
+            const list = /data-testid="popular-movies"[^>]*>([\s\S]*?)<\/(?:ul|ol)>/.exec(body)?.[ 1 ];
+
+            if (list === undefined) {
+                return 'no data-testid="popular-movies" list';
+            }
+
+            return /<li[\s>]/.test(list) ? null : 'the list is empty';
+        }
+    },
+    {
+        // Netlify: `"Netlify Edge"; hit` або `"Netlify Durable"; hit`; промах — `fwd=miss`.
+        name: 'the second request of / is a CDN hit',
+        run: async () => {
+            await get('/');
+
+            const { response } = await get('/');
+            const status = response.headers.get('cache-status');
+
+            return status && /;\s*hit\b/i.test(status) ? null : `Cache-Status is ${ JSON.stringify(status) }`;
+        }
+    },
+    {
+        name: '/ does not leak the TMDB key',
+        run: async () => {
+            const { body } = await get('/');
+            const key = process.env.TMDB_API_KEY;
+
+            if (body.includes('api_key')) {
+                return 'the HTML contains "api_key"';
+            }
+
+            return key && body.includes(key) ? 'the HTML contains the TMDB key' : null;
+        }
+    }
+];
+
+/* eslint-disable no-console -- вивід скрипта */
+let failed = 0;
+
+for (const check of checks) {
+    let problem: string | null;
+
+    try {
+        problem = await check.run();
+    } catch (error) {
+        problem = error instanceof Error ? error.message : String(error);
+    }
+
+    if (problem) {
+        failed += 1;
+        console.log(`✗ ${ check.name }: ${ problem }`);
+    } else {
+        console.log(`✓ ${ check.name }`);
+    }
+}
+
+console.log(failed ? `\n${ failed } of ${ checks.length } checks failed for ${ base }` : `\nAll checks passed for ${ base }`);
+/* eslint-enable no-console */
+
+process.exitCode = failed ? 1 : 0;

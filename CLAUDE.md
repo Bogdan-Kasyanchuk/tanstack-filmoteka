@@ -21,13 +21,20 @@ yarn typecheck      # tsc --noEmit
 yarn test           # Vitest: *.test.ts — node, *.test.tsx — jsdom (test:watch — у режимі стеження)
 yarn test:e2e       # Playwright: chromium, webkit, mobile 390×844; сам піднімає yarn dev
 yarn specs:check    # звірка дельт специфікацій з головними (скіл specs-check); --verify перед архівом
+
+node --env-file=.env scripts/record-tmdb-fixtures.ts   # перезапис фікстур TMDB (потрібен ключ)
+node scripts/check-deploy.ts <url>                     # перевірка деплою: robots, title, дані, CDN-кеш, ключ
 ```
 
-e2e не потребує `.env`: `playwright.config.ts` передає dev-серверу тестові
-`APP_URL=http://localhost:3000` і `TMDB_API_KEY`. Але якщо `.env` є, плагін Start
+e2e не потребує `.env` і не ходить у справжній TMDB: `playwright.config.ts`
+піднімає мок TMDB на фікстурах (`tests/e2e/tmdb-mock/server.ts`, `:3101`) і
+передає dev-серверу тестові `APP_URL=http://localhost:3000`, `TMDB_API_KEY` і
+`TMDB_API_URL=http://localhost:3101/3`. Але якщо `.env` є, плагін Start
 `load-env` перезаписує ними тестові значення — тоді `APP_URL` у `.env` має бути
-`http://localhost:3000`, інакше впаде перевірка `og:image`. Якщо `yarn dev` уже
-запущений, Playwright бере його (`reuseExistingServer`) з його env.
+`http://localhost:3000`, інакше впаде перевірка `og:image`, а `TMDB_API_URL` у
+`.env` задавати не можна. **Якщо `yarn dev` уже запущений, Playwright бере його
+(`reuseExistingServer`) з його env — і дані йдуть зі справжнього TMDB, тож
+`data.spec.ts` може не збігтися з фікстурами. Для e2e з даними зупини свій dev.**
 
 ## Архітектура
 
@@ -38,13 +45,18 @@ e2e не потребує `.env`: `playwright.config.ts` передає dev-се
   robots `noindex, nofollow`, маніфест, іконки, CSS, `seo()`) і
   `shellComponent` (`<html>`, `<HeadContent />`, `<Scripts />`). `shellComponent`
   рендериться й на помилках/404 — усе, що має бути в кожному документі, живе тут.
+  Корінь — `createRootRouteWithContext<{ queryClient }>`: `getRouter()` створює
+  `QueryClient` на кожен запит і вмикає `setupRouterSsrQueryIntegration`
+  (дегідратація кешу в HTML).
 - **SEO** — `src/lib/seo.ts`: `seo({ appUrl?, title?, description?, image? })` →
-  масив `meta` (шаблон `Filmoteka | X`, OG, Twitter). Корінь передає `appUrl`,
+  масив `meta` (шаблон `X | Filmoteka`, OG, Twitter). Корінь передає `appUrl`,
   дочірні роути — лише `title`.
 - **`head()` ізоморфний** — при клієнтській навігації він виконується в
   браузері. Серверні значення (`APP_URL`) приходять у нього через
   `createServerFn` → `loader` → `head({ loaderData })`, а не читанням env.
-- **Env** — `src/env.server.ts` (zod): `TMDB_API_KEY`, `APP_URL`. Суфікс
+- **Env** — `src/env.server.ts` (zod): `TMDB_API_KEY`, `APP_URL`, необов'язковий
+  `TMDB_API_URL` (за замовчуванням `https://api.themoviedb.org/3`; лише для
+  моку в e2e — у `.env` і на Netlify не задавати). Суфікс
   `.server.ts` — захист: import protection Start не пускає такі файли в
   клієнтський бандл (build падає). `src/server.ts` імпортує env першим, а
   плагін у `vite.config.ts` перевіряє його на старті `yarn dev`.
@@ -62,7 +74,55 @@ e2e не потребує `.env`: `playwright.config.ts` передає dev-се
   `viteReact` → `babel` (React Compiler) → `netlify`. Емуляція edge-функцій
   Netlify вимкнена — вона валить dev (design.md зміни `bootstrap-project`, D10).
 - **Тести** — `tests/setup.ts`: jest-dom і MSW `setupServer` з
-  `onUnhandledFrame: 'error'` (жодних справжніх запитів з тестів).
+  `onUnhandledFrame: 'error'` (жодних справжніх запитів з тестів). TMDB за
+  замовчуванням відповідає фікстурами (`tests/msw/tmdb.ts`); тест перекриває
+  його через `server.use(...)` — спеціальний обробник ставити першим.
+  `vitest.config.ts` задає тестовий env (`test.env`).
+
+## Дані (TMDB)
+
+Шар даних — `src/tmdb/` (зміна `tmdb-data-layer`, вимоги — spec `tmdb-data`).
+Сторінки не ходять у TMDB самі: вони беруть `xQueryOptions(...)` і отримують
+готову view model.
+
+- **Розріз `x.ts` / `x.server.ts`** (домени: `lists`, `search`, `media`, `tv`,
+  `person`, `organization`):
+  - `x.ts` (ізоморфний, імпортують роути) — zod-схема входу, server fn
+    `createServerFn().validator(input).handler(({ data }) => loadX(data))`,
+    `xQueryOptions(input)`;
+  - `x.server.ts` — `loadX(input)`: `fetchTmdb` + схема + `ensurePageInRange`
+    для сторінок + `cacheFor(клас)`. Тип входу — `import type` з `x.ts`.
+- **Один `queryOptions` на операцію:** `queryKey: ['tmdb', '<операція>', input]`
+  (мова в `input`; у відгуків мови немає), `queryFn: ({ signal }) => getX({ data: input, signal })`,
+  `staleTime` з `FRESHNESS`. `loader` → `context.queryClient.ensureQueryData(opts)`,
+  компонент → `useSuspenseQuery(opts)` (приклад — `src/routes/index.tsx`).
+- **Ядро:** `fetch.server.ts` — `fetchTmdb(path, { schema, locale?, params? })`,
+  єдиний вихід у TMDB (таймаут 8 с, 404 → `notFound()`, інше → `TmdbError`, не
+  за схемою → 502); `input.ts` — `page`, `locale`, `id`, `seasonNumber`,
+  `MAX_PAGE`; `intl.server.ts` — назви країн і мов мовою сторінки.
+- **Схеми** — `src/tmdb/schemas/`: лише поля, які показуємо, `.transform()` у
+  camelCase view model; «невідомо» (`""`, `0`) → `null` через примітиви
+  (`text`, `date`, `positiveOrNull`, `score`). Типи — `z.output<…>`, ручних
+  типів немає. Ключ картки — `${media}-${id}`.
+- **Свіжість** — `freshness.ts`, одна таблиця для `staleTime` і CDN
+  (`cache.server.ts`, заголовок `Netlify-CDN-Cache-Control`; документ
+  кешується за найкоротшим класом):
+
+  | Клас | Операції | Клієнт | CDN `s-maxage` |
+  |---|---|---|---|
+  | `list` | списки, тренди, люди, hero | 1 год | 3600 |
+  | `details` | деталі, рекомендації, схожі, відгуки, сезон, епізод, людина, організація | 1 доба | 86400 |
+  | `search` | пошук, прев'ю | 5 хв | `no-store` |
+
+- **Додати операцію:** схема входу й server fn у `x.ts` → `loadX` у
+  `x.server.ts` → схема відповіді в `schemas/` → тест `x.test.ts` (MSW на
+  фікстурах, `vi.mock('./cache.server')`). Новий запит до TMDB — додай його в
+  `scripts/record-tmdb-fixtures.ts`, перезапиши фікстури й допиши схему в
+  `src/tmdb/schemas/fixtures.test.ts`.
+- **Фікстури** — `tests/fixtures/tmdb/*.json` + маніфест `index.json`,
+  `lookup.ts` зіставляє шлях, `language` і `append_to_response`. Ті самі
+  фікстури — для MSW у Vitest і для мока e2e. `fixtures.test.ts` ловить дрейф
+  TMDB після перезапису.
 
 ## Код
 
