@@ -10,7 +10,7 @@ type Options = {
 };
 
 export function seo({ appUrl, title, description, image }: Options): Meta[] {
-    const fullTitle = title ? `Filmoteka | ${ title }` : 'Filmoteka';
+    const fullTitle = title ? `${ title } | Filmoteka` : 'Filmoteka';
 
     const src = image ?? (appUrl ? '/og.png' : undefined);
 
