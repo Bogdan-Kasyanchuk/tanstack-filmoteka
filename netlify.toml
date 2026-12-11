@@ -1,0 +1,9 @@
+# Netlify (design.md, D10). Серверну функцію збирає @netlify/vite-plugin-tanstack-start.
+# TMDB_API_KEY і APP_URL — у налаштуваннях сайту (Site configuration → Environment variables).
+
+[build]
+    command = "yarn build"
+    publish = "dist/client"
+
+[build.environment]
+    NODE_VERSION = "24"

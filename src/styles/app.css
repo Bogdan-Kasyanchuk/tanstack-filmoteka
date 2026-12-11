@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/manrope';
+@import '@fontsource/fira-sans-extra-condensed/800.css';
+
+/*
+ * Тема «Projector light» (design.md, D5). Канвас 1796818515-05fd.
+ * Шкали, які дизайн задає сам, скинуто (`initial`), щоб класи читались
+ * як значення з дизайну: `text-14`, `rounded-12`, `bg-panel`.
+ */
+@theme {
+    --color-bg: #0b0b0f;
+    --color-surface: #14141b;
+    --color-panel: #16161d;
+    --color-raised: #1c1c25;
+    --color-text: #f4f4f6;
+    --color-muted: #9a9aa8;
+    --color-dim: #6b6b78;
+    --color-lamp: #f5b301;
+    --color-lamp-ink: #0b0b0f;
+    --color-beam: #ffe2a0;
+    --color-adult: #d6383e;
+
+    --font-sans: 'Manrope Variable', system-ui, sans-serif;
+    --font-display: 'Fira Sans Extra Condensed', 'Arial Narrow', sans-serif;
+
+    /* Розміри в rem (1rem = 16px), назва — пікселі з дизайну. */
+    --text-*: initial;
+    --text-10: 0.625rem;
+    --text-12: 0.75rem;
+    --text-14: 0.875rem;
+    --text-16: 1rem;
+    --text-20: 1.25rem;
+    --text-24: 1.5rem;
+    --text-32: 2rem;
+    --text-36: 2.25rem;
+    --text-44: 2.75rem;
+    --text-48: 3rem;
+    --text-56: 3.5rem;
+    --text-72: 4.5rem;
+    --text-88: 5.5rem;
+    --text-120: 7.5rem;
+
+    /* `rounded-full` — статична утиліта Tailwind, скидання її не зачіпає. */
+    --radius-*: initial;
+    --radius-8: 0.5rem;
+    --radius-12: 0.75rem;
+    --radius-16: 1rem;
+
+    /* Ті самі числа — у src/lib/breakpoints.ts; тест стежить, щоб не розійшлися. */
+    --breakpoint-*: initial;
+    --breakpoint-sm: 480px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1320px;
+    --breakpoint-xxl: 1440px;
+}
+
+@layer base {
+    :root {
+        color-scheme: dark;
+    }
+
+    body {
+        @apply bg-bg font-sans text-text antialiased;
+    }
+
+    :focus-visible {
+        @apply outline-2 outline-offset-2 outline-white;
+    }
+}
