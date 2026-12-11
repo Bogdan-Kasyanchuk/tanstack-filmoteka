@@ -213,7 +213,8 @@
   - `/` без ключа TMDB у тілі.
 
   Перевірка — на `http://localhost:3000` скрипт падає на `Cache-Status` (локально CDN немає) — очікувано червоний.
-- [ ] 9.2 👤 (обліковий запис) Сайт на Netlify, змінні, перший деплой — перенесено з `bootstrap-project`, 8.2. Перевірка — `node scripts/check-deploy.ts https://develop--<сайт>.netlify.app` зелений.
+- [x] 9.2 👤 (обліковий запис) Сайт на Netlify, змінні, перший деплой — перенесено з `bootstrap-project`, 8.2. Перевірка — `node scripts/check-deploy.ts https://develop--<сайт>.netlify.app` зелений.
+  - Зроблено 2026-12-11: сайт `tanstack-filmoteka`, production-гілка поки `develop` (у `main` ще немає коду), `APP_URL=https://tanstack-filmoteka.netlify.app`. `check-deploy` на цій адресі — 5/5, `Cache-Status: "Netlify Durable"; hit; ttl=3473`. Коли `main` отримає код — production на `main`, `develop` як branch deploy, `APP_URL` окремо для контексту Branch deploys.
   - Підказка 1: потрібні три речі:
     - сайт, прив'язаний до репозиторію (налаштування збірки вже в `netlify.toml`);
     - дві змінні оточення;
