@@ -79,7 +79,7 @@
 - `strategy: ['url', 'baseLocale']`;
 - вбудований URL-патерн (без `urlPatterns`);
 - `trailingSlash: 'never'`;
-- `outputStructure: 'message-modules'`;
+- `outputStructure: 'message-modules'`, а для dev-сервера — `'locale-modules'` (`vite.config.ts`);
 - `emitTsDeclarations: true`;
 - `outdir: './src/paraglide'`.
 
@@ -87,6 +87,8 @@
 - **`url` + `baseLocale`, без `cookie` і `preferredLanguage`** — паритет зі старим (`localeDetection: false`, `localeCookie: false`). Головне: без них middleware не додає `Vary: Cookie, Accept-Language`, тож CDN Netlify кешує документ за адресою (D10 `tmdb-data-layer`). Мова з `Accept-Language` дробила б кеш і давала б двом людям різні сторінки за однією адресою.
 - **`trailingSlash: 'never'`** — інакше `localizeHref('/', { locale: 'uk' })` дає `/uk/`. Те саме правило в TanStack Router за замовчуванням, тож обидві сторони згодні щодо канонічної адреси.
 - **`message-modules` + `emitTsDeclarations`** — файли на диску з `.d.ts`. `tsc --noEmit`, ESLint з type-checked правилами й Vitest бачать типізовані `m.*` без запущеного Vite. Вбудований у 3.x `virtual-modules` живе лише всередині Vite.
+- **`locale-modules` для `vite dev`** (рішення користувача 2026-12-14). З `message-modules` браузер у dev вантажив кожне повідомлення окремим модулем — 160 з 325 запитів на `/`. Тепер у dev 6 модулів Paraglide (173 запити). Збірка лишає модулі на повідомлення: бандлер вирізає невживані (клієнт — 3 файли, «Режисури» в ньому немає). Обидві розкладки — файли з `.d.ts`, тож tsc і ESLint їх бачать; яка саме розкладка зараз лежить у `src/paraglide`, залежить від того, хто компілював останнім (dev чи `yarn i18n:compile`), — на роботу це не впливає.
+  - WebKit у e2e на холодному dev-сервері пише в консоль «Importing a module script failed»: короткі тести закривають сторінку, поки клієнтські модулі ще трансформуються. З кількістю модулів це не пов'язано (з `locale-modules` так само), на теплому сервері — 0, тести зелені, production не зачеплено.
 - **3.5 замість 2.x з прикладу TanStack.** 3.0 ламає лише те, чого ми не вживаємо (`additionalFiles`, `experimentalMiddlewareLocaleSplitting`) і дефолти, які ми задаємо явно. Брати 2.x — одразу заплановане оновлення.
 
 Опції в одному місці — `paraglide.options.ts` у корені. Його імпортують:

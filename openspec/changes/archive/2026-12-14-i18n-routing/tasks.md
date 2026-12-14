@@ -137,7 +137,7 @@
         );
     }
     ```
-- [ ] 6.3 🤖 Рев'ю 6.2: коментарі по суті, правки — за погодженням. Перевірка — користувач підтвердив, що рев'ю закрите.
+- [x] 6.3 🤖 Рев'ю 6.2: коментарі по суті, правки — за погодженням. Перевірка — користувач підтвердив, що рев'ю закрите.
 
 ## 7. Документація й деплой
 
@@ -153,4 +153,4 @@
 
   Перевірка — `CLAUDE.md` і master plan описують фактичний стан; `yarn check` зелений.
 - [x] 7.2 🤖 `scripts/check-deploy.ts`: `/uk` має `lang="uk"`; `/en` з `Sec-Fetch-Dest: document` → 307 на `/` (D10). Перевірка — `node scripts/check-deploy.ts http://localhost:3000` при запущеному `yarn dev` проходить нові перевірки.
-- [ ] 7.3 🤖 Фінальна перевірка зміни: `yarn check`, `yarn build`, `yarn test:e2e` (зі зупиненим власним `yarn dev`), `yarn specs:check`. Після деплою — `node scripts/check-deploy.ts <preview-url>`. Перевірка — усі команди зелені, вивід додано до звіту apply.
+- [x] 7.3 🤖 Фінальна перевірка зміни: `yarn check`, `yarn build`, `yarn test:e2e` (зі зупиненим власним `yarn dev`), `yarn specs:check`. Після деплою — `node scripts/check-deploy.ts <preview-url>`. Перевірка — усі команди зелені, вивід додано до звіту apply.

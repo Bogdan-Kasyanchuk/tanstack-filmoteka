@@ -160,7 +160,9 @@ uk — `/uk/movies`; шляхи однакові.
   роути їх не передають у `seo()`.
 - **Згенероване:** `src/paraglide/` — поза git і ESLint. `yarn i18n:compile`
   (`scripts/compile-messages.ts`) — у `postinstall` і на початку `yarn check`;
-  під `yarn dev` і Vitest компілює плагін.
+  під `yarn dev` і Vitest компілює плагін. Розкладка: модуль на повідомлення
+  (збірка, tsc), а `yarn dev` — модуль на мову (`vite.config.ts`), щоб браузер
+  не вантажив кожне повідомлення окремо.
 - **Додати повідомлення:** ключ в **обидва** `messages/en.json` і
   `messages/uk.json` з тими самими параметрами → `yarn i18n:compile` (або
   dev/test перекомпілюють) → `m.key()`. Кількість — варіанти inlang
