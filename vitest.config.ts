@@ -1,14 +1,19 @@
+import { paraglideVitePlugin } from '@inlang/paraglide-js';
 import babel from '@rolldown/plugin-babel';
 import viteReact, { reactCompilerPreset } from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
 
+import { paraglideOptions } from './paraglide.options.ts';
+
 // Окремо від vite.config.ts: плагін Start у тестах не потрібен (design.md, D9).
 // Компілятор лишаємо, щоб компоненти в тестах поводились як у застосунку.
+// Paraglide — щоб правка messages/*.json перекомпілювала тести в режимі стеження.
 export default defineConfig({
     resolve: {
         tsconfigPaths: true
     },
     plugins: [
+        paraglideVitePlugin(paraglideOptions),
         viteReact(),
         babel({
             presets: [

@@ -24,6 +24,7 @@
     "devDependencies": {
         "@babel/core": "^8.1.5",
         "@eslint/js": "^9",
+        "@inlang/paraglide-js": "3.5.1",
         "@netlify/vite-plugin-tanstack-start": "^1.4.0",
         "@playwright/test": "^1.65.2",
         "@rolldown/plugin-babel": "^0.3.2",
@@ -58,11 +59,13 @@
         "dev": "vite dev --port 3000",
         "build": "vite build",
         "preview": "vite preview",
+        "i18n:compile": "node scripts/compile-messages.ts",
+        "postinstall": "yarn i18n:compile",
         "typecheck": "tsc --noEmit",
         "test": "vitest run",
         "test:watch": "vitest",
         "test:e2e": "playwright test",
-        "check": "yarn lint && yarn typecheck && yarn test",
+        "check": "yarn i18n:compile && yarn lint && yarn typecheck && yarn test",
         "lint": "eslint",
         "lint:fix": "eslint --fix",
         "specs:check": "node scripts/checkSpecsMerge.ts"

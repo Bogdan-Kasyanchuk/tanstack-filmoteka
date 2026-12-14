@@ -87,4 +87,29 @@ describe('seo', () => {
         expect(tagOf(meta, 'description')).toBeUndefined();
         expect(tagOf(meta, 'og:description')).toBeUndefined();
     });
+
+    test('og:url is the absolute public address, with the language prefix and search', () => {
+        expect(contentOf(seo({ appUrl, url: '/uk?page=2' }), 'og:url')).toBe('https://filmoteka.test/uk?page=2');
+    });
+
+    test('og:url of the English home page keeps the root slash', () => {
+        expect(contentOf(seo({ appUrl, url: '/' }), 'og:url')).toBe('https://filmoteka.test/');
+    });
+
+    test('no og:url without a url, so a child route does not add a second one', () => {
+        expect(tagOf(seo({ appUrl }), 'og:url')).toBeUndefined();
+    });
+
+    test('no og:url without appUrl: a relative address is useless in a preview', () => {
+        expect(tagOf(seo({ url: '/uk' }), 'og:url')).toBeUndefined();
+    });
+
+    test('og:locale follows the page language', () => {
+        expect(contentOf(seo({ appUrl, locale: 'en' }), 'og:locale')).toBe('en_US');
+        expect(contentOf(seo({ appUrl, locale: 'uk' }), 'og:locale')).toBe('uk_UA');
+    });
+
+    test('no og:locale without a locale', () => {
+        expect(tagOf(seo({ appUrl }), 'og:locale')).toBeUndefined();
+    });
 });

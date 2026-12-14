@@ -437,6 +437,7 @@ const eslintConfig = defineConfig([
 
     globalIgnores([
         'src/routeTree.gen.ts',
+        'src/paraglide/**',
         'dist/**',
         '.netlify/**',
         '.claude/**',

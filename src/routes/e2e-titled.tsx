@@ -1,12 +1,20 @@
-import { createFileRoute } from '@tanstack/react-router';
+import { Link, createFileRoute } from '@tanstack/react-router';
 
 import { seo } from '@/lib/seo';
 
+// Тестовий роут для e2e: власний title (document.spec.ts) і внутрішнє
+// посилання — для префікса мови в `<Link>` і `og:url` після клієнтської
+// навігації (i18n.spec.ts).
 export const Route = createFileRoute('/e2e-titled')({
     head: () => ({ meta: seo({ title: 'Movies' }) }),
     component: RouteComponent
 });
 
 function RouteComponent() {
-    return <div>Hello e2e-titled</div>;
+    return (
+        <div>
+            <p>Hello e2e-titled</p>
+            <Link to="/">Home</Link>
+        </div>
+    );
 }

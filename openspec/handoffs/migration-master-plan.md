@@ -50,7 +50,7 @@
    - 👤 (обліковий запис) Сайт на Netlify, `TMDB_API_KEY` і `APP_URL`, перший preview-деплой (перенесено з `bootstrap-project`, 8.2); перевірка — `robots.txt` дає `Disallow: /`, `<title>` на `/` — `Filmoteka`, на preview працює хоча б один запит до TMDB.
 3. **`i18n-routing`** — Paraglide, `rewrite` роутера, перенесення 151 повідомлення, Intl-хелпери, `useTmdbLabels`.
    - 👤 Перемикач мови.
-   - `og:url` (паритет зі старим `generateMetaTags.ts`: `getPathname({ locale, href })`) — публічна адреса з префіксом мови після `rewrite`; у `bootstrap-project` свідомо не робили, бо дочірні `head()` не мають `appUrl`, а кореневий `og:url` = головна на всіх сторінках.
+   - ✅ (2026-12-14) `og:url` (паритет зі старим `generateMetaTags.ts`: `getPathname({ locale, href })`) — публічна адреса з префіксом мови після `rewrite`; у `bootstrap-project` свідомо не робили, бо дочірні `head()` не мають `appUrl`, а кореневий `og:url` = головна на всіх сторінках.
 4. **`app-shell-design-system`** — хедер, меню, таб-бар, футер, `ProgressBar`, примітиви UI kit, `TmdbImage`, картки, сторінки 404/Error/Loading.
    - 👤 Pagination.
 
@@ -149,8 +149,8 @@
 | # | Баг | Де | Зміна |
 |---|---|---|---|
 | 6.1 | ✔M uk-сторінки без Overview/Biography: TMDB віддає `""` без uk-перекладу, fallback на en немає | `MovieDetails`, `TVShowDetails`, `CurrentSeason`, `PersonDetails`, `EpisodeCard` | 2 ✅ (2026-12-11) |
-| 6.2 | ✔M Мови, країни, посади crew англійською в uk; movie і TV показують spoken languages по-різному | `transformData.ts:91-93,165-167`, `MovieDetails.tsx:208`, `TVShowDetails.tsx:213` | 2 ✅ дані: `Intl.DisplayNames` (2026-12-11), 3 |
-| 6.3 | ✔L Глобальні 404 і error — тільки англійською, `lang="en"` | `app/global-not-found.tsx`, `app/global-error.tsx` | 3, 4 |
+| 6.2 | ✔M Мови, країни, посади crew англійською в uk; movie і TV показують spoken languages по-різному | `transformData.ts:91-93,165-167`, `MovieDetails.tsx:208`, `TVShowDetails.tsx:213` | 2 ✅ дані: `Intl.DisplayNames` (2026-12-11), 3 ✅ відділи crew, типи шоу, епізодів і відео — `src/lib/tmdbLabels.ts` (2026-12-14); посади crew (`job`) свідомо англійською — `i18n-routing` design.md, Non-Goals |
+| 6.3 | ✔L Глобальні 404 і error — тільки англійською, `lang="en"` | `app/global-not-found.tsx`, `app/global-error.tsx` | 3 ✅ `lang` документа, зокрема 404 і помилки (2026-12-14), 4 — перекладений текст сторінок |
 | 6.4 | ?L `airing_today`/`now_playing`/`upcoming` без `timezone`/`region` (дефолт America/New_York) | `services/tmdb/*` | 2 ✅ (2026-12-11): TV-списки з `timezone=Europe/Kyiv`; `region` не задаємо — з `region=UA` `now_playing` дає 47 фільмів, `upcoming` — 10, тож лишаємо світовий список, як у старому |
 
 ### 7. Проксі
@@ -171,7 +171,7 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 9.1 | ✔M Перемикач мови: `aria-label` перекриває видимий текст, показує поточну мову, а не цільову | `Header/components/SwitchLocale.tsx:24-34` | 3 |
+| 9.1 | ✔M Перемикач мови: `aria-label` перекриває видимий текст, показує поточну мову, а не цільову | `Header/components/SwitchLocale.tsx:24-34` | 3 ✅ (2026-12-14): посилання з видимою цільовою мовою, ім'я «UK — Українська», `hreflang`/`lang`; канвас оновлено; компонент — 👤 `LocaleSwitcher.tsx` |
 | 9.2 | ✔L–M Поле пошуку в хедері без видимого фокусу (`outline: none`) | `styles/parts/header/navigation.css:41` | 4, 19 |
 | 9.3 | ✔L Голі числа popularity, `alt` бекдропа дублює назву, підписи соцмереж — сирі ключі | `PersonCard`, `CastCard`, `MovieDetails.tsx:42`, `SocialLinks.tsx:18` | 4, 19 |
 

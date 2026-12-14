@@ -15,12 +15,13 @@ TanStack Start + Tailwind v4 + React Three Fiber. Проект водночас 
 yarn dev            # dev-сервер на :3000 (SSR, емуляція Netlify); потрібен .env — див. .env.example
 yarn build          # продакшн-збірка: dist/client + функція в .netlify/v1/functions
 yarn preview        # перегляд збірки
-yarn check          # lint + typecheck + test — критерій готовності зміни
+yarn check          # i18n:compile + lint + typecheck + test — критерій готовності зміни
 yarn lint           # ESLint 9 flat (lint:fix — з автоправками)
 yarn typecheck      # tsc --noEmit
 yarn test           # Vitest: *.test.ts — node, *.test.tsx — jsdom (test:watch — у режимі стеження)
 yarn test:e2e       # Playwright: chromium, webkit, mobile 390×844; сам піднімає yarn dev
 yarn specs:check    # звірка дельт специфікацій з головними (скіл specs-check); --verify перед архівом
+yarn i18n:compile   # компіляція messages/*.json у src/paraglide (сам іде в postinstall і check)
 
 node --env-file=.env scripts/record-tmdb-fixtures.ts   # перезапис фікстур TMDB (потрібен ключ)
 node scripts/check-deploy.ts <url>                     # перевірка деплою: robots, title, дані, CDN-кеш, ключ
@@ -70,8 +71,8 @@ e2e не потребує `.env` і не ходить у справжній TMDB
 - **`src/lib/breakpoints.ts`** — ті самі числа для `sizes`/`matchMedia`;
   **`src/lib/cn.ts`** — `clsx` + `tailwind-merge`, навчений власних шкал. Обидва
   мають тести, що звіряють їх з `app.css`: додав токен у CSS — онови й тут.
-- **Vite-плагіни** (порядок важливий): `tailwindcss` → `tanstackStart` →
-  `viteReact` → `babel` (React Compiler) → `netlify`. Емуляція edge-функцій
+- **Vite-плагіни** (порядок важливий): `tailwindcss` → `paraglideVitePlugin` →
+  `tanstackStart` → `viteReact` → `babel` (React Compiler) → `netlify`. Емуляція edge-функцій
   Netlify вимкнена — вона валить dev (design.md зміни `bootstrap-project`, D10).
 - **Тести** — `tests/setup.ts`: jest-dom і MSW `setupServer` з
   `onUnhandledFrame: 'error'` (жодних справжніх запитів з тестів). TMDB за
@@ -123,6 +124,51 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   `lookup.ts` зіставляє шлях, `language` і `append_to_response`. Ті самі
   фікстури — для MSW у Vitest і для мока e2e. `fixtures.test.ts` ловить дрейф
   TMDB після перезапису.
+
+## Мова (Paraglide)
+
+Зміна `i18n-routing`, вимоги — spec `i18n`. en — без префікса (`/movies`),
+uk — `/uk/movies`; шляхи однакові.
+
+- **Мова лише з URL.** Стратегія `['url', 'baseLocale']` (`paraglide.options.ts`)
+  — без cookie й `Accept-Language`, тож middleware не ставить `Vary`, і CDN
+  кешує документ за адресою. Не додавати інших стратегій.
+- **Межа:** `src/server.ts` — `paraglideMiddleware` (307 з неканонічних адрес
+  `/en/x`, `/UK/x`, `/uk/` для `Sec-Fetch-Dest: document`; мова запиту в
+  AsyncLocalStorage); `src/lib/localeRewrite.ts` — `rewrite` роутера: роути
+  канонічні, без `$locale`, а `<Link to="/movies">` на uk-сторінці сам дає
+  `/uk/movies`. Хендлеру йде оригінальний `request`.
+- **`getLocale()`** (`@/paraglide/runtime`) — лише в момент виклику: у `loader`,
+  компоненті, `head()`. **Ніколи на рівні модуля** — на сервері модуль один на
+  всі запити, і мова першого запиту «замерзла» б для всіх (приклад фабрики —
+  `popularMovies()` у `src/routes/index.tsx`).
+- **Server fn отримують мову входом**, а не з контексту: клієнт кличе їх на
+  `/_serverFn/...` без префікса, тож `getLocale()` у handler'і дає `en`.
+  `x.server.ts` ніколи не кличе `getLocale()`.
+- **Тексти** — `m.<ключ>()` з `@/paraglide/messages`, без провайдера й хуків;
+  іншою мовою — `m.x({}, { locale: 'uk' })`. Ключі `snake_case` з префіксом
+  області: `nav_`, `page_`, `section_`, `field_`, `filter_`, `action_`,
+  `a11y_`, `media_`, `label_`, `placeholder_`, `status_`, `count_` (плюрали),
+  `department_`, `show_type_`, `episode_type_`, `video_type_` (підписи TMDB).
+- **Форматування** — `src/lib/format.ts`: `formatDate`, `formatYear`,
+  `formatDateTime` (`Europe/Kyiv`), `formatRuntime`, `formatMoney` (USD без
+  копійок), `formatNumber`, `formatScore`; `null` → `null`. Власного `Intl` чи
+  `toLocaleString` у компонентах не писати — сервер і браузер мусять дати той
+  самий рядок. **Підписи TMDB** (відділ, тип шоу, епізоду, відео) —
+  `src/lib/tmdbLabels.ts`; невідоме значення — як є.
+- **`og:url` і `og:locale`** задає лише корінь (`head({ matches })`); дочірні
+  роути їх не передають у `seo()`.
+- **Згенероване:** `src/paraglide/` — поза git і ESLint. `yarn i18n:compile`
+  (`scripts/compile-messages.ts`) — у `postinstall` і на початку `yarn check`;
+  під `yarn dev` і Vitest компілює плагін.
+- **Додати повідомлення:** ключ в **обидва** `messages/en.json` і
+  `messages/uk.json` з тими самими параметрами → `yarn i18n:compile` (або
+  dev/test перекомпілюють) → `m.key()`. Кількість — варіанти inlang
+  (`count_votes` — зразок): в uk усі форми `one/few/many/other`, число
+  форматується всередині (`{countText}`). `src/lib/messages.test.ts` ловить
+  розбіжність ключів, параметрів і форм плюрала.
+- **Тести:** у node-тестах мову передають явно; компоненту з роутером і мовою —
+  `renderAtUrl(ui, url)` з `tests/unit/router.tsx`.
 
 ## Код
 

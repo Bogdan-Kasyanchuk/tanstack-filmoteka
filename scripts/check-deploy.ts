@@ -72,6 +72,38 @@ const checks: Check[] = [
         }
     },
     {
+        // Мова з URL (i18n-routing, D8): документ /uk — українською.
+        name: '/uk is a Ukrainian document',
+        run: async () => {
+            const { response, body } = await get('/uk');
+            const lang = /<html[^>]*\slang="([^"]*)"/.exec(body)?.[ 1 ];
+
+            if (response.status !== 200) {
+                return `status ${ response.status }`;
+            }
+
+            return lang === 'uk' ? null : `lang is ${ JSON.stringify(lang) }`;
+        }
+    },
+    {
+        // Канонізація (i18n-routing, D3): лише для запиту документа, тож
+        // заголовок як у браузерної навігації, а редирект не виконуємо.
+        name: '/en redirects to / for a document request',
+        run: async () => {
+            const response = await fetch(`${ base }/en`, {
+                redirect: 'manual',
+                headers: { 'Sec-Fetch-Dest': 'document' }
+            });
+            const location = response.headers.get('location');
+
+            if (response.status !== 307) {
+                return `status ${ response.status }`;
+            }
+
+            return location && new URL(location, base).pathname === '/' ? null : `Location is ${ JSON.stringify(location) }`;
+        }
+    },
+    {
         name: '/ does not leak the TMDB key',
         run: async () => {
             const { body } = await get('/');

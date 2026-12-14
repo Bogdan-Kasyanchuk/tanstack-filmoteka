@@ -2,6 +2,8 @@ import { QueryClient } from '@tanstack/react-query';
 import { createRouter, isNotFound } from '@tanstack/react-router';
 import { setupRouterSsrQueryIntegration } from '@tanstack/react-router-ssr-query';
 
+import { localeRewrite } from '@/lib/localeRewrite';
+
 import { routeTree } from './routeTree.gen';
 
 // Функція, а не модульний синглтон: на сервері роутер створюється заново
@@ -23,7 +25,9 @@ export function getRouter() {
         routeTree,
         context: { queryClient },
         scrollRestoration: true,
-        defaultPreload: 'intent'
+        defaultPreload: 'intent',
+        // Мовний префікс знімається й додається тут (i18n-routing, D2).
+        rewrite: localeRewrite
     });
 
     // Кеш, наповнений у loader'ах на сервері, дегідратується в HTML і

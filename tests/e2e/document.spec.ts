@@ -152,7 +152,8 @@ test.describe('theme and self-hosted fonts', () => {
         // «Rendered Fonts» доступні лише через Chrome DevTools Protocol.
         test.skip(browserName !== 'chromium', 'CDP-only check');
 
-        await page.goto('/', { waitUntil: 'networkidle' });
+        // Кирилиця — на українській сторінці: англійська від i18n-routing її не має.
+        await page.goto('/uk', { waitUntil: 'networkidle' });
         await page.evaluate(() => document.fonts.ready);
 
         const cdp = await page.context().newCDPSession(page);
@@ -170,7 +171,7 @@ test.describe('theme and self-hosted fonts', () => {
         }
 
         const heading = await renderedFonts('h1');
-        const paragraph = await renderedFonts('p:last-of-type');
+        const paragraph = await renderedFonts('p');
 
         expect(heading.every(font => font.isCustomFont && font.familyName.startsWith('Fira Sans Extra Condensed'))).toBe(true);
         expect(paragraph.every(font => font.isCustomFont && font.familyName.startsWith('Manrope'))).toBe(true);
