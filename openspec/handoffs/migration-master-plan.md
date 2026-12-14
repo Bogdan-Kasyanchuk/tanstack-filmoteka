@@ -41,6 +41,11 @@
 
 Кожна зміна проходить цикл: `/opsx:propose` → рев'ю → `/opsx:apply` → `yarn check` зелений → `/opsx:archive`. Між змінами — коміт.
 
+**Кожна зміна — у своїй вітці.**
+- Вітку створюють від `develop` перед `/opsx:propose`. Назва вітки — назва зміни: `app-shell-design-system`.
+- У вітці живе весь цикл: пропозиція, реалізація, архів.
+- Зміна потрапляє в `develop` через PR. Наступна зміна починається з оновленого `develop` після злиття.
+
 ### Фаза A — фундамент
 
 1. **`bootstrap-project`** — scaffold Start, TS strict, ESLint 9 flat, Tailwind v4 + `@theme` Projector light, шрифти, Vitest/RTL/MSW, Playwright, Netlify, env, CLAUDE.md, скіли `specs-check` + `tailwind-format` зі скриптами.
