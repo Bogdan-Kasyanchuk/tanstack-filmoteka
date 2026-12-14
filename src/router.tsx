@@ -2,6 +2,9 @@ import { QueryClient } from '@tanstack/react-query';
 import { createRouter, isNotFound } from '@tanstack/react-router';
 import { setupRouterSsrQueryIntegration } from '@tanstack/react-router-ssr-query';
 
+import ErrorPage from '@/components/shell/ErrorPage';
+import NotFoundPage from '@/components/shell/NotFoundPage';
+import PendingPage from '@/components/shell/PendingPage';
 import { localeRewrite } from '@/lib/localeRewrite';
 
 import { routeTree } from './routeTree.gen';
@@ -27,7 +30,13 @@ export function getRouter() {
         scrollRestoration: true,
         defaultPreload: 'intent',
         // Мовний префікс знімається й додається тут (i18n-routing, D2).
-        rewrite: localeRewrite
+        rewrite: localeRewrite,
+        // Сторінки станів для будь-якого роуту без коду в ньому
+        // (app-shell-design-system, D5): `notFound()` з даних, збій і перехід,
+        // довший за `defaultPendingMs` (1 с; мінімум показу — 500 мс).
+        defaultNotFoundComponent: NotFoundPage,
+        defaultErrorComponent: ErrorPage,
+        defaultPendingComponent: PendingPage
     });
 
     // Кеш, наповнений у loader'ах на сервері, дегідратується в HTML і

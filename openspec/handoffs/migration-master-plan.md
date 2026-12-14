@@ -41,6 +41,11 @@
 
 Кожна зміна проходить цикл: `/opsx:propose` → рев'ю → `/opsx:apply` → `yarn check` зелений → `/opsx:archive`. Між змінами — коміт.
 
+**Кожна зміна — у своїй вітці.**
+- Вітку створюють від `develop` перед `/opsx:propose`. Назва вітки — назва зміни: `app-shell-design-system`.
+- У вітці живе весь цикл: пропозиція, реалізація, архів.
+- Зміна потрапляє в `develop` через PR. Наступна зміна починається з оновленого `develop` після злиття.
+
 ### Фаза A — фундамент
 
 1. **`bootstrap-project`** — scaffold Start, TS strict, ESLint 9 flat, Tailwind v4 + `@theme` Projector light, шрифти, Vitest/RTL/MSW, Playwright, Netlify, env, CLAUDE.md, скіли `specs-check` + `tailwind-format` зі скриптами.
@@ -103,9 +108,9 @@
 | # | Баг | Де | Зміна |
 |---|---|---|---|
 | 1.1 | ✔H `?type=` не валідується: `/movies?type=550` → 500 (деталі фільму замість списку), `?type=550/similar` показує similar як «Movies»; на TV `?type=1399/season/1` ще й колізія query key із сезоном; `generateMetadata` підписує невідомий type як «Upcoming»/«Top rated» | `app/[locale]/movies/[[...page]]/page.tsx:68,82`, TV — те саме | 5 |
-| 1.2 | ✔H Page 1 має дві адреси (`/movies` і `/movies/page/1`); пагінація, фільтри й пошук пушать `/page/1` | `components/app/Pagination/Pagination.tsx:22-26`, усі `Filter.tsx`, `Search.tsx:35` | 4, 5 |
+| 1.2 | ✔H Page 1 має дві адреси (`/movies` і `/movies/page/1`); пагінація, фільтри й пошук пушать `/page/1` | `components/app/Pagination/Pagination.tsx:22-26`, усі `Filter.tsx`, `Search.tsx:35` | 4 ✅ (2026-12-14): `Pagination` — page 1 без `page`, решта search params незмінні; 5 — фільтри й пошук |
 | 1.3 | ✔L Пошук за межами сторінок показує «No results» замість 404 і без пагінації назад | `search/[[...page]]/page.tsx` | 11 |
-| 1.4 | ✔M Пункт меню на поточній сторінці disabled лише в uk (порівняння з `/${locale}${href}`): на `/uk/movies?type=top_rated` не скинути фільтр | `Header/components/Navigation/Navigation.tsx:110` | 4 |
+| 1.4 | ✔M Пункт меню на поточній сторінці disabled лише в uk (порівняння з `/${locale}${href}`): на `/uk/movies?type=top_rated` не скинути фільтр | `Header/components/Navigation/Navigation.tsx:110` | 4 ✅ (2026-12-14): `<Link activeOptions>` дає `aria-current` в обох мовах, поточний пункт лишається посиланням — скидає фільтр |
 | 1.5 | ✔L Метадані списків однакові для всіх сторінок і type | усі `generateMetadata` списків | 5 |
 
 ### 2. Пошук
@@ -131,8 +136,8 @@
 | # | Баг | Де | Зміна |
 |---|---|---|---|
 | 4.1 | ✔M Помилка «Load more» ховає всю вже завантажену секцію | `Recommendations.tsx:52`, `Reviews/Reviews.tsx:50` | 7 |
-| 4.2 | ?M «Try again» не перезапитує серверні дані (лише `reset()`) | `app/[locale]/error.tsx:30-33` | 4 |
-| 4.3 | ✔L Клієнтський 404 показує сторінку помилки замість not-found | `movies/[id]/components/Content.tsx:37-38` та ін. | 4 |
+| 4.2 | ?M «Try again» не перезапитує серверні дані (лише `reset()`) | `app/[locale]/error.tsx:30-33` | 4 ✅ (2026-12-14): «Try again» — `router.invalidate()` + скидання межі Query, перезапит перевірено e2e |
+| 4.3 | ✔L Клієнтський 404 показує сторінку помилки замість not-found | `movies/[id]/components/Content.tsx:37-38` та ін. | 4 ✅ (2026-12-14): `notFound()` з server fn доходить до `defaultNotFoundComponent` і при клієнтському переході (e2e `/e2e-missing`) |
 
 ### 5. Відображення даних
 
@@ -150,7 +155,7 @@
 |---|---|---|---|
 | 6.1 | ✔M uk-сторінки без Overview/Biography: TMDB віддає `""` без uk-перекладу, fallback на en немає | `MovieDetails`, `TVShowDetails`, `CurrentSeason`, `PersonDetails`, `EpisodeCard` | 2 ✅ (2026-12-11) |
 | 6.2 | ✔M Мови, країни, посади crew англійською в uk; movie і TV показують spoken languages по-різному | `transformData.ts:91-93,165-167`, `MovieDetails.tsx:208`, `TVShowDetails.tsx:213` | 2 ✅ дані: `Intl.DisplayNames` (2026-12-11), 3 ✅ відділи crew, типи шоу, епізодів і відео — `src/lib/tmdbLabels.ts` (2026-12-14); посади crew (`job`) свідомо англійською — `i18n-routing` design.md, Non-Goals |
-| 6.3 | ✔L Глобальні 404 і error — тільки англійською, `lang="en"` | `app/global-not-found.tsx`, `app/global-error.tsx` | 3 ✅ `lang` документа, зокрема 404 і помилки (2026-12-14), 4 — перекладений текст сторінок |
+| 6.3 | ✔L Глобальні 404 і error — тільки англійською, `lang="en"` | `app/global-not-found.tsx`, `app/global-error.tsx` | 3 ✅ `lang` документа, зокрема 404 і помилки (2026-12-14), 4 ✅ тексти 404 і помилки через `m.*` (2026-12-14) |
 | 6.4 | ?L `airing_today`/`now_playing`/`upcoming` без `timezone`/`region` (дефолт America/New_York) | `services/tmdb/*` | 2 ✅ (2026-12-11): TV-списки з `timezone=Europe/Kyiv`; `region` не задаємо — з `region=UA` `now_playing` дає 47 фільмів, `upcoming` — 10, тож лишаємо світовий список, як у старому |
 
 ### 7. Проксі
@@ -165,15 +170,15 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 8.1 | ?L Один список ширин для всіх типів картинок (у постерів немає w300/w1280, у бекдропів — w154/185/342/500); > 1280 → `original` | `services/tmdb/imageLoader.ts:10` | 4 |
+| 8.1 | ?L Один список ширин для всіх типів картинок (у постерів немає w300/w1280, у бекдропів — w154/185/342/500); > 1280 → `original` | `services/tmdb/imageLoader.ts:10` | 4 ✅ (2026-12-14): ширини на тип (`src/lib/tmdbImage.ts`), без `original` |
 
 ### 9. Доступність
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
 | 9.1 | ✔M Перемикач мови: `aria-label` перекриває видимий текст, показує поточну мову, а не цільову | `Header/components/SwitchLocale.tsx:24-34` | 3 ✅ (2026-12-14): посилання з видимою цільовою мовою, ім'я «UK — Українська», `hreflang`/`lang`; канвас оновлено; компонент — 👤 `LocaleSwitcher.tsx` |
-| 9.2 | ✔L–M Поле пошуку в хедері без видимого фокусу (`outline: none`) | `styles/parts/header/navigation.css:41` | 4, 19 |
-| 9.3 | ✔L Голі числа popularity, `alt` бекдропа дублює назву, підписи соцмереж — сирі ключі | `PersonCard`, `CastCard`, `MovieDetails.tsx:42`, `SocialLinks.tsx:18` | 4, 19 |
+| 9.2 | ✔L–M Поле пошуку в хедері без видимого фокусу (`outline: none`) | `styles/parts/header/navigation.css:41` | 4 ✅ (2026-12-14): у хедері іконка пошуку з видимим фокусом замість поля, 19 — фокус поля на сторінці пошуку |
+| 9.3 | ✔L Голі числа popularity, `alt` бекдропа дублює назву, підписи соцмереж — сирі ключі | `PersonCard`, `CastCard`, `MovieDetails.tsx:42`, `SocialLinks.tsx:18` | 4 ✅ (2026-12-14): картки без popularity, `alt=""` у постерів (назва вже в тексті посилання), 19 — підписи соцмереж |
 
 ### 10. Мертвий код
 
@@ -191,16 +196,16 @@
 | O6 | Home і `/trending/day` p1 — різні ключі; reviews з locale в ключі | дубль кешу | одна фабрика на ендпоінт | 2 ✅ (2026-12-11) |
 | O7 | ~15 ручних пар key+fn між `page.tsx` і `Content.tsx`; `PrefetchSuspense`, `withNotFound`, boilerplate | **висока** для підтримки | `queryOptions` + loader + `useSuspenseQuery` | 2, 5 |
 | O8 | Проксі + allow-list шляхів + allow-list параметрів — три джерела правди | **висока** | `createServerFn` | 2 ✅ (2026-12-11) |
-| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending/$time`, `SearchParamTabs`, `MultiCard` | 4, 5, 7, 8 |
+| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending/$time`, `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5, 7, 8 |
 | O10 | YouTube-iframe на кожне відео | **висока** | фасад | 7 |
-| O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 |
-| O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 |
-| O13 | Плейсхолдер data-URI в `style` кожної картки, імпорт із `next/dist/...` | низька | CSS-фон обгортки | 4 |
-| O14 | Власний `NavigationProgress` з подіями | середня | `useRouterState` | 4 |
+| O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки |
+| O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver` |
+| O13 | Плейсхолдер data-URI в `style` кожної картки, імпорт із `next/dist/...` | низька | CSS-фон обгортки | 4 ✅ (2026-12-14): плейсхолдер — фон обгортки постера |
+| O14 | Власний `NavigationProgress` з подіями | середня | `useRouterState` | 4 ✅ (2026-12-14): `ProgressBar` на `useRouterState` |
 | O15 | `staleTime: Infinity` vs revalidate vs `Cache-Control` max-age 60; `gcTime` 5 хв | середня | одна таблиця | 2 ✅ (2026-12-11) |
 | O16 | Timeline рендерить 500+ карток | середня | ліміт + `content-visibility: auto` | 10 |
 | O17 | `shemas.ts` бреше про nullable; `as`/`any`; ручний `types.ts` | середня | zod + `z.output` | 2 ✅ (2026-12-11) |
-| O18 | Брейкпоінти в трьох місцях; CSS movie/TV продубльовано; PostCSS-тулчейн з insiders-пакетом | середня | `@theme` + TS-константи; `@tailwindcss/vite` | 1, 4 |
+| O18 | Брейкпоінти в трьох місцях; CSS movie/TV продубльовано; PostCSS-тулчейн з insiders-пакетом | середня | `@theme` + TS-константи; `@tailwindcss/vite` | 1, 4 ✅ (2026-12-14): `@theme` + `src/lib/breakpoints.ts`, спільні картки для movie і TV |
 | O19 | ESLint 8 legacy; немає тестів; немає валідації env | низька | ESLint 9 flat, `yarn check`, zod-env | 1 |
 
 ## Правки дизайну, врахувані в плані

@@ -88,7 +88,8 @@ test.describe('language comes only from the URL', () => {
     });
 
     test('a previous visit in Ukrainian does not stick', async ({ page }) => {
-        await page.goto('/uk');
+        // Після гідратації: див. коментар до «language switcher» нижче.
+        await page.goto('/uk', { waitUntil: 'networkidle' });
         await page.goto('/');
 
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
@@ -117,14 +118,14 @@ test.describe('links stay in the current language', () => {
     test('internal link on an English page has no prefix', async ({ page }) => {
         await page.goto('/e2e-titled');
 
-        await expect(page.getByRole('link', { name: 'Home' })).toHaveAttribute('href', '/');
+        await expect(page.getByRole('main').getByRole('link', { name: 'Home' })).toHaveAttribute('href', '/');
     });
 
     test('internal link on a Ukrainian page keeps /uk, navigation is client-side', async ({ page }) => {
         // Після гідратації: до неї клік — звичайний перехід браузера.
         await page.goto('/uk/e2e-titled', { waitUntil: 'networkidle' });
 
-        const link = page.getByRole('link', { name: 'Home' });
+        const link = page.getByRole('main').getByRole('link', { name: 'Home' });
 
         await expect(link).toHaveAttribute('href', '/uk');
 
@@ -163,7 +164,7 @@ test.describe('link preview: og:url and og:locale', () => {
 
         await expect(meta(page, 'property="og:url"')).toHaveAttribute('content', `${ baseURL }/uk/e2e-titled`);
 
-        await page.getByRole('link', { name: 'Home' }).click();
+        await page.getByRole('main').getByRole('link', { name: 'Home' }).click();
         await expect(page).toHaveURL(/\/uk$/);
 
         await expect(meta(page, 'property="og:url"')).toHaveCount(1);
@@ -194,10 +195,16 @@ test.describe('no hydration mismatch', () => {
 });
 
 // Задача 6.1: перемикач мови (Requirement Language switcher). Посилання на
-// документ цільовою мовою — повне завантаження, тож чекати гідратації не треба.
+// документ цільовою мовою — повне завантаження.
+//
+// Клікати все одно після гідратації (app-shell-design-system): якщо в ту мить
+// ще вантажиться чанк роуту, WebKit на старті навігації перериває `import()`,
+// а `lazyRouteComponent` TanStack Router сприймає «Importing a module script
+// failed» як зниклий після деплою чанк і робить `location.reload()` — він
+// перебиває перехід за посиланням. У dev модулів десятки, тож вікно широке.
 test.describe('language switcher', () => {
     test('switching to Ukrainian keeps search params', async ({ page }) => {
-        await page.goto('/?page=2');
+        await page.goto('/?page=2', { waitUntil: 'networkidle' });
         await page.getByRole('link', { name: 'UK — Українська' }).click();
 
         await expect(page).toHaveURL(/\/uk\?page=2$/);
@@ -206,7 +213,7 @@ test.describe('language switcher', () => {
     });
 
     test('switching back to English', async ({ page }) => {
-        await page.goto('/uk?page=2');
+        await page.goto('/uk?page=2', { waitUntil: 'networkidle' });
         await page.getByRole('link', { name: 'EN — English' }).click();
 
         await expect(page).toHaveURL(/\/\?page=2$/);

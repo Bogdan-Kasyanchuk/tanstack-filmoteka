@@ -2,6 +2,13 @@ import type { QueryClient } from '@tanstack/react-query';
 import { HeadContent, Scripts, createRootRouteWithContext, defaultStringifySearch } from '@tanstack/react-router';
 import type { ReactNode } from 'react';
 
+import ErrorPage from '@/components/shell/ErrorPage';
+import Footer from '@/components/shell/Footer';
+import Header from '@/components/shell/Header';
+import NotFoundPage from '@/components/shell/NotFoundPage';
+import ScrollToTop from '@/components/shell/ScrollToTop';
+import TabBar from '@/components/shell/TabBar';
+import TopSentinel from '@/components/shell/TopSentinel';
 import { getAppUrl } from '@/lib/appUrl';
 import { seo } from '@/lib/seo';
 import { getLocale, localizeHref } from '@/paraglide/runtime';
@@ -56,7 +63,11 @@ export const Route = createRootRouteWithContext<RouterContext>()({
             }
         ]
     }),
-    shellComponent: RootDocument
+    shellComponent: RootDocument,
+    // Невідома адреса: `notFoundMode: 'fuzzy'` віддає її кореню. Помилка
+    // кореня — тут же; shell навколо них дає `shellComponent` (D1, D5).
+    notFoundComponent: NotFoundPage,
+    errorComponent: ErrorPage
 });
 
 type Match = {
@@ -84,6 +95,11 @@ type Props = {
 // Shell рендериться й на 404 та помилках — усередині того самого middleware,
 // тож `lang` правильний і там. `getLocale()` — у момент рендеру: на сервері
 // це мова поточного запиту з AsyncLocalStorage, у браузері — з URL.
+//
+// Хедер, футер і таб-бар — тут, а не в `component` кореня
+// (app-shell-design-system, D1): `shellComponent` обгортає й межі помилки та
+// «не знайдено», тож сторінки станів отримують shell без повторення розмітки.
+// Тому shell не ходить по дані й не має коду, що кидає.
 function RootDocument(props: Props) {
     return (
         <html lang={ getLocale() }>
@@ -91,9 +107,22 @@ function RootDocument(props: Props) {
                 <HeadContent />
             </head>
 
-            <body>
-                { props.children }
-                
+            <body className="flex min-h-dvh flex-col">
+                { /* Ціль «нагору»: фокус сюди — наступний Tab іде з початку документа. */ }
+                <div
+                    id="top"
+                    tabIndex={ -1 }
+                    className="outline-none"
+                />
+                <TopSentinel />
+                <Header />
+                <main className="flex-1">
+                    { props.children }
+                </main>
+                <Footer />
+                <TabBar />
+                <ScrollToTop variant="floating" />
+
                 <Scripts />
             </body>
         </html>
