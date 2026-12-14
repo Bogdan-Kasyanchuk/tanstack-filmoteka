@@ -3,7 +3,7 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "genre_ids": [
         12,
         28,
@@ -14,13 +14,13 @@
       "original_language": "en",
       "original_title": "The Odyssey",
       "overview": "Екранізація однойменного епічного твору Гомера, яка описує небезпечну подорож Одіссея додому після Троянської війни, демонструючи його зустрічі з Поліфемом, Сиренами та Цирцеєю і завершуючись возз’єднанням із дружиною Пенелопою.",
-      "popularity": 250.5652,
+      "popularity": 204.5979,
       "poster_path": "/zgquGem3SzaeXFtaHxEhVTZSUnJ.jpg",
       "release_date": "2026-07-15",
       "softcore": false,
       "video": false,
       "vote_average": 8,
-      "vote_count": 5961
+      "vote_count": 6052
     },
     {
       "adult": false,
@@ -34,13 +34,72 @@
       "original_language": "en",
       "original_title": "The Gallerist",
       "overview": "У спробах урятувати свою кар'єру кмітлива галеристка видає труп за витвір мистецтва на ярмарку «Арт-Базель» у Маямі, чим привертає увагу блогерів і поліції.",
-      "popularity": 74.552,
+      "popularity": 43.1403,
       "poster_path": "/8jkvpaKKpgFb1NF3POLp5Ixabgb.jpg",
       "release_date": "2026-12-04",
       "softcore": false,
       "video": false,
-      "vote_average": 6.196,
-      "vote_count": 92
+      "vote_average": 6.179,
+      "vote_count": 120
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/4Wvvkkz3S4hZSrLTqYWRFjPoug9.jpg",
+      "genre_ids": [
+        10402
+      ],
+      "id": 1160164,
+      "title": "ТЕЙЛОР СВІФТ | THE ERAS TOUR",
+      "original_language": "en",
+      "original_title": "TAYLOR SWIFT | THE ERAS TOUR",
+      "overview": "Культурний феномен продовжується на великому екрані! Пориньте в незабутній концерт із захоплюючим, кінематографічним видом на історичне турне.",
+      "popularity": 4.9744,
+      "poster_path": "/xy7YAaBl7oPvnp9DlZ6S9EpHRiq.jpg",
+      "release_date": "2023-10-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.168,
+      "vote_count": 562
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
+      "genre_ids": [
+        10402,
+        99
+      ],
+      "id": 1649403,
+      "title": "Джордж Майкл: The Faith Tour",
+      "original_language": "en",
+      "original_title": "George Michael: The Faith Tour",
+      "overview": "Легенда на великих екранах. Ексклюзивний концертний фільм із Джорджем Майклом, знятий у 1988 році під час масштабного Faith Tour у Palais Omnisports de Paris-Bercy. Відреставровані 35-міліметрові плівки відкривають раніше не бачені кадри та невидані аудіозаписи, занурюючи глядача в атмосферу виступу Джорджа Майкла на піку його творчої кар’єри. Фільм доповнює короткометражна стрічка Мері Маккартні, створена на основі унікальних матеріалів 1986–1988 років — періоду, коли народжувався культовий альбом Faith. Це рідкісна можливість побачити Джорджа Майкла зблизька — через його музику, архівні кадри та особисті моменти життя.",
+      "popularity": 4.2386,
+      "poster_path": "/ljlmEFINSWawI7KpIFbPyZIWVzM.jpg",
+      "release_date": "2026-11-04",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.5,
+      "vote_count": 6
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
+      "genre_ids": [
+        28,
+        53
+      ],
+      "id": 1228834,
+      "title": "Вирішення проблеми",
+      "original_language": "en",
+      "original_title": "The Fix",
+      "overview": "Розчаровані завершенням війни в Афганістані, група зганьблених і виснажених війною колишніх оперативників ЦРУ вирушає до Тегерана, щоб провернути справу, яка назавжди змінить їхнє життя.",
+      "popularity": 13.7252,
+      "poster_path": "/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
+      "release_date": "2026-09-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.701,
+      "vote_count": 107
     },
     {
       "adult": false,
@@ -56,93 +115,13 @@
       "original_language": "en",
       "original_title": "The Man with the Bag",
       "overview": "Коли викрадають чарівний мішок Санти, він звертається до списку неслухняних дітей і знаходить там Венса — злодія, який допоможе повернути вкрадене. Разом із донькою, Сантою та компанією диваків Венс має провернути найбільше пограбування у своєму житті, щоб урятувати Різдво.",
-      "popularity": 138.9458,
+      "popularity": 108.7455,
       "poster_path": "/pxVHt5ssZWDnPwi9Xqs68LovDPU.jpg",
       "release_date": "2026-12-02",
       "softcore": false,
       "video": false,
-      "vote_average": 6.5,
-      "vote_count": 306
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
-      "genre_ids": [
-        10402,
-        99
-      ],
-      "id": 1649403,
-      "title": "Джордж Майкл: The Faith Tour",
-      "original_language": "en",
-      "original_title": "George Michael: The Faith Tour",
-      "overview": "Легенда на великих екранах. Ексклюзивний концертний фільм із Джорджем Майклом, знятий у 1988 році під час масштабного Faith Tour у Palais Omnisports de Paris-Bercy. Відреставровані 35-міліметрові плівки відкривають раніше не бачені кадри та невидані аудіозаписи, занурюючи глядача в атмосферу виступу Джорджа Майкла на піку його творчої кар’єри. Фільм доповнює короткометражна стрічка Мері Маккартні, створена на основі унікальних матеріалів 1986–1988 років — періоду, коли народжувався культовий альбом Faith. Це рідкісна можливість побачити Джорджа Майкла зблизька — через його музику, архівні кадри та особисті моменти життя.",
-      "popularity": 4.3853,
-      "poster_path": "/ljlmEFINSWawI7KpIFbPyZIWVzM.jpg",
-      "release_date": "2026-11-04",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.5,
-      "vote_count": 6
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/4Wvvkkz3S4hZSrLTqYWRFjPoug9.jpg",
-      "genre_ids": [
-        10402
-      ],
-      "id": 1160164,
-      "title": "ТЕЙЛОР СВІФТ | THE ERAS TOUR",
-      "original_language": "en",
-      "original_title": "TAYLOR SWIFT | THE ERAS TOUR",
-      "overview": "Культурний феномен продовжується на великому екрані! Пориньте в незабутній концерт із захоплюючим, кінематографічним видом на історичне турне.",
-      "popularity": 5.4351,
-      "poster_path": "/xy7YAaBl7oPvnp9DlZ6S9EpHRiq.jpg",
-      "release_date": "2023-10-13",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.168,
-      "vote_count": 562
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-      "genre_ids": [
-        28,
-        53
-      ],
-      "id": 1228834,
-      "title": "Вирішення проблеми",
-      "original_language": "en",
-      "original_title": "The Fix",
-      "overview": "Розчаровані завершенням війни в Афганістані, група зганьблених і виснажених війною колишніх оперативників ЦРУ вирушає до Тегерана, щоб провернути справу, яка назавжди змінить їхнє життя.",
-      "popularity": 15.1351,
-      "poster_path": "/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
-      "release_date": "2026-09-10",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.701,
-      "vote_count": 107
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "id": 1300968,
-      "title": "Голодні ігри: Світанок перед Жнивами",
-      "original_language": "en",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
-      "overview": "Фільм повертає глядачів у світ Панему за 24 роки до подій Голодних ігор, починаючи з ранку Жнив 50-х Голодних ігор, також відомих як Друга Почверть Приборкання.",
-      "popularity": 181.2225,
-      "poster_path": "/lg6THM7fRq4YLqMbCeOEkYQGPQw.jpg",
-      "release_date": "2026-11-18",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.627,
-      "vote_count": 667
+      "vote_average": 6.549,
+      "vote_count": 381
     },
     {
       "adult": false,
@@ -157,13 +136,34 @@
       "original_language": "en",
       "original_title": "The Avengers",
       "overview": "Коли з'являється несподіваний ворог і загрожує глобальній безпеці та обороні, Нік Ф'юрі, директор міжнародного миротворчого агентства, відомого як Щ.И.Т / S.H.I.E.L.D., виявляє потребу в команді, яка витягне світ від граничної катастрофи. Охоплюючи земну кулю, починаються зухвалі спроби з вербування Месників!",
-      "popularity": 52.8417,
+      "popularity": 56.4087,
       "poster_path": "/ltTLJvfn8PIx1d6niwS4A9IJ3yM.jpg",
       "release_date": "2012-04-25",
       "softcore": false,
       "video": false,
       "vote_average": 8.087,
-      "vote_count": 40635
+      "vote_count": 40675
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "id": 1300968,
+      "title": "Голодні ігри: Світанок перед Жнивами",
+      "original_language": "en",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Фільм повертає глядачів у світ Панему за 24 роки до подій Голодних ігор, починаючи з ранку Жнив 50-х Голодних ігор, також відомих як Друга Почверть Приборкання.",
+      "popularity": 173.852,
+      "poster_path": "/lg6THM7fRq4YLqMbCeOEkYQGPQw.jpg",
+      "release_date": "2026-11-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.596,
+      "vote_count": 722
     },
     {
       "adult": false,
@@ -177,13 +177,13 @@
       "original_language": "en",
       "original_title": "The Godfather",
       "overview": "Кримінальна сага, що оповідає про нью-йоркську сіцілійську мафіозну сім'ю Корлеоне. Фільм охоплює період 1945—1955 років. Глава сім'ї, Дон Віто Корлеоне, видає заміж свою дочку. В цей час з Другої світової війни повертається його улюблений син Майкл. Майкл, герой війни, гордість сім'ї, не висловлює бажання зайнятися жорстоким сімейним бізнесом. Дон Корлеоне веде справи за старими правилами, але настають інші часи, і з'являються люди, що бажають змінити порядки. На Дона Корлеоне здійснюється замах. Він одужує, але тимчасово втрачає можливість управляти справами сім'ї. Добробут і навіть виживання сім'ї поставлене під загрозу. І тут Майклу доводиться втрутитися. Заради сім'ї він здійснює подвійне вбивство, що вимушує його деякий час ховатися в Італії. Там він одружується, але при замаху на нього гине його молода дружина. Майкл повертається до Нью-Йорку і серйозно починає займатися справами сім'ї.",
-      "popularity": 55.325,
+      "popularity": 56.77,
       "poster_path": "/3FhQJLfGuN6bplLeeEziAR9nPmV.jpg",
       "release_date": "1972-03-14",
       "softcore": false,
       "video": false,
       "vote_average": 8.691,
-      "vote_count": 24155
+      "vote_count": 24185
     },
     {
       "adult": false,
@@ -197,13 +197,13 @@
       "original_language": "de",
       "original_title": "Drive – The Pretenders",
       "overview": "",
-      "popularity": 16.1403,
+      "popularity": 16.4883,
       "poster_path": "/o1amTBOej7F2wdrTSKzGE6eG2CT.jpg",
       "release_date": "2026-10-27",
       "softcore": false,
       "video": false,
-      "vote_average": 7.537,
-      "vote_count": 204
+      "vote_average": 7.539,
+      "vote_count": 205
     },
     {
       "adult": false,
@@ -217,34 +217,13 @@
       "original_language": "en",
       "original_title": "The Matrix",
       "overview": "Хакер Томас Андерсон одного дня опиняється перед вибором, запропонованим таємничими незнайомцями. Він може продовжувати жити у своєму звичайному світі, який насправді — лише сон. Або ж поглянути в обличчя страшній реальності?",
-      "popularity": 45.0927,
+      "popularity": 50.6502,
       "poster_path": "/58748AndVH1DitlTbcbLpKHuSS2.jpg",
       "release_date": "1999-03-31",
       "softcore": false,
       "video": false,
       "vote_average": 8.267,
-      "vote_count": 29487
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ryA5uYC7mVZv9dEnAGvL9Iv8kVZ.jpg",
-      "genre_ids": [
-        28,
-        12,
-        27
-      ],
-      "id": 1595325,
-      "title": "The Anacondas",
-      "original_language": "en",
-      "original_title": "The Anacondas",
-      "overview": "",
-      "popularity": 2.0142,
-      "poster_path": "/yphysF14qWFvrIbFVg3vEnbudwT.jpg",
-      "release_date": "2025-12-19",
-      "softcore": false,
-      "video": false,
-      "vote_average": 3.72,
-      "vote_count": 25
+      "vote_count": 29516
     },
     {
       "adult": false,
@@ -258,33 +237,13 @@
       "original_language": "en",
       "original_title": "The Shawshank Redemption",
       "overview": "Енді Дюфрейна, віцепрезидента солідного банку, засуджують до двох довічних ув’язнень за обвинуваченням у вбивстві дружини та її коханця. Він відбуває ув’язнення в тюрмі Шоушенка, де проходить усі кола пекла, проявляючи незвичайну мужність, завзятість і холоднокровність.",
-      "popularity": 61.6243,
+      "popularity": 60.3779,
       "poster_path": "/6BRshOK03BnxTedpAhZl2yZBLTY.jpg",
       "release_date": "1994-09-23",
       "softcore": false,
       "video": false,
       "vote_average": 8.736,
-      "vote_count": 32076
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "genre_ids": [
-        35,
-        10749
-      ],
-      "id": 1581,
-      "title": "Відпочинок за обміном",
-      "original_language": "en",
-      "original_title": "The Holiday",
-      "overview": "Дві незнайомі дівчини, Айріс і Аманда, знайомляться в інтернеті і зважуються на сміливий вчинок — на 2 тижні помінятися місцями проживання. Тепер Айріс переїде до сонячної Каліфорнії, а Аманда — до засніженої англійської провінції. Чим закінчиться така незвичайна відпустка для дівчат?",
-      "popularity": 41.642,
-      "poster_path": "/8sTBiZFLN4QCyC0ZHMjTM9Gzvf4.jpg",
-      "release_date": "2006-12-05",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.1,
-      "vote_count": 5916
+      "vote_count": 32102
     },
     {
       "adult": false,
@@ -299,13 +258,33 @@
       "original_language": "en",
       "original_title": "The Dark Knight",
       "overview": "Бетмен піднімає ставки у війні з криміналом. За допомогою лейтенанта Джеймса Ґордона і прокурора Гарві Дента, він має намір очистити вулиці від злочинності, що отруює місто. Співпраця виявляється ефективною, але скоро вони виявлять себе посеред хаосу, розв'язаного новим кримінальним генієм, відомим переляканим городянам під ім'ям Джокер.",
-      "popularity": 58.4541,
+      "popularity": 59.8449,
       "poster_path": "/hAf98uHIXMFzqNN5LX1vnouCShr.jpg",
       "release_date": "2008-07-16",
       "softcore": false,
       "video": false,
-      "vote_average": 8.5,
-      "vote_count": 37636
+      "vote_average": 8.542,
+      "vote_count": 37675
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "genre_ids": [
+        35,
+        10749
+      ],
+      "id": 1581,
+      "title": "Відпочинок за обміном",
+      "original_language": "en",
+      "original_title": "The Holiday",
+      "overview": "Дві незнайомі дівчини, Айріс і Аманда, знайомляться в інтернеті і зважуються на сміливий вчинок — на 2 тижні помінятися місцями проживання. Тепер Айріс переїде до сонячної Каліфорнії, а Аманда — до засніженої англійської провінції. Чим закінчиться така незвичайна відпустка для дівчат?",
+      "popularity": 39.9551,
+      "poster_path": "/8sTBiZFLN4QCyC0ZHMjTM9Gzvf4.jpg",
+      "release_date": "2006-12-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.098,
+      "vote_count": 5930
     },
     {
       "adult": false,
@@ -319,34 +298,13 @@
       "original_language": "en",
       "original_title": "War of the Worlds",
       "overview": "Вілл Редфорд — провідний аналітик з кібербезпеки в компанії Хомленд Сек’юріті, завдання якого відстежувати потенційні загрози національній безпеці за допомогою програми масового стеження. Але одного разу атака невідомої організації змушує його замислитися, чи не приховує уряд щось від нього та від усього світу.",
-      "popularity": 77.2566,
+      "popularity": 88.9923,
       "poster_path": "/sIz9nMiQV8XLgDvefPHx4bKTGSC.jpg",
       "release_date": "2025-07-29",
       "softcore": false,
       "video": false,
-      "vote_average": 4,
-      "vote_count": 1240
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
-      "genre_ids": [
-        28,
-        35,
-        12
-      ],
-      "id": 1148365,
-      "title": "Matchbox: фільм",
-      "original_language": "en",
-      "original_title": "Matchbox the Movie",
-      "overview": "Зустріч давніх друзів обертається небезпечною грою: викривши міжнародну змову, вони розуміють, що доля світу тепер – у їхніх руках.",
-      "popularity": 14.199,
-      "poster_path": "/3eybnrFEv8u7cO3VeP1HFImNuHr.jpg",
-      "release_date": "2026-10-05",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.423,
-      "vote_count": 718
+      "vote_average": 4.039,
+      "vote_count": 1242
     },
     {
       "adult": false,
@@ -362,7 +320,7 @@
       "original_language": "ja",
       "original_title": "怪物の木こり",
       "overview": "",
-      "popularity": 1.5995,
+      "popularity": 1.8724,
       "poster_path": "/6dKz0iEom8J0wfQT2kecjyIfkCV.jpg",
       "release_date": "2023-12-01",
       "softcore": false,
@@ -383,13 +341,35 @@
       "original_language": "en",
       "original_title": "The Batman",
       "overview": "Бетмен розслідує детективну справу — деякі люди починають вмирати дивним чином, Бетмен повинен заглибитись в темний світ Ґотема, щоб знайти підказки і вирішити таємницю чи змову, пов’язану з історією Ґотема та його злочинцями.",
-      "popularity": 37.9275,
+      "popularity": 36.8485,
       "poster_path": "/aUnroGJlZPlaEPv1nKfnSzkUB5j.jpg",
       "release_date": "2022-03-01",
       "softcore": false,
       "video": false,
-      "vote_average": 7.675,
-      "vote_count": 13060
+      "vote_average": 7.676,
+      "vote_count": 13080
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+      "genre_ids": [
+        16,
+        35,
+        10751,
+        14
+      ],
+      "id": 360920,
+      "title": "Ґрінч",
+      "original_language": "en",
+      "original_title": "The Grinch",
+      "overview": "Усе життя над зеленим волохатим відлюдником потішалися жителі рідного містечка, тому не дивуйтеся, що характер він має препаскудний. Та найбільше Ґрінча дратують різдвяні свята. Ялинка, подарунки, ярмарки та радісний сміх щороку змушують його по-справжньому страждати, і тоді поганець вирішує… вкрасти Різдво!",
+      "popularity": 35.4944,
+      "poster_path": "/3omA6lu2tXzRTSocA1fSMrYXl61.jpg",
+      "release_date": "2018-11-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.9,
+      "vote_count": 4635
     },
     {
       "adult": false,
@@ -403,13 +383,33 @@
       "original_language": "en",
       "original_title": "Heart of the Beast",
       "overview": "Після авіакатастрофи боєць спецпідрозділу Джеймс Белмонт та його вірний пес Одін опиняються серед безкрайніх просторів Аляски. Відрізані від цивілізації та будь-якої допомоги, вони змушені покладатися лише один на одного в боротьбі з нещадною природою.",
-      "popularity": 62.1702,
+      "popularity": 62.4275,
       "poster_path": "/QwTcll5ymgLseoerf7PUo9LDZM.jpg",
       "release_date": "2026-09-23",
       "softcore": false,
       "video": false,
-      "vote_average": 7.922,
-      "vote_count": 1489
+      "vote_average": 7.917,
+      "vote_count": 1533
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "genre_ids": [
+        878,
+        18
+      ],
+      "id": 858035,
+      "title": "Клара і Сонце",
+      "original_language": "en",
+      "original_title": "Klara and the Sun",
+      "overview": "Коли Клара знайомиться з Джозі, між ними одразу виникає особливий зв’язок. Джозі має непрості стосунки з матір’ю, а їхню родину переслідує біль втрати. Та щирість, допитливість і безмежна відданість Клари поступово допомагають зцілити сімейні рани та наповнити світ Джозі надією і світлом.",
+      "popularity": 55.4224,
+      "poster_path": "/kwLsznm73qCzvjIdJmHkY1jw0wI.jpg",
+      "release_date": "2026-10-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.106,
+      "vote_count": 94
     }
   ],
   "total_pages": 500,

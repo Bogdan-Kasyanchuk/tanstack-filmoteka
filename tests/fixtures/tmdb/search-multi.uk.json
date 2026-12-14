@@ -12,12 +12,12 @@
       "original_language": "en",
       "original_name": "The Crown",
       "overview": "Драматичний серіал за мотивами реальних подій розповідає про життя королеви Єлизавети II, а також про політичні й особисті події, які вплинули на її правління.",
-      "popularity": 207.9669,
+      "popularity": 114.899,
       "poster_path": "/zqV5bGK6eXxkBR8qmofFSMeC4Fo.jpg",
       "first_air_date": "2016-11-04",
       "softcore": false,
-      "vote_average": 8.18,
-      "vote_count": 2506,
+      "vote_average": 8.179,
+      "vote_count": 2509,
       "media_type": "tv",
       "origin_country": [
         "GB",
@@ -36,35 +36,12 @@
       "original_language": "en",
       "original_name": "The Wire",
       "overview": "Підрозділ поліцейських в Балтіморі намагається за допомогою спеціальних засобів і заходів по прослуховуванню і прихованої відеозйомки довести до суду розслідування злочинів організованих злочинних груп, які займаються незаконним розповсюдженням наркотиків.",
-      "popularity": 77.2566,
+      "popularity": 76.064,
       "poster_path": "/o9JJcOHl8EXOHBDqmWBs7Sl1d9J.jpg",
       "first_air_date": "2002-06-02",
       "softcore": false,
-      "vote_average": 8.642,
-      "vote_count": 2951,
-      "media_type": "tv",
-      "origin_country": [
-        "US"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
-      "genre_ids": [
-        16,
-        35
-      ],
-      "id": 456,
-      "name": "Сімпсони",
-      "original_language": "en",
-      "original_name": "The Simpsons",
-      "overview": "Американський анімаційний серіал, створений Меттом Ґрейнінґом для компанії Fox. Мультсеріал — сатирична пародія на стиль життя середнього класу США, втілена в сім'ї Сімпсонів, яка складається з Гомера, Мардж, Барта, Ліси та Меґґі. Більшість подій відбуваються у вигаданому містечку Спрингфілді. Шоу висміює численні аспекти життя людей, американську культуру, суспільство, навіть американське телебачення.",
-      "popularity": 684.3162,
-      "poster_path": "/aNFV1eTckRkyGyCsXkWiEOSeM8X.jpg",
-      "first_air_date": "1989-12-17",
-      "softcore": false,
-      "vote_average": 8.031,
-      "vote_count": 11239,
+      "vote_average": 8.6,
+      "vote_count": 2955,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -82,12 +59,12 @@
       "original_language": "en",
       "original_name": "The Flash",
       "overview": "У центрі сюжету Баррі Аллен - юнак, який працює помічником судмедексперта в поліцейському відділку і має доволі темне минуле. Та одного доленосного дня сталося те, що перетворило Баррі на когось зовсім іншого. Усе життя він намагався наздогнати дещо неможливе, і от долею йому судилося самому стати дечим неможливим.",
-      "popularity": 148.0081,
+      "popularity": 140.0543,
       "poster_path": "/zaWUWndqZFYQq0kp1WxAOmxYOR0.jpg",
       "first_air_date": "2014-10-07",
       "softcore": false,
-      "vote_average": 7.735,
-      "vote_count": 11905,
+      "vote_average": 7.734,
+      "vote_count": 11909,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -106,12 +83,12 @@
       "original_language": "en",
       "original_name": "The Mentalist",
       "overview": "В центрі сюжету – історія детектива і незалежного консультанта з Каліфорнійського Бюро Розслідувань Патріка Джейна, який використовує свої відточені навички спостереження для розкриття тяжких злочинів. Мета життя Патріка – розшукати серійного вбивцю на прізвисько Кривавий Джон, який колись буквально зруйнував життя талановитого психолога, вбивши його дружину та дитину…",
-      "popularity": 272.2099,
+      "popularity": 276.833,
       "poster_path": "/taR4BLGknPqxy87GWriNPoelSnA.jpg",
       "first_air_date": "2008-09-23",
       "softcore": false,
-      "vote_average": 8.4,
-      "vote_count": 5091,
+      "vote_average": 8.424,
+      "vote_count": 5100,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -119,45 +96,45 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+      "backdrop_path": "/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg",
       "genre_ids": [
-        80,
+        16,
+        35
+      ],
+      "id": 456,
+      "name": "Сімпсони",
+      "original_language": "en",
+      "original_name": "The Simpsons",
+      "overview": "Американський анімаційний серіал, створений Меттом Ґрейнінґом для компанії Fox. Мультсеріал — сатирична пародія на стиль життя середнього класу США, втілена в сім'ї Сімпсонів, яка складається з Гомера, Мардж, Барта, Ліси та Меґґі. Більшість подій відбуваються у вигаданому містечку Спрингфілді. Шоу висміює численні аспекти життя людей, американську культуру, суспільство, навіть американське телебачення.",
+      "popularity": 444.561,
+      "poster_path": "/aNFV1eTckRkyGyCsXkWiEOSeM8X.jpg",
+      "first_air_date": "1989-12-17",
+      "softcore": false,
+      "vote_average": 8.031,
+      "vote_count": 11247,
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cJYLon9ejKJV7ua03ab8Tj9u067.jpg",
+      "genre_ids": [
         18,
-        35
+        10765
       ],
-      "id": 79744,
-      "name": "Новобранець",
+      "id": 18165,
+      "name": "Щоденники вампіра",
       "original_language": "en",
-      "original_name": "The Rookie",
-      "overview": "Починати з чистого аркуша завжди нелегко, особливо для мешканця маленького містечка Джона Нолана. Після інциденту, який перевернув його життя, він вирішив здійснити давню мрію і приєднатися до поліції Лос-Анджелеса. Старого новачка зустрічають із зрозумілим скептицизмом, проте життєвий досвід, наполегливість та почуття гумору дають Джону перевагу.",
-      "popularity": 320.9498,
-      "poster_path": "/rN4jJz0OquSHAzNRZGRSa018dgx.jpg",
-      "first_air_date": "2018-10-16",
+      "original_name": "The Vampire Diaries",
+      "overview": "В центрі сюжету – історія любовного трикутника між красунею Гелен Гілберт та братами-вампірами Стефаном і Деймоном Сальваторе. Після гибелі батьків, весела та запальна дівчина стала замкненою та відлюдною. Одного дня до містечка приїжджають два брата Сальваторе. Молодший з них починає навчатися в тому ж коледжі, де і Гелен. Обидва брати починають доглядати за дівчиною. Їй подобається спілкуватись з ними, але вона навіть не підозрює, що насправді вони вампіри, які бродять по світу вже сотні років…",
+      "popularity": 113.0933,
+      "poster_path": "/nED0syooUXElzSreoE0lT281LP0.jpg",
+      "first_air_date": "2009-09-10",
       "softcore": false,
-      "vote_average": 8.529,
-      "vote_count": 3667,
-      "media_type": "tv",
-      "origin_country": [
-        "US"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
-      "genre_ids": [
-        35
-      ],
-      "id": 2316,
-      "name": "Офіс",
-      "original_language": "en",
-      "original_name": "The Office",
-      "overview": "Серіал розповідає про трудові будні невеликого регіонального офісу паперової компанії Dunder Mifflin у Скрентоні, Пенсильванія, працівники якого цілими днями повинні терпіти закидони свого непутящого боса.",
-      "popularity": 271.4627,
-      "poster_path": "/1j4Jh3MDjf2zMOnXaTHqU3ojQjc.jpg",
-      "first_air_date": "2005-03-24",
-      "softcore": false,
-      "vote_average": 8.583,
-      "vote_count": 5811,
+      "vote_average": 8.294,
+      "vote_count": 9886,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -175,12 +152,34 @@
       "original_language": "en",
       "original_name": "The Daily Show",
       "overview": "Американське вечірнє ток-шоу і новинна сатира. Іде з понеділка по четвер на телеканалі Comedy Central. Телепередача називає себе «фейковим випуском новин», а гумор і сатиру бере з поточних подій, політичних фігур, медіаорганізацій, а також часто використовує самовідносний гумор.",
-      "popularity": 507.9822,
+      "popularity": 442.2545,
       "poster_path": "/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
       "first_air_date": "1996-07-22",
       "softcore": false,
-      "vote_average": 6.43,
-      "vote_count": 687,
+      "vote_average": 6.432,
+      "vote_count": 689,
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
+      "genre_ids": [
+        10764
+      ],
+      "id": 37678,
+      "name": "Голос",
+      "original_language": "en",
+      "original_name": "The Voice",
+      "overview": "Голос (The Voice) — американське співоче реаліті-шоу, яке виходить на телеканалі NBC з 2011 року. Є місцевою адаптацією оригінального голландського шоу The Voice of Holland та аналогом українського Голосу країни. Зірковими суддями у різних сезонах були Крістіна Агілера, Ашер Реймонд, Шакіра, Майлі Сайрус та інші.",
+      "popularity": 129.3465,
+      "poster_path": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+      "first_air_date": "2011-04-26",
+      "softcore": false,
+      "vote_average": 5.85,
+      "vote_count": 237,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -199,79 +198,12 @@
       "original_language": "en",
       "original_name": "The Walking Dead",
       "overview": "Після страшної хвороби, яка перетворила жителів Землі в зомбі, невелика група поки ще живих людей день у день бореться за виживання в новому, ворожому світі. Під проводом колишнього поліцейського Ріка вони шукають безпечне для життя місце, але зомбі - це не найстрашніше, що їх чекає, основна небезпека - це жорстоке внутрішнє суперництво серед тих, що вижили.",
-      "popularity": 499.3587,
+      "popularity": 288.239,
       "poster_path": "/sP16aETD39NrVycRQsJ5rYjjgGa.jpg",
       "first_air_date": "2010-10-31",
       "softcore": false,
       "vote_average": 8.076,
-      "vote_count": 18448,
-      "media_type": "tv",
-      "origin_country": [
-        "US"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/cJYLon9ejKJV7ua03ab8Tj9u067.jpg",
-      "genre_ids": [
-        18,
-        10765
-      ],
-      "id": 18165,
-      "name": "Щоденники вампіра",
-      "original_language": "en",
-      "original_name": "The Vampire Diaries",
-      "overview": "В центрі сюжету – історія любовного трикутника між красунею Гелен Гілберт та братами-вампірами Стефаном і Деймоном Сальваторе. Після гибелі батьків, весела та запальна дівчина стала замкненою та відлюдною. Одного дня до містечка приїжджають два брата Сальваторе. Молодший з них починає навчатися в тому ж коледжі, де і Гелен. Обидва брати починають доглядати за дівчиною. Їй подобається спілкуватись з ними, але вона навіть не підозрює, що насправді вони вампіри, які бродять по світу вже сотні років…",
-      "popularity": 183.6882,
-      "poster_path": "/nED0syooUXElzSreoE0lT281LP0.jpg",
-      "first_air_date": "2009-09-10",
-      "softcore": false,
-      "vote_average": 8.295,
-      "vote_count": 9884,
-      "media_type": "tv",
-      "origin_country": [
-        "US"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
-      "genre_ids": [
-        10764
-      ],
-      "id": 37678,
-      "name": "Голос",
-      "original_language": "en",
-      "original_name": "The Voice",
-      "overview": "Голос (The Voice) — американське співоче реаліті-шоу, яке виходить на телеканалі NBC з 2011 року. Є місцевою адаптацією оригінального голландського шоу The Voice of Holland та аналогом українського Голосу країни. Зірковими суддями у різних сезонах були Крістіна Агілера, Ашер Реймонд, Шакіра, Майлі Сайрус та інші.",
-      "popularity": 139.4943,
-      "poster_path": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
-      "first_air_date": "2011-04-26",
-      "softcore": false,
-      "vote_average": 5.85,
-      "vote_count": 237,
-      "media_type": "tv",
-      "origin_country": [
-        "US"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "genre_ids": [
-        18
-      ],
-      "id": 81723,
-      "name": "Позолочене століття",
-      "original_language": "en",
-      "original_name": "The Gilded Age",
-      "overview": "ХІХ століття. Молода дівчина Маріан Брук, осиротіла дочка генерала з Півдня, переїжджає до Нью-Йорка в будинок своїх тітоньок-традиціоналісток. Там вона опиняється у вирі життя багатих сусідів та безжального залізничного магната, чия дружина намагається пробитися до еліти суспільства. Маріан має зрозуміти правила цього суспільства та прокласти собі шлях у майбутнє.",
-      "popularity": 96.6539,
-      "poster_path": "/mlM1Bo4lJcohc9h03zdmAPYKSQA.jpg",
-      "first_air_date": "2022-01-24",
-      "softcore": false,
-      "vote_average": 7.7,
-      "vote_count": 315,
+      "vote_count": 18458,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -288,7 +220,7 @@
       "original_language": "en",
       "original_name": "The View",
       "overview": "",
-      "popularity": 234.1488,
+      "popularity": 199.9464,
       "poster_path": "/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
       "first_air_date": "1997-08-11",
       "softcore": false,
@@ -311,12 +243,12 @@
       "original_language": "en",
       "original_name": "What We Do in the Shadows",
       "overview": "Дія розгортається в Нью-Йорку на острові Стейтен. У центрі сюжету опиняються три вампіра, які живуть разом в старому особняку більше сотні років. Нандор, виходець з Османської імперії, вважає себе лідером групи. З ним живе Лазло, колишній англійський дворянин, і Надья, яка звернула його і зробила своїм коханцем. Але тепер вампірша перемкнула увагу на смертного, дуже схожого на її колишнього, і вірить в те, що це його реінкарнація. Несподівано вони отримують лист, в якому повідомляється про швидкий візит стародавнього вампіра, після чого їх життя перестає бути нудним...",
-      "popularity": 47.0804,
+      "popularity": 42.5167,
       "poster_path": "/znxgOY6q4eb9jNRK6TEJxgip594.jpg",
       "first_air_date": "2019-03-27",
       "softcore": false,
-      "vote_average": 8.007,
-      "vote_count": 1129,
+      "vote_average": 8.01,
+      "vote_count": 1134,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -335,12 +267,12 @@
       "original_language": "en",
       "original_name": "The Order",
       "overview": "Першокурсник коледжу Джек Мортон дізнається про існування таємної багатовікової організації і стає значущою фігурою у війні перевертнів і темних магів",
-      "popularity": 15.842,
+      "popularity": 15.6174,
       "poster_path": "/72GaemIEsFWM4n1hxaKYiYbjEHD.jpg",
       "first_air_date": "2019-03-07",
       "softcore": false,
-      "vote_average": 7.591,
-      "vote_count": 959,
+      "vote_average": 7.587,
+      "vote_count": 961,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -348,45 +280,45 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "backdrop_path": "/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
       "genre_ids": [
-        10759,
-        10765
-      ],
-      "id": 84773,
-      "name": "Володар перснів: Персні влади",
-      "original_language": "en",
-      "original_name": "The Lord of the Rings: The Rings of Power",
-      "overview": "Події серіалу відбуваються до Війни за Перстень, і до того часу, як Араґорн став правителем Возз’єднаного королівства.",
-      "popularity": 245.4634,
-      "poster_path": "/45RSLfEgfdkfWrEMUnmJsffPwos.jpg",
-      "first_air_date": "2022-09-01",
-      "softcore": false,
-      "vote_average": 7.223,
-      "vote_count": 4222,
-      "media_type": "tv",
-      "origin_country": [
-        "US"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/qb9vehNFxTpPrazhD7JJ6QtEtCv.jpg",
-      "genre_ids": [
+        80,
         18,
-        10765
+        35
       ],
-      "id": 64432,
-      "name": "Чарівники ",
+      "id": 79744,
+      "name": "Новобранець",
       "original_language": "en",
-      "original_name": "The Magicians",
-      "overview": "Квентін Колдвотер вступає до магічного педагогічного коледжу «Brakebills», де він виявляє, що чарівний світ із його улюблених книжок дитинства реальний і створює небезпеку для людства. Тим часом, життя його подруги дитинства Джулії пішло шкереберть. Вона не вступила до коледжу, та не втрачає надію й починає шукати магію в іншому місці.",
-      "popularity": 44.0488,
-      "poster_path": "/jaEDLtwa1HqNQB3TbQ5VTImYWbC.jpg",
-      "first_air_date": "2015-12-16",
+      "original_name": "The Rookie",
+      "overview": "Починати з чистого аркуша завжди нелегко, особливо для мешканця маленького містечка Джона Нолана. Після інциденту, який перевернув його життя, він вирішив здійснити давню мрію і приєднатися до поліції Лос-Анджелеса. Старого новачка зустрічають із зрозумілим скептицизмом, проте життєвий досвід, наполегливість та почуття гумору дають Джону перевагу.",
+      "popularity": 202.2245,
+      "poster_path": "/rN4jJz0OquSHAzNRZGRSa018dgx.jpg",
+      "first_air_date": "2018-10-16",
       "softcore": false,
-      "vote_average": 7.588,
-      "vote_count": 1750,
+      "vote_average": 8.527,
+      "vote_count": 3675,
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 2316,
+      "name": "Офіс",
+      "original_language": "en",
+      "original_name": "The Office",
+      "overview": "Серіал розповідає про трудові будні невеликого регіонального офісу паперової компанії Dunder Mifflin у Скрентоні, Пенсильванія, працівники якого цілими днями повинні терпіти закидони свого непутящого боса.",
+      "popularity": 176.2999,
+      "poster_path": "/1j4Jh3MDjf2zMOnXaTHqU3ojQjc.jpg",
+      "first_air_date": "2005-03-24",
+      "softcore": false,
+      "vote_average": 8.583,
+      "vote_count": 5824,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -405,12 +337,12 @@
       "original_language": "en",
       "original_name": "The Blacklist",
       "overview": "Колишній секретний агент Реймонд Реддінгтон вже кілька років вважався злочинцем №1, затримання якого було пріоритетним завданням всіх спецслужб країни. Нещодавно він заявився в штаб-квартиру ФБР і здався під приводом співпраці тільки з однією людиною - стажером Елізабет Кін. Він доручив їй розшукати і зупинити міжнародного терориста Ранко Замані, який задумав викрасти дочку генерала Даніеля Райкера. Коли місія була успішно виконана, чоловік представив співробітникам урядового агентства свій особистий «чорний список» небезпечних злочинців, який заповнював останні 20 років і нарешті за допомогою нової напарниці міг взятися за їх ліквідацію.",
-      "popularity": 181.9935,
+      "popularity": 158.425,
       "poster_path": "/ujuF126dmYVUTVn6IgpdR3ymoMc.jpg",
       "first_air_date": "2013-09-23",
       "softcore": false,
-      "vote_average": 7.626,
-      "vote_count": 3813,
+      "vote_average": 7.627,
+      "vote_count": 3815,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -418,7 +350,7 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "genre_ids": [
         12,
         28,
@@ -429,14 +361,86 @@
       "original_language": "en",
       "original_title": "The Odyssey",
       "overview": "Екранізація однойменного епічного твору Гомера, яка описує небезпечну подорож Одіссея додому після Троянської війни, демонструючи його зустрічі з Поліфемом, Сиренами та Цирцеєю і завершуючись возз’єднанням із дружиною Пенелопою.",
-      "popularity": 250.5652,
+      "popularity": 204.5979,
       "poster_path": "/zgquGem3SzaeXFtaHxEhVTZSUnJ.jpg",
       "release_date": "2026-07-15",
       "softcore": false,
       "video": false,
-      "vote_average": 8.045,
-      "vote_count": 5961,
+      "vote_average": 8,
+      "vote_count": 6051,
       "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/939fj4JSFqd1OOXEpBD18h7USKy.jpg",
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "id": 103425,
+      "name": "The Woods",
+      "original_language": "pl",
+      "original_name": "W głębi lasu",
+      "overview": "",
+      "popularity": 7.0221,
+      "poster_path": "/u0aml59xyhSJkYTCazIkGzOTjsA.jpg",
+      "first_air_date": "2020-06-12",
+      "softcore": false,
+      "vote_average": 6.8,
+      "vote_count": 219,
+      "media_type": "tv",
+      "origin_country": [
+        "PL"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/8ZerYKvIaNUJZvAHXYTQu4qTwFw.jpg",
+      "genre_ids": [
+        10765,
+        10759,
+        18,
+        80
+      ],
+      "id": 48866,
+      "name": "Сотня",
+      "original_language": "en",
+      "original_name": "The 100",
+      "overview": "Події в серіалі починають розгортатися після дев'яносто семи років після того, як всю цивілізацію знищила страшна атомна війна. Високо в космосі на орбіті Землі літає великий космічний корабель, де знаходяться ті, хто вижив після страшної катастрофи. Саме з цього останнього притулку людей на Землю відправляють космічний човник, на якому знаходяться сто малолітніх злочинців.",
+      "popularity": 77.388,
+      "poster_path": "/vI5sjG6i0YO0AIPgDNPXA0UaJoJ.jpg",
+      "first_air_date": "2014-03-19",
+      "softcore": false,
+      "vote_average": 7.875,
+      "vote_count": 8926,
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "genre_ids": [
+        10759,
+        10751,
+        18
+      ],
+      "id": 85077,
+      "name": "Обраний",
+      "original_language": "en",
+      "original_name": "The Chosen",
+      "overview": "Сюжет бере початок із знайомства та кількох перепертій в які потрапляє Ісус після з найомства з рибалками Саймоном та Андрієм. Ці люди насправді зустрічались з Ісусом раніше, але лише на короткий час. Іван Хреститель познайомив їх з Ісусом відразу після хрещення Ісуса. Пізніше вони знайомляться із Іваном та його братом Яковом. Навіть ця невеличка групка молодих та фізично сильних людей із нетиповими віруваннями починає привертати увагу як окупаційної влади римлян так і ортодоксальних фарисеїв, які співпрацюють із окупантами...",
+      "popularity": 101.5238,
+      "poster_path": "/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "first_air_date": "2019-04-21",
+      "softcore": false,
+      "vote_average": 8.873,
+      "vote_count": 1113,
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
     },
     {
       "adult": false,
@@ -450,12 +454,12 @@
       "original_language": "en",
       "original_name": "The Tonight Show Starring Jimmy Fallon",
       "overview": "",
-      "popularity": 578.8488,
+      "popularity": 493.412,
       "poster_path": "/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
       "first_air_date": "2014-02-17",
       "softcore": false,
-      "vote_average": 5.786,
-      "vote_count": 409,
+      "vote_average": 5.8,
+      "vote_count": 413,
       "media_type": "tv",
       "origin_country": [
         "US"

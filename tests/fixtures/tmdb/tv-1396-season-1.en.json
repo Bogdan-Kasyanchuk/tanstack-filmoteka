@@ -36,12 +36,12 @@
     "id": 62161,
     "name": "Felina",
     "overview": "All bad things must come to an end.",
-    "vote_average": 9.238,
+    "vote_average": 9.2,
     "vote_count": 345,
     "air_date": "2013-09-29",
     "episode_number": 16,
     "episode_type": "finale",
-    "production_code": "",
+    "production_code": null,
     "runtime": 56,
     "season_number": 5,
     "show_id": 1396,
@@ -65,7 +65,7 @@
   "original_language": "en",
   "original_name": "Breaking Bad",
   "overview": "Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
-  "popularity": 262.7175,
+  "popularity": 199.4451,
   "poster_path": "/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg",
   "production_companies": [
     {
@@ -82,7 +82,7 @@
     },
     {
       "id": 2605,
-      "logo_path": null,
+      "logo_path": "/laozEkjKJlxkbAnhUmqbtTT5z60.png",
       "name": "Gran Via Productions",
       "origin_country": "US"
     }
@@ -176,8 +176,8 @@
   "status": "Ended",
   "tagline": "Change the equation.",
   "type": "Scripted",
-  "vote_average": 8.96,
-  "vote_count": 19300,
+  "vote_average": 8.961,
+  "vote_count": 19324,
   "season/1": {
     "_id": "52542272760ee313280005f8",
     "air_date": "2008-01-20",
@@ -194,7 +194,7 @@
         "season_number": 1,
         "show_id": 1396,
         "still_path": "/ydlY3iPfeOAvu8gVqrxPoMvzNCn.jpg",
-        "vote_average": 8.51,
+        "vote_average": 8.515,
         "vote_count": 588,
         "crew": [
           {
@@ -207,7 +207,7 @@
             "known_for_department": "Writing",
             "name": "Vince Gilligan",
             "original_name": "Vince Gilligan",
-            "popularity": 2.7668,
+            "popularity": 2.4206,
             "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
           },
           {
@@ -220,7 +220,7 @@
             "known_for_department": "Writing",
             "name": "Vince Gilligan",
             "original_name": "Vince Gilligan",
-            "popularity": 2.7668,
+            "popularity": 2.4206,
             "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
           },
           {
@@ -233,7 +233,7 @@
             "known_for_department": "Editing",
             "name": "Lynne Willingham",
             "original_name": "Lynne Willingham",
-            "popularity": 0.1929,
+            "popularity": 0.1766,
             "profile_path": null
           },
           {
@@ -246,7 +246,7 @@
             "known_for_department": "Camera",
             "name": "John Toll",
             "original_name": "John Toll",
-            "popularity": 0.6854,
+            "popularity": 0.8364,
             "profile_path": "/cfL9A6tC7L5Ps5fq1o3WpVKGMb1.jpg"
           },
           {
@@ -259,7 +259,7 @@
             "known_for_department": "Art",
             "name": "James F. Oberlander",
             "original_name": "James F. Oberlander",
-            "popularity": 0.2263,
+            "popularity": 0.1917,
             "profile_path": null
           },
           {
@@ -272,7 +272,7 @@
             "known_for_department": "Production",
             "name": "Gina Scheerer",
             "original_name": "Gina Scheerer",
-            "popularity": 0.2107,
+            "popularity": 0.1678,
             "profile_path": null
           },
           {
@@ -285,7 +285,7 @@
             "known_for_department": "Art",
             "name": "Paul Breuninger",
             "original_name": "Paul Breuninger",
-            "popularity": 0.2425,
+            "popularity": 0.2382,
             "profile_path": null
           }
         ],
@@ -300,7 +300,7 @@
             "known_for_department": "Acting",
             "name": "Steven Michael Quezada",
             "original_name": "Steven Michael Quezada",
-            "popularity": 1.1175,
+            "popularity": 0.9135,
             "profile_path": "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg"
           },
           {
@@ -313,7 +313,7 @@
             "known_for_department": "Acting",
             "name": "Aaron Hill",
             "original_name": "Aaron Hill",
-            "popularity": 1.0498,
+            "popularity": 0.7906,
             "profile_path": "/rNp31SeoVqSQU6OZWxZUhGwAgyq.jpg"
           },
           {
@@ -326,7 +326,7 @@
             "known_for_department": "Acting",
             "name": "Gregory Chase",
             "original_name": "Gregory Chase",
-            "popularity": 0.349,
+            "popularity": 0.3172,
             "profile_path": "/gNdodev00CROpXuAh5EFmkWTVOo.jpg"
           },
           {
@@ -339,7 +339,7 @@
             "known_for_department": "Acting",
             "name": "Max Arciniega",
             "original_name": "Max Arciniega",
-            "popularity": 1.3207,
+            "popularity": 1.0771,
             "profile_path": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg"
           },
           {
@@ -352,7 +352,7 @@
             "known_for_department": "Acting",
             "name": "Marius Stan",
             "original_name": "Marius Stan",
-            "popularity": 0.3374,
+            "popularity": 0.3277,
             "profile_path": "/zX8fpNkyKEtQX3zTvks1hVhrOz7.jpg"
           },
           {
@@ -365,7 +365,7 @@
             "known_for_department": "Acting",
             "name": "Carmen Serano",
             "original_name": "Carmen Serano",
-            "popularity": 0.9511,
+            "popularity": 0.9051,
             "profile_path": "/nzJEe2UqvvMIBJZP1aeFEj4EunN.jpg"
           },
           {
@@ -378,7 +378,7 @@
             "known_for_department": "Art",
             "name": "Roberta Marquez Seret",
             "original_name": "Roberta Marquez Seret",
-            "popularity": 0.3734,
+            "popularity": 0.3383,
             "profile_path": null
           },
           {
@@ -391,7 +391,7 @@
             "known_for_department": "Acting",
             "name": "Evan Bobrick",
             "original_name": "Evan Bobrick",
-            "popularity": 0.2471,
+            "popularity": 0.2071,
             "profile_path": null
           },
           {
@@ -404,7 +404,7 @@
             "known_for_department": "Acting",
             "name": "Christopher Dempsey",
             "original_name": "Christopher Dempsey",
-            "popularity": 0.4344,
+            "popularity": 0.4245,
             "profile_path": "/pTngvks30p74j40TaniMkg4tbhn.jpg"
           },
           {
@@ -417,7 +417,7 @@
             "known_for_department": "Acting",
             "name": "Allan Pacheco",
             "original_name": "Allan Pacheco",
-            "popularity": 0.1707,
+            "popularity": 0.1314,
             "profile_path": null
           },
           {
@@ -430,7 +430,7 @@
             "known_for_department": "Acting",
             "name": "Jason Byrd",
             "original_name": "Jason Byrd",
-            "popularity": 0.1904,
+            "popularity": 0.158,
             "profile_path": null
           },
           {
@@ -443,7 +443,7 @@
             "known_for_department": "Acting",
             "name": "Linda Speciale",
             "original_name": "Linda Speciale",
-            "popularity": 0.3562,
+            "popularity": 0.3399,
             "profile_path": null
           },
           {
@@ -456,7 +456,7 @@
             "known_for_department": "Acting",
             "name": "Jesús Ramírez",
             "original_name": "Jesús Ramírez",
-            "popularity": 0.1498,
+            "popularity": 0.0875,
             "profile_path": "/1EfPZxdFNNi3LFLR9laLcVROAko.jpg"
           },
           {
@@ -469,7 +469,7 @@
             "known_for_department": "Acting",
             "name": "Joshua S. Patton",
             "original_name": "Joshua S. Patton",
-            "popularity": 0.2033,
+            "popularity": 0.08,
             "profile_path": null
           },
           {
@@ -482,7 +482,7 @@
             "known_for_department": "Acting",
             "name": "John Koyama",
             "original_name": "John Koyama",
-            "popularity": 0.9807,
+            "popularity": 0.8653,
             "profile_path": "/AwtHbt8qO7D3EFonG5lqml8xgwb.jpg"
           },
           {
@@ -495,7 +495,7 @@
             "known_for_department": "Crew",
             "name": "Ed Duran",
             "original_name": "Ed Duran",
-            "popularity": 0.4039,
+            "popularity": 0.4364,
             "profile_path": "/mzPJkVKg7ve3whmvyf2TyDIuewr.jpg"
           },
           {
@@ -508,7 +508,7 @@
             "known_for_department": "Production",
             "name": "Melissa Bernstein",
             "original_name": "Melissa Bernstein",
-            "popularity": 0.5657,
+            "popularity": 0.7425,
             "profile_path": "/rSztwqMUIko8RkmwjxBse1XDW3g.jpg"
           }
         ]
@@ -525,22 +525,9 @@
         "season_number": 1,
         "show_id": 1396,
         "still_path": "/AbMoecO0ZZio0LcgeLxlzdyGs6X.jpg",
-        "vote_average": 8.263,
+        "vote_average": 8.3,
         "vote_count": 314,
         "crew": [
-          {
-            "department": "Directing",
-            "job": "Director",
-            "credit_id": "52542275760ee31328000725",
-            "adult": false,
-            "gender": 2,
-            "id": 111338,
-            "known_for_department": "Directing",
-            "name": "Adam Bernstein",
-            "original_name": "Adam Bernstein",
-            "popularity": 1.0294,
-            "profile_path": "/mnob89jXPcPfW85PPw7tTPCKSig.jpg"
-          },
           {
             "department": "Writing",
             "job": "Writer",
@@ -551,8 +538,21 @@
             "known_for_department": "Writing",
             "name": "Vince Gilligan",
             "original_name": "Vince Gilligan",
-            "popularity": 2.7668,
+            "popularity": 2.4206,
             "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+          },
+          {
+            "department": "Directing",
+            "job": "Director",
+            "credit_id": "52542275760ee31328000725",
+            "adult": false,
+            "gender": 2,
+            "id": 111338,
+            "known_for_department": "Directing",
+            "name": "Adam Bernstein",
+            "original_name": "Adam Bernstein",
+            "popularity": 0.9744,
+            "profile_path": "/mnob89jXPcPfW85PPw7tTPCKSig.jpg"
           },
           {
             "job": "Editor",
@@ -564,7 +564,7 @@
             "known_for_department": "Editing",
             "name": "Lynne Willingham",
             "original_name": "Lynne Willingham",
-            "popularity": 0.1929,
+            "popularity": 0.1766,
             "profile_path": null
           },
           {
@@ -577,7 +577,7 @@
             "known_for_department": "Camera",
             "name": "Reynaldo Villalobos",
             "original_name": "Reynaldo Villalobos",
-            "popularity": 0.5996,
+            "popularity": 0.5018,
             "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
           },
           {
@@ -590,7 +590,7 @@
             "known_for_department": "Writing",
             "name": "Patty Lin",
             "original_name": "Patty Lin",
-            "popularity": 0.5698,
+            "popularity": 0.4213,
             "profile_path": null
           },
           {
@@ -603,7 +603,7 @@
             "known_for_department": "Production",
             "name": "Gina Scheerer",
             "original_name": "Gina Scheerer",
-            "popularity": 0.2107,
+            "popularity": 0.1678,
             "profile_path": null
           },
           {
@@ -616,7 +616,7 @@
             "known_for_department": "Art",
             "name": "Jeffri Welsh",
             "original_name": "Jeffri Welsh",
-            "popularity": 0.1363,
+            "popularity": 0.1471,
             "profile_path": null
           },
           {
@@ -629,7 +629,7 @@
             "known_for_department": "Production",
             "name": "Stewart Lyons",
             "original_name": "Stewart Lyons",
-            "popularity": 0.3687,
+            "popularity": 0.3609,
             "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
           }
         ],
@@ -644,7 +644,7 @@
             "known_for_department": "Acting",
             "name": "Max Arciniega",
             "original_name": "Max Arciniega",
-            "popularity": 1.3207,
+            "popularity": 1.0771,
             "profile_path": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg"
           },
           {
@@ -657,7 +657,7 @@
             "known_for_department": "Acting",
             "name": "Shane Marinson",
             "original_name": "Shane Marinson",
-            "popularity": 0.2283,
+            "popularity": 0.2668,
             "profile_path": null
           },
           {
@@ -670,7 +670,7 @@
             "known_for_department": "Acting",
             "name": "Jason Byrd",
             "original_name": "Jason Byrd",
-            "popularity": 0.1904,
+            "popularity": 0.158,
             "profile_path": null
           },
           {
@@ -683,7 +683,7 @@
             "known_for_department": "Acting",
             "name": "Anthony Wamego",
             "original_name": "Anthony Wamego",
-            "popularity": 0.1185,
+            "popularity": 0.1022,
             "profile_path": null
           },
           {
@@ -696,7 +696,7 @@
             "known_for_department": "Acting",
             "name": "John Koyama",
             "original_name": "John Koyama",
-            "popularity": 0.9807,
+            "popularity": 0.8653,
             "profile_path": "/AwtHbt8qO7D3EFonG5lqml8xgwb.jpg"
           }
         ]
@@ -712,23 +712,10 @@
         "runtime": 49,
         "season_number": 1,
         "show_id": 1396,
-        "still_path": "/n8Dah3Tc1vlc4i7bQ9zYPWaFO0e.jpg",
-        "vote_average": 8.425,
+        "still_path": "/2kBeBlxGqBOdWlKwzAxiwkfU5on.jpg",
+        "vote_average": 8.4,
         "vote_count": 286,
         "crew": [
-          {
-            "department": "Directing",
-            "job": "Director",
-            "credit_id": "52542275760ee31328000725",
-            "adult": false,
-            "gender": 2,
-            "id": 111338,
-            "known_for_department": "Directing",
-            "name": "Adam Bernstein",
-            "original_name": "Adam Bernstein",
-            "popularity": 1.0294,
-            "profile_path": "/mnob89jXPcPfW85PPw7tTPCKSig.jpg"
-          },
           {
             "department": "Writing",
             "job": "Writer",
@@ -739,8 +726,21 @@
             "known_for_department": "Writing",
             "name": "Vince Gilligan",
             "original_name": "Vince Gilligan",
-            "popularity": 2.7668,
+            "popularity": 2.4206,
             "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+          },
+          {
+            "department": "Directing",
+            "job": "Director",
+            "credit_id": "52542275760ee31328000725",
+            "adult": false,
+            "gender": 2,
+            "id": 111338,
+            "known_for_department": "Directing",
+            "name": "Adam Bernstein",
+            "original_name": "Adam Bernstein",
+            "popularity": 0.9744,
+            "profile_path": "/mnob89jXPcPfW85PPw7tTPCKSig.jpg"
           },
           {
             "job": "Editor",
@@ -752,7 +752,7 @@
             "known_for_department": "Editing",
             "name": "Kelley Dixon",
             "original_name": "Kelley Dixon",
-            "popularity": 0.3449,
+            "popularity": 0.4245,
             "profile_path": null
           },
           {
@@ -765,7 +765,7 @@
             "known_for_department": "Camera",
             "name": "Reynaldo Villalobos",
             "original_name": "Reynaldo Villalobos",
-            "popularity": 0.5996,
+            "popularity": 0.5018,
             "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
           },
           {
@@ -778,7 +778,7 @@
             "known_for_department": "Writing",
             "name": "Patty Lin",
             "original_name": "Patty Lin",
-            "popularity": 0.5698,
+            "popularity": 0.4213,
             "profile_path": null
           },
           {
@@ -791,7 +791,7 @@
             "known_for_department": "Art",
             "name": "Jeffri Welsh",
             "original_name": "Jeffri Welsh",
-            "popularity": 0.1363,
+            "popularity": 0.1471,
             "profile_path": null
           },
           {
@@ -804,7 +804,7 @@
             "known_for_department": "Production",
             "name": "Stewart Lyons",
             "original_name": "Stewart Lyons",
-            "popularity": 0.3687,
+            "popularity": 0.3609,
             "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
           }
         ],
@@ -819,7 +819,7 @@
             "known_for_department": "Acting",
             "name": "Steven Michael Quezada",
             "original_name": "Steven Michael Quezada",
-            "popularity": 1.1175,
+            "popularity": 0.9135,
             "profile_path": "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg"
           },
           {
@@ -832,7 +832,7 @@
             "known_for_department": "Acting",
             "name": "Max Arciniega",
             "original_name": "Max Arciniega",
-            "popularity": 1.3207,
+            "popularity": 1.0771,
             "profile_path": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg"
           },
           {
@@ -845,7 +845,7 @@
             "known_for_department": "Acting",
             "name": "Carmen Serano",
             "original_name": "Carmen Serano",
-            "popularity": 0.9511,
+            "popularity": 0.9051,
             "profile_path": "/nzJEe2UqvvMIBJZP1aeFEj4EunN.jpg"
           },
           {
@@ -858,7 +858,7 @@
             "known_for_department": "Acting",
             "name": "Jessica Hecht",
             "original_name": "Jessica Hecht",
-            "popularity": 1.9066,
+            "popularity": 2.3412,
             "profile_path": "/5JVd1ZLnhdZVFInDy8Zut9M1M5C.jpg"
           },
           {
@@ -871,7 +871,7 @@
             "known_for_department": "Acting",
             "name": "Anna Felix",
             "original_name": "Anna Felix",
-            "popularity": 0.3027,
+            "popularity": 0.2859,
             "profile_path": null
           },
           {
@@ -884,7 +884,7 @@
             "known_for_department": "Acting",
             "name": "Daniel Serrano",
             "original_name": "Daniel Serrano",
-            "popularity": 0.1616,
+            "popularity": 0.1895,
             "profile_path": null
           },
           {
@@ -897,7 +897,7 @@
             "known_for_department": "Acting",
             "name": "Julia Minesci",
             "original_name": "Julia Minesci",
-            "popularity": 0.7854,
+            "popularity": 0.8693,
             "profile_path": "/gnaYzsPxBlevEzeH4nUTdWFTuCa.jpg"
           }
         ]
@@ -914,8 +914,8 @@
         "season_number": 1,
         "show_id": 1396,
         "still_path": "/ibisMf9E9XyOhxnowzeqit8VUB4.jpg",
-        "vote_average": 7.938,
-        "vote_count": 274,
+        "vote_average": 7.945,
+        "vote_count": 275,
         "crew": [
           {
             "department": "Writing",
@@ -927,7 +927,7 @@
             "known_for_department": "Writing",
             "name": "Vince Gilligan",
             "original_name": "Vince Gilligan",
-            "popularity": 2.7668,
+            "popularity": 2.4206,
             "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
           },
           {
@@ -940,7 +940,7 @@
             "known_for_department": "Directing",
             "name": "Jim McKay",
             "original_name": "Jim McKay",
-            "popularity": 0.7602,
+            "popularity": 0.6481,
             "profile_path": "/hrrBk9T8Ds0UH9NKds1gkbJioTo.jpg"
           },
           {
@@ -953,7 +953,7 @@
             "known_for_department": "Editing",
             "name": "Lynne Willingham",
             "original_name": "Lynne Willingham",
-            "popularity": 0.1929,
+            "popularity": 0.1766,
             "profile_path": null
           },
           {
@@ -966,7 +966,7 @@
             "known_for_department": "Camera",
             "name": "Reynaldo Villalobos",
             "original_name": "Reynaldo Villalobos",
-            "popularity": 0.5996,
+            "popularity": 0.5018,
             "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
           },
           {
@@ -979,7 +979,7 @@
             "known_for_department": "Writing",
             "name": "Patty Lin",
             "original_name": "Patty Lin",
-            "popularity": 0.5698,
+            "popularity": 0.4213,
             "profile_path": null
           },
           {
@@ -992,7 +992,7 @@
             "known_for_department": "Art",
             "name": "Jeffri Welsh",
             "original_name": "Jeffri Welsh",
-            "popularity": 0.1363,
+            "popularity": 0.1471,
             "profile_path": null
           },
           {
@@ -1005,7 +1005,7 @@
             "known_for_department": "Production",
             "name": "Stewart Lyons",
             "original_name": "Stewart Lyons",
-            "popularity": 0.3687,
+            "popularity": 0.3609,
             "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
           }
         ],
@@ -1020,7 +1020,7 @@
             "known_for_department": "Acting",
             "name": "Steven Michael Quezada",
             "original_name": "Steven Michael Quezada",
-            "popularity": 1.1175,
+            "popularity": 0.9135,
             "profile_path": "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg"
           },
           {
@@ -1033,7 +1033,7 @@
             "known_for_department": "Acting",
             "name": "Kyle Bornheimer",
             "original_name": "Kyle Bornheimer",
-            "popularity": 1.3,
+            "popularity": 1.3316,
             "profile_path": "/79KUwXqB2FdKqxsAMppkJ8Aa78e.jpg"
           },
           {
@@ -1046,7 +1046,7 @@
             "known_for_department": "Acting",
             "name": "Benjamin Petry",
             "original_name": "Benjamin Petry",
-            "popularity": 0.8009,
+            "popularity": 0.6661,
             "profile_path": "/xoCIpS2wG2JiP1BXL2qTun8q85o.jpg"
           },
           {
@@ -1059,7 +1059,7 @@
             "known_for_department": "Acting",
             "name": "David House",
             "original_name": "David House",
-            "popularity": 0.769,
+            "popularity": 0.7389,
             "profile_path": "/t67HnLsCMecFLMdhtJQbkiQiyXq.jpg"
           },
           {
@@ -1072,7 +1072,7 @@
             "known_for_department": "Acting",
             "name": "Michael Bofshever",
             "original_name": "Michael Bofshever",
-            "popularity": 0.702,
+            "popularity": 0.5786,
             "profile_path": "/t7vAtGPSUfvPRIAvKfaCJ2JNrQW.jpg"
           },
           {
@@ -1085,7 +1085,7 @@
             "known_for_department": "Acting",
             "name": "Charles Baker",
             "original_name": "Charles Baker",
-            "popularity": 1.5976,
+            "popularity": 1.5556,
             "profile_path": "/l2plWtvYRcLX4CXf8azXIyANq.jpg"
           },
           {
@@ -1098,7 +1098,7 @@
             "known_for_department": "Acting",
             "name": "Rodney Rush",
             "original_name": "Rodney Rush",
-            "popularity": 0.2771,
+            "popularity": 0.2321,
             "profile_path": "/vJiq3Gf1L7XEDJuaLkS2Doma4wm.jpg"
           },
           {
@@ -1111,8 +1111,8 @@
             "known_for_department": "Acting",
             "name": "Tess Harper",
             "original_name": "Tess Harper",
-            "popularity": 1.5662,
-            "profile_path": "/j46COI83EgAJTM4nqoB0eiNHY0s.jpg"
+            "popularity": 1.737,
+            "profile_path": "/8Z770Kk13MK1NP7skWmTxvRGx3V.jpg"
           },
           {
             "character": "DEA Agent",
@@ -1124,7 +1124,7 @@
             "known_for_department": "Acting",
             "name": "Jon Kristian Moore",
             "original_name": "Jon Kristian Moore",
-            "popularity": 0.3992,
+            "popularity": 0.3011,
             "profile_path": null
           },
           {
@@ -1137,7 +1137,7 @@
             "known_for_department": "Acting",
             "name": "Tish Rayburn-Miller",
             "original_name": "Tish Rayburn-Miller",
-            "popularity": 0.1951,
+            "popularity": 0.1407,
             "profile_path": null
           }
         ]
@@ -1154,8 +1154,8 @@
         "season_number": 1,
         "show_id": 1396,
         "still_path": "/suivM07HVMrmWi5WEvd8fmQfQGt.jpg",
-        "vote_average": 8.145,
-        "vote_count": 269,
+        "vote_average": 8.152,
+        "vote_count": 270,
         "crew": [
           {
             "job": "Editor",
@@ -1167,7 +1167,7 @@
             "known_for_department": "Editing",
             "name": "Kelley Dixon",
             "original_name": "Kelley Dixon",
-            "popularity": 0.3449,
+            "popularity": 0.4245,
             "profile_path": null
           },
           {
@@ -1180,7 +1180,7 @@
             "known_for_department": "Camera",
             "name": "Reynaldo Villalobos",
             "original_name": "Reynaldo Villalobos",
-            "popularity": 0.5996,
+            "popularity": 0.5018,
             "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
           },
           {
@@ -1193,7 +1193,7 @@
             "known_for_department": "Directing",
             "name": "Tricia Brock",
             "original_name": "Tricia Brock",
-            "popularity": 0.9088,
+            "popularity": 0.8887,
             "profile_path": "/5OV41AzetM5WrJ0zKqmw4mShEk5.jpg"
           },
           {
@@ -1206,7 +1206,7 @@
             "known_for_department": "Writing",
             "name": "Patty Lin",
             "original_name": "Patty Lin",
-            "popularity": 0.5698,
+            "popularity": 0.4213,
             "profile_path": null
           },
           {
@@ -1219,7 +1219,7 @@
             "known_for_department": "Writing",
             "name": "Patty Lin",
             "original_name": "Patty Lin",
-            "popularity": 0.5698,
+            "popularity": 0.4213,
             "profile_path": null
           },
           {
@@ -1232,7 +1232,7 @@
             "known_for_department": "Art",
             "name": "Jeffri Welsh",
             "original_name": "Jeffri Welsh",
-            "popularity": 0.1363,
+            "popularity": 0.1471,
             "profile_path": null
           },
           {
@@ -1245,7 +1245,7 @@
             "known_for_department": "Production",
             "name": "Stewart Lyons",
             "original_name": "Stewart Lyons",
-            "popularity": 0.3687,
+            "popularity": 0.3609,
             "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
           }
         ],
@@ -1260,7 +1260,7 @@
             "known_for_department": "Acting",
             "name": "William Sterchi",
             "original_name": "William Sterchi",
-            "popularity": 0.5914,
+            "popularity": 0.6283,
             "profile_path": "/6Pbp5BWDPZ7NhkcnjTkUhKEx3QU.jpg"
           },
           {
@@ -1273,7 +1273,7 @@
             "known_for_department": "Acting",
             "name": "Marc Mouchet",
             "original_name": "Marc Mouchet",
-            "popularity": 0.3018,
+            "popularity": 0.3128,
             "profile_path": "/8RRgHjKnTnRnhwbUTFn1V6vvc2S.jpg"
           },
           {
@@ -1286,7 +1286,7 @@
             "known_for_department": "Acting",
             "name": "Frederic Doss",
             "original_name": "Frederic Doss",
-            "popularity": 0.3697,
+            "popularity": 0.3038,
             "profile_path": null
           },
           {
@@ -1299,7 +1299,7 @@
             "known_for_department": "Acting",
             "name": "Jessica Hecht",
             "original_name": "Jessica Hecht",
-            "popularity": 1.9066,
+            "popularity": 2.3412,
             "profile_path": "/5JVd1ZLnhdZVFInDy8Zut9M1M5C.jpg"
           },
           {
@@ -1312,7 +1312,7 @@
             "known_for_department": "Acting",
             "name": "Matt Jones",
             "original_name": "Matt Jones",
-            "popularity": 1.6105,
+            "popularity": 1.816,
             "profile_path": "/x13vFDaJHY1CxNvSPWujYe12bMc.jpg"
           },
           {
@@ -1325,7 +1325,7 @@
             "known_for_department": "Acting",
             "name": "Adam Godley",
             "original_name": "Adam Godley",
-            "popularity": 1.8521,
+            "popularity": 1.9689,
             "profile_path": "/5a7c36DeI6GA73D5XC7rNX2VIvv.jpg"
           },
           {
@@ -1338,7 +1338,7 @@
             "known_for_department": "Production",
             "name": "Kiira Arai",
             "original_name": "Kiira Arai",
-            "popularity": 0.2645,
+            "popularity": 0.4118,
             "profile_path": null
           },
           {
@@ -1351,7 +1351,7 @@
             "known_for_department": "Acting",
             "name": "Bill Allen",
             "original_name": "Bill Allen",
-            "popularity": 0.6276,
+            "popularity": 0.4135,
             "profile_path": "/uLMRXLS5kDMr9W1LzJBp5lOnSJD.jpg"
           },
           {
@@ -1364,7 +1364,7 @@
             "known_for_department": "Acting",
             "name": "Loren Haynes",
             "original_name": "Loren Haynes",
-            "popularity": 0.27,
+            "popularity": 0.2212,
             "profile_path": "/1wGpIMPHzx9lEZa2PkLfZ0Y6PXn.jpg"
           },
           {
@@ -1377,7 +1377,7 @@
             "known_for_department": "Acting",
             "name": "Kyle Swimmer",
             "original_name": "Kyle Swimmer",
-            "popularity": 0.1331,
+            "popularity": 0.1509,
             "profile_path": null
           },
           {
@@ -1390,7 +1390,7 @@
             "known_for_department": "Acting",
             "name": "Robert Arrington",
             "original_name": "Robert Arrington",
-            "popularity": 0.132,
+            "popularity": 0.1288,
             "profile_path": null
           },
           {
@@ -1403,7 +1403,7 @@
             "known_for_department": "Acting",
             "name": "Juanita Trad",
             "original_name": "Juanita Trad",
-            "popularity": 0.1406,
+            "popularity": 0.1191,
             "profile_path": null
           }
         ]
@@ -1421,21 +1421,8 @@
         "show_id": 1396,
         "still_path": "/1eXnAXUOfsn7wx3HSgWGUDkK1O8.jpg",
         "vote_average": 8.9,
-        "vote_count": 269,
+        "vote_count": 270,
         "crew": [
-          {
-            "job": "Writer",
-            "department": "Writing",
-            "credit_id": "52542279760ee31328000b45",
-            "adult": false,
-            "gender": 2,
-            "id": 1223193,
-            "known_for_department": "Writing",
-            "name": "George Mastras",
-            "original_name": "George Mastras",
-            "popularity": 0.7582,
-            "profile_path": "/2K0NELbA0Ow45ECudbO2eFc1Fe4.jpg"
-          },
           {
             "department": "Directing",
             "job": "Director",
@@ -1446,8 +1433,21 @@
             "known_for_department": "Directing",
             "name": "Bronwen Hughes",
             "original_name": "Bronwen Hughes",
-            "popularity": 0.743,
+            "popularity": 0.6708,
             "profile_path": "/uHO8CZKpu4LLpcuPwB1lfhccgWs.jpg"
+          },
+          {
+            "job": "Writer",
+            "department": "Writing",
+            "credit_id": "52542279760ee31328000b45",
+            "adult": false,
+            "gender": 2,
+            "id": 1223193,
+            "known_for_department": "Writing",
+            "name": "George Mastras",
+            "original_name": "George Mastras",
+            "popularity": 0.6299,
+            "profile_path": "/2K0NELbA0Ow45ECudbO2eFc1Fe4.jpg"
           },
           {
             "job": "Editor",
@@ -1459,7 +1459,7 @@
             "known_for_department": "Editing",
             "name": "Skip Macdonald",
             "original_name": "Skip Macdonald",
-            "popularity": 0.6611,
+            "popularity": 0.485,
             "profile_path": "/58Ol4VqSnD8NIp9kpi4NkFEh9RF.jpg"
           },
           {
@@ -1472,7 +1472,7 @@
             "known_for_department": "Camera",
             "name": "Reynaldo Villalobos",
             "original_name": "Reynaldo Villalobos",
-            "popularity": 0.5996,
+            "popularity": 0.5018,
             "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
           },
           {
@@ -1485,7 +1485,7 @@
             "known_for_department": "Writing",
             "name": "Patty Lin",
             "original_name": "Patty Lin",
-            "popularity": 0.5698,
+            "popularity": 0.4213,
             "profile_path": null
           },
           {
@@ -1498,7 +1498,7 @@
             "known_for_department": "Acting",
             "name": "Cesar Garcia",
             "original_name": "Cesar Garcia",
-            "popularity": 0.7936,
+            "popularity": 0.635,
             "profile_path": "/ry4IVQM4n3v7Br9S6AibYKar1Dy.jpg"
           },
           {
@@ -1511,7 +1511,7 @@
             "known_for_department": "Art",
             "name": "Jeffri Welsh",
             "original_name": "Jeffri Welsh",
-            "popularity": 0.1363,
+            "popularity": 0.1471,
             "profile_path": null
           },
           {
@@ -1524,7 +1524,7 @@
             "known_for_department": "Production",
             "name": "Stewart Lyons",
             "original_name": "Stewart Lyons",
-            "popularity": 0.3687,
+            "popularity": 0.3609,
             "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
           }
         ],
@@ -1539,7 +1539,7 @@
             "known_for_department": "Acting",
             "name": "Steven Michael Quezada",
             "original_name": "Steven Michael Quezada",
-            "popularity": 1.1175,
+            "popularity": 0.9135,
             "profile_path": "/pVYrDkwI6GWvCNL2kJhpDJfBFyd.jpg"
           },
           {
@@ -1552,7 +1552,7 @@
             "known_for_department": "Acting",
             "name": "Pierre Barrera",
             "original_name": "Pierre Barrera",
-            "popularity": 0.2384,
+            "popularity": 0.2393,
             "profile_path": "/4JHYsaULy3LwSHig94olNyuYkx5.jpg"
           },
           {
@@ -1565,7 +1565,7 @@
             "known_for_department": "Acting",
             "name": "Vivian Nesbitt",
             "original_name": "Vivian Nesbitt",
-            "popularity": 0.4861,
+            "popularity": 0.4525,
             "profile_path": "/9ox3VUolTMVCvHHsxkY2DfGPRFa.jpg"
           },
           {
@@ -1578,7 +1578,7 @@
             "known_for_department": "Acting",
             "name": "Seri DeYoung",
             "original_name": "Seri DeYoung",
-            "popularity": 0.5262,
+            "popularity": 0.6008,
             "profile_path": "/nS0I9N5LOb8TmH4kIa7tIgpIy2z.jpg"
           },
           {
@@ -1591,7 +1591,7 @@
             "known_for_department": "Acting",
             "name": "Dennis Keiffer",
             "original_name": "Dennis Keiffer",
-            "popularity": 0.8947,
+            "popularity": 1.078,
             "profile_path": "/jb6FR0OZgCqbPOkKq2KikXr31WW.jpg"
           },
           {
@@ -1604,7 +1604,7 @@
             "known_for_department": "Acting",
             "name": "Cesar Garcia",
             "original_name": "Cesar Garcia",
-            "popularity": 0.7936,
+            "popularity": 0.635,
             "profile_path": "/ry4IVQM4n3v7Br9S6AibYKar1Dy.jpg"
           },
           {
@@ -1617,7 +1617,7 @@
             "known_for_department": "Acting",
             "name": "Jesus Jr.",
             "original_name": "Jesus Jr.",
-            "popularity": 0.4598,
+            "popularity": 0.4921,
             "profile_path": "/g9FFHKY95LLALg7DuqeX6akAJSG.jpg"
           },
           {
@@ -1630,7 +1630,7 @@
             "known_for_department": "Acting",
             "name": "Judith Rane",
             "original_name": "Judith Rane",
-            "popularity": 0.3276,
+            "popularity": 0.3284,
             "profile_path": "/yY8fuyFCaXSjBRtDXaF178AwVqq.jpg"
           },
           {
@@ -1643,7 +1643,7 @@
             "known_for_department": "Acting",
             "name": "Carmen Serano",
             "original_name": "Carmen Serano",
-            "popularity": 0.9511,
+            "popularity": 0.9051,
             "profile_path": "/nzJEe2UqvvMIBJZP1aeFEj4EunN.jpg"
           },
           {
@@ -1656,7 +1656,7 @@
             "known_for_department": "Acting",
             "name": "Charles Baker",
             "original_name": "Charles Baker",
-            "popularity": 1.5976,
+            "popularity": 1.5556,
             "profile_path": "/l2plWtvYRcLX4CXf8azXIyANq.jpg"
           },
           {
@@ -1669,7 +1669,7 @@
             "known_for_department": "Acting",
             "name": "Raymond Cruz",
             "original_name": "Raymond Cruz",
-            "popularity": 2.3679,
+            "popularity": 2.1819,
             "profile_path": "/ndhc53yEQeeFn01QoOxtPa6GroU.jpg"
           }
         ]
@@ -1686,8 +1686,8 @@
         "season_number": 1,
         "show_id": 1396,
         "still_path": "/1dgFAsajUpUT7DLXgAxHb9GyXHH.jpg",
-        "vote_average": 8.361,
-        "vote_count": 262,
+        "vote_average": 8.367,
+        "vote_count": 263,
         "crew": [
           {
             "department": "Directing",
@@ -1699,7 +1699,7 @@
             "known_for_department": "Directing",
             "name": "Tim Hunter",
             "original_name": "Tim Hunter",
-            "popularity": 0.9318,
+            "popularity": 0.8633,
             "profile_path": "/n03G1gCKqxpi6udwINygNiLoGdn.jpg"
           },
           {
@@ -1712,7 +1712,7 @@
             "known_for_department": "Editing",
             "name": "Lynne Willingham",
             "original_name": "Lynne Willingham",
-            "popularity": 0.1929,
+            "popularity": 0.1766,
             "profile_path": null
           },
           {
@@ -1725,7 +1725,7 @@
             "known_for_department": "Camera",
             "name": "Reynaldo Villalobos",
             "original_name": "Reynaldo Villalobos",
-            "popularity": 0.5996,
+            "popularity": 0.5018,
             "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
           },
           {
@@ -1738,7 +1738,7 @@
             "known_for_department": "Writing",
             "name": "Patty Lin",
             "original_name": "Patty Lin",
-            "popularity": 0.5698,
+            "popularity": 0.4213,
             "profile_path": null
           },
           {
@@ -1751,7 +1751,7 @@
             "known_for_department": "Production",
             "name": "Peter Gould",
             "original_name": "Peter Gould",
-            "popularity": 1.3784,
+            "popularity": 1.2063,
             "profile_path": "/a2dJSpUiXQ2NAxqSzztr6WsnhOJ.jpg"
           },
           {
@@ -1764,7 +1764,7 @@
             "known_for_department": "Acting",
             "name": "Cesar Garcia",
             "original_name": "Cesar Garcia",
-            "popularity": 0.7936,
+            "popularity": 0.635,
             "profile_path": "/ry4IVQM4n3v7Br9S6AibYKar1Dy.jpg"
           },
           {
@@ -1777,7 +1777,7 @@
             "known_for_department": "Art",
             "name": "Jeffri Welsh",
             "original_name": "Jeffri Welsh",
-            "popularity": 0.1363,
+            "popularity": 0.1471,
             "profile_path": null
           },
           {
@@ -1790,7 +1790,7 @@
             "known_for_department": "Production",
             "name": "Stewart Lyons",
             "original_name": "Stewart Lyons",
-            "popularity": 0.3687,
+            "popularity": 0.3609,
             "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
           }
         ],
@@ -1805,7 +1805,7 @@
             "known_for_department": "Acting",
             "name": "Beth Bailey",
             "original_name": "Beth Bailey",
-            "popularity": 0.5364,
+            "popularity": 0.7313,
             "profile_path": "/eoedvwzfma84LRwfCYhkb69wky7.jpg"
           },
           {
@@ -1818,7 +1818,7 @@
             "known_for_department": "Acting",
             "name": "Geoffrey Rivas",
             "original_name": "Geoffrey Rivas",
-            "popularity": 0.7081,
+            "popularity": 0.7053,
             "profile_path": null
           },
           {
@@ -1831,7 +1831,7 @@
             "known_for_department": "Acting",
             "name": "Mike Miller",
             "original_name": "Mike Miller",
-            "popularity": 0.3283,
+            "popularity": 0.2867,
             "profile_path": "/10ODVdP1Hl6OxQ5tUzw4DR9MZ5y.jpg"
           },
           {
@@ -1844,7 +1844,7 @@
             "known_for_department": "Acting",
             "name": "Cesar Garcia",
             "original_name": "Cesar Garcia",
-            "popularity": 0.7936,
+            "popularity": 0.635,
             "profile_path": "/ry4IVQM4n3v7Br9S6AibYKar1Dy.jpg"
           },
           {
@@ -1857,7 +1857,7 @@
             "known_for_department": "Acting",
             "name": "Jesus Jr.",
             "original_name": "Jesus Jr.",
-            "popularity": 0.4598,
+            "popularity": 0.4921,
             "profile_path": "/g9FFHKY95LLALg7DuqeX6akAJSG.jpg"
           },
           {
@@ -1870,7 +1870,7 @@
             "known_for_department": "Acting",
             "name": "David House",
             "original_name": "David House",
-            "popularity": 0.769,
+            "popularity": 0.7389,
             "profile_path": "/t67HnLsCMecFLMdhtJQbkiQiyXq.jpg"
           },
           {
@@ -1883,7 +1883,7 @@
             "known_for_department": "Acting",
             "name": "Carmen Serano",
             "original_name": "Carmen Serano",
-            "popularity": 0.9511,
+            "popularity": 0.9051,
             "profile_path": "/nzJEe2UqvvMIBJZP1aeFEj4EunN.jpg"
           },
           {
@@ -1896,7 +1896,7 @@
             "known_for_department": "Acting",
             "name": "Raymond Cruz",
             "original_name": "Raymond Cruz",
-            "popularity": 2.3679,
+            "popularity": 2.1819,
             "profile_path": "/ndhc53yEQeeFn01QoOxtPa6GroU.jpg"
           },
           {
@@ -1909,7 +1909,7 @@
             "known_for_department": "Acting",
             "name": "Lorri Oliver",
             "original_name": "Lorri Oliver",
-            "popularity": 0.2479,
+            "popularity": 0.2605,
             "profile_path": null
           },
           {
@@ -1922,7 +1922,7 @@
             "known_for_department": "Acting",
             "name": "Kristen Loree",
             "original_name": "Kristen Loree",
-            "popularity": 0.2352,
+            "popularity": 0.2017,
             "profile_path": null
           },
           {
@@ -1935,7 +1935,7 @@
             "known_for_department": "Acting",
             "name": "Dave Colon",
             "original_name": "Dave Colon",
-            "popularity": 0.3085,
+            "popularity": 0.4225,
             "profile_path": "/lr1wAcs7fX3Kq2HzR33yUI0cP9p.jpg"
           },
           {
@@ -1948,7 +1948,7 @@
             "known_for_department": "Acting",
             "name": "Carrie Fleming",
             "original_name": "Carrie Fleming",
-            "popularity": 0.2472,
+            "popularity": 0.2039,
             "profile_path": "/sa8ey6b8wTFYhm170tE7pPWS1An.jpg"
           },
           {
@@ -1961,7 +1961,7 @@
             "known_for_department": "Acting",
             "name": "Matthew Page",
             "original_name": "Matthew Page",
-            "popularity": 0.7581,
+            "popularity": 0.7337,
             "profile_path": "/vMI1zxybJONZYqL8MI9gGxyfqfC.jpg"
           },
           {
@@ -1974,7 +1974,7 @@
             "known_for_department": "Acting",
             "name": "Jacob O'Brien Mulliken",
             "original_name": "Jacob O'Brien Mulliken",
-            "popularity": 0.2183,
+            "popularity": 0.3349,
             "profile_path": "/i4JNHM5dcWNGw5XaJhy7wDMK7du.jpg"
           },
           {
@@ -1987,7 +1987,7 @@
             "known_for_department": "Acting",
             "name": "Charles Dowdy III",
             "original_name": "Charles Dowdy III",
-            "popularity": 0.1276,
+            "popularity": 0.0823,
             "profile_path": null
           }
         ]

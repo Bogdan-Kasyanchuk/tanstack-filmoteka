@@ -85,6 +85,8 @@ const REQUESTS: FixtureRequest[] = [
     { name: 'network-174', path: 'network/174', locales: LOCALES },
 
     { name: 'movie-popular', path: 'movie/popular', locales: LOCALES, params: () => ({ page: '1' }) },
+    // Список /movies за замовчуванням (page-lists, D9).
+    { name: 'movie-now-playing', path: 'movie/now_playing', locales: LOCALES, params: () => ({ page: '1' }) },
     { name: 'tv-popular', path: 'tv/popular', locales: LOCALES, params: () => ({ page: '1' }) },
     {
         name: 'tv-airing-today',
@@ -94,6 +96,9 @@ const REQUESTS: FixtureRequest[] = [
     },
     { name: 'person-popular', path: 'person/popular', locales: LOCALES, params: () => ({ page: '1' }) },
     { name: 'trending-all-day', path: 'trending/all/day', locales: LOCALES, params: () => ({ page: '1' }) },
+    { name: 'trending-all-week', path: 'trending/all/week', locales: LOCALES, params: () => ({ page: '1' }) },
+    // У трендах за день немає жодної людини — /trending?type=person бере окремий список.
+    { name: 'trending-person-day', path: 'trending/person/day', locales: LOCALES, params: () => ({ page: '1' }) },
 
     ...([ 'multi', 'movie', 'tv', 'person' ] as const).map(type => ({
         name: `search-${ type }`,

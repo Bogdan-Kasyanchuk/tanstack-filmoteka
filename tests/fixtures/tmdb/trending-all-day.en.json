@@ -3,7 +3,7 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
+      "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
       "genre_ids": [
         878,
         28,
@@ -14,13 +14,13 @@
       "original_language": "en",
       "original_title": "Avengers: Doomsday",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "popularity": 359.5619,
-      "poster_path": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "popularity": 410.705,
+      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "release_date": "2026-12-15",
       "softcore": false,
       "video": false,
-      "vote_average": 7.6,
-      "vote_count": 18,
+      "vote_average": 7.7,
+      "vote_count": 36,
       "media_type": "movie"
     },
     {
@@ -35,13 +35,13 @@
       "original_language": "en",
       "original_title": "Dune: Part Three",
       "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "popularity": 143.5688,
+      "popularity": 147.1362,
       "poster_path": "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
       "release_date": "2026-12-15",
       "softcore": false,
       "video": false,
-      "vote_average": 5.5,
-      "vote_count": 22,
+      "vote_average": 5.485,
+      "vote_count": 34,
       "media_type": "movie"
     },
     {
@@ -55,166 +55,35 @@
       "original_language": "en",
       "original_title": "Bad Day",
       "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "popularity": 8.4007,
-      "poster_path": "/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+      "popularity": 188.8364,
+      "poster_path": "/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
       "release_date": "2026-12-11",
       "softcore": false,
       "video": false,
-      "vote_average": 9,
-      "vote_count": 4,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "genre_ids": [
-        35,
-        28
-      ],
-      "id": 1625106,
-      "title": "Permafrost",
-      "original_language": "sv",
-      "original_title": "Permafrost",
-      "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-      "popularity": 24.3182,
-      "poster_path": "/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
-      "release_date": "2026-12-10",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.4,
-      "vote_count": 5,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
-      "genre_ids": [
-        18,
-        10768
-      ],
-      "id": 256726,
-      "name": "Tantara",
-      "original_language": "ko",
-      "original_name": "천천히 강렬하게",
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "popularity": 10.2042,
-      "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "first_air_date": "2026-12-11",
-      "softcore": false,
-      "vote_average": 10,
-      "vote_count": 1,
-      "media_type": "tv",
-      "origin_country": [
-        "KR"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
-      "genre_ids": [
-        18,
-        80
-      ],
-      "id": 270596,
-      "name": "The Murder of JonBenét Ramsey",
-      "original_language": "en",
-      "original_name": "The Murder of JonBenét Ramsey",
-      "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
-      "popularity": 37.5225,
-      "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-      "first_air_date": "2026-12-10",
-      "softcore": false,
-      "vote_average": 6.8,
-      "vote_count": 5,
-      "media_type": "tv",
-      "origin_country": [
-        "US"
-      ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "genre_ids": [
-        28,
-        80,
-        53
-      ],
-      "id": 1437511,
-      "title": "How to Rob a Bank",
-      "original_language": "en",
-      "original_title": "How to Rob a Bank",
-      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
-      "popularity": 122.206,
-      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-      "release_date": "2026-11-10",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.4,
-      "vote_count": 149,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "genre_ids": [
-        27,
-        53,
-        878
-      ],
-      "id": 1400940,
-      "title": "Clayface",
-      "original_language": "en",
-      "original_title": "Clayface",
-      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "popularity": 233.1029,
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "release_date": "2026-10-19",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.71,
-      "vote_count": 918,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-      "genre_ids": [
-        16,
-        12,
-        14
-      ],
-      "id": 791523,
-      "title": "Wildwood",
-      "original_language": "en",
-      "original_title": "Wildwood",
-      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-      "popularity": 110.4836,
-      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
-      "release_date": "2026-10-22",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.297,
-      "vote_count": 395,
+      "vote_average": 6.196,
+      "vote_count": 112,
       "media_type": "movie"
     },
     {
       "adult": false,
       "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "genre_ids": [
-        53
+        9648,
+        53,
+        18
       ],
       "id": 1623160,
       "title": "Proxies",
       "original_language": "es",
       "original_title": "En nombre de otro",
       "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "popularity": 2.8539,
-      "poster_path": "/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "popularity": 98.9949,
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
       "release_date": "2026-12-11",
       "softcore": false,
       "video": false,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 7.995,
+      "vote_count": 98,
       "media_type": "movie"
     },
     {
@@ -230,18 +99,84 @@
       "original_language": "en",
       "original_title": "Spider-Man: Brand New Day",
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "popularity": 209.0899,
+      "popularity": 204.1415,
       "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "release_date": "2026-07-29",
       "softcore": false,
       "video": false,
-      "vote_average": 8.43,
-      "vote_count": 7505,
+      "vote_average": 8.422,
+      "vote_count": 7578,
       "media_type": "movie"
     },
     {
       "adult": false,
-      "backdrop_path": "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+      "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "genre_ids": [
+        16,
+        14,
+        12
+      ],
+      "id": 791523,
+      "title": "Wildwood",
+      "original_language": "en",
+      "original_title": "Wildwood",
+      "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "popularity": 119.8786,
+      "poster_path": "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+      "release_date": "2026-10-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.286,
+      "vote_count": 457,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "genre_ids": [
+        16,
+        28,
+        12
+      ],
+      "id": 1389765,
+      "title": "Batman: Knightfall Part 2: Knightquest",
+      "original_language": "en",
+      "original_title": "Batman: Knightfall Part 2: Knightquest",
+      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "popularity": 45.3251,
+      "poster_path": "/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+      "release_date": "2026-12-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "genre_ids": [
+        27,
+        53,
+        878
+      ],
+      "id": 1400940,
+      "title": "Clayface",
+      "original_language": "en",
+      "original_title": "Clayface",
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "popularity": 224.6656,
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "release_date": "2026-10-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.7,
+      "vote_count": 1037,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg",
       "genre_ids": [
         12,
         28,
@@ -252,57 +187,79 @@
       "original_language": "en",
       "original_title": "The Odyssey",
       "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "popularity": 250.5652,
+      "popularity": 204.5979,
       "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "release_date": "2026-07-15",
       "softcore": false,
       "video": false,
       "vote_average": 8,
-      "vote_count": 5961,
+      "vote_count": 6051,
       "media_type": "movie"
     },
     {
       "adult": false,
-      "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
       "genre_ids": [
-        18,
-        80
+        18
       ],
-      "id": 336108,
-      "name": "Grifters",
-      "original_language": "pt",
-      "original_name": "Rauls",
-      "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-      "popularity": 38.8783,
-      "poster_path": "/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-      "first_air_date": "2026-12-09",
+      "id": 256726,
+      "name": "Tantara",
+      "original_language": "ko",
+      "original_name": "천천히 강렬하게",
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "popularity": 64.3026,
+      "poster_path": "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "first_air_date": "2026-12-11",
       "softcore": false,
-      "vote_average": 4,
-      "vote_count": 4,
+      "vote_average": 6.333,
+      "vote_count": 9,
       "media_type": "tv",
       "origin_country": [
-        "BR"
+        "KR"
       ]
     },
     {
       "adult": false,
-      "backdrop_path": "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+      "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
       "genre_ids": [
+        27,
         878,
-        18
+        12
       ],
-      "id": 858035,
-      "title": "Klara and the Sun",
+      "id": 1423191,
+      "title": "Resident Evil",
       "original_language": "en",
-      "original_title": "Klara and the Sun",
-      "overview": "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
-      "popularity": 62.8685,
-      "poster_path": "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "release_date": "2026-10-21",
+      "original_title": "Resident Evil",
+      "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+      "popularity": 74.9057,
+      "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "release_date": "2026-09-16",
       "softcore": false,
       "video": false,
-      "vote_average": 5.949,
-      "vote_count": 68,
+      "vote_average": 7.524,
+      "vote_count": 2938,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 1437511,
+      "title": "How to Rob a Bank",
+      "original_language": "en",
+      "original_title": "How to Rob a Bank",
+      "overview": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "popularity": 123.2957,
+      "poster_path": "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+      "release_date": "2026-11-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.644,
+      "vote_count": 212,
       "media_type": "movie"
     },
     {
@@ -318,12 +275,12 @@
       "original_language": "en",
       "original_name": "Dexter: Resurrection",
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "popularity": 82.1682,
+      "popularity": 99.3236,
       "poster_path": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "first_air_date": "2025-07-13",
       "softcore": false,
-      "vote_average": 8.539,
-      "vote_count": 813,
+      "vote_average": 8.5,
+      "vote_count": 821,
       "media_type": "tv",
       "origin_country": [
         "US"
@@ -331,117 +288,161 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/aEk9boVHUed1tnewX2LL2TRXI01.jpg",
+      "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
       "genre_ids": [
-        14,
-        10751,
+        28,
+        35
+      ],
+      "id": 1625106,
+      "title": "Permafrost",
+      "original_language": "sv",
+      "original_title": "Permafrost",
+      "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "popularity": 53.1647,
+      "poster_path": "/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "release_date": "2026-12-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.71,
+      "vote_count": 31,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "genre_ids": [
+        99
+      ],
+      "id": 1765072,
+      "title": "You Can See Everything",
+      "original_language": "en",
+      "original_title": "You Can See Everything",
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "popularity": 82.4196,
+      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "release_date": "2026-10-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.3,
+      "vote_count": 539,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+      "genre_ids": [
+        16,
+        10765,
+        10759
+      ],
+      "id": 324502,
+      "name": "Overgeared",
+      "original_language": "ja",
+      "original_name": "テムパル～アイテムの力～",
+      "overview": "Escape everyday life in SATISFY, a VR game where players earn real-world fame and fortune. One player, Grid, can't seem to catch a break in the game or in real life. That all changes when a challenging quest leads him to becoming the heir to a legendary blacksmith. His stats are reset to zero, but he's leveling up and crafting some seriously god-tier goods.",
+      "popularity": 37.0778,
+      "poster_path": "/94GLmulA9qVGsuo9kLpVKi01E2Z.jpg",
+      "first_air_date": "2026-10-02",
+      "softcore": false,
+      "vote_average": 7.8,
+      "vote_count": 26,
+      "media_type": "tv",
+      "origin_country": [
+        "JP"
+      ]
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "genre_ids": [
+        878,
         28,
         12
       ],
-      "id": 1458319,
-      "title": "How to Train Your Dragon 2",
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
       "original_language": "en",
-      "original_title": "How to Train Your Dragon 2",
-      "overview": "Two years after Hiccup, Toothless, Astrid, and their friends united Vikings and dragons, harmony reigns on the island of Berk. Chief Stoick the Vast is now beginning to prepare Hiccup to lead, even if Hiccup himself isn’t quite sure about that plan. He would much rather be traveling the wider world with Toothless, helping to resolve human-dragon conflicts beyond Berk, and that goal will lead him to a life-changing discovery. However, a new threat is brewing. A vengeful warlord, who harbors a simmering rage toward Hiccup’s family, is building an army powerful enough to destroy the peace that Hiccup and his friends fought to create. Now, all of Berk must bring together everything they know about dragons and justice to protect the people, and dragons, they most love.",
-      "popularity": 13.666,
-      "poster_path": "/cCWu39xB8P5SFRCaCxgkzmxy9jE.jpg",
-      "release_date": "2027-06-09",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "popularity": 173.852,
+      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "release_date": "2026-11-18",
       "softcore": false,
       "video": false,
-      "vote_average": 0,
-      "vote_count": 0,
+      "vote_average": 7.6,
+      "vote_count": 720,
       "media_type": "movie"
     },
     {
       "adult": false,
-      "backdrop_path": "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+      "backdrop_path": "/ljHhF10FBVgn6QmCj6FlGmUzmyP.jpg",
       "genre_ids": [
-        35,
-        28,
-        10751,
-        878
+        10765,
+        10759
       ],
-      "id": 1401586,
-      "title": "Sonic the Hedgehog 4",
+      "id": 224377,
+      "name": "Harry Potter",
       "original_language": "en",
-      "original_title": "Sonic the Hedgehog 4",
-      "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
-      "popularity": 55.938,
-      "poster_path": "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-      "release_date": "2027-03-11",
+      "original_name": "Harry Potter",
+      "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
+      "popularity": 29.7088,
+      "poster_path": "/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+      "first_air_date": "2026-12-25",
       "softcore": false,
-      "video": false,
       "vote_average": 0,
       "vote_count": 0,
-      "media_type": "movie"
+      "media_type": "tv",
+      "origin_country": [
+        "US"
+      ]
     },
     {
       "adult": false,
-      "backdrop_path": "/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "backdrop_path": "/2l2KlVJAmGrnnhURaMfESslMVh3.jpg",
       "genre_ids": [
-        18
+        10764,
+        35
       ],
-      "id": 338215,
-      "name": "The Riot",
-      "original_language": "pl",
-      "original_name": "Bunt",
-      "overview": "1989 in a newly democratic Poland. A hardened prisoner and a politician on the rise must race to avert bloodshed at Mroki prison, where old ways die hard.",
-      "popularity": 26.7101,
-      "poster_path": "/nbZc24BwcJjUwLZWqKqIj7IWVIx.jpg",
-      "first_air_date": "2026-12-09",
+      "id": 257161,
+      "name": "Amazing Night",
+      "original_language": "zh",
+      "original_name": "喜人奇妙夜",
+      "overview": "Amazing Night is an original new comedy variety show jointly produced by Tencent Video and Mi Wei. Huang Bo, Qin Hao, Jia Bing, Gao Yuanyuan, Ma Dong, Jin Jing, Song Muzi will be the audience representatives, in addition, each issue there is a mysterious audience representative, to accompany you to spend a wonderful comedy night!",
+      "popularity": 57.2366,
+      "poster_path": "/jOoIvXpHOj8xnFHMMbXhw5OHnBq.jpg",
+      "first_air_date": "2024-06-28",
       "softcore": false,
-      "vote_average": 6.9,
+      "vote_average": 6.1,
       "vote_count": 8,
       "media_type": "tv",
       "origin_country": [
-        "PL"
+        "CN"
       ]
     },
     {
       "adult": false,
-      "backdrop_path": "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+      "backdrop_path": "/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
       "genre_ids": [
-        80,
-        9648,
+        10759,
         10765,
-        18
+        18,
+        10751
       ],
-      "id": 64840,
-      "name": "Signal",
-      "original_language": "ko",
-      "original_name": "시그널",
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "popularity": 50.9341,
-      "poster_path": "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "first_air_date": "2016-01-22",
+      "id": 103540,
+      "name": "Percy Jackson and the Olympians",
+      "original_language": "en",
+      "original_name": "Percy Jackson and the Olympians",
+      "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "popularity": 93.5449,
+      "poster_path": "/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "first_air_date": "2023-12-19",
       "softcore": false,
-      "vote_average": 8.147,
-      "vote_count": 217,
+      "vote_average": 7.267,
+      "vote_count": 911,
       "media_type": "tv",
       "origin_country": [
-        "KR"
+        "US"
       ]
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
-      "genre_ids": [
-        35,
-        18
-      ],
-      "id": 1248832,
-      "title": "Digger",
-      "original_language": "en",
-      "original_title": "Digger",
-      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "popularity": 38.2759,
-      "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "release_date": "2026-09-28",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.5,
-      "vote_count": 558,
-      "media_type": "movie"
     }
   ],
   "total_pages": 500,

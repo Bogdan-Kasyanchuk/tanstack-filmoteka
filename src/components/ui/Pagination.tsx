@@ -7,6 +7,7 @@ import { paginationItems } from '@/lib/pagination';
 import { m } from '@/paraglide/messages';
 
 // Пагінація (spec ui-kit «Pagination»; app-shell-design-system, D9; баг 1.2).
+// Відступ від сітки — 32 / 20 (дошки Movies / MobileMovies).
 // Обидва набори номерів — у HTML, перемикає CSS: сервер не знає ширини, і
 // гідратація не розходиться.
 
@@ -59,7 +60,12 @@ export default function Pagination(props: Props) {
     return (
         <nav
             aria-label={ m.a11y_pagination() }
-            className="mt-8 flex flex-wrap items-center justify-center gap-1"
+            className={
+                cn([
+                    'mt-5 flex flex-wrap items-center justify-center gap-1',
+                    'md:mt-8'
+                ])
+            }
         >
             {
                 props.page > 1
