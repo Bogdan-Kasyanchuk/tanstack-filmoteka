@@ -157,4 +157,4 @@
   - коментарі-заглушки в роутах прибрані.
 
   Перевірка — скрипти без зауважень; `yarn check` зелений; `yarn test:e2e` зелений повністю.
-- [ ] 7.3 🤖 Деплой на preview / `develop` і `node scripts/check-deploy.ts <url>`; вручну — `/uk/movies?type=top_rated&page=2` з даними й заголовком українською, `/movies?type=550` віддає 404, `/trending?time=week` працює. Перевірка — скрипт зелений, спостереження збігаються.
+- [x] 7.3 🤖 Деплой на preview / `develop` і `node scripts/check-deploy.ts <url>`; вручну — `/uk/movies?type=top_rated&page=2` з даними й заголовком українською, `/movies?type=550` віддає 404, `/trending?time=week` працює. Перевірка — скрипт зелений, спостереження збігаються.
