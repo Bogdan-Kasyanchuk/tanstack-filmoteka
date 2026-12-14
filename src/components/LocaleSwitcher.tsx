@@ -1,5 +1,6 @@
 import { useLocation } from '@tanstack/react-router';
 
+import { iconButtonClasses } from '@/components/ui/classes';
 import { m } from '@/paraglide/messages';
 import { baseLocale, getLocale, locales, localizeHref } from '@/paraglide/runtime';
 
@@ -16,7 +17,7 @@ export default function LocaleSwitcher() {
             hrefLang={ target }
             lang={ target }
             aria-label={ `${ code } — ${ m.language_name({}, { locale: target }) }` }
-            className="inline-flex size-10 items-center justify-center rounded-12 border border-white/10 bg-white/8 text-14 font-bold"
+            className={ iconButtonClasses('square', 'text-14 font-bold') }
         >
             { code }
         </a>

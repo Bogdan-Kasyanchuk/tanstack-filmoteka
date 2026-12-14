@@ -2,6 +2,9 @@
 @import '@fontsource-variable/manrope';
 @import '@fontsource/fira-sans-extra-condensed/800.css';
 
+/* Артефакти openspec цитують класи в тексті — Tailwind не має їх генерувати. */
+@source not '../../openspec';
+
 /*
  * Тема «Projector light» (design.md, D5). Канвас 1796818515-05fd.
  * Шкали, які дизайн задає сам, скинуто (`initial`), щоб класи читались
@@ -38,7 +41,9 @@
     --text-56: 3.5rem;
     --text-72: 4.5rem;
     --text-88: 5.5rem;
+    --text-104: 6.5rem;
     --text-120: 7.5rem;
+    --text-168: 10.5rem;
 
     /* `rounded-full` — статична утиліта Tailwind, скидання її не зачіпає. */
     --radius-*: initial;
@@ -53,11 +58,138 @@
     --breakpoint-lg: 1024px;
     --breakpoint-xl: 1320px;
     --breakpoint-xxl: 1440px;
+
+    /* Тіні з дошок (app-shell-design-system, D11): постер у спокої, постер
+       «під лампою» на hover (з рамкою акценту 2px), світіння лінії прогресу. */
+    --shadow-poster: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 12px 24px -12px rgb(0 0 0 / 0.6);
+    --shadow-poster-lit: inset 0 1px 0 rgb(255 255 255 / 0.06), 18px 24px 40px -16px rgb(0 0 0 / 0.8), 0 0 0 2px var(--color-lamp);
+    --shadow-lamp: 0 0 12px var(--color-lamp);
+
+    /* Анімації дошок. Під `prefers-reduced-motion` їх вимикає правило в
+       `@layer base` нижче. */
+    --animate-shimmer: shimmer 1.4s linear infinite;
+    --animate-reel: reel 2.4s linear infinite;
+    --animate-progress: progress 2.4s var(--ease-out) 150ms forwards;
+    --animate-drift: drift 6s ease-in-out infinite alternate;
+    --animate-film: film 0.8s linear infinite;
+    --animate-fly: fly 3.6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+
+    @keyframes shimmer {
+        from {
+            background-position: -200px 0;
+        }
+
+        to {
+            background-position: 200px 0;
+        }
+    }
+
+    @keyframes reel {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    /* Лінія прогресу (D4): до старту (затримка 150 мс) вона прозора — базовий
+       `opacity-0` елемента, а `forwards` лишає її на 78 % до кінця переходу. */
+    @keyframes progress {
+        from {
+            width: 12%;
+            opacity: 1;
+        }
+
+        to {
+            width: 78%;
+            opacity: 1;
+        }
+    }
+
+    @keyframes drift {
+        from {
+            translate: 0 0;
+        }
+
+        to {
+            translate: 0 -16px;
+        }
+    }
+
+    /* Плівка 404: перфорація (`stroke-dasharray: 7 9`) біжить уздовж стрічки. */
+    @keyframes film {
+        to {
+            stroke-dashoffset: -32;
+        }
+    }
+
+    /* Постери біля бобіни завантаження вилітають з глибини. */
+    @keyframes fly {
+        0% {
+            transform: translateZ(-600px);
+            opacity: 0;
+        }
+
+        35% {
+            opacity: 1;
+        }
+
+        60%,
+        100% {
+            transform: translateZ(0);
+            opacity: 1;
+        }
+    }
+}
+
+/*
+ * Сітка карток від `md` (D11): стільки колонок по 200px, скільки вміщує
+ * контент. Утиліта, а не `grid-cols-[repeat(…)]` у JSX: значення дизайну
+ * живе в темі, а не літералом у кожній сітці.
+ */
+@utility card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+/*
+ * Постер «під лампою» (D7): нахил до світла й відблиск на hover картки
+ * (`group`). Кути — тут, щоб у JSX не було довільних значень. Нахил і
+ * відблиск — лише `motion-safe`; рамку акценту дає `shadow-poster-lit`
+ * у JSX, і вона лишається з `reduce`.
+ *
+ * `perspective()` у самому transform — бо батьківський `perspective` 900px
+ * зі шкали Tailwind не виходить. `isolation` — Safari інакше губить
+ * обрізання кутів (`overflow-hidden` + `rounded`) під 3D-трансформацією.
+ */
+@utility poster-lit {
+    isolation: isolate;
+    transform-origin: 50% 60%;
+    transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s;
+
+    &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        background: linear-gradient(115deg, rgb(255 226 160 / 0) 30%, rgb(255 226 160 / 0.28) 47%, rgb(255 226 160 / 0) 62%);
+        opacity: 0;
+        transition: opacity 0.35s;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+        :where(.group):hover & {
+            transform: perspective(900px) rotateY(-7deg) rotateX(4deg);
+        }
+
+        :where(.group):hover &::after {
+            opacity: 1;
+        }
+    }
 }
 
 @layer base {
     :root {
         color-scheme: dark;
+        /* Якорі й фокус не ховаються під прилиплим хедером (60px). */
+        scroll-padding-top: 60px;
     }
 
     body {
@@ -66,5 +198,17 @@
 
     :focus-visible {
         @apply outline-2 outline-offset-2 outline-white;
+    }
+
+    /* Як блок «states» дошок: жодного руху під `reduce`. `!important` —
+       бо утиліти (`animate-*`) живуть у пізнішому шарі й інакше перемогли б. */
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        ::before,
+        ::after {
+            animation: none !important;
+            transition: none !important;
+            scroll-behavior: auto !important;
+        }
     }
 }

@@ -1,0 +1,89 @@
+import { describe, expect, test } from 'vitest';
+
+import { breakpoints } from './breakpoints';
+import { CARD_GRID_SIZES, PERSON_TILE_SIZES } from './imageSizes';
+import { type ImageKind, tmdbPreloadLink, tmdbSrc, tmdbSrcSet } from './tmdbImage';
+
+// Requirement «TMDB images sized by kind» (specs/ui-kit; app-shell-design-system,
+// D6; баг 8.1). Кожен тип картинки — свій набір ширин з /configuration TMDB,
+// `original` не запитується ніколи.
+
+const BASE = 'https://image.tmdb.org/t/p';
+const KINDS: ImageKind[] = [ 'poster', 'backdrop', 'profile', 'logo', 'still' ];
+
+function candidates(srcSet: string) {
+    return srcSet.split(', ').map(candidate => {
+        const [ url, descriptor ] = candidate.split(' ');
+
+        return { url, descriptor };
+    });
+}
+
+describe('tmdbSrcSet', () => {
+    test('poster: exactly w92…w780 from the TMDB CDN', () => {
+        expect(candidates(tmdbSrcSet('poster', '/a.jpg'))).toEqual([
+            { url: `${ BASE }/w92/a.jpg`, descriptor: '92w' },
+            { url: `${ BASE }/w154/a.jpg`, descriptor: '154w' },
+            { url: `${ BASE }/w185/a.jpg`, descriptor: '185w' },
+            { url: `${ BASE }/w342/a.jpg`, descriptor: '342w' },
+            { url: `${ BASE }/w500/a.jpg`, descriptor: '500w' },
+            { url: `${ BASE }/w780/a.jpg`, descriptor: '780w' }
+        ]);
+    });
+
+    test.each(KINDS)('%s never asks for original', kind => {
+        expect(tmdbSrcSet(kind, '/a.jpg')).not.toContain('original');
+        expect(tmdbSrc(kind, '/a.jpg')).not.toContain('original');
+    });
+
+    test('backdrop tops out at w1280', () => {
+        const last = candidates(tmdbSrcSet('backdrop', '/b.jpg')).at(-1);
+
+        expect(last).toEqual({ url: `${ BASE }/w1280/b.jpg`, descriptor: '1280w' });
+    });
+
+    // h632 — розмір за висотою; у srcset потрібна ширина: 632 × 2/3 ≈ 421.
+    test('profile: h632 is described by its 2:3 width', () => {
+        expect(tmdbSrcSet('profile', '/p.jpg')).toContain(`${ BASE }/h632/p.jpg 421w`);
+    });
+});
+
+describe('tmdbSrc', () => {
+    test('is the middle size of the kind', () => {
+        expect(tmdbSrc('poster', '/a.jpg')).toBe(`${ BASE }/w342/a.jpg`);
+        expect(tmdbSrc('backdrop', '/b.jpg')).toBe(`${ BASE }/w780/b.jpg`);
+        expect(tmdbSrc('profile', '/p.jpg')).toBe(`${ BASE }/w185/p.jpg`);
+    });
+});
+
+describe('tmdbPreloadLink', () => {
+    test('describes a high-priority responsive image preload for head().links', () => {
+        expect(tmdbPreloadLink({ kind: 'poster', path: '/a.jpg', sizes: CARD_GRID_SIZES })).toEqual({
+            rel: 'preload',
+            as: 'image',
+            imageSrcSet: tmdbSrcSet('poster', '/a.jpg'),
+            imageSizes: CARD_GRID_SIZES,
+            fetchPriority: 'high'
+        });
+    });
+});
+
+describe('sizes', () => {
+    const minWidths = (sizes: string) => [ ...sizes.matchAll(/min-width: (\d+)px/g) ].map(match => Number(match[ 1 ]));
+    const known = Object.values(breakpoints) as number[];
+
+    test.each([ CARD_GRID_SIZES, PERSON_TILE_SIZES ])('%s uses only theme breakpoints', sizes => {
+        expect(minWidths(sizes).length).toBeGreaterThan(0);
+
+        for (const width of minWidths(sizes)) {
+            expect(known).toContain(width);
+        }
+    });
+
+    // Сітка (D11): контент до 1280, колонки від 200, проміжок 24. На 1440 —
+    // 5 колонок по (1280 − 4 × 24) / 5 ≈ 237px; трохи вище md — 3 колонки
+    // по ~30vw; на mobile — 3 колонки ≈ 33vw.
+    test('card grid', () => {
+        expect(CARD_GRID_SIZES).toBe('(min-width: 1320px) 237px, (min-width: 768px) 30vw, 33vw');
+    });
+});

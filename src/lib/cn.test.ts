@@ -5,8 +5,8 @@ import cn from './cn';
 
 const css = readFileSync(new URL('../styles/app.css', import.meta.url), 'utf8');
 
-function themeValues(namespace: string) {
-    return [ ...css.matchAll(new RegExp(`--${ namespace }-(\\d+):`, 'g')) ].map(match => match[ 1 ]);
+function themeValues(namespace: string, name = '\\d+') {
+    return [ ...css.matchAll(new RegExp(`--${ namespace }-(${ name }):`, 'g')) ].map(match => match[ 1 ]);
 }
 
 describe('cn', () => {
@@ -28,6 +28,11 @@ describe('cn', () => {
 
     test.each(themeValues('text'))('knows text-%s from app.css', size => {
         expect(cn(`text-${ size }`, 'text-muted')).toBe(`text-${ size } text-muted`);
+    });
+
+    test.each(themeValues('shadow', '[a-z-]+'))('knows shadow-%s from app.css', name => {
+        expect(cn('shadow-lg', `shadow-${ name }`)).toBe(`shadow-${ name }`);
+        expect(cn(`shadow-${ name }`, 'shadow-white')).toBe(`shadow-${ name } shadow-white`);
     });
 
     test.each(themeValues('radius'))('knows rounded-%s from app.css', size => {

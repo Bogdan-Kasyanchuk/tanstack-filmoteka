@@ -172,6 +172,41 @@ uk — `/uk/movies`; шляхи однакові.
 - **Тести:** у node-тестах мову передають явно; компоненту з роутером і мовою —
   `renderAtUrl(ui, url)` з `tests/unit/router.tsx`.
 
+## Shell і UI kit
+
+Зміна `app-shell-design-system`, вимоги — specs `app-shell` і `ui-kit`; дизайн —
+канвас «Filmoteka Redesign» (дошки `Cards`, `Movies`, `NotFound`, `Error`,
+`Loading`; відхилення — design.md зміни, «Відхилення від дошок»).
+
+- **Shell** — `src/components/shell/`, рендерить `RootDocument` у `__root.tsx`:
+  `Header` (меню — `navItems.ts`, активність через `<Link activeOptions>`, без
+  власного порівняння шляхів), `TabBar` (mobile), `Footer`, `ScrollToTop`,
+  `ProgressBar` (`useRouterState`). Shell без даних — він живе й на 404 та
+  помилках.
+- **Сторінки станів** — там само: `NotFoundPage`, `ErrorPage`, `PendingPage`
+  (`ReelBackdrop` + `StateLayout` — декор 404 і помилки). Підключені двічі: у
+  корені (`notFoundComponent`, `errorComponent`) і в `createRouter`
+  (`defaultNotFoundComponent`, `defaultErrorComponent`, `defaultPendingComponent`).
+  Роут сторінки власних станів не пише — `notFound()` з даних сам дає 404.
+- **UI kit** — `src/components/ui/`: `Button`/`ButtonLink`/`IconButton`/`IconLink`
+  (класи — `classes.ts`: `buttonClasses`, `iconButtonClasses`, `CONTAINER` —
+  контейнер контенту 1280), `Badge`, `ImageBadge`, `Skeleton`, `Spinner`,
+  `Breadcrumbs`, `PageHeading`, `Pagination`, `TmdbImage`. Іконки —
+  `src/components/icons/` (inline SVG, `aria-hidden`).
+- **Картки** — `src/components/cards/`: `MediaCard`, `PersonCard`, `PersonTile`,
+  `MultiCard` (змішані списки), `CardGrid`, `CardGridSkeleton`. **Сторінки не
+  пишуть своїх карток і сіток** — беруть ці. Доступне ім'я картки — текст
+  посилання (назва + мета + рейтинг), тому `alt=""` у постера.
+- **Картинки TMDB** — лише через `TmdbImage` / `src/lib/tmdbImage.ts`
+  (`srcset` з ширин свого типу, без `original`); `sizes` — константи
+  `src/lib/imageSizes.ts`. Перший ряд сітки — `priority`.
+- **Рух** — анімації з `@theme` (`animate-shimmer/reel/progress/drift/film/fly`);
+  `prefers-reduced-motion: reduce` вимикає все одним правилом у `@layer base`,
+  тож у компонентах `motion-reduce:` потрібен лише там, де стан без анімації
+  має виглядати інакше (лінія прогресу).
+- **e2e-роути** `src/routes/e2e-titled.tsx` і `e2e-missing.tsx` — опори для
+  тестів shell і станів; не видаляти.
+
 ## Код
 
 - 4 пробіли, `;`, одинарні лапки, пробіли всередині `{ }` і `[ ]` — це ловить ESLint.
