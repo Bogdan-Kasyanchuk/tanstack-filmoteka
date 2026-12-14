@@ -29,7 +29,7 @@ function validateEnvOnDevStart(): Plugin {
 // - tanstackStart() стоїть до viteReact() — вимога документації Start;
 // - babel з React Compiler іде після viteReact(), як у плейграунді R3F;
 // - netlify() — останній: готує збірку під функції Netlify й емулює платформу в dev.
-export default defineConfig({
+export default defineConfig(({ command }) => ({
     resolve: {
         tsconfigPaths: true
     },
@@ -39,7 +39,14 @@ export default defineConfig({
     plugins: [
         validateEnvOnDevStart(),
         tailwindcss(),
-        paraglideVitePlugin(paraglideOptions),
+        paraglideVitePlugin({
+            ...paraglideOptions,
+            // Dev-сервер — повідомлення одним модулем на мову: з `message-modules`
+            // браузер вантажив кожне окремо (160 з 325 запитів на `/`). Збірці
+            // лишаються модулі на повідомлення — так бандлер вирізає невживані.
+            // Обидві розкладки — файли з `.d.ts`, тож tsc і ESLint їх бачать.
+            outputStructure: command === 'serve' ? 'locale-modules' : paraglideOptions.outputStructure
+        }),
         tanstackStart(),
         viteReact(),
         babel({
@@ -57,4 +64,4 @@ export default defineConfig({
             }
         })
     ]
-});
+}));
