@@ -8,7 +8,7 @@
       "known_for_department": "Acting",
       "name": "Седрік «Розважальник»",
       "original_name": "Cedric the Entertainer",
-      "popularity": 2.3376,
+      "popularity": 2.1922,
       "profile_path": "/s6UrY5uofyxXsU5PydWBoLFReK0.jpg",
       "known_for": [
         {
@@ -27,12 +27,12 @@
             10751,
             12
           ],
-          "popularity": 20.4289,
+          "popularity": 21.0644,
           "release_date": "2002-03-14",
           "softcore": false,
           "video": false,
           "vote_average": 7.389,
-          "vote_count": 14922
+          "vote_count": 14935
         },
         {
           "adult": false,
@@ -50,12 +50,12 @@
             35,
             10751
           ],
-          "popularity": 16.6406,
+          "popularity": 16.4506,
           "release_date": "2005-05-25",
           "softcore": false,
           "video": false,
           "vote_average": 6.935,
-          "vote_count": 12248
+          "vote_count": 12261
         },
         {
           "adult": false,
@@ -73,12 +73,89 @@
             35,
             10751
           ],
-          "popularity": 12.3717,
+          "popularity": 12.14,
           "release_date": "2008-10-30",
           "softcore": false,
           "video": false,
-          "vote_average": 6.539,
-          "vote_count": 7760
+          "vote_average": 6.54,
+          "vote_count": 7766
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 1133834,
+      "known_for_department": "Acting",
+      "name": "Tyler, The Creator",
+      "original_name": "Tyler, The Creator",
+      "popularity": 1.3788,
+      "profile_path": "/xZj0YBXwS5qYhDqA3pG8oQYsn6j.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+          "id": 1317288,
+          "title": "Марті Супрім. Геній комбінацій",
+          "original_title": "Marty Supreme",
+          "overview": "Історія Марті Рейсмана - легендарного американського гравця в настільний теніс, відомого своєю яскравою грою та винятковими навичками. Рейсман взявся за ракетку в дуже ранньому віці і швидко став помітною фігурою у світі спорту, виграючи численні національні та міжнародні турніри.",
+          "poster_path": "/dSZxqGNDPWC5Fwe0sBdHNqNEbZS.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            53
+          ],
+          "popularity": 14.8334,
+          "release_date": "2025-12-19",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.352,
+          "vote_count": 2520
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/f2J8DpT5bqV0AiI9VVcfiuqKo5l.jpg",
+          "id": 656663,
+          "title": "Диваки форева",
+          "original_title": "Jackass Forever",
+          "overview": "Ексцентрична та нестримно-відчайдушна команда «Диваків» повертається! Для них не існує слова «ні». Їхня фішка – феєричні, шалені трюки без стопкранів. можливо розу приготуйтеся до нової, раніше небаченої, порції абсурдного гумору та незабутніх випробувань від справжніх шибайголів!",
+          "poster_path": "/pBIJIvgFxHaRHcrjXh6H2Nqpqwv.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            35,
+            99
+          ],
+          "popularity": 2.5511,
+          "release_date": "2022-02-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.811,
+          "vote_count": 1016
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/42975nYxawMHta0yoAtwm6ZPy0L.jpg",
+          "id": 828853,
+          "title": "Диваки 4.5",
+          "original_title": "Jackass 4.5",
+          "overview": "Кадри, що не потрапили до фільму «Диваки форева». Банда Диваків виконує небачені раніше трюки.",
+          "poster_path": "/x7GVYcMZlFWCAf1HdGTuj2BAXcx.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            28,
+            99
+          ],
+          "popularity": 2.1673,
+          "release_date": "2022-05-20",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.425,
+          "vote_count": 441
         }
       ]
     },
@@ -89,7 +166,7 @@
       "known_for_department": "Directing",
       "name": "The",
       "original_name": "The",
-      "popularity": 0.0282,
+      "popularity": 0.0447,
       "profile_path": null,
       "known_for": [
         {
@@ -105,7 +182,7 @@
           "genre_ids": [
             9648
           ],
-          "popularity": 0.1694,
+          "popularity": 0.1259,
           "release_date": "2026-11-10",
           "softcore": false,
           "video": false,
@@ -121,7 +198,7 @@
       "known_for_department": "Acting",
       "name": "The Edge",
       "original_name": "The Edge",
-      "popularity": 0.7376,
+      "popularity": 0.6806,
       "profile_path": "/xPg1WGuLLCKzXhzzgd0r57d8GG5.jpg",
       "known_for": [
         {
@@ -138,7 +215,7 @@
             99,
             10402
           ],
-          "popularity": 1.4444,
+          "popularity": 1.1469,
           "release_date": "2008-09-05",
           "softcore": false,
           "video": false,
@@ -159,7 +236,7 @@
             10402,
             99
           ],
-          "popularity": 1.6388,
+          "popularity": 1.2428,
           "release_date": "1988-11-03",
           "softcore": false,
           "video": false,
@@ -180,7 +257,7 @@
             99,
             10402
           ],
-          "popularity": 1.216,
+          "popularity": 0.9994,
           "release_date": "2011-10-29",
           "softcore": false,
           "video": false,
@@ -196,7 +273,7 @@
       "known_for_department": "Acting",
       "name": "The Rev",
       "original_name": "The Rev",
-      "popularity": 0.7556,
+      "popularity": 0.4415,
       "profile_path": "/b8MgDfbiR3kLzY7WQcCfsUhlyNn.jpg",
       "known_for": [
         {
@@ -212,7 +289,7 @@
           "genre_ids": [
             10402
           ],
-          "popularity": 0.8337,
+          "popularity": 0.7283,
           "release_date": "2008-09-16",
           "softcore": false,
           "video": false,
@@ -232,7 +309,7 @@
           "genre_ids": [
             10402
           ],
-          "popularity": 0.7136,
+          "popularity": 0.5307,
           "release_date": "2007-07-17",
           "softcore": false,
           "video": false,
@@ -253,7 +330,7 @@
             35,
             10765
           ],
-          "popularity": 18.7804,
+          "popularity": 17.1941,
           "first_air_date": "2004-05-18",
           "softcore": false,
           "vote_average": 7.593,
@@ -271,7 +348,7 @@
       "known_for_department": "Acting",
       "name": "The Rizzler",
       "original_name": "The Rizzler",
-      "popularity": 0.4499,
+      "popularity": 0.2875,
       "profile_path": "/xxoZJbHRO4FtNPsJusrQ6BJaQ0P.jpg",
       "known_for": [
         {
@@ -287,7 +364,7 @@
           "genre_ids": [
             35
           ],
-          "popularity": 5.3408,
+          "popularity": 4.4051,
           "release_date": "2026-10-02",
           "softcore": false,
           "video": false,
@@ -307,11 +384,11 @@
           "genre_ids": [
             35
           ],
-          "popularity": 77.1765,
+          "popularity": 66.3953,
           "first_air_date": "2021-12-07",
           "softcore": false,
-          "vote_average": 7.539,
-          "vote_count": 376,
+          "vote_average": 7.5,
+          "vote_count": 379,
           "origin_country": [
             "US"
           ]
@@ -330,11 +407,11 @@
             35,
             10767
           ],
-          "popularity": 578.8488,
+          "popularity": 493.412,
           "first_air_date": "2014-02-17",
           "softcore": false,
-          "vote_average": 5.777,
-          "vote_count": 410,
+          "vote_average": 5.8,
+          "vote_count": 413,
           "origin_country": [
             "US"
           ]
@@ -348,7 +425,7 @@
       "known_for_department": "Acting",
       "name": "The Vivienne",
       "original_name": "The Vivienne",
-      "popularity": 0.6406,
+      "popularity": 0.606,
       "profile_path": "/2lyoerFOEXCSmQGuwrg3Im2SFwx.jpg",
       "known_for": [
         {
@@ -365,7 +442,7 @@
             10764,
             35
           ],
-          "popularity": 2.3258,
+          "popularity": 2.2559,
           "first_air_date": "2020-04-09",
           "softcore": false,
           "vote_average": 4,
@@ -387,7 +464,7 @@
           "genre_ids": [
             99
           ],
-          "popularity": 0.7487,
+          "popularity": 0.6389,
           "release_date": "2025-08-28",
           "softcore": false,
           "video": false,
@@ -407,7 +484,7 @@
           "genre_ids": [
             10764
           ],
-          "popularity": 36.4548,
+          "popularity": 38.3116,
           "first_air_date": "2006-01-14",
           "softcore": false,
           "vote_average": 5.3,
@@ -420,89 +497,12 @@
     },
     {
       "adult": false,
-      "gender": 2,
-      "id": 1133834,
-      "known_for_department": "Acting",
-      "name": "Tyler, The Creator",
-      "original_name": "Tyler, The Creator",
-      "popularity": 1.6141,
-      "profile_path": "/xZj0YBXwS5qYhDqA3pG8oQYsn6j.jpg",
-      "known_for": [
-        {
-          "adult": false,
-          "backdrop_path": "/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-          "id": 1317288,
-          "title": "Марті Супрім. Геній комбінацій",
-          "original_title": "Marty Supreme",
-          "overview": "Історія Марті Рейсмана - легендарного американського гравця в настільний теніс, відомого своєю яскравою грою та винятковими навичками. Рейсман взявся за ракетку в дуже ранньому віці і швидко став помітною фігурою у світі спорту, виграючи численні національні та міжнародні турніри.",
-          "poster_path": "/dSZxqGNDPWC5Fwe0sBdHNqNEbZS.jpg",
-          "media_type": "movie",
-          "original_language": "en",
-          "genre_ids": [
-            18,
-            53
-          ],
-          "popularity": 16.5635,
-          "release_date": "2025-12-19",
-          "softcore": false,
-          "video": false,
-          "vote_average": 7.35,
-          "vote_count": 2505
-        },
-        {
-          "adult": false,
-          "backdrop_path": "/f2J8DpT5bqV0AiI9VVcfiuqKo5l.jpg",
-          "id": 656663,
-          "title": "Диваки форева",
-          "original_title": "Jackass Forever",
-          "overview": "Ексцентрична та нестримно-відчайдушна команда «Диваків» повертається! Для них не існує слова «ні». Їхня фішка – феєричні, шалені трюки без стопкранів. можливо розу приготуйтеся до нової, раніше небаченої, порції абсурдного гумору та незабутніх випробувань від справжніх шибайголів!",
-          "poster_path": "/pBIJIvgFxHaRHcrjXh6H2Nqpqwv.jpg",
-          "media_type": "movie",
-          "original_language": "en",
-          "genre_ids": [
-            28,
-            35,
-            99
-          ],
-          "popularity": 2.9948,
-          "release_date": "2022-02-01",
-          "softcore": false,
-          "video": false,
-          "vote_average": 6.81,
-          "vote_count": 1015
-        },
-        {
-          "adult": false,
-          "backdrop_path": "/42975nYxawMHta0yoAtwm6ZPy0L.jpg",
-          "id": 828853,
-          "title": "Диваки 4.5",
-          "original_title": "Jackass 4.5",
-          "overview": "Кадри, що не потрапили до фільму «Диваки форева». Банда Диваків виконує небачені раніше трюки.",
-          "poster_path": "/x7GVYcMZlFWCAf1HdGTuj2BAXcx.jpg",
-          "media_type": "movie",
-          "original_language": "en",
-          "genre_ids": [
-            35,
-            28,
-            99
-          ],
-          "popularity": 2.6896,
-          "release_date": "2022-05-20",
-          "softcore": false,
-          "video": false,
-          "vote_average": 6.425,
-          "vote_count": 441
-        }
-      ]
-    },
-    {
-      "adult": false,
       "gender": 1,
       "id": 1249819,
       "known_for_department": "Sound",
       "name": "The Angel",
       "original_name": "The Angel",
-      "popularity": 0.2567,
+      "popularity": 0.267,
       "profile_path": "/ajFtvVxcMygApnC0CCLz6yTDvsx.jpg",
       "known_for": [
         {
@@ -520,12 +520,12 @@
             18,
             53
           ],
-          "popularity": 3.885,
+          "popularity": 3.9234,
           "release_date": "2000-02-18",
           "softcore": false,
           "video": false,
-          "vote_average": 6.704,
-          "vote_count": 785
+          "vote_average": 6.703,
+          "vote_count": 786
         },
         {
           "adult": false,
@@ -540,12 +540,12 @@
           "genre_ids": [
             18
           ],
-          "popularity": 2.2178,
+          "popularity": 1.9292,
           "release_date": "2006-03-03",
           "softcore": false,
           "video": false,
-          "vote_average": 6.282,
-          "vote_count": 209
+          "vote_average": 6.286,
+          "vote_count": 210
         },
         {
           "adult": false,
@@ -562,7 +562,7 @@
             18,
             80
           ],
-          "popularity": 24.1445,
+          "popularity": 24.4711,
           "first_air_date": "2004-06-03",
           "softcore": false,
           "vote_average": 7.887,
@@ -575,12 +575,148 @@
     },
     {
       "adult": false,
+      "gender": 0,
+      "id": 3706734,
+      "known_for_department": "Acting",
+      "name": "The Kolors",
+      "original_name": "The Kolors",
+      "popularity": 0.2872,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/nICJjzuvSBgVFc4RyR5ZaQRzQLV.jpg",
+          "id": 32678,
+          "name": "Amici di Maria De Filippi",
+          "original_name": "Amici di Maria De Filippi",
+          "overview": "",
+          "poster_path": "/nHFOlO0lB8WeyuPS2i5V7ZbCfhB.jpg",
+          "media_type": "tv",
+          "original_language": "it",
+          "genre_ids": [
+            10764
+          ],
+          "popularity": 18.8246,
+          "first_air_date": "2001-12-01",
+          "softcore": false,
+          "vote_average": 8.083,
+          "vote_count": 6,
+          "origin_country": [
+            "IT"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/48LpFfgIaz3Lcg7jppTjRNNvxKx.jpg",
+          "id": 18385,
+          "name": "Che tempo che fa",
+          "original_name": "Che tempo che fa",
+          "overview": "",
+          "poster_path": "/t00JcEMKCKy1hp8ru4K45pKXhsA.jpg",
+          "media_type": "tv",
+          "original_language": "it",
+          "genre_ids": [
+            10767
+          ],
+          "popularity": 14.5219,
+          "first_air_date": "2003-09-13",
+          "softcore": false,
+          "vote_average": 7.7,
+          "vote_count": 5,
+          "origin_country": [
+            "IT"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/6yyk3OcH2cPijP61Vlx4kT6oH1u.jpg",
+          "id": 255208,
+          "name": "Da vicino nessuno è normale",
+          "original_name": "Da vicino nessuno è normale",
+          "overview": "",
+          "poster_path": "/qs60aO3tdzPRlRuzIFO1o0UqzMA.jpg",
+          "media_type": "tv",
+          "original_language": "it",
+          "genre_ids": [
+            10767
+          ],
+          "popularity": 1.1099,
+          "first_air_date": "2024-05-20",
+          "softcore": false,
+          "vote_average": 8,
+          "vote_count": 2,
+          "origin_country": [
+            "IT"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 0,
+      "id": 1446208,
+      "known_for_department": "Acting",
+      "name": "The Stig",
+      "original_name": "The Stig",
+      "popularity": 0.2077,
+      "profile_path": null,
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/fesKWS9tZF2qms0zz14a0ItxnHt.jpg",
+          "id": 62233,
+          "name": "Top Gear France",
+          "original_name": "Top Gear France",
+          "overview": "",
+          "poster_path": "/qKjBeK6gy9qS3HvHQbW500wDxry.jpg",
+          "media_type": "tv",
+          "original_language": "fr",
+          "genre_ids": [
+            10764,
+            99
+          ],
+          "popularity": 13.2611,
+          "first_air_date": "2015-03-18",
+          "softcore": false,
+          "vote_average": 6.3,
+          "vote_count": 11,
+          "origin_country": [
+            "FR"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 333847,
+          "name": "Top Gear GTA",
+          "original_name": "Top Gear GTA",
+          "overview": "",
+          "poster_path": "/zvY1VSEjmbf4G0c0OcBwu2ra21L.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10759,
+            35
+          ],
+          "popularity": 0.7284,
+          "first_air_date": "2023-11-19",
+          "softcore": false,
+          "vote_average": 9,
+          "vote_count": 1,
+          "origin_country": [
+            "GB"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
       "gender": 2,
       "id": 2104381,
       "known_for_department": "Acting",
       "name": "The Alchemist",
       "original_name": "The Alchemist",
-      "popularity": 0.4275,
+      "popularity": 0.3527,
       "profile_path": "/kzk7bScqkruXz9nkQf1EoYSviMb.jpg",
       "known_for": [
         {
@@ -596,7 +732,7 @@
           "genre_ids": [
             10402
           ],
-          "popularity": 1.02,
+          "popularity": 0.9293,
           "release_date": "2005-05-23",
           "softcore": false,
           "video": false,
@@ -617,7 +753,7 @@
             99,
             35
           ],
-          "popularity": 0.5211,
+          "popularity": 0.6196,
           "release_date": "2016-04-20",
           "softcore": false,
           "video": false,
@@ -639,7 +775,7 @@
             18,
             10402
           ],
-          "popularity": 0.4522,
+          "popularity": 0.3355,
           "release_date": "2025-07-17",
           "softcore": false,
           "video": false,
@@ -655,7 +791,7 @@
       "known_for_department": "Acting",
       "name": "The Enigma",
       "original_name": "The Enigma",
-      "popularity": 0.422,
+      "popularity": 0.3865,
       "profile_path": "/aAz9vTjX6nSSsBviJnmCCoqOMoZ.jpg",
       "known_for": [
         {
@@ -672,7 +808,7 @@
             9648,
             53
           ],
-          "popularity": 0.8345,
+          "popularity": 0.6774,
           "release_date": "2005-10-11",
           "softcore": false,
           "video": false,
@@ -694,11 +830,11 @@
             10765,
             80
           ],
-          "popularity": 142.8417,
+          "popularity": 134.0175,
           "first_air_date": "1993-09-10",
           "softcore": false,
           "vote_average": 8.37,
-          "vote_count": 3829,
+          "vote_count": 3831,
           "origin_country": [
             "US"
           ]
@@ -717,10 +853,10 @@
             35,
             99
           ],
-          "popularity": 16.2997,
+          "popularity": 16.233,
           "first_air_date": "2003-01-24",
           "softcore": false,
-          "vote_average": 7.603,
+          "vote_average": 7.6,
           "vote_count": 136,
           "origin_country": [
             "US"
@@ -735,7 +871,7 @@
       "known_for_department": "Acting",
       "name": "The Vixen",
       "original_name": "The Vixen",
-      "popularity": 0.2824,
+      "popularity": 0.167,
       "profile_path": "/4mf4J5LRQHNoObGG7eotHN0YWAL.jpg",
       "known_for": [
         {
@@ -752,7 +888,7 @@
             18,
             10766
           ],
-          "popularity": 50.0007,
+          "popularity": 48.184,
           "first_air_date": "2015-01-07",
           "softcore": false,
           "vote_average": 7.131,
@@ -774,7 +910,7 @@
           "genre_ids": [
             10402
           ],
-          "popularity": 0.4752,
+          "popularity": 0.543,
           "release_date": "2017-06-23",
           "softcore": false,
           "video": false,
@@ -794,7 +930,7 @@
           "genre_ids": [
             10764
           ],
-          "popularity": 115.4585,
+          "popularity": 101.813,
           "first_air_date": "2009-02-02",
           "softcore": false,
           "vote_average": 7.4,
@@ -812,7 +948,7 @@
       "known_for_department": "Acting",
       "name": "The Kooks",
       "original_name": "The Kooks",
-      "popularity": 0.1287,
+      "popularity": 0.0681,
       "profile_path": null,
       "known_for": [
         {
@@ -828,7 +964,7 @@
           "genre_ids": [
             10402
           ],
-          "popularity": 0.971,
+          "popularity": 0.7828,
           "release_date": "2006-11-25",
           "softcore": false,
           "video": true,
@@ -848,7 +984,7 @@
           "genre_ids": [
             10402
           ],
-          "popularity": 0.1792,
+          "popularity": 0.1462,
           "release_date": "2026-03-07",
           "softcore": false,
           "video": false,
@@ -864,7 +1000,7 @@
       "known_for_department": "Acting",
       "name": "The Hives",
       "original_name": "The Hives",
-      "popularity": 0.4705,
+      "popularity": 0.3676,
       "profile_path": null,
       "known_for": [
         {
@@ -881,7 +1017,7 @@
             35,
             10767
           ],
-          "popularity": 118.0951,
+          "popularity": 98.0774,
           "first_air_date": "1993-09-13",
           "softcore": false,
           "vote_average": 7.319,
@@ -904,7 +1040,7 @@
             35,
             10767
           ],
-          "popularity": 56.39,
+          "popularity": 53.1885,
           "first_air_date": "2024-09-09",
           "softcore": false,
           "vote_average": 3.8,
@@ -927,7 +1063,7 @@
             99,
             10402
           ],
-          "popularity": 0.4332,
+          "popularity": 0.3138,
           "release_date": "2000-01-01",
           "softcore": false,
           "video": false,
@@ -943,7 +1079,7 @@
       "known_for_department": "Creator",
       "name": "The Katydids",
       "original_name": "The Katydids",
-      "popularity": 0.264,
+      "popularity": 0.2247,
       "profile_path": null,
       "known_for": [
         {
@@ -959,7 +1095,7 @@
           "genre_ids": [
             35
           ],
-          "popularity": 19.0004,
+          "popularity": 16.4599,
           "first_air_date": "2016-01-13",
           "softcore": false,
           "vote_average": 5.57,
@@ -973,11 +1109,93 @@
     {
       "adult": false,
       "gender": 2,
+      "id": 15897,
+      "known_for_department": "Acting",
+      "name": "Ларрі Кейбл Гай",
+      "original_name": "Larry the Cable Guy",
+      "popularity": 1.1237,
+      "profile_path": "/34pX2sQj9DddaQWRBGukSWYdXxS.jpg",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/robYRZk9LxJTwD7GlZCginji5k.jpg",
+          "id": 49013,
+          "title": "Тачки 2",
+          "original_title": "Cars 2",
+          "overview": "Починається найважливіша і престижніша в світі гонка, Світовий Гран-прі, в якій буде визначений найшвидший гонщик зі всіх категорій — NASCAR, Ле-Ман, Формула-1. МакКвін буде змагатися з кращими з кращих, на найкрасивіших і небезпечніших трасах Італії, Японії і Франції. Але головне — Блискавка ще не знає, що вони з Сирником опиняться в самому серці заплутаної і запаморочливої шпигунської змови.",
+          "poster_path": "/z1IBBvl2UWHTSaGNwVdy40U5488.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            10751,
+            12,
+            35
+          ],
+          "popularity": 18.186,
+          "release_date": "2011-06-11",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.204,
+          "vote_count": 8905
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+          "id": 920,
+          "title": "Тачки",
+          "original_title": "Cars",
+          "overview": "Блискавка МакКвін - егоцентричний гоночний спорткар червоного кольору, мріє виграти знаменитий кубок, роздобути спонсора і перестати нарешті рекламувати дешеві антикорозійні засоби. Але по дорозі на перегони він випадково застряє в селищі міського типу, де знайомиться з місцевими мешканцями, які допомагають йому зрозуміти, що є набагато важливіші речі, ніж слава, призи і спонсори ...",
+          "poster_path": "/gfPP5GCIroEUoBwh6h0kS9ZAkjQ.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            12,
+            35,
+            10751
+          ],
+          "popularity": 12.6295,
+          "release_date": "2006-06-08",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.067,
+          "vote_count": 15831
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
+          "id": 260514,
+          "title": "Тачки 3",
+          "original_title": "Cars 3",
+          "overview": "Улюбленець публіки Блискавка МакКвін має довести новому поколінню, що на трасі йому досі немає рівних. Попереду карколомні пригоди з новими друзями і ризиковані ситуації, від яких перехоплює подих. За пальне анімаційних перегонів відповідає український дубляж, повний драйву і гумору.",
+          "poster_path": "/pcgOpwCHQPX9XUh4sidYhZ49v6s.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            16,
+            18,
+            10751,
+            12,
+            35
+          ],
+          "popularity": 24.2096,
+          "release_date": "2017-06-15",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.865,
+          "vote_count": 6743
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
       "id": 3489675,
       "known_for_department": "Acting",
       "name": "The Macarena",
       "original_name": "The Macarena",
-      "popularity": 0.2837,
+      "popularity": 0.278,
       "profile_path": "/sZaeP5DQ6Rg8iXp80LL4fxh7rXG.jpg",
       "known_for": [
         {
@@ -994,7 +1212,7 @@
             10767,
             10764
           ],
-          "popularity": 2.9236,
+          "popularity": 2.341,
           "first_air_date": "2022-03-30",
           "softcore": false,
           "vote_average": 4.333,
@@ -1016,7 +1234,7 @@
           "genre_ids": [
             10764
           ],
-          "popularity": 20.8712,
+          "popularity": 22.3922,
           "first_air_date": "2021-05-30",
           "softcore": false,
           "vote_average": 7.24,
@@ -1039,7 +1257,7 @@
             10764,
             35
           ],
-          "popularity": 1.3395,
+          "popularity": 1.0706,
           "first_air_date": "2021-12-26",
           "softcore": false,
           "vote_average": 7,
@@ -1057,7 +1275,7 @@
       "known_for_department": "Acting",
       "name": "The Blossoms",
       "original_name": "The Blossoms",
-      "popularity": 0.1605,
+      "popularity": 0.2143,
       "profile_path": null,
       "known_for": [
         {
@@ -1074,7 +1292,7 @@
             99,
             10770
           ],
-          "popularity": 0.536,
+          "popularity": 0.4138,
           "release_date": "1982-01-01",
           "softcore": false,
           "video": false,
@@ -1092,7 +1310,7 @@
           "media_type": "movie",
           "original_language": "en",
           "genre_ids": [],
-          "popularity": 0.991,
+          "popularity": 1.0608,
           "release_date": "1969-09-02",
           "softcore": false,
           "video": false,
@@ -1108,7 +1326,7 @@
       "known_for_department": "Acting",
       "name": "The Family",
       "original_name": "The Family",
-      "popularity": 0.1214,
+      "popularity": 0.0857,
       "profile_path": null,
       "known_for": [
         {
@@ -1124,130 +1342,12 @@
           "genre_ids": [
             99
           ],
-          "popularity": 0.7017,
+          "popularity": 0.5791,
           "release_date": "2020-10-09",
           "softcore": false,
           "video": false,
           "vote_average": 0,
           "vote_count": 0
-        }
-      ]
-    },
-    {
-      "adult": false,
-      "gender": 0,
-      "id": 5606684,
-      "known_for_department": "Sound",
-      "name": "The Swingles",
-      "original_name": "The Swingles",
-      "popularity": 0.1457,
-      "profile_path": null,
-      "known_for": [
-        {
-          "adult": false,
-          "backdrop_path": null,
-          "id": 1525244,
-          "title": "The Swingles con l'Orchestra Rai",
-          "original_title": "The Swingles con l'Orchestra Rai",
-          "overview": "",
-          "poster_path": "/mrrDyLdHiRpawpMXBzlF3xMTY3I.jpg",
-          "media_type": "movie",
-          "original_language": "en",
-          "genre_ids": [
-            10402
-          ],
-          "popularity": 0.5425,
-          "release_date": "2017-01-01",
-          "softcore": false,
-          "video": false,
-          "vote_average": 0,
-          "vote_count": 0
-        }
-      ]
-    },
-    {
-      "adult": false,
-      "gender": 0,
-      "id": 2628855,
-      "known_for_department": "Acting",
-      "name": "The Goofers",
-      "original_name": "The Goofers",
-      "popularity": 0.0546,
-      "profile_path": null,
-      "known_for": [
-        {
-          "adult": false,
-          "backdrop_path": null,
-          "id": 171900,
-          "title": "Bop Girl Goes Calypso",
-          "original_title": "Bop Girl Goes Calypso",
-          "overview": "",
-          "poster_path": "/vjxolsih5g7ErgllefPDKAC2GBm.jpg",
-          "media_type": "movie",
-          "original_language": "en",
-          "genre_ids": [
-            10402
-          ],
-          "popularity": 0.8798,
-          "release_date": "1957-07-01",
-          "softcore": false,
-          "video": false,
-          "vote_average": 5.2,
-          "vote_count": 6
-        }
-      ]
-    },
-    {
-      "adult": false,
-      "gender": 0,
-      "id": 4535750,
-      "known_for_department": "Acting",
-      "name": "The Pharcyde",
-      "original_name": "The Pharcyde",
-      "popularity": 0.1476,
-      "profile_path": null,
-      "known_for": [
-        {
-          "adult": false,
-          "backdrop_path": "/q9EkbdWY4xYRunDCuWJ48KbASJL.jpg",
-          "id": 1216282,
-          "title": "A GRAMMY Salute to 50 Years of Hip-Hop",
-          "original_title": "A GRAMMY Salute to 50 Years of Hip-Hop",
-          "overview": "",
-          "poster_path": "/6RCzfiknWEqw2PkpZBtei4OZ7si.jpg",
-          "media_type": "movie",
-          "original_language": "en",
-          "genre_ids": [
-            10402,
-            99
-          ],
-          "popularity": 1.2388,
-          "release_date": "2023-12-10",
-          "softcore": false,
-          "video": false,
-          "vote_average": 9,
-          "vote_count": 3
-        },
-        {
-          "adult": false,
-          "backdrop_path": null,
-          "id": 1598305,
-          "title": "Cydeways: The Best of The Pharcyde",
-          "original_title": "Cydeways: The Best of The Pharcyde",
-          "overview": "",
-          "poster_path": "/e1cjk68AygtztwJnZAgKzN637bP.jpg",
-          "media_type": "movie",
-          "original_language": "en",
-          "genre_ids": [
-            99,
-            10402
-          ],
-          "popularity": 0.7249,
-          "release_date": "2002-09-10",
-          "softcore": false,
-          "video": false,
-          "vote_average": 7,
-          "vote_count": 1
         }
       ]
     }

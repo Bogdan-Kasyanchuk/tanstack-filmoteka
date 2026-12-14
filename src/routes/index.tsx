@@ -2,6 +2,7 @@ import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';
 
 import CardGrid from '@/components/cards/CardGrid';
+import { FIRST_ROW } from '@/components/cards/grid';
 import MediaCard from '@/components/cards/MediaCard';
 import { CONTAINER } from '@/components/ui/classes';
 import cn from '@/lib/cn';
@@ -29,9 +30,6 @@ export const Route = createFileRoute('/')({
     loader: ({ context }) => context.queryClient.ensureQueryData(popularMovies()),
     component: Index
 });
-
-// Перший ряд сітки (5 карток на desktop) — над згином: вантажиться одразу.
-const FIRST_ROW = 5;
 
 function Index() {
     const { data } = useSuspenseQuery(popularMovies());

@@ -177,6 +177,22 @@
     }
   },
   {
+    "file": "movie-now-playing.en.json",
+    "path": "movie/now_playing",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "movie-now-playing.uk.json",
+    "path": "movie/now_playing",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
     "file": "tv-popular.en.json",
     "path": "tv/popular",
     "params": {
@@ -237,6 +253,38 @@
   {
     "file": "trending-all-day.uk.json",
     "path": "trending/all/day",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-all-week.en.json",
+    "path": "trending/all/week",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-all-week.uk.json",
+    "path": "trending/all/week",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-person-day.en.json",
+    "path": "trending/person/day",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-person-day.uk.json",
+    "path": "trending/person/day",
     "params": {
       "language": "uk-UA",
       "page": "1"

@@ -63,6 +63,7 @@
 
 5. **`page-lists`** — Movies, TV shows, People, Trending.
    - 👤 Роут Movies (`validateSearch` + `loaderDeps` + `loader` + `head`).
+   - Trending — один роут `/trending?time=day|week` замість `/trending/$time` (page-lists, design.md D1): період — такий самий фільтр, як тип.
 6. **`page-home`** — hero (плоский fallback), ряди Trending today / people / this week.
    - 👤 Стан поточного постера hero.
 7. **`page-movie-tv-details`** — hero, статистика, факти, Overview, таби секцій, Cast, Crew за відділами, Videos-фасад, Reviews, Production companies + попап, Creators, Networks, Seasons, Trending today.
@@ -107,11 +108,11 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 1.1 | ✔H `?type=` не валідується: `/movies?type=550` → 500 (деталі фільму замість списку), `?type=550/similar` показує similar як «Movies»; на TV `?type=1399/season/1` ще й колізія query key із сезоном; `generateMetadata` підписує невідомий type як «Upcoming»/«Top rated» | `app/[locale]/movies/[[...page]]/page.tsx:68,82`, TV — те саме | 5 |
-| 1.2 | ✔H Page 1 має дві адреси (`/movies` і `/movies/page/1`); пагінація, фільтри й пошук пушать `/page/1` | `components/app/Pagination/Pagination.tsx:22-26`, усі `Filter.tsx`, `Search.tsx:35` | 4 ✅ (2026-12-14): `Pagination` — page 1 без `page`, решта search params незмінні; 5 — фільтри й пошук |
+| 1.1 | ✔H `?type=` не валідується: `/movies?type=550` → 500 (деталі фільму замість списку), `?type=550/similar` показує similar як «Movies»; на TV `?type=1399/season/1` ще й колізія query key із сезоном; `generateMetadata` підписує невідомий type як «Upcoming»/«Top rated» | `app/[locale]/movies/[[...page]]/page.tsx:68,82`, TV — те саме | 5 ✅ (2026-12-14): `validateSearch` зі схемою переліку + `onError` → 404 (SSR і клієнтський перехід), e2e `lists.spec.ts` |
+| 1.2 | ✔H Page 1 має дві адреси (`/movies` і `/movies/page/1`); пагінація, фільтри й пошук пушать `/page/1` | `components/app/Pagination/Pagination.tsx:22-26`, усі `Filter.tsx`, `Search.tsx:35` | 4 ✅ (2026-12-14): `Pagination` — page 1 без `page`, решта search params незмінні; 5 ✅ (2026-12-14): фільтри (`SearchParamTabs`) скидають `page`, `stripSearchParams` прибирає значення за замовчуванням; 11 — пошук |
 | 1.3 | ✔L Пошук за межами сторінок показує «No results» замість 404 і без пагінації назад | `search/[[...page]]/page.tsx` | 11 |
 | 1.4 | ✔M Пункт меню на поточній сторінці disabled лише в uk (порівняння з `/${locale}${href}`): на `/uk/movies?type=top_rated` не скинути фільтр | `Header/components/Navigation/Navigation.tsx:110` | 4 ✅ (2026-12-14): `<Link activeOptions>` дає `aria-current` в обох мовах, поточний пункт лишається посиланням — скидає фільтр |
-| 1.5 | ✔L Метадані списків однакові для всіх сторінок і type | усі `generateMetadata` списків | 5 |
+| 1.5 | ✔L Метадані списків однакові для всіх сторінок і type | усі `generateMetadata` списків | 5 ✅ (2026-12-14): `head()` з `match.search` — «Movies: Top rated, page 2», опис = підзаголовок списку |
 
 ### 2. Пошук
 
@@ -128,7 +129,7 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 3.1 | ✔M `key={id}` у змішаних списках (movie і tv id з різних просторів) і в recommendations між сторінками | trending/home/search `Content.tsx`, `Recommendations.tsx:25` | 2 ✅ дані (2026-12-11), 5 |
+| 3.1 | ✔M `key={id}` у змішаних списках (movie і tv id з різних просторів) і в recommendations між сторінками | trending/home/search `Content.tsx`, `Recommendations.tsx:25` | 2 ✅ дані (2026-12-11), 5 ✅ (2026-12-14): тренди — `MultiCard` з ключем `card.key`, RTL на однакових id |
 | 3.2 | ✔L Дублі в combined credits (людина з кількома посадами) | `persons/[id]/components/Timeline.tsx`, crew-каруселі | 2 ✅ дані (2026-12-11), 10 |
 
 ### 4. Query і помилки
@@ -194,9 +195,9 @@
 | O4 | Сезон тягне повні деталі шоу заради назви й року | +1 запит | `tv/{id}?append_to_response=season/{n}` | 2 ✅ (2026-12-11) |
 | O5 | Similar робить окремий запит «current» | +1 запит | читати з кешу деталей | 8 |
 | O6 | Home і `/trending/day` p1 — різні ключі; reviews з locale в ключі | дубль кешу | одна фабрика на ендпоінт | 2 ✅ (2026-12-11) |
-| O7 | ~15 ручних пар key+fn між `page.tsx` і `Content.tsx`; `PrefetchSuspense`, `withNotFound`, boilerplate | **висока** для підтримки | `queryOptions` + loader + `useSuspenseQuery` | 2, 5 |
+| O7 | ~15 ручних пар key+fn між `page.tsx` і `Content.tsx`; `PrefetchSuspense`, `withNotFound`, boilerplate | **висока** для підтримки | `queryOptions` + loader + `useSuspenseQuery` | 2, 5 ✅ (2026-12-14): сторінки списків — `loaderDeps` → `ensureQueryData` → `useSuspenseQuery` з тими самими опціями |
 | O8 | Проксі + allow-list шляхів + allow-list параметрів — три джерела правди | **висока** | `createServerFn` | 2 ✅ (2026-12-11) |
-| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending/$time`, `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5, 7, 8 |
+| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7, 8 |
 | O10 | YouTube-iframe на кожне відео | **висока** | фасад | 7 |
 | O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки |
 | O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver` |

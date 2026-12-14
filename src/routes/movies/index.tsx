@@ -1,26 +1,55 @@
-import { createFileRoute } from '@tanstack/react-router';
+import { useSuspenseQuery } from '@tanstack/react-query';
+import { createFileRoute, stripSearchParams } from '@tanstack/react-router';
+import { z } from 'zod';
 
-import { CONTAINER } from '@/components/ui/classes';
-import PageHeading from '@/components/ui/PageHeading';
-import { m } from '@/paraglide/messages';
+import MediaListPage from '@/components/lists/MediaListPage';
+import { MEDIA_LISTS } from '@/components/lists/mediaLists';
+import { notFoundOnInvalidSearch } from '@/lib/listSearch';
+import { listTitle } from '@/lib/listTitle';
+import { seo } from '@/lib/seo';
+import { getLocale } from '@/paraglide/runtime';
+import { page } from '@/tmdb/input';
+import { MOVIE_LIST_TYPES, type MovieListType, mediaListQueryOptions } from '@/tmdb/lists';
 
-// Заглушка розділу (app-shell-design-system, D2): лише заголовок, щоб меню,
-// таб-бар і картки мали типобезпечний `<Link to="/movies">`.
-//
-// Наповнює зміна 5. Тут навмисно немає `loader`, `validateSearch` і
-// `head`: це 👤-матеріал тієї зміни — роут дописується поверх заглушки.
+const moviesSearch = z.object({
+    type: z.enum(MOVIE_LIST_TYPES).default('now_playing'),
+    page: page.default(1)
+});
+
+const movies = (deps: { type: MovieListType, page: number }) =>
+    mediaListQueryOptions({ media: 'movie', ...deps, locale: getLocale() });
+
 export const Route = createFileRoute('/movies/')({
+    validateSearch: moviesSearch,
+    search: { middlewares: [ stripSearchParams({ type: 'now_playing', page: 1 }) ] },
+    onError: notFoundOnInvalidSearch,
+    loaderDeps: ({ search }) => ({ type: search.type, page: search.page }),
+    loader: ({ context, deps }) => context.queryClient.ensureQueryData(movies(deps)),
+    head: ({ match }) => {
+        const movie = MEDIA_LISTS.movie;
+
+        const list = movie.lists[ match.search.type ];
+
+        return {
+            meta: seo({
+                title: listTitle(movie.title(), [ list.label() ], match.search.page),
+                description: list.description()
+            })
+        };
+    },
     component: RouteComponent
 });
 
 function RouteComponent() {
+    const deps = Route.useLoaderDeps();
+
+    const { data } = useSuspenseQuery(movies(deps));
+
     return (
-        <div className={ CONTAINER }>
-            <PageHeading
-                crumbs={ [ { label: m.nav_movies() } ] }
-                title={ m.nav_movies() }
-                description={ m.page_movies_description() }
-            />
-        </div>
+        <MediaListPage
+            media="movie"
+            data={ data }
+            { ...deps }
+        />
     );
 }

@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as E2eMissingRouteImport } from './routes/e2e-missing'
 import { Route as E2eTitledRouteImport } from './routes/e2e-titled'
 import { Route as SearchRouteImport } from './routes/search'
+import { Route as TrendingRouteImport } from './routes/trending'
 import { Route as MoviesIndexRouteImport } from './routes/movies/index'
 import { Route as MoviesIdRouteImport } from './routes/movies/$id'
 import { Route as PeopleIndexRouteImport } from './routes/people/index'
@@ -38,6 +39,11 @@ const E2eTitledRoute = E2eTitledRouteImport.update({
 const SearchRoute = SearchRouteImport.update({
   id: '/search',
   path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TrendingRoute = TrendingRouteImport.update({
+  id: '/trending',
+  path: '/trending',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MoviesIndexRoute = MoviesIndexRouteImport.update({
@@ -76,6 +82,7 @@ export interface FileRoutesByFullPath {
   '/e2e-missing': typeof E2eMissingRoute
   '/e2e-titled': typeof E2eTitledRoute
   '/search': typeof SearchRoute
+  '/trending': typeof TrendingRoute
   '/movies/$id': typeof MoviesIdRoute
   '/people/$id': typeof PeopleIdRoute
   '/tv-shows/$id': typeof TvShowsIdRoute
@@ -88,6 +95,7 @@ export interface FileRoutesByTo {
   '/e2e-missing': typeof E2eMissingRoute
   '/e2e-titled': typeof E2eTitledRoute
   '/search': typeof SearchRoute
+  '/trending': typeof TrendingRoute
   '/movies/$id': typeof MoviesIdRoute
   '/people/$id': typeof PeopleIdRoute
   '/tv-shows/$id': typeof TvShowsIdRoute
@@ -101,6 +109,7 @@ export interface FileRoutesById {
   '/e2e-missing': typeof E2eMissingRoute
   '/e2e-titled': typeof E2eTitledRoute
   '/search': typeof SearchRoute
+  '/trending': typeof TrendingRoute
   '/movies/$id': typeof MoviesIdRoute
   '/people/$id': typeof PeopleIdRoute
   '/tv-shows/$id': typeof TvShowsIdRoute
@@ -115,6 +124,7 @@ export interface FileRouteTypes {
     | '/e2e-missing'
     | '/e2e-titled'
     | '/search'
+    | '/trending'
     | '/movies/$id'
     | '/people/$id'
     | '/tv-shows/$id'
@@ -127,6 +137,7 @@ export interface FileRouteTypes {
     | '/e2e-missing'
     | '/e2e-titled'
     | '/search'
+    | '/trending'
     | '/movies/$id'
     | '/people/$id'
     | '/tv-shows/$id'
@@ -139,6 +150,7 @@ export interface FileRouteTypes {
     | '/e2e-missing'
     | '/e2e-titled'
     | '/search'
+    | '/trending'
     | '/movies/$id'
     | '/people/$id'
     | '/tv-shows/$id'
@@ -152,6 +164,7 @@ export interface RootRouteChildren {
   E2eMissingRoute: typeof E2eMissingRoute
   E2eTitledRoute: typeof E2eTitledRoute
   SearchRoute: typeof SearchRoute
+  TrendingRoute: typeof TrendingRoute
   MoviesIdRoute: typeof MoviesIdRoute
   PeopleIdRoute: typeof PeopleIdRoute
   TvShowsIdRoute: typeof TvShowsIdRoute
@@ -188,6 +201,13 @@ declare module '@tanstack/react-router' {
       path: '/search'
       fullPath: '/search'
       preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/trending': {
+      id: '/trending'
+      path: '/trending'
+      fullPath: '/trending'
+      preLoaderRoute: typeof TrendingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/movies/': {
@@ -240,6 +260,7 @@ const rootRouteChildren: RootRouteChildren = {
   E2eMissingRoute: E2eMissingRoute,
   E2eTitledRoute: E2eTitledRoute,
   SearchRoute: SearchRoute,
+  TrendingRoute: TrendingRoute,
   MoviesIdRoute: MoviesIdRoute,
   PeopleIdRoute: PeopleIdRoute,
   TvShowsIdRoute: TvShowsIdRoute,

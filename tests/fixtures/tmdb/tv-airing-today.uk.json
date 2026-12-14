@@ -3,6 +3,28 @@
   "results": [
     {
       "adult": false,
+      "backdrop_path": "/hINekSpbcBxjnjGqmIm6I4bz2ab.jpg",
+      "genre_ids": [
+        10767,
+        35
+      ],
+      "id": 22980,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Watch What Happens Live with Andy Cohen",
+      "overview": "Дивіться, що відбувається в прямому ефірі! з Енді Коеном — американське нічне ток-шоу, засноване на поп-культурі, яке веде Енді Коен.",
+      "popularity": 686.2573,
+      "poster_path": "/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+      "first_air_date": "2009-07-16",
+      "softcore": false,
+      "name": "Дивіться, що відбувається: у прямому ефірі",
+      "vote_average": 4.886,
+      "vote_count": 105
+    },
+    {
+      "adult": false,
       "backdrop_path": "/s1dTt4M31q2HwD5Fkl1tf5tQzJg.jpg",
       "genre_ids": [
         10766
@@ -14,13 +36,34 @@
       "original_language": "af",
       "original_name": "Binnelanders",
       "overview": "",
-      "popularity": 442.1764,
+      "popularity": 421.0168,
       "poster_path": "/3bzECfllho8PphdYujLUIuhncJD.jpg",
       "first_air_date": "2005-10-13",
       "softcore": false,
       "name": "Binnelanders",
       "vote_average": 5.443,
       "vote_count": 115
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ksNrsIkIwFKpetIyiUA7kBSBKvC.jpg",
+      "genre_ids": [
+        10766
+      ],
+      "id": 11890,
+      "origin_country": [
+        "NL"
+      ],
+      "original_language": "nl",
+      "original_name": "Goede Tijden, Slechte Tijden",
+      "overview": "",
+      "popularity": 361.3691,
+      "poster_path": "/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+      "first_air_date": "1990-10-01",
+      "softcore": false,
+      "name": "Goede Tijden, Slechte Tijden",
+      "vote_average": 4.75,
+      "vote_count": 26
     },
     {
       "adult": false,
@@ -35,13 +78,78 @@
       "original_language": "en",
       "original_name": "Coronation Street",
       "overview": "Серіал фокусується на повсякденному житті людей робітничого класу у Везерфілді.",
-      "popularity": 342.1313,
+      "popularity": 330.4794,
       "poster_path": "/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
       "first_air_date": "1960-12-09",
       "softcore": false,
       "name": "Вулиця коронації",
-      "vote_average": 5.3,
-      "vote_count": 122
+      "vote_average": 5.268,
+      "vote_count": 123
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ykWWT8FAChBffNxcDzoJMCK9LBb.jpg",
+      "genre_ids": [
+        10764
+      ],
+      "id": 4656,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Raw",
+      "overview": "Професійна реслінг програма від World Wrestling Entertainment (WWE). В Україні транслювалася з 2008 по 2013 рік на телеканалі QTV.",
+      "popularity": 315.3244,
+      "poster_path": "/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+      "first_air_date": "1993-01-11",
+      "softcore": false,
+      "name": "Raw",
+      "vote_average": 6.7,
+      "vote_count": 394
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2jzrUm0vGW2TqJPds1PfZVRYrh7.jpg",
+      "genre_ids": [
+        10766,
+        18,
+        80
+      ],
+      "id": 1871,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "EastEnders",
+      "overview": "Серіал про повсякденне життя простих жителів вигаданого округу Уолфорд в східній частині Лондона.",
+      "popularity": 253.015,
+      "poster_path": "/ETFWCToRFx45vNAsNexh31ufSE.jpg",
+      "first_air_date": "1985-02-19",
+      "softcore": false,
+      "name": "Жителі Іст-Енд",
+      "vote_average": 4.377,
+      "vote_count": 236
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg",
+      "genre_ids": [
+        10766
+      ],
+      "id": 81329,
+      "origin_country": [
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_name": "Un si grand soleil",
+      "overview": "Жінка, звинувачена у вбивстві, повинна довести свою невинність, викриваючи таємниці свого минулого.",
+      "popularity": 241.9786,
+      "poster_path": "/dhEN7hDJ3TR86JK36VyySEoPFok.jpg",
+      "first_air_date": "2018-08-27",
+      "softcore": false,
+      "name": "Хроніки сонця",
+      "vote_average": 6.5,
+      "vote_count": 130
     },
     {
       "adult": false,
@@ -58,7 +166,7 @@
       "original_language": "fr",
       "original_name": "Demain nous appartient",
       "overview": "",
-      "popularity": 319.1717,
+      "popularity": 227.8222,
       "poster_path": "/zd4wQCN8rOC8zNd12IU2PLiRACx.jpg",
       "first_air_date": "2017-07-17",
       "softcore": false,
@@ -68,24 +176,25 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/aizbHLcKVWvJ7jxkflJzTu5Z8GE.jpg",
+      "backdrop_path": "/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
       "genre_ids": [
-        10766
+        10762,
+        35
       ],
-      "id": 81329,
+      "id": 502,
       "origin_country": [
-        "FR"
+        "US"
       ],
-      "original_language": "fr",
-      "original_name": "Un si grand soleil",
-      "overview": "Жінка, звинувачена у вбивстві, повинна довести свою невинність, викриваючи таємниці свого минулого.",
-      "popularity": 290.5426,
-      "poster_path": "/dhEN7hDJ3TR86JK36VyySEoPFok.jpg",
-      "first_air_date": "2018-08-27",
+      "original_language": "en",
+      "original_name": "Sesame Street",
+      "overview": "Вулиця Сезам — міжнародна дитяча телевізійна освітня програма, яка вперше вийшла в ефір найбільшої американської некомерційної мережі PBS 11 листопада 1969.\n\n«Вулиця Сезам» — одна з найпопулярніших у світі дитячих передач. У створенні шоу активно брали участь педагоги та психологи, фахівці з розвитку дитини, які подбали про доступність та привабливость програми для дошкільнят та дітей до 12 років. «Вулиця Сезам» навчить не лише читання та рахунку, в ігровій формі діти дізнаються про основні норми та цінності сучасного суспільства, про позитивні та негативні риси характеру, навчаться вирішувати конфлікти мирним шляхом. програма виховує у дитині самоповагу, оптимізм, активну життєву позицію та стимулює допитливість. Основними дійовими особами є Зелібоба, Кубік, Бусинка, Знак та інші.\n\nУкраїнською Вулицю Сезам озвучила студія Пілот у 2013 році для телеканалу Сонце. Прем'єра україномовної версії Вулиці Сезам відбулася у жовтні 2013 року на телеканалі Сонце",
+      "popularity": 227.2226,
+      "poster_path": "/vBiiL2K8IyVpu1F1bswnePIn7Lw.jpg",
+      "first_air_date": "1969-11-10",
       "softcore": false,
-      "name": "Хроніки сонця",
-      "vote_average": 6.5,
-      "vote_count": 130
+      "name": "Вулиця Сезам",
+      "vote_average": 7.149,
+      "vote_count": 306
     },
     {
       "adult": false,
@@ -101,7 +210,7 @@
       "original_language": "en",
       "original_name": "Jeopardy!",
       "overview": "",
-      "popularity": 240.2027,
+      "popularity": 224.2171,
       "poster_path": "/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
       "first_air_date": "1984-09-10",
       "softcore": false,
@@ -123,7 +232,7 @@
       "original_language": "fr",
       "original_name": "Ici tout commence",
       "overview": "",
-      "popularity": 239.3067,
+      "popularity": 210.201,
       "poster_path": "/v7nXPo2zdaIOfeIaERiOuTEt89N.jpg",
       "first_air_date": "2020-11-02",
       "softcore": false,
@@ -133,68 +242,47 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/tHZsAFdtNsKNxE58jopl9Eh4f7a.jpg",
+      "backdrop_path": "/taqVKvEmMlI2hs2g364fXWzv0ia.jpg",
       "genre_ids": [
-        10767
-      ],
-      "id": 2221,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_name": "The View",
-      "overview": "",
-      "popularity": 234.1488,
-      "poster_path": "/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
-      "first_air_date": "1997-08-11",
-      "softcore": false,
-      "name": "Погляд",
-      "vote_average": 4.275,
-      "vote_count": 120
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sztoil0XfQ0cSHy4PXmYW6uAdfQ.jpg",
-      "genre_ids": [
-        10764
-      ],
-      "id": 65282,
-      "origin_country": [
-        "KR"
-      ],
-      "original_language": "ko",
-      "original_name": "나 혼자 산다",
-      "overview": "Південнокорейський реалістичний серіал документального стилю, який слідкує за членами самосформованого клубу під назвою \"Веселка\", до якого входять знаменитості, які одинокі і живуть поодинці.",
-      "popularity": 214.4733,
-      "poster_path": "/bq3Emv3pJLUyHvwGqiAXRwJvAmL.jpg",
-      "first_air_date": "2013-03-22",
-      "softcore": false,
-      "name": "Я живу один",
-      "vote_average": 7.2,
-      "vote_count": 19
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "genre_ids": [
-        80,
-        18,
+        10767,
         35
       ],
-      "id": 153312,
+      "id": 1489,
       "origin_country": [
         "US"
       ],
       "original_language": "en",
-      "original_name": "Tulsa King",
-      "overview": "Історія італійського мафіозі Двайта «Генерала» Манфреді, якого, після тривалого ув’язнення, глава клану відправляє в богом забуту Талсу, штат Оклахома, щоб відновити там злочинну мережу, не надіючись на хоч якийсь позитивний результат. Це швидше схоже на заслання, щоб прибрати його подалі від впливових керівних посад. Але несподівано Двайт досягає там неймовірних успіхів.",
-      "popularity": 199.6017,
-      "poster_path": "/11Zu9w5heCOhzNIjQVjAnpiVa9W.jpg",
-      "first_air_date": "2022-11-13",
+      "original_name": "Jimmy Kimmel Live!",
+      "overview": "",
+      "popularity": 161.8572,
+      "poster_path": "/y7jTnhfIWXgrD4fc7DLOjwOO8nM.jpg",
+      "first_air_date": "2003-01-26",
       "softcore": false,
-      "name": "Король Талси",
-      "vote_average": 8.321,
-      "vote_count": 3006
+      "name": "Джиммі Кіммел наживо!",
+      "vote_average": 5.2,
+      "vote_count": 233
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/z8yQ9EZxMHaCwysqIO4LUyOuKJz.jpg",
+      "genre_ids": [
+        35,
+        10767
+      ],
+      "id": 6809,
+      "origin_country": [
+        "ES"
+      ],
+      "original_language": "es",
+      "original_name": "El hormiguero",
+      "overview": "",
+      "popularity": 158.3517,
+      "poster_path": "/b24KGOkBrKgM6Blr4rw0jdn3zw5.jpg",
+      "first_air_date": "2006-09-24",
+      "softcore": false,
+      "name": "El hormiguero",
+      "vote_average": 4.4,
+      "vote_count": 46
     },
     {
       "adult": false,
@@ -209,35 +297,13 @@
       "original_language": "en",
       "original_name": "LIVE with Kelly and Mark",
       "overview": "",
-      "popularity": 186.0423,
+      "popularity": 155.6789,
       "poster_path": "/8eXDNLIhOGSoKCaIw9JJFNbnZ5x.jpg",
       "first_air_date": "1988-09-05",
       "softcore": false,
       "name": "Наживо з Келлі та Раяном",
       "vote_average": 5.644,
       "vote_count": 52
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/5UNcEz7Lc3OGilpPn1Tb9cd1xsc.jpg",
-      "genre_ids": [
-        35,
-        10767
-      ],
-      "id": 1220,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "original_name": "The Graham Norton Show",
-      "overview": "",
-      "popularity": 175.9722,
-      "poster_path": "/vrbqaBXB8AALynQzpWz6JdCPEJS.jpg",
-      "first_air_date": "2007-02-22",
-      "softcore": false,
-      "name": "Шоу Ґрема Нортона",
-      "vote_average": 7.183,
-      "vote_count": 301
     },
     {
       "adult": false,
@@ -252,7 +318,7 @@
       "original_language": "fr",
       "original_name": "Quotidien",
       "overview": "",
-      "popularity": 155.808,
+      "popularity": 139.2742,
       "poster_path": "/xhnbC13om5cMjt9niELHcZE1FEx.jpg",
       "first_air_date": "2016-09-12",
       "softcore": false,
@@ -262,158 +328,24 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/pvOI0jUuBVigqNTXClGGhIK2dSk.jpg",
+      "backdrop_path": "/a7T6Em0tUpEauMXosTWQ2q8SQCM.jpg",
       "genre_ids": [
         10764
       ],
-      "id": 154770,
+      "id": 37678,
       "origin_country": [
-        "CN"
-      ],
-      "original_language": "zh",
-      "original_name": "你好，星期六",
-      "overview": "",
-      "popularity": 141.6279,
-      "poster_path": "/wsTjWy6NE2s3h0neChr0D92ddwI.jpg",
-      "first_air_date": "2022-01-01",
-      "softcore": false,
-      "name": "你好，星期六",
-      "vote_average": 6.25,
-      "vote_count": 12
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg",
-      "genre_ids": [
-        10766,
-        18
-      ],
-      "id": 2527,
-      "origin_country": [
-        "GB"
+        "US"
       ],
       "original_language": "en",
-      "original_name": "Emmerdale",
-      "overview": "Серіал розповідає про життя 17-и фермерських сімей, що живуть в цьому маленькому селі під назвою \"Емердейл\". Більшість акторів буквально виросли на знімальному майданчику. Персонажі народжуються, дорослішають, закохуються, одружуються, розлучаються і помирають на наших очах, проживають своє життя.",
-      "popularity": 134.6719,
-      "poster_path": "/4elMyMe6W782VxXr5R1BmWDoqSg.jpg",
-      "first_air_date": "1972-10-16",
+      "original_name": "The Voice",
+      "overview": "Голос (The Voice) — американське співоче реаліті-шоу, яке виходить на телеканалі NBC з 2011 року. Є місцевою адаптацією оригінального голландського шоу The Voice of Holland та аналогом українського Голосу країни. Зірковими суддями у різних сезонах були Крістіна Агілера, Ашер Реймонд, Шакіра, Майлі Сайрус та інші.",
+      "popularity": 129.3465,
+      "poster_path": "/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
+      "first_air_date": "2011-04-26",
       "softcore": false,
-      "name": "Ферма Емердейл",
-      "vote_average": 4.3,
-      "vote_count": 100
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/pnTYmGcsJBgQyI6qB8wHyvbuHBW.jpg",
-      "genre_ids": [
-        35,
-        10751,
-        10767
-      ],
-      "id": 55216,
-      "origin_country": [
-        "FR"
-      ],
-      "original_language": "fr",
-      "original_name": "Scènes de ménages",
-      "overview": "",
-      "popularity": 124.2048,
-      "poster_path": "/3pWAyqQWXqIFrwrnrRCg0CkBIH5.jpg",
-      "first_air_date": "2009-11-09",
-      "softcore": false,
-      "name": "Scènes de ménages",
+      "name": "Голос",
       "vote_average": 5.8,
-      "vote_count": 34
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/nG2im8JKKNB6dXg9ZmVTuiYqFJI.jpg",
-      "genre_ids": [
-        10766,
-        18
-      ],
-      "id": 14610,
-      "origin_country": [
-        "FI"
-      ],
-      "original_language": "fi",
-      "original_name": "Salatut elämät",
-      "overview": "",
-      "popularity": 122.2701,
-      "poster_path": "/ugYAGyxwajuplDUUYT8Bzbj8eNR.jpg",
-      "first_air_date": "1999-01-25",
-      "softcore": false,
-      "name": "Salatut elämät",
-      "vote_average": 4.2,
-      "vote_count": 24
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/aqjNyP1wSPcMau2rCqwNfFeLR3V.jpg",
-      "genre_ids": [
-        10765,
-        10759,
-        35,
-        18
-      ],
-      "id": 254002,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_name": "Critical Role",
-      "overview": "",
-      "popularity": 120.4044,
-      "poster_path": "/keSNwdzmSgQzluKmqTI6kwDOFa7.jpg",
-      "first_air_date": "2015-03-12",
-      "softcore": false,
-      "name": "Critical Role",
-      "vote_average": 8.2,
-      "vote_count": 26
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/mWIyoSdVQxdr1bA423tObJwJSR.jpg",
-      "genre_ids": [
-        10764
-      ],
-      "id": 1549,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_name": "WWE Friday Night SmackDown",
-      "overview": "",
-      "popularity": 120.3273,
-      "poster_path": "/nO1dO7DjG9A3FyiJWSMo0GoaKQW.jpg",
-      "first_air_date": "1999-04-29",
-      "softcore": false,
-      "name": "WWE Friday Night SmackDown",
-      "vote_average": 7.4,
-      "vote_count": 198
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/nAqm5z6Rnbd97mCj25AyDkUy5q2.jpg",
-      "genre_ids": [
-        10767,
-        10763
-      ],
-      "id": 93449,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_name": "The Tamron Hall Show",
-      "overview": "",
-      "popularity": 120.2913,
-      "poster_path": "/5KQ9UvKcT3dtJqu06Vxc20k7JeA.jpg",
-      "first_air_date": "2019-09-09",
-      "softcore": false,
-      "name": "The Tamron Hall Show",
-      "vote_average": 4.7,
-      "vote_count": 20
+      "vote_count": 237
     },
     {
       "adult": false,
@@ -431,15 +363,83 @@
       "original_language": "cs",
       "original_name": "Ulice",
       "overview": "",
-      "popularity": 117.434,
+      "popularity": 126.5637,
       "poster_path": "/zBEHcmVe87YjfI8SmIYkiDtX35I.jpg",
       "first_air_date": "2005-09-05",
       "softcore": false,
       "name": "Вулиця",
       "vote_average": 4.816,
       "vote_count": 38
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kkyrixKwSU6fHCUOD9QJj6XKYmi.jpg",
+      "genre_ids": [
+        10766,
+        18
+      ],
+      "id": 2527,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "Emmerdale",
+      "overview": "Серіал розповідає про життя 17-и фермерських сімей, що живуть в цьому маленькому селі під назвою \"Емердейл\". Більшість акторів буквально виросли на знімальному майданчику. Персонажі народжуються, дорослішають, закохуються, одружуються, розлучаються і помирають на наших очах, проживають своє життя.",
+      "popularity": 120.4227,
+      "poster_path": "/4elMyMe6W782VxXr5R1BmWDoqSg.jpg",
+      "first_air_date": "1972-10-16",
+      "softcore": false,
+      "name": "Ферма Емердейл",
+      "vote_average": 4.3,
+      "vote_count": 100
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "genre_ids": [
+        80,
+        10759,
+        18
+      ],
+      "id": 80748,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "FBI",
+      "overview": "Нью-Йоркський відділ ФБР докладає максимум зусиль, аби зберегти місто і країну в безпеці.",
+      "popularity": 114.094,
+      "poster_path": "/2K73CrkOZhUtN6ZTqoc6YztNFIw.jpg",
+      "first_air_date": "2018-09-25",
+      "softcore": false,
+      "name": "ФБР",
+      "vote_average": 7.913,
+      "vote_count": 984
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/pnTYmGcsJBgQyI6qB8wHyvbuHBW.jpg",
+      "genre_ids": [
+        35,
+        10751,
+        10767
+      ],
+      "id": 55216,
+      "origin_country": [
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_name": "Scènes de ménages",
+      "overview": "",
+      "popularity": 110.1613,
+      "poster_path": "/3pWAyqQWXqIFrwrnrRCg0CkBIH5.jpg",
+      "first_air_date": "2009-11-09",
+      "softcore": false,
+      "name": "Scènes de ménages",
+      "vote_average": 5.8,
+      "vote_count": 34
     }
   ],
-  "total_pages": 21,
-  "total_results": 405
+  "total_pages": 19,
+  "total_results": 371
 }

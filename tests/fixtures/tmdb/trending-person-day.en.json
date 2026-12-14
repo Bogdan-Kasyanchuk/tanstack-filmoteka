@@ -1,0 +1,1473 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 18589,
+      "known_for_department": "Acting",
+      "name": "Lee Majors",
+      "original_name": "Lee Majors",
+      "popularity": 11.7553,
+      "profile_path": "/gYOeg8J0mujO6oI64x29Ldn9Kej.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/kRRYafjTZh8gnZDLKSg5imj80es.jpg",
+          "id": 1663,
+          "name": "The Six Million Dollar Man",
+          "original_name": "The Six Million Dollar Man",
+          "overview": "Follow the adventures of Steve Austin, cybernetically enhanced astronaut turned secret agent, employed by the OSI, under the command of Oscar Goldman and supervised by the scientist who created his cybernetics, Rudy Wells. Steve uses the superior strength and speed provided by his bionic arm and legs, and the enhanced vision provided by his artificial eye, to fight enemy agents, aliens, mad scientists, and a wide variety of other villains.",
+          "poster_path": "/5pd6DayQgZxK9lQHdZZYZuXyaZ2.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10765,
+            10759,
+            18
+          ],
+          "popularity": 55.8977,
+          "first_air_date": "1974-01-18",
+          "softcore": false,
+          "vote_average": 7.3,
+          "vote_count": 458,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/bIna9BL7Uny1hM63ntTI9BpRkRJ.jpg",
+          "id": 62264,
+          "name": "Ash vs Evil Dead",
+          "original_name": "Ash vs Evil Dead",
+          "overview": "Ash, the stock boy, aging lothario and chainsaw-handed monster hunter, has spent the last 30 years avoiding responsibility, maturity and the terrors of the Evil Dead. When a Deadite plague threatens to destroy all of mankind, Ash is finally forced to face his demons –personal and literal. Destiny, it turns out, has no plans to release the unlikely hero from its \"Evil\" grip.",
+          "poster_path": "/9tNtSk46s3f1ePr59p0JG6uacc8.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            35,
+            10759,
+            10765
+          ],
+          "popularity": 26.2454,
+          "first_air_date": "2015-10-31",
+          "softcore": false,
+          "vote_average": 7.763,
+          "vote_count": 1843,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/hP0mAcRrxXBX5FEPEdbUvvF48Lu.jpg",
+          "id": 5031,
+          "name": "The Fall Guy",
+          "original_name": "The Fall Guy",
+          "overview": "Hollywood stuntman Colt Seavers picks up some extra pocket money by using his rough-and-tumble skills to track and capture bail jumpers.",
+          "poster_path": "/q8IS76HrmnjwGAvMwcanxohNja4.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            10759,
+            80
+          ],
+          "popularity": 39.5331,
+          "first_air_date": "1981-11-04",
+          "softcore": false,
+          "vote_average": 7.65,
+          "vote_count": 193,
+          "origin_country": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 2578379,
+      "known_for_department": "Acting",
+      "name": "Sung Yeon",
+      "original_name": "Sung Yeon",
+      "popularity": 6.7877,
+      "profile_path": "/3Axwq4OrAsYaRuaNuFPpnu07TMZ.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/huFjypZohtkRpaEJV55tubNBXz3.jpg",
+          "id": 741126,
+          "title": "Rated 19 Secret Lesson",
+          "original_title": "19금 비밀과외",
+          "overview": "Yoo-jeong, who was in a relationship with Hooni, has a problem. It's sex, For her, sex is always simply an act of uninteresting love. But after hearing the words hurt by her lover. In search of a secret tutor of sex, you will be born again from a sex beginner to a sex scene.",
+          "poster_path": "/2RLRrwW1cJEEnlWoce3n7i3RTxZ.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 2.7348,
+          "release_date": "2020-09-04",
+          "softcore": true,
+          "video": false,
+          "vote_average": 5.8,
+          "vote_count": 10
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/dT10Xm5Y0VQ6q9muppsHFuSXSbq.jpg",
+          "id": 923018,
+          "title": "Wife's Pretty Daughter",
+          "original_title": "아내의 예쁜동생",
+          "overview": "Min-ji has had a crush on her brother-in-law who was her tutor for a long time. She seduces his brother-in-law, Jeong-hyeok, but he doesn't easily fall for it, so she takes special measures.",
+          "poster_path": "/ys4FeRoLFkq6scXXK5syNYgFVRj.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 3.0094,
+          "release_date": "2021-12-10",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7,
+          "vote_count": 3
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/buDwc8eqxF1s1paGZUeDgfvEOPh.jpg",
+          "id": 750209,
+          "title": "Dangerous Lesson",
+          "original_title": "위험한 과외",
+          "overview": "Kang-seo, a prestigious college student who lived as a tutor and a convenience store part-timer received a tutoring request one day. Kang-seo, who was tutoring the gangster's daughter, goes to bed with the gangster's newly remarried wife, and is soon threatened by the gangster.",
+          "poster_path": "/uU58hfOpByKiYlXHdH5I9IeMD6R.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 3.6812,
+          "release_date": "2020-10-02",
+          "softcore": true,
+          "video": false,
+          "vote_average": 6.1,
+          "vote_count": 7
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 5165492,
+      "known_for_department": "Acting",
+      "name": "Aliya Raymundo",
+      "original_name": "Aliya Raymundo",
+      "popularity": 4.5018,
+      "profile_path": "/qSZGqJscT4cPO7g4lqzYjGYc3Or.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 1459233,
+          "title": "Violet",
+          "original_title": "Violet",
+          "overview": "Amid the colorful Panagbenga Festival, a young woman embarks on a journey of self-discovery, navigating first love, desire, and the awakening of her sexuality. Through passion and innocence, she learns how love and intimacy shape her path to adulthood.",
+          "poster_path": "/u9McUubbCryR9l2816AIYGPICpn.jpg",
+          "media_type": "movie",
+          "original_language": "tl",
+          "genre_ids": [
+            10749,
+            18
+          ],
+          "popularity": 2.26,
+          "release_date": "2025-04-15",
+          "softcore": true,
+          "video": false,
+          "vote_average": 6.5,
+          "vote_count": 11
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/dAwq9PxcEfDsmHvtRgysjlYjMXF.jpg",
+          "id": 1476292,
+          "title": "Kalakal",
+          "original_title": "Kalakal",
+          "overview": "A seductive female garbage collector who embraces the life of an escort lady. Desperate to live a comfortable life, she leaves the dumpsite and enters the club. But can she also dump both her brother and her lover who remind her of her past?",
+          "poster_path": "/ai80zOJ3TYIe31OOHbEyjdb25OW.jpg",
+          "media_type": "movie",
+          "original_language": "tl",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 2.5274,
+          "release_date": "2025-06-13",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.6,
+          "vote_count": 11
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/AgvVh3ej3UrTl6PITR0et8JKGA3.jpg",
+          "id": 1523667,
+          "title": "69",
+          "original_title": "69",
+          "overview": "Five lives. One city. In the heart of Manila, their stories intertwine through desire, heartbreak, and the rawness of life.",
+          "poster_path": "/7s0S70dwEOhrIGMV2nowoN9eqCY.jpg",
+          "media_type": "movie",
+          "original_language": "tl",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 3.9452,
+          "release_date": "2025-08-22",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.6,
+          "vote_count": 7
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 525,
+      "known_for_department": "Directing",
+      "name": "Christopher Nolan",
+      "original_name": "Christopher Nolan",
+      "popularity": 10.3131,
+      "profile_path": "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+          "id": 157336,
+          "title": "Interstellar",
+          "original_title": "Interstellar",
+          "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+          "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            18,
+            878
+          ],
+          "popularity": 71.5628,
+          "release_date": "2014-11-04",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.495,
+          "vote_count": 42266
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+          "id": 27205,
+          "title": "Inception",
+          "original_title": "Inception",
+          "overview": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+          "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            878,
+            80
+          ],
+          "popularity": 61.7146,
+          "release_date": "2010-07-15",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.373,
+          "vote_count": 41013
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+          "id": 155,
+          "title": "The Dark Knight",
+          "original_title": "The Dark Knight",
+          "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+          "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            53,
+            80
+          ],
+          "popularity": 59.8449,
+          "release_date": "2008-07-16",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.542,
+          "vote_count": 37674
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 3895,
+      "known_for_department": "Acting",
+      "name": "Michael Caine",
+      "original_name": "Michael Caine",
+      "popularity": 12.4506,
+      "profile_path": "/hFyjoAH6Lxcc0nZo3w1fZe1uf1X.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+          "id": 157336,
+          "title": "Interstellar",
+          "original_title": "Interstellar",
+          "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+          "poster_path": "/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            18,
+            878
+          ],
+          "popularity": 71.5628,
+          "release_date": "2014-11-04",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.495,
+          "vote_count": 42266
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+          "id": 272,
+          "title": "Batman Begins",
+          "original_title": "Batman Begins",
+          "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+          "poster_path": "/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            80,
+            28
+          ],
+          "popularity": 23.1378,
+          "release_date": "2005-06-10",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.734,
+          "vote_count": 23704
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg",
+          "id": 155,
+          "title": "The Dark Knight",
+          "original_title": "The Dark Knight",
+          "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+          "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            53,
+            80
+          ],
+          "popularity": 59.8449,
+          "release_date": "2008-07-16",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.542,
+          "vote_count": 37674
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 2472212,
+      "known_for_department": "Acting",
+      "name": "Sae Bom",
+      "original_name": "한새봄",
+      "popularity": 1.8186,
+      "profile_path": "/mM43mwxU8YAbRFJPFEwoFYV0CQO.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/dMNjaT6kpR5S6GHF7Xsdjvuz7jw.jpg",
+          "id": 852401,
+          "title": "Sex Girl 12",
+          "original_title": "섹스 소녀 12",
+          "overview": "Two men love one woman. Seo-yeon chooses who to have a relationship with, every time. Jin-woo and Dong-hyeon competes with Seo-yeon's attention, but she doesn't think the setup is strange. Actually, there is a reason why she doesn't want to choose between the two. Who will win Seo-yeon's love in the end? The unending love story between the three is just beginning.",
+          "poster_path": "/zxZr7N3jsQCTK5LfO6dYIK2S5SN.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 3.5043,
+          "release_date": "2021-02-09",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.5,
+          "vote_count": 27
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/7MOJOYvBmlKyqMBMikaFI5JyeOk.jpg",
+          "id": 710692,
+          "title": "Aunt's Temptation 3",
+          "original_title": "이모의 유혹 3",
+          "overview": "Tae-hun, a young and sexy aunt and a nephew of the nephew, a college student full of desires, begins and imagines her own college life alone. As he enters, he sees the owner's mature body and beauty and is happy to board. One day while she was drooling while looking at her sexy aunt Kyung-suk on her immaculate skin, while she sneaked into her aunt's room, she saw her aunt on the Internet. After that, Tae-hoon solves her desire by looking at her aunt's friend, but Tae-hoon becomes increasingly eager for her. Min-wook confesses his concerns to his friend Min-wook, and Min-wook proposes to commit his aunt with his aunt's friend. Tae-hoon, who came back home, comforted himself while looking at his aunt's friend as usual, and suddenly opened Tae-hoon's visit and entered Kyung-suk! Can Taehoon really have sex with his aunt?",
+          "poster_path": "/mG3TnLnWsLNXxNCcJmrrfXEUFQ7.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 2.0258,
+          "release_date": "2020-05-22",
+          "softcore": true,
+          "video": false,
+          "vote_average": 6.7,
+          "vote_count": 19
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/z8sNNjEXEpZNQCHCuo3QH8kK00t.jpg",
+          "id": 665142,
+          "title": "Young Aunt 3",
+          "original_title": "어린 이모 3",
+          "overview": "Seok-yeong has been living with his father ever since his parents got divorced when he was young. His father, Joong-nam, would always introduce his new girlfriends to Seok-yeong, but Seok-yeong didn't like running into strangers in his house. At the same time, Seok-yeong feels more comfortable with women older than him.  One day, Joong-nam says he's going to marry his new girlfriend, Gyeo-won. At a family dinner, Seok-yeong feels attracted to Gyeo-won's sister, Gyeo-woon, but he has to call her 'aunt'",
+          "poster_path": "/qD7kT9LysayisTiCrdFyhZWIuK1.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 2.2108,
+          "release_date": "2020-01-02",
+          "softcore": false,
+          "video": false,
+          "vote_average": 5.2,
+          "vote_count": 13
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 2710789,
+      "known_for_department": "Acting",
+      "name": "Seung Ha",
+      "original_name": "채승하",
+      "popularity": 1.87,
+      "profile_path": "/nvSJiHakYrDa3CedKSVOEsbLLX8.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/rnWEut44AFaC4G7H3nSwzKVIyV8.jpg",
+          "id": 724106,
+          "title": "R-Rated Idol Seung-ha's Sex Scandal",
+          "original_title": "18금 아이돌 승하의 섹스 스캔들",
+          "overview": "When they were young, Min-joo and Seo-yeon cared for each other and were closer than brothers and sisters. However, she accidentally learns about Seo-yeon's tutor, Woo-hyeon, and because of this man, their 10-year friendship starts to become shaky. Meanwhile, Jeong-soo is hurt in seeing Min-joo like that, and so he distanced himself from Min-joo. Because of Min-joo and Seo-yeon's misunderstanding, Jeong-soo who couldn't care much might just leave so Min-joo tries to break up with the help of Seo-yeon. While in the process of breaking up, Min-joo and Seo-yeon went back to their close relationship.  The love of women who have been separated because of man, and the two men's friendship is comically drawn.",
+          "poster_path": "/btpk0Y0m9MjvMCfgrW0i0d7fpd1.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 6.8013,
+          "release_date": "2020-07-17",
+          "softcore": true,
+          "video": false,
+          "vote_average": 6.8,
+          "vote_count": 57
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/lQYIamZ7SZR4Ufq7mKUwPZtBYWL.jpg",
+          "id": 852370,
+          "title": "Idol Seungha's R-Rated Film Shooting",
+          "original_title": "아이돌 승하의 19금 AV를 찍자",
+          "overview": "Film producer Na-eun and director Yeong-tae are on the verge of shelving out cash for an adult film production. They're too busy blaming each other for the messed-up filming. Before another filming begins, Na-eun suggests Yeong-tae to become an actor himself and practice filming. Na-eun leads the shy Yeong-tae very skillfully. How far will the practice go...?",
+          "poster_path": "/4CVYNzGwTMgOKxycg2LQO9slwfH.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 7.4469,
+          "release_date": "2021-06-24",
+          "softcore": true,
+          "video": false,
+          "vote_average": 6.6,
+          "vote_count": 48
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/xZ02qIyNEPXSDJn89LFeQS3FuvX.jpg",
+          "id": 724108,
+          "title": "R-Rated Idol Seung-ha's Fancy Walk",
+          "original_title": "18금 아이돌 승하의 화려한 외출",
+          "overview": "Seo-yeon is being tutored by Woo-hyeon who is younger than her. She grew interested in her tutor, Woo-hyun, the first time she met him, and he is also fond of Seo-yeon. Seo-yeon succeeded in seducing Woo-hyeon with the help of her friend Min-joo. Even if Min-joo is aware of what Seo-yeon feels, she approaches Woo-hyeon. Seo-yeon gets mad at her best friend when she met Woo-hyeon. Min-joo, aware of the fact that it's her faultis also angered by Seo-yeon's appearance and tells her to meet Jeong-soo, her friend. Seo-yeon is also angry and tells Min-joo that she have to meet Jeong-soo as well. A bittersweet story about a man who is a very close friend is just about to start.",
+          "poster_path": "/l0jd4v2490rC9oqwnEOVJ6KNK3x.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 1.5411,
+          "release_date": "2020-07-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.1,
+          "vote_count": 17
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 4857772,
+      "known_for_department": "Acting",
+      "name": "Kim Soo-ji",
+      "original_name": "Kim Soo-ji",
+      "popularity": 4.2749,
+      "profile_path": "/51Nbexh5jSbUi6QX5Hw26te31Xm.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/AaUpn8zfBmCy6TRNcS29yLWmEh1.jpg",
+          "id": 853033,
+          "title": "Adultery Alumni Association 2",
+          "original_title": "불륜 동창회 2",
+          "overview": "Hye Jin, Hee Kyung, and Han Hee who are among the high school alumni. They met at the alumni meeting and heard that the male alumni who did not have a chance to study during their school days were greatly successful as an investment company. And after seeing the settlement a few days later, I am happy to share my memories, but in fact, their purpose (?) Is separate. They are difficult to afford, and they want to get help from Zhengzhou. Since then, Zhengzhou has been enjoying the love of female alumni.",
+          "poster_path": "/wJHAEuL4ObSAp33T2iADrti0fAM.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 4.4168,
+          "release_date": "2019-02-18",
+          "softcore": false,
+          "video": false,
+          "vote_average": 4.7,
+          "vote_count": 41
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/rR0DIRavoZAbxb37zVx751DBi4.jpg",
+          "id": 611861,
+          "title": "Erotic Tutoring 2",
+          "original_title": "음란 과외2",
+          "overview": "Bar examiner Yoo-jeong likes sex more than studying. Thanks to the secretive, but erotic tutoring by the teacher her boyfriend introduced to her, Yoo-jeong’s grades shoot up. Yoo-jeong’s mom, Mi-jin, however, feels attracted to her tutor and starts seducing him.",
+          "poster_path": "/qs9QQYVnBWisqhitFomUh7SfnRJ.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749,
+            18
+          ],
+          "popularity": 0.4606,
+          "release_date": "2019-06-07",
+          "softcore": true,
+          "video": false,
+          "vote_average": 7.4,
+          "vote_count": 13
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/u8VBaEESHAAc5tDWFc8IjXHw1eC.jpg",
+          "id": 936621,
+          "title": "Sex Game 6969",
+          "original_title": "물오징어6969",
+          "overview": "Three married women had always been dissatisfied sexually with their husbands, and Hyoji, who recently divorced due to her husband's erectile dysfunction. They gathered after a long time and had a drink complaining to each other, and they received a business card from an unidentified handsome man, saying, \"Don't you want to play tteok pounding game?\" The four of them head to the meeting place and meet suspicious agents who were waiting for them.",
+          "poster_path": "/dgSR6qBiQSqaa9QfSMiODAEOF3O.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            35,
+            18,
+            10749
+          ],
+          "popularity": 3.9305,
+          "release_date": "2022-01-27",
+          "softcore": true,
+          "video": false,
+          "vote_average": 6.3,
+          "vote_count": 48
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 287,
+      "known_for_department": "Acting",
+      "name": "Brad Pitt",
+      "original_name": "Brad Pitt",
+      "popularity": 11.4145,
+      "profile_path": "/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+          "id": 16869,
+          "title": "Inglourious Basterds",
+          "original_title": "Inglourious Basterds",
+          "overview": "In Nazi-occupied France during World War II, a group of Jewish-American soldiers known as \"The Basterds\" are chosen specifically to spread fear throughout the Third Reich by scalping and brutally killing Nazis. The Basterds, lead by Lt. Aldo Raine soon cross paths with a French-Jewish teenage girl who runs a movie theater in Paris which is targeted by the soldiers.",
+          "poster_path": "/aupnPtagH9JVBuMrGEanf4iqXEQ.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            53,
+            10752
+          ],
+          "popularity": 36.3364,
+          "release_date": "2009-08-02",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.217,
+          "vote_count": 25373
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/kg2FOT2Oe5PSCgs3L4vLel6B7ck.jpg",
+          "id": 72190,
+          "title": "World War Z",
+          "original_title": "World War Z",
+          "overview": "Life for former United Nations investigator Gerry Lane and his family seems content. Suddenly, the world is plagued by a mysterious infection turning whole human populations into rampaging mindless zombies. After barely escaping the chaos, Lane is persuaded to go on a mission to investigate this disease. What follows is a perilous trek around the world where Lane must brave horrific dangers and long odds to find answers before human civilization falls.",
+          "poster_path": "/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            27,
+            878
+          ],
+          "popularity": 15.8251,
+          "release_date": "2013-06-19",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.857,
+          "vote_count": 17417
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+          "id": 550,
+          "title": "Fight Club",
+          "original_title": "Fight Club",
+          "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+          "poster_path": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            53
+          ],
+          "popularity": 44.3296,
+          "release_date": "1999-10-15",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.438,
+          "vote_count": 33597
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 505710,
+      "known_for_department": "Acting",
+      "name": "Zendaya",
+      "original_name": "Zendaya",
+      "popularity": 15.1144,
+      "profile_path": "/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/iQFcwSGbZXMkeyKrxbPnwnRo5fl.jpg",
+          "id": 634649,
+          "title": "Spider-Man: No Way Home",
+          "original_title": "Spider-Man: No Way Home",
+          "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+          "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "popularity": 45.2925,
+          "release_date": "2021-12-15",
+          "softcore": false,
+          "video": false,
+          "vote_average": 7.943,
+          "vote_count": 23778
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/aJN0VtMbtYndK0M0XoaoKBoAzPu.jpg",
+          "id": 85552,
+          "name": "Euphoria",
+          "original_name": "Euphoria",
+          "overview": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media.",
+          "poster_path": "/aJrG7OkoTMPWG5c8opz8a93AZPY.jpg",
+          "media_type": "tv",
+          "original_language": "en",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 59.8376,
+          "first_air_date": "2019-06-16",
+          "softcore": false,
+          "vote_average": 8.3,
+          "vote_count": 11202,
+          "origin_country": [
+            "US"
+          ]
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
+          "id": 693134,
+          "title": "Dune: Part Two",
+          "original_title": "Dune: Part Two",
+          "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+          "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            878,
+            12
+          ],
+          "popularity": 96.676,
+          "release_date": "2024-02-27",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.146,
+          "vote_count": 9252
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 3961517,
+      "known_for_department": "Acting",
+      "name": "Do Hee",
+      "original_name": "Do Hee",
+      "popularity": 3.3538,
+      "profile_path": "/vDit74BhcHxhA3leJjHmdOd2JHd.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/rb0OgByO97ZaumplmG4VO7v1rDs.jpg",
+          "id": 1190586,
+          "title": "Leggings Mania",
+          "original_title": "레깅스 마니아",
+          "overview": "Jeong-hee was living with a man due to a de facto marriage. One day, her daughter, Dam-hoi, returned from her study abroad. Dam-hoi always wears leggings. The soon-to-be stepdad, Byeong-min, who is usually a fan of leggings, pays attention to her daughter's clothes. Jeong-hee noticed it, so she also started wearing leggings to distract her young prospective husband.",
+          "poster_path": "/wjxDVxLXM3fOSl3wm2WujNVNzs6.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 1.7729,
+          "release_date": "2023-07-13",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.115,
+          "vote_count": 13
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/kQzPzOfB0WnWPth65vG5qHvZ487.jpg",
+          "id": 1234720,
+          "title": "Couple Exchange",
+          "original_title": "부부 교환 - 무삭제",
+          "overview": "Nan-hee, who wants to enjoy her newlywed life, feels something wrong with her husband, Moo-yeong's body. No matter how much she tries to seduce him every night, Moo-yeong is unable to use his strength. One day, Nan-hee's high school classmate Yoo-na moves in next door. Nan-hee begins to heal Moo-yeong through Yoo-na's shocking suggestion.",
+          "poster_path": "/7WFlsCBnVyVfJxZWprAkU4poCaJ.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 1.1775,
+          "release_date": "2023-03-16",
+          "softcore": false,
+          "video": false,
+          "vote_average": 9.8,
+          "vote_count": 4
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/v879Oq25iNYwcO2Li3fAP7x8m8o.jpg",
+          "id": 1171345,
+          "title": "2-on-1 Business Trip Massage 2",
+          "original_title": "2대1 출장마사지 2",
+          "overview": "Hyeon-ji quits her job and decides to start a business trip massage store where she can earn a lot of money. She makes a proposal to her friend Mi-na to join her business. At the same time, So-hee, who had a hard time working alone, decided to join the two and work together. Then one day, Seung-mo calls Hyeon-goo, who is looking for a new store, and says that there is a store that offers a 2-on-1 massage.",
+          "poster_path": "/royJd80idWwTfZ0eVGLLnPyN0aM.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 1.1863,
+          "release_date": "2023-06-07",
+          "softcore": false,
+          "video": false,
+          "vote_average": 2.7,
+          "vote_count": 3
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 5392874,
+      "known_for_department": null,
+      "name": "楓ふうあ",
+      "original_name": "楓ふうあ",
+      "popularity": 0.1296,
+      "profile_path": "/9MLCuC3Tw4QVQj9Ohy2QtimWxya.jpg",
+      "media_type": "person",
+      "known_for": []
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 2349944,
+      "known_for_department": "Acting",
+      "name": "Yoo Jung",
+      "original_name": "유정",
+      "popularity": 0.1691,
+      "profile_path": "/gJy2W6dGndkaqrffN4LdmyHJmvv.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/de3CkCvKBkpIz4YPkkSaQAOWGAG.jpg",
+          "id": 698438,
+          "title": "Swapping: Perfect Neighbor",
+          "original_title": "스와핑 : 완벽한 이웃",
+          "overview": "Couple Jin-goo and Joo-hee have been experiencing a lover's slump after their marriage. Meanwhile, a new couple in the neighborhood, Hyun-jin and Yoo-jeong came to the other couple's house to introduce themselves. They're attracted with each other's husbands and wives, and in the end, crosses the line that is not supposed to be crossed within neighbors. After that day, two couples' passion intensifies...",
+          "poster_path": "/3ArCpGHdnVqBjhkdRcQHSBYH1yA.jpg",
+          "media_type": "movie",
+          "original_language": "id",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 6.3119,
+          "release_date": "2019-11-04",
+          "softcore": true,
+          "video": false,
+          "vote_average": 5.9,
+          "vote_count": 61
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/zQKFPx03M9RKfEcRETXR2HoUZn1.jpg",
+          "id": 587727,
+          "title": "Busty Girlfriend",
+          "original_title": "가슴 큰 여자친구",
+          "overview": "Mincheol and Suhee go to greet Minchul father (grandmother) before marriage. Dae - sik welcomes her daughter - in - law, Su - hee. But before marriage, Minchol and Suhee are separated by the difference in personality. Soon-hee, who was only preparing for marriage, is soon to live.",
+          "poster_path": "/f6PfAXtFEkJRcBtOjbzOgz8qqSK.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 2.9283,
+          "release_date": "2019-03-08",
+          "softcore": true,
+          "video": false,
+          "vote_average": 7.526,
+          "vote_count": 38
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/lQYIamZ7SZR4Ufq7mKUwPZtBYWL.jpg",
+          "id": 852370,
+          "title": "Idol Seungha's R-Rated Film Shooting",
+          "original_title": "아이돌 승하의 19금 AV를 찍자",
+          "overview": "Film producer Na-eun and director Yeong-tae are on the verge of shelving out cash for an adult film production. They're too busy blaming each other for the messed-up filming. Before another filming begins, Na-eun suggests Yeong-tae to become an actor himself and practice filming. Na-eun leads the shy Yeong-tae very skillfully. How far will the practice go...?",
+          "poster_path": "/4CVYNzGwTMgOKxycg2LQO9slwfH.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 7.4469,
+          "release_date": "2021-06-24",
+          "softcore": true,
+          "video": false,
+          "vote_average": 6.6,
+          "vote_count": 48
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 1907997,
+      "known_for_department": "Acting",
+      "name": "Min Do-yoon",
+      "original_name": "민도윤",
+      "popularity": 6.6489,
+      "profile_path": "/bHHn3krbHyxQIWb4JbHkPlV6Uu1.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/ein8yLBzWn6GllqfeagclestBUe.jpg",
+          "id": 865463,
+          "title": "24 Year Old Yoon Yul's Sexy Breasts",
+          "original_title": "24살윤율의섹시한젖가슴",
+          "overview": "Rookie actor Yunyul! Although she looks innocent, her secret private life is revealed in detail.  Sexy glamor rookie actor Yunyul’s breathtaking talk begins! Yunyul, who has a beautiful model body line and a bursting breast, but with a face that combines soft innocence and contradictory charm!  It boasts a voluptuous, powerful hardware since its debut early and came to the hottest Newcomer together many fans successfully her first interview with the film anchakhan the debut of receive the love of 2020  from an episode from the debut course she speaks to date Her anti-war charm, honestly revealing her usual dating course with the opposite sex she dreamed of! The honest interview of 24-year-old Yunyul begins.",
+          "poster_path": "/qvGkjlLjTy1nxClxpw2BiUS6jHB.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 4.0933,
+          "release_date": "2021-03-01",
+          "softcore": true,
+          "video": false,
+          "vote_average": 7.5,
+          "vote_count": 22
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/4yABbmwq7D0vsSmDVzpJbQdFGJW.jpg",
+          "id": 643274,
+          "title": "Beauty Salon: Special Service 3",
+          "original_title": "미용실 : 특별한 서비스 3",
+          "overview": "In a deserted salon, female hair designer Se-jeong quits, and the salon is at risk. Jeong-soo, the owner, takes measures to overcome this hardship! He hires special male designers with 'special services'. Lonely women in the neighborhood soon hear about this, and start swarming into the salon.",
+          "poster_path": "/fMksaQrIVsFlVCLS8KQfLGZ5vgt.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 0.6431,
+          "release_date": "2019-04-29",
+          "softcore": false,
+          "video": false,
+          "vote_average": 5.3,
+          "vote_count": 13
+        },
+        {
+          "adult": false,
+          "backdrop_path": null,
+          "id": 721187,
+          "title": "Beauty Salon: Special Service 4",
+          "original_title": "미용실 : 특별한 서비스 4",
+          "overview": "Focusing on the relationship between men and women in a beauty salon, Dae-hye, the director of a korean erotic film beauty salon, becomes more difficult to sell in a depression. The building owner’s rent pressure also comes in, and employee Juhee suggests to Dae-hye to do a bikini service, saying that a bikini beauty salon has hit the jackpot in a foreign country. Surprisingly, bikini service is on the jackpot and guests are increasingly looking for a more powerful service.",
+          "poster_path": "/nJpoe1CKuiqh90qUliO6qHCeNYI.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 0.1521,
+          "release_date": "2022-12-01",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6,
+          "vote_count": 13
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 1647345,
+      "known_for_department": "Acting",
+      "name": "Lee Eun-mi",
+      "original_name": "이은미",
+      "popularity": 1.7495,
+      "profile_path": "/dMKEjZYPAbATFSJfWaHoIW5hpOJ.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/de3CkCvKBkpIz4YPkkSaQAOWGAG.jpg",
+          "id": 698438,
+          "title": "Swapping: Perfect Neighbor",
+          "original_title": "스와핑 : 완벽한 이웃",
+          "overview": "Couple Jin-goo and Joo-hee have been experiencing a lover's slump after their marriage. Meanwhile, a new couple in the neighborhood, Hyun-jin and Yoo-jeong came to the other couple's house to introduce themselves. They're attracted with each other's husbands and wives, and in the end, crosses the line that is not supposed to be crossed within neighbors. After that day, two couples' passion intensifies...",
+          "poster_path": "/3ArCpGHdnVqBjhkdRcQHSBYH1yA.jpg",
+          "media_type": "movie",
+          "original_language": "id",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 6.3119,
+          "release_date": "2019-11-04",
+          "softcore": true,
+          "video": false,
+          "vote_average": 5.9,
+          "vote_count": 61
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/23irkwXmMjHQ2qaJSzyrYdWQfNK.jpg",
+          "id": 423502,
+          "title": "My Friend's Mom",
+          "original_title": "내 친구의 엄마",
+          "overview": "After her mother dies, Young-jae visits her older sister's house, who took care of herself like her, and reunites with her sister, Soon-ae. She is incredibly greedy and charming. With the provocation of Soon-ae, the two develop into a secret relationship. One day when she was having a hot night with her mature lead, her daughter got stuck between the two ...  A young and sexy daughter, a seasoned and mature mother, and a man wandering between mother and daughter.  An unprecedented triangular romance between the three begins.",
+          "poster_path": "/19ly5EebC8LlejpbWWSBEMqtJz1.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749
+          ],
+          "popularity": 3.7403,
+          "release_date": "2016-10-12",
+          "softcore": true,
+          "video": false,
+          "vote_average": 4.7,
+          "vote_count": 17
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/xYURC8jsY5F1EdTzzpurvwnhIis.jpg",
+          "id": 729097,
+          "title": "Young Mother 5",
+          "original_title": "젊은 엄마 5",
+          "overview": "Ji-suk, a wealthy mother, wants to send her son, Se-hyuk, to the medical school. While looking for a competent private education coordination, Although it succeeded in recruiting a high-ranking entrance exam coordinator,'Starring', which only a few elite students selected. After hearing the rumors,'Namjae,' the father of Euntae, a high school examinee next door, hears rumors and comes to contact the main character. Like this, the parents of Se-hyeok and Eun-tae's neighbors 'Starring', who was in a difficult situation after entering a strange competition Eventually, I would share the day of the week to go to both houses to teach Se-hyuk and Eun-tae. Although they will agree with the two families, Eun Tae, who is a senior high school student, is in medical school. Not interested and only busy with high school girlfriends Se-hyuk starts talking to a beautiful tutor, starring than the entrance exam.",
+          "poster_path": "/ggvBofagO3rEs7bki3EqrNhBzNv.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 2.6291,
+          "release_date": "2020-04-03",
+          "softcore": false,
+          "video": false,
+          "vote_average": 5.8,
+          "vote_count": 13
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 3164807,
+      "known_for_department": "Acting",
+      "name": "Yoon Yool",
+      "original_name": "윤율",
+      "popularity": 7.0674,
+      "profile_path": "/21kdujBeL2hrJ50RyMxmuEsHZAT.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/ein8yLBzWn6GllqfeagclestBUe.jpg",
+          "id": 865463,
+          "title": "24 Year Old Yoon Yul's Sexy Breasts",
+          "original_title": "24살윤율의섹시한젖가슴",
+          "overview": "Rookie actor Yunyul! Although she looks innocent, her secret private life is revealed in detail.  Sexy glamor rookie actor Yunyul’s breathtaking talk begins! Yunyul, who has a beautiful model body line and a bursting breast, but with a face that combines soft innocence and contradictory charm!  It boasts a voluptuous, powerful hardware since its debut early and came to the hottest Newcomer together many fans successfully her first interview with the film anchakhan the debut of receive the love of 2020  from an episode from the debut course she speaks to date Her anti-war charm, honestly revealing her usual dating course with the opposite sex she dreamed of! The honest interview of 24-year-old Yunyul begins.",
+          "poster_path": "/qvGkjlLjTy1nxClxpw2BiUS6jHB.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 4.0933,
+          "release_date": "2021-03-01",
+          "softcore": true,
+          "video": false,
+          "vote_average": 7.5,
+          "vote_count": 22
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/mG6idJ78OCxdqn3AccqqeuJ9Nph.jpg",
+          "id": 938086,
+          "title": "Dangerous Younger Cousin",
+          "original_title": "위험한 사촌동생",
+          "overview": "Hyang-gi hates her mother who only likes men and doesn't take care of herself. She brings a man to her house to sleep over so her mom will find her crooked. To correct Hyang-gi, she asked Do-hwan, Hyang-gi’s cousin, to live with her at home for a while. Hyang-gi and Do-hwan, who were reunited as adults, grew very attracted to each other. Chae-kyeong, Do-hwan's girlfriend, finds out about it. After revealing the truth in front of everyone, Hyang-gi and Do-hwan are on the verge of breaking up.",
+          "poster_path": "/pwdWFhhdfzNFCUnlZsiz2MfWv37.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18
+          ],
+          "popularity": 0.5277,
+          "release_date": "2021-11-23",
+          "softcore": true,
+          "video": false,
+          "vote_average": 7.4,
+          "vote_count": 5
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/xk6r10zcCwbGCD5etRiCBuUTzen.jpg",
+          "id": 854670,
+          "title": "Invited Delivery Man",
+          "original_title": "초대받은 배달부",
+          "overview": "Sexually lustful pizza delivery woman, Seung-ha VS customer who wants to swap, Yoon-yool. The Hye-jin couple, who advocate free sex, point to the pizza delivery man Ji-yeong and Dal-soo as partners to enjoy with them, and execute an erotic operation. When Ji-yeong arrives, Hye-jin's husband shows off his erection, and when Dal-soo arrives, he seduces her with his chest and erotic poses. During the delivery, Ji-yeong witnesses Hye-jin and Jeong-woo, a Chinese restaurant delivery man, having a love affair at the entrance of an apartment.",
+          "poster_path": "/arRlboIzWHDkOLn6nWR42KqI4qL.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749,
+            18
+          ],
+          "popularity": 6.7253,
+          "release_date": "2020-12-25",
+          "softcore": true,
+          "video": true,
+          "vote_average": 7.5,
+          "vote_count": 9
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 1,
+      "id": 1622390,
+      "known_for_department": "Acting",
+      "name": "Lee Chae-dam",
+      "original_name": "이채담",
+      "popularity": 3.9563,
+      "profile_path": "/27qVJm4vpUKBXC9zyW2CbEiyfgG.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/qXD643woJQkjGlP2Ait4bmVc6Eu.jpg",
+          "id": 465595,
+          "title": "Sweet Sex",
+          "original_title": "달콤한섹스",
+          "overview": "A famous patissier and his women enjoy work and sex.  Neung-geum has dreamt of being a pattisier. She stops supporting her boyfriends school bills.  Woo-hyeon is a famous dessert patissier and he has secretive sex to get secret recipes but to him this is just a way to find sweetness.  Neung-geum learns how to make dessert from Woo-hyeon. What kind of sex will they have today? What flavor?",
+          "poster_path": "/hkt25KjYmyuRchMpGUPhdEgxnd2.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749,
+            18
+          ],
+          "popularity": 4.067,
+          "release_date": "2017-07-06",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.63,
+          "vote_count": 23
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/AaUpn8zfBmCy6TRNcS29yLWmEh1.jpg",
+          "id": 853033,
+          "title": "Adultery Alumni Association 2",
+          "original_title": "불륜 동창회 2",
+          "overview": "Hye Jin, Hee Kyung, and Han Hee who are among the high school alumni. They met at the alumni meeting and heard that the male alumni who did not have a chance to study during their school days were greatly successful as an investment company. And after seeing the settlement a few days later, I am happy to share my memories, but in fact, their purpose (?) Is separate. They are difficult to afford, and they want to get help from Zhengzhou. Since then, Zhengzhou has been enjoying the love of female alumni.",
+          "poster_path": "/wJHAEuL4ObSAp33T2iADrti0fAM.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 4.4168,
+          "release_date": "2019-02-18",
+          "softcore": false,
+          "video": false,
+          "vote_average": 4.7,
+          "vote_count": 41
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/prrUPAdSh7KLkOD3Hk8rfn6SF0p.jpg",
+          "id": 430384,
+          "title": "My Wife's Sister",
+          "original_title": "내 아내의 언니",
+          "overview": "Ji-seon is living with her sister and her husband after a divorce. Her sister Ji-yeong leaves for a work trip and Ji-seon is at home all alone with her brother-in-law. The two can't hide their sexual passion and they cross the line. Every time Ji-yeong leaves, the two enjoy risky sex...",
+          "poster_path": "/cdpwNdBSVUDU0wKuiUyxLZ1tpU8.jpg",
+          "media_type": "movie",
+          "original_language": "ko",
+          "genre_ids": [
+            10749,
+            10751,
+            18
+          ],
+          "popularity": 4.2304,
+          "release_date": "2016-12-20",
+          "softcore": false,
+          "video": false,
+          "vote_average": 5.3,
+          "vote_count": 19
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 58021,
+      "known_for_department": "Directing",
+      "name": "Tinto Brass",
+      "original_name": "Tinto Brass",
+      "popularity": 4.7448,
+      "profile_path": "/adQ1j2FQ1FZ67hlZVhsUnALM4G4.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/cT6xO3YjzfZKYGhZ8S7plNlA27F.jpg",
+          "id": 9453,
+          "title": "Caligula",
+          "original_title": "Caligola",
+          "overview": "After the death of the paranoid emperor Tiberius, Caligula, his heir, seizes power and plunges the empire into a bloody spiral of madness and depravity.",
+          "poster_path": "/vNXAY6r9Pb6WkMCGmNeW2PlznLQ.jpg",
+          "media_type": "movie",
+          "original_language": "it",
+          "genre_ids": [
+            18,
+            36
+          ],
+          "popularity": 11.6062,
+          "release_date": "1979-08-14",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6,
+          "vote_count": 1061
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/xj8k8qWuX0XstkxRloYX0ls0OsG.jpg",
+          "id": 50270,
+          "title": "Paprika",
+          "original_title": "Paprika",
+          "overview": "In 1957 Trieste, a few months before the general ban on brothels, inexperienced country girl Mimma becomes Paprika to finance her useless boyfriend as a prostitute. Amid the hustle and bustle of Rome, Paprika drifts from one brothel to another as she learns the ropes and works her way up one client at a time. However, as Paprika embarks on a stormy journey of self-discovery and sexual liberation, the sense that something is missing haunts her. Is Paprika meant to experience a passionate romance and solve the great mystery of true love?",
+          "poster_path": "/oNnvAJkPWH5enUBexmmbrxxebxR.jpg",
+          "media_type": "movie",
+          "original_language": "it",
+          "genre_ids": [
+            18,
+            35
+          ],
+          "popularity": 1.6673,
+          "release_date": "1991-02-13",
+          "softcore": true,
+          "video": false,
+          "vote_average": 7.25,
+          "vote_count": 637
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/bYbnlh6VXFRtcSX82UMDsBDLB5j.jpg",
+          "id": 28468,
+          "title": "The Key",
+          "original_title": "La chiave",
+          "overview": "In 1940s Venice, after twenty years' marriage, retired art critic Nino Rolfe and his younger wife Teresa feel their passion waning. To help her shed her inhibitions and rekindle their relationship, the professor records his sexual fantasies in a diary.",
+          "poster_path": "/e6g2geNLgFzMbriH6EvSJZD78nx.jpg",
+          "media_type": "movie",
+          "original_language": "it",
+          "genre_ids": [
+            18,
+            10749
+          ],
+          "popularity": 7.9668,
+          "release_date": "1983-10-19",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.026,
+          "vote_count": 465
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 37625,
+      "known_for_department": "Acting",
+      "name": "Andrew Garfield",
+      "original_name": "Andrew Garfield",
+      "popularity": 6.1743,
+      "profile_path": "/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+          "id": 1930,
+          "title": "The Amazing Spider-Man",
+          "original_title": "The Amazing Spider-Man",
+          "overview": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
+          "poster_path": "/3zbb5XD0hEA8IpAcUmv1J9Rej3B.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "popularity": 22.2497,
+          "release_date": "2012-06-23",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.769,
+          "vote_count": 19492
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/vDKRMZGFTKP9nQolzeSB1rB1w6p.jpg",
+          "id": 324786,
+          "title": "Hacksaw Ridge",
+          "original_title": "Hacksaw Ridge",
+          "overview": "WWII American Army Medic Desmond T. Doss, who served during the Battle of Okinawa, refuses to kill people and becomes the first Conscientious Objector in American history to receive the Congressional Medal of Honor.",
+          "poster_path": "/fnOMP6mjmOmZwmlC1n0K7ivrzt1.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            18,
+            36,
+            10752
+          ],
+          "popularity": 16.8043,
+          "release_date": "2016-10-07",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.191,
+          "vote_count": 15621
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/k0hlAzTryCYX1O1LyC6P8tAa8s0.jpg",
+          "id": 102382,
+          "title": "The Amazing Spider-Man 2",
+          "original_title": "The Amazing Spider-Man 2",
+          "overview": "For Peter Parker, life is busy. Between taking out the bad guys as Spider-Man and spending time with the person he loves, Gwen Stacy, high school graduation cannot come quickly enough. Peter has not forgotten about the promise he made to Gwen’s father to protect her by staying away, but that is a promise he cannot keep. Things will change for Peter when a new villain, Electro, emerges, an old friend, Harry Osborn, returns, and Peter uncovers new clues about his past.",
+          "poster_path": "/bU7nTmvmy0h3VUP01v1T2imgH6N.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            28,
+            12,
+            878
+          ],
+          "popularity": 20.8698,
+          "release_date": "2014-04-16",
+          "softcore": false,
+          "video": false,
+          "vote_average": 6.568,
+          "vote_count": 15086
+        }
+      ]
+    },
+    {
+      "adult": false,
+      "gender": 2,
+      "id": 3223,
+      "known_for_department": "Acting",
+      "name": "Robert Downey Jr.",
+      "original_name": "Robert Downey Jr.",
+      "popularity": 15.5776,
+      "profile_path": "/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
+      "media_type": "person",
+      "known_for": [
+        {
+          "adult": false,
+          "backdrop_path": "/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+          "id": 24428,
+          "title": "The Avengers",
+          "original_title": "The Avengers",
+          "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+          "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            878,
+            28,
+            12
+          ],
+          "popularity": 56.4087,
+          "release_date": "2012-04-25",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.087,
+          "vote_count": 40675
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/mDfJG3LC3Dqb67AZ52x3Z0jU0uB.jpg",
+          "id": 299536,
+          "title": "Avengers: Infinity War",
+          "original_title": "Avengers: Infinity War",
+          "overview": "As the Avengers and their allies have continued to protect the world from threats too large for any one hero to handle, a new danger has emerged from the cosmic shadows: Thanos. A despot of intergalactic infamy, his goal is to collect all six Infinity Stones, artifacts of unimaginable power, and use them to inflict his twisted will on all of reality. Everything the Avengers have fought for has led up to this moment - the fate of Earth and existence itself has never been more uncertain.",
+          "poster_path": "/7WsyChQLEftFiDOVTGkv3hFpyyt.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            28,
+            878
+          ],
+          "popularity": 62.1791,
+          "release_date": "2018-04-25",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.245,
+          "vote_count": 33643
+        },
+        {
+          "adult": false,
+          "backdrop_path": "/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+          "id": 299534,
+          "title": "Avengers: Endgame",
+          "original_title": "Avengers: Endgame",
+          "overview": "After the devastating events of Avengers: Infinity War, the universe is in ruins due to the efforts of the Mad Titan, Thanos. With the help of remaining allies, the Avengers must assemble once more in order to undo Thanos' actions and restore order to the universe once and for all, no matter what consequences may be in store.",
+          "poster_path": "/jtDv3lCnST0fZRvdYFwR5CVwK2x.jpg",
+          "media_type": "movie",
+          "original_language": "en",
+          "genre_ids": [
+            12,
+            878,
+            28
+          ],
+          "popularity": 49.6142,
+          "release_date": "2019-04-24",
+          "softcore": false,
+          "video": false,
+          "vote_average": 8.246,
+          "vote_count": 29708
+        }
+      ]
+    }
+  ],
+  "total_pages": 220,
+  "total_results": 4390
+}

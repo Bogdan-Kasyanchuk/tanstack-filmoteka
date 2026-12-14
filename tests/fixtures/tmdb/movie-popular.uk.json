@@ -3,22 +3,22 @@
   "results": [
     {
       "adult": false,
-      "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+      "backdrop_path": "/6IY6Ok90VrBR4Xnr9DIeCeeCYP2.jpg",
       "genre_ids": [
         35
       ],
-      "id": 1301248,
-      "title": "2 Aile Arasında",
+      "id": 1584720,
+      "title": "Recep İvedik 8 - Bölüm 1: Veresiye",
       "original_language": "tr",
-      "original_title": "2 Aile Arasında",
+      "original_title": "Recep İvedik 8 - Bölüm 1: Veresiye",
       "overview": "",
-      "popularity": 366.336,
-      "poster_path": "/wCdrLiTrS9TQDPpgP3XrGjMfcAE.jpg",
-      "release_date": "2026-12-03",
+      "popularity": 1379.6697,
+      "poster_path": "/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "release_date": "2026-12-11",
       "softcore": false,
       "video": false,
-      "vote_average": 7.9,
-      "vote_count": 8
+      "vote_average": 4.7,
+      "vote_count": 12
     },
     {
       "adult": false,
@@ -33,13 +33,32 @@
       "original_language": "en",
       "original_title": "Avengers: Doomsday",
       "overview": "У фільмі «Месники: Сходження Доктора Дума» улюблені герої з трьох різних всесвітів опиняться на смертельно небезпечному шляху та зіштовхнуться з загрозою, масштабів якої їм ще ніколи не доводилося зустрічати.",
-      "popularity": 359.5619,
+      "popularity": 410.705,
       "poster_path": "/p9pKlEL13P2sIYB2EFOEQux2umC.jpg",
       "release_date": "2026-12-15",
       "softcore": false,
       "video": false,
-      "vote_average": 8.3,
-      "vote_count": 15
+      "vote_average": 7.7,
+      "vote_count": 36
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/5WKLqciaXe14emAGZR8WESRQIr7.jpg",
+      "genre_ids": [
+        35
+      ],
+      "id": 1301248,
+      "title": "2 Aile Arasında",
+      "original_language": "tr",
+      "original_title": "2 Aile Arasında",
+      "overview": "",
+      "popularity": 183.6329,
+      "poster_path": "/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+      "release_date": "2026-12-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.8,
+      "vote_count": 10
     },
     {
       "adult": false,
@@ -54,17 +73,17 @@
       "original_language": "en",
       "original_title": "The Odyssey",
       "overview": "Екранізація однойменного епічного твору Гомера, яка описує небезпечну подорож Одіссея додому після Троянської війни, демонструючи його зустрічі з Поліфемом, Сиренами та Цирцеєю і завершуючись возз’єднанням із дружиною Пенелопою.",
-      "popularity": 250.5652,
+      "popularity": 204.5979,
       "poster_path": "/zgquGem3SzaeXFtaHxEhVTZSUnJ.jpg",
       "release_date": "2026-07-15",
       "softcore": false,
       "video": false,
-      "vote_average": 8.045,
-      "vote_count": 5959
+      "vote_average": 8,
+      "vote_count": 6051
     },
     {
       "adult": false,
-      "backdrop_path": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "genre_ids": [
         27,
         53,
@@ -75,13 +94,34 @@
       "original_language": "en",
       "original_title": "Clayface",
       "overview": "Історія розповідає про моторошне падіння чоловіка: від зірки Голлівуду до одержимого помстою монстра. Це оповідь про втрату ідентичності та людяності, руйнівне кохання і темний бік наукових амбіцій.",
-      "popularity": 233.1029,
+      "popularity": 224.6656,
       "poster_path": "/1fgtW0HSA5YuUIYdAImy6PX0Jur.jpg",
       "release_date": "2026-10-19",
       "softcore": false,
       "video": false,
       "vote_average": 7.7,
-      "vote_count": 911
+      "vote_count": 1037
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ],
+      "id": 969681,
+      "title": "Людина-павук: Абсолютно новий день",
+      "original_language": "en",
+      "original_title": "Spider-Man: Brand New Day",
+      "overview": "Минуло чотири роки від подій «Додому шляху немає». Пітер подорослішав і живе в цілковитій самотності, добровільно стерши себе з пам’яті тих, кого любить. Продовжуючи боротися зі злочинністю у Нью-Йорку, який більше не знає його імені, він цілковито присвятив себе захисту міста. Та зі зростанням навантаження тиск на нього лише посилюється, спричиняючи несподівану фізичну трансформацію, що загрожує самому його існуванню. Водночас дивна нова хвиля злочинів призводить до появи одного з наймогутніших ворогів, з якими йому коли-небудь доводилося зіштовхнутися.",
+      "popularity": 204.1415,
+      "poster_path": "/jYctcX3t3sFqrqN6L0XLgvYjNzu.jpg",
+      "release_date": "2026-07-29",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.4,
+      "vote_count": 7578
     },
     {
       "adult": false,
@@ -97,34 +137,13 @@
       "original_language": "hu",
       "original_title": "Sárkányok Kabul felett",
       "overview": "",
-      "popularity": 229.0893,
+      "popularity": 150.1502,
       "poster_path": "/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg",
       "release_date": "2025-11-20",
       "softcore": false,
       "video": false,
-      "vote_average": 6.95,
-      "vote_count": 10
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
-      "genre_ids": [
-        878,
-        28,
-        12
-      ],
-      "id": 969681,
-      "title": "Людина-павук: Абсолютно новий день",
-      "original_language": "en",
-      "original_title": "Spider-Man: Brand New Day",
-      "overview": "Минуло чотири роки від подій «Додому шляху немає». Пітер подорослішав і живе в цілковитій самотності, добровільно стерши себе з пам’яті тих, кого любить. Продовжуючи боротися зі злочинністю у Нью-Йорку, який більше не знає його імені, він цілковито присвятив себе захисту міста. Та зі зростанням навантаження тиск на нього лише посилюється, спричиняючи несподівану фізичну трансформацію, що загрожує самому його існуванню. Водночас дивна нова хвиля злочинів призводить до появи одного з наймогутніших ворогів, з якими йому коли-небудь доводилося зіштовхнутися.",
-      "popularity": 209.0899,
-      "poster_path": "/jYctcX3t3sFqrqN6L0XLgvYjNzu.jpg",
-      "release_date": "2026-07-29",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.43,
-      "vote_count": 7502
+      "vote_average": 6.955,
+      "vote_count": 11
     },
     {
       "adult": false,
@@ -139,35 +158,114 @@
       "original_language": "en",
       "original_title": "The Hunger Games: Sunrise on the Reaping",
       "overview": "Фільм повертає глядачів у світ Панему за 24 роки до подій Голодних ігор, починаючи з ранку Жнив 50-х Голодних ігор, також відомих як Друга Почверть Приборкання.",
-      "popularity": 181.2225,
+      "popularity": 173.852,
       "poster_path": "/lg6THM7fRq4YLqMbCeOEkYQGPQw.jpg",
       "release_date": "2026-11-18",
       "softcore": false,
       "video": false,
       "vote_average": 7.6,
-      "vote_count": 664
+      "vote_count": 720
     },
     {
       "adult": false,
-      "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+      "backdrop_path": "/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
       "genre_ids": [
-        35,
-        10749,
-        80,
-        28
+        35
       ],
-      "id": 1402181,
-      "title": "சீன்",
-      "original_language": "ta",
-      "original_title": "சீன்",
-      "overview": "",
-      "popularity": 162.8662,
-      "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "release_date": "2026-11-05",
+      "id": 1515392,
+      "title": "Поганий день",
+      "original_language": "en",
+      "original_title": "Bad Day",
+      "overview": "У цій комедії з Камерон Діас у головній ролі самотня мама Джой щосили намагається виконати дану доньці маленьку обіцянку в один із найгірших і найшаленіших днів свого життя.",
+      "popularity": 188.8364,
+      "poster_path": "/fIuqHVajQ6xxiPlj2j4sSK3ETo5.jpg",
+      "release_date": "2026-12-11",
       "softcore": false,
       "video": false,
-      "vote_average": 7.575,
-      "vote_count": 40
+      "vote_average": 6.196,
+      "vote_count": 112
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "genre_ids": [
+        878,
+        12
+      ],
+      "id": 1170608,
+      "title": "Дюна: Частина третя",
+      "original_language": "en",
+      "original_title": "Dune: Part Three",
+      "overview": "Минуло майже два десятиліття відтоді, як Пол Атрід захопив владу в Імперіумі. Тепер він — безжальний Імператор, змушений розплачуватися за своє правління: старі союзники повертаються, з’являються нові жахливі загрози, а в кожній тіні чатує зрада. Переслідуваний видіннями краху Імперії та поверненням коханої, яку він давно втратив, Пол опиняється втягнутим у масштабну змову, у центрі якої — загадкова роль Чані. Вороги стискають кільце, і Пол мусить усвідомити справжню ціну влади та долю тих, кого він любить понад усе.",
+      "popularity": 147.1362,
+      "poster_path": "/xjtDxW0EhBEpHI8U7L8UlzVymoQ.jpg",
+      "release_date": "2026-12-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.485,
+      "vote_count": 34
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 1437511,
+      "title": "Як пограбувати банк",
+      "original_language": "en",
+      "original_title": "How to Rob a Bank",
+      "overview": "Серія зухвалих пограбувань набирає обертів, коли злочинці починають публікувати кадри своїх нальотів у соцмережах. Тепер поліція будь-що прагне вийти на їхній слід.",
+      "popularity": 123.2957,
+      "poster_path": "/aItAqR9JoErIeaZjqQIkgWaRLHa.jpg",
+      "release_date": "2026-11-10",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.644,
+      "vote_count": 212
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "genre_ids": [
+        35,
+        10751
+      ],
+      "id": 771,
+      "title": "Сам удома",
+      "original_language": "en",
+      "original_title": "Home Alone",
+      "overview": "Батьки забули вдома одного зі своїх численних дітей. Не страшно, коли батьки йдуть в гості до сусідів. Але в цій історії батьки поїхали до Парижу, а Кевін залишився в Америці. Один, хоч і в своєму будинку. Залишившись наодинці, хлопець спочатку зрадів, потім засумував, потім став думати чим би себе зайняти. Довго сумувати не довелось: опустілий будинок привернув увагу пари злодіїв-крадіїв. Маленькому хазяїну довелось вигадувати всілякі хитрощі, щоб захистити помешкання від бандитів.",
+      "popularity": 120.6096,
+      "poster_path": "/ir4i6jQfMQlUU5kWu8ktn7Ino2d.jpg",
+      "release_date": "1990-11-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.48,
+      "vote_count": 13318
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "genre_ids": [
+        16,
+        14,
+        12
+      ],
+      "id": 791523,
+      "title": "Диволіс",
+      "original_language": "en",
+      "original_title": "Wildwood",
+      "overview": "У центрі історії — Прю МакКіл та її однокласник Кертіс Мелберг, які вирушають у небезпечну подорож до прихованого магічного лісу неподалік Портленда. Їхня мета — врятувати немовля Мака, брата Прю, якого викрали ворони під проводом загадкової жінки на ім’я Александра.",
+      "popularity": 119.8786,
+      "poster_path": "/uD4uFbafQqlMRwSnR8tUfWfhhna.jpg",
+      "release_date": "2026-10-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.286,
+      "vote_count": 457
     },
     {
       "adult": false,
@@ -183,177 +281,58 @@
       "original_language": "en",
       "original_title": "The Man with the Bag",
       "overview": "Коли викрадають чарівний мішок Санти, він звертається до списку неслухняних дітей і знаходить там Венса — злодія, який допоможе повернути вкрадене. Разом із донькою, Сантою та компанією диваків Венс має провернути найбільше пограбування у своєму житті, щоб урятувати Різдво.",
-      "popularity": 138.9458,
+      "popularity": 108.7455,
       "poster_path": "/pxVHt5ssZWDnPwi9Xqs68LovDPU.jpg",
       "release_date": "2026-12-02",
       "softcore": false,
       "video": false,
-      "vote_average": 6.516,
-      "vote_count": 306
+      "vote_average": 6.549,
+      "vote_count": 381
     },
     {
       "adult": false,
-      "backdrop_path": "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "genre_ids": [
-        878,
-        12
-      ],
-      "id": 1170608,
-      "title": "Дюна: Частина третя",
-      "original_language": "en",
-      "original_title": "Dune: Part Three",
-      "overview": "Минуло майже два десятиліття відтоді, як Пол Атрід захопив владу в Імперіумі. Тепер він — безжальний Імператор, змушений розплачуватися за своє правління: старі союзники повертаються, з’являються нові жахливі загрози, а в кожній тіні чатує зрада. Переслідуваний видіннями краху Імперії та поверненням коханої, яку він давно втратив, Пол опиняється втягнутим у масштабну змову, у центрі якої — загадкова роль Чані. Вороги стискають кільце, і Пол мусить усвідомити справжню ціну влади та долю тих, кого він любить понад усе.",
-      "popularity": 143.5688,
-      "poster_path": "/xjtDxW0EhBEpHI8U7L8UlzVymoQ.jpg",
-      "release_date": "2026-12-15",
-      "softcore": false,
-      "video": false,
-      "vote_average": 5.444,
-      "vote_count": 18
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "genre_ids": [
-        28,
-        80,
-        53
-      ],
-      "id": 1437511,
-      "title": "Як пограбувати банк",
-      "original_language": "en",
-      "original_title": "How to Rob a Bank",
-      "overview": "Серія зухвалих пограбувань набирає обертів, коли злочинці починають публікувати кадри своїх нальотів у соцмережах. Тепер поліція будь-що прагне вийти на їхній слід.",
-      "popularity": 122.206,
-      "poster_path": "/aItAqR9JoErIeaZjqQIkgWaRLHa.jpg",
-      "release_date": "2026-11-10",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.408,
-      "vote_count": 146
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+      "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
       "genre_ids": [
         35,
-        10751
-      ],
-      "id": 771,
-      "title": "Сам удома",
-      "original_language": "en",
-      "original_title": "Home Alone",
-      "overview": "Батьки забули вдома одного зі своїх численних дітей. Не страшно, коли батьки йдуть в гості до сусідів. Але в цій історії батьки поїхали до Парижу, а Кевін залишився в Америці. Один, хоч і в своєму будинку. Залишившись наодинці, хлопець спочатку зрадів, потім засумував, потім став думати чим би себе зайняти. Довго сумувати не довелось: опустілий будинок привернув увагу пари злодіїв-крадіїв. Маленькому хазяїну довелось вигадувати всілякі хитрощі, щоб захистити помешкання від бандитів.",
-      "popularity": 107.6941,
-      "poster_path": "/ir4i6jQfMQlUU5kWu8ktn7Ino2d.jpg",
-      "release_date": "1990-11-16",
-      "softcore": false,
-      "video": false,
-      "vote_average": 7.5,
-      "vote_count": 13271
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-      "genre_ids": [
-        16,
-        12,
-        14
-      ],
-      "id": 791523,
-      "title": "Диволіс",
-      "original_language": "en",
-      "original_title": "Wildwood",
-      "overview": "У центрі історії — Прю МакКіл та її однокласник Кертіс Мелберг, які вирушають у небезпечну подорож до прихованого магічного лісу неподалік Портленда. Їхня мета — врятувати немовля Мака, брата Прю, якого викрали ворони під проводом загадкової жінки на ім’я Александра.",
-      "popularity": 110.4836,
-      "poster_path": "/uD4uFbafQqlMRwSnR8tUfWfhhna.jpg",
-      "release_date": "2026-10-22",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.296,
-      "vote_count": 394
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/4ZQoQ5OeTHI2gsKMwRhb6UStG6y.jpg",
-      "genre_ids": [
-        28,
-        14
-      ],
-      "id": 1153576,
-      "title": "Street Fighter: Вуличний боєць",
-      "original_language": "en",
-      "original_title": "Street Fighter",
-      "overview": "Бійці вуличних боїв Рю та Кен возз’єднуються, коли Чунь-Лі залучає їх до турніру World Warrior. Зіткнувшись із прихованою змовою, вони змушені протистояти одне одному та власному минулому — або зіткнутися з повним знищенням.",
-      "popularity": 93.7896,
-      "poster_path": "/bnJQJXp6US69OMALUbhqjzEcffE.jpg",
-      "release_date": "2026-10-13",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.5,
-      "vote_count": 629
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "genre_ids": [
-        99
-      ],
-      "id": 1765072,
-      "title": "Ти побачиш все",
-      "original_language": "en",
-      "original_title": "You Can See Everything",
-      "overview": "За 34 дні до ув’язнення Елізабет Голмс, засновниця біотехнологічного стартапу Theranos, яка опинилася в центрі гучного шахрайського скандалу, запрошує скептично налаштовану знімальну групу задокументувати кожен її крок.",
-      "popularity": 87.5855,
-      "poster_path": "/TooL0Y4YbojtkQNYb452dIF6xa.jpg",
-      "release_date": "2026-10-16",
-      "softcore": false,
-      "video": false,
-      "vote_average": 8.3,
-      "vote_count": 484
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "genre_ids": [
         53
       ],
-      "id": 1255833,
-      "title": "Падіння кита",
-      "original_language": "en",
-      "original_title": "Whalefall",
-      "overview": "Після смерті батька Джей Ґардінер вирушає до узбережжя Центральної Каліфорнії, щоб виконати його останню волю. Під час занурення хлопця ковтає гігантський кашалот. Опинившись у череві тварини та маючи лише годину запасу кисню, Джей усвідомлює, що саме важко здобуті життєві уроки батька можуть стати ключем до його порятунку.",
-      "popularity": 87.2434,
-      "poster_path": "/4cbhQ7fClLEi9QgP6AXQQKjpbnU.jpg",
-      "release_date": "2026-10-14",
+      "id": 1402181,
+      "title": "சீன்",
+      "original_language": "ta",
+      "original_title": "சீன்",
+      "overview": "",
+      "popularity": 105.2742,
+      "poster_path": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "release_date": "2026-11-05",
       "softcore": false,
       "video": false,
-      "vote_average": 7.2,
-      "vote_count": 453
+      "vote_average": 7.6,
+      "vote_count": 43
     },
     {
       "adult": false,
-      "backdrop_path": "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "genre_ids": [
-        35,
+        9648,
+        53,
         18
       ],
-      "id": 1379537,
-      "title": "Галеристка",
-      "original_language": "en",
-      "original_title": "The Gallerist",
-      "overview": "У спробах урятувати свою кар'єру кмітлива галеристка видає труп за витвір мистецтва на ярмарку «Арт-Базель» у Маямі, чим привертає увагу блогерів і поліції.",
-      "popularity": 74.552,
-      "poster_path": "/8jkvpaKKpgFb1NF3POLp5Ixabgb.jpg",
-      "release_date": "2026-12-04",
+      "id": 1623160,
+      "title": "Від чужого імені",
+      "original_language": "es",
+      "original_title": "En nombre de otro",
+      "overview": "Чоловік приходить до поліції із зізнанням, але згодом розкриває масштабну змову із заплутаною грою, пов'язаною з неможливим убивством.",
+      "popularity": 98.9949,
+      "poster_path": "/gapsRHPfdsuj9QoC7aR6odsHA4R.jpg",
+      "release_date": "2026-12-11",
       "softcore": false,
       "video": false,
-      "vote_average": 6.136,
-      "vote_count": 88
+      "vote_average": 7.985,
+      "vote_count": 99
     },
     {
       "adult": false,
-      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+      "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "genre_ids": [
         878,
         12
@@ -363,33 +342,13 @@
       "original_language": "en",
       "original_title": "Dune: Part Two",
       "overview": "«Дюна: Частина друга» розкаже про міфічну подорож Пола Атріда та фременів на шляху помсти заколотникам, які знищили його родину. Між коханням усього свого життя та долею відомого всесвіту він обирає боротьбу проти жахливого майбутнього, яке лиш він може передбачити.",
-      "popularity": 82.7078,
+      "popularity": 96.676,
       "poster_path": "/nYTnWYIZEtNImDs7N8gsq5xTYMx.jpg",
       "release_date": "2024-02-27",
       "softcore": false,
       "video": false,
       "vote_average": 8.145,
-      "vote_count": 9219
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/mX6cdV5VOddthRJGmpengU9Wsjo.jpg",
-      "genre_ids": [
-        27,
-        14
-      ],
-      "id": 1741617,
-      "title": "Гензель і Гретель: Гелловін",
-      "original_language": "en",
-      "original_title": "Hansel & Gretel's Halloween",
-      "overview": "У ніч на Гелловін шестеро підлітків потрапляють до дивовижного, але небезпечного лабіринту, створеного за мотивами казки про Гензеля та Гретель.  Світ лабіринту наповнений солодощами та спокусливими частуваннями, однак за ними приховуються смертельні пастки. Таємнича відьма перетворює кожну спокусу на випробування, і підліткам доведеться проявити кмітливість та силу волі, щоб знайти вихід.  Чи зможуть вони вибратися з казкового кошмару, перш ніж стануть його наступними жертвами?",
-      "popularity": 81.8628,
-      "poster_path": "/taNnBPN5FrJqYxsiJIqAL0KhqZ.jpg",
-      "release_date": "2026-08-01",
-      "softcore": false,
-      "video": false,
-      "vote_average": 6.5,
-      "vote_count": 11
+      "vote_count": 9254
     },
     {
       "adult": false,
@@ -405,13 +364,52 @@
       "original_language": "th",
       "original_title": "ประเสริฐ",
       "overview": "",
-      "popularity": 80.2589,
+      "popularity": 87.9261,
       "poster_path": "/3fBaPL34Ny8ajcA4UESrg670hgB.jpg",
       "release_date": "2026-11-26",
       "softcore": false,
       "video": false,
-      "vote_average": 0,
-      "vote_count": 0
+      "vote_average": 2,
+      "vote_count": 1
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg",
+      "genre_ids": [
+        878,
+        53
+      ],
+      "id": 755898,
+      "title": "Війна світів",
+      "original_language": "en",
+      "original_title": "War of the Worlds",
+      "overview": "Вілл Редфорд — провідний аналітик з кібербезпеки в компанії Хомленд Сек’юріті, завдання якого відстежувати потенційні загрози національній безпеці за допомогою програми масового стеження. Але одного разу атака невідомої організації змушує його замислитися, чи не приховує уряд щось від нього та від усього світу.",
+      "popularity": 88.9923,
+      "poster_path": "/sIz9nMiQV8XLgDvefPHx4bKTGSC.jpg",
+      "release_date": "2025-07-29",
+      "softcore": false,
+      "video": false,
+      "vote_average": 4.039,
+      "vote_count": 1242
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "genre_ids": [
+        99
+      ],
+      "id": 1765072,
+      "title": "Ти побачиш все",
+      "original_language": "en",
+      "original_title": "You Can See Everything",
+      "overview": "За 34 дні до ув’язнення Елізабет Голмс, засновниця біотехнологічного стартапу Theranos, яка опинилася в центрі гучного шахрайського скандалу, запрошує скептично налаштовану знімальну групу задокументувати кожен її крок.",
+      "popularity": 82.4196,
+      "poster_path": "/TooL0Y4YbojtkQNYb452dIF6xa.jpg",
+      "release_date": "2026-10-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.3,
+      "vote_count": 539
     }
   ],
   "total_pages": 1001,
