@@ -47,16 +47,30 @@ const checks: Check[] = [
         }
     },
     {
-        name: '/ shows popular movies from TMDB',
+        // Головна (page-home): hero з поточним популярним фільмом і ряди трендів.
+        name: '/ shows popular movies and trends from TMDB',
         run: async () => {
             const { body } = await get('/');
-            const list = /data-testid="popular-movies"[^>]*>([\s\S]*?)<\/(?:ul|ol)>/.exec(body)?.[ 1 ];
+            const start = body.indexOf('data-testid="home-hero"');
 
-            if (list === undefined) {
-                return 'no data-testid="popular-movies" list';
+            if (start === -1) {
+                return 'no data-testid="home-hero"';
             }
 
-            return /<li[\s>]/.test(list) ? null : 'the list is empty';
+            const hero = body.slice(start, body.indexOf('</section>', start));
+            const title = /<h1[^>]*>([\s\S]*?)<\/h1>/.exec(hero)?.[ 1 ]?.replace(/<[^>]+>/g, '').trim();
+
+            if (!title) {
+                return 'the hero has no movie title';
+            }
+
+            if (!/href="\/movies\/\d+"/.test(hero)) {
+                return 'the hero has no link to the movie';
+            }
+
+            const rows = body.slice(body.indexOf('</section>', start)).match(/<ul[^>]*>\s*<li[\s>]/g) ?? [];
+
+            return rows.length >= 3 ? null : `${ rows.length } of 3 trending rows have cards`;
         }
     },
     {
