@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
 
 import { breakpoints } from './breakpoints';
-import { CARD_GRID_SIZES, PERSON_TILE_SIZES } from './imageSizes';
+import { CARD_GRID_SIZES, CARD_ROW_SIZES, PERSON_TILE_SIZES, RING_POSTER_SIZES } from './imageSizes';
 import { type ImageKind, tmdbPreloadLink, tmdbSrc, tmdbSrcSet } from './tmdbImage';
 
 // Requirement «TMDB images sized by kind» (specs/ui-kit; app-shell-design-system,
@@ -72,7 +72,7 @@ describe('sizes', () => {
     const minWidths = (sizes: string) => [ ...sizes.matchAll(/min-width: (\d+)px/g) ].map(match => Number(match[ 1 ]));
     const known = Object.values(breakpoints) as number[];
 
-    test.each([ CARD_GRID_SIZES, PERSON_TILE_SIZES ])('%s uses only theme breakpoints', sizes => {
+    test.each([ CARD_GRID_SIZES, CARD_ROW_SIZES, PERSON_TILE_SIZES, RING_POSTER_SIZES ])('%s uses only theme breakpoints', sizes => {
         expect(minWidths(sizes).length).toBeGreaterThan(0);
 
         for (const width of minWidths(sizes)) {

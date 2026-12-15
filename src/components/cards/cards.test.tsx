@@ -183,6 +183,38 @@ describe('PersonTile', () => {
         expect(count(linkName(), item.name)).toBe(1);
     });
 
+    // Сценарій «Person card in a row» (page-home): фото 2:3, р12, як постер.
+    test('a photo of 2:3 with the name and the department under it', async () => {
+        const item = person();
+
+        const { container } = await renderAtUrl(<PersonTile
+            person={ item }
+            subtitle="Acting"
+            sizes={ SIZES }
+        />, '/');
+
+        const frame = container.querySelector('img')?.parentElement;
+
+        expect(frame).toHaveClass('aspect-2/3', 'rounded-12', 'shadow-poster');
+        expect(frame).not.toHaveClass('aspect-3/4');
+        expect(linkName()).toBe(`${ item.name } Acting`);
+    });
+
+    // Рамка лампи на hover з'являється плавно: вона є завжди, прозора, а
+    // перехід — на колір рамки й тінь (стиль `outline` не анімується).
+    test('the hover frame fades in: a transparent outline with a transition', async () => {
+        const { container } = await renderAtUrl(<PersonTile
+            person={ person() }
+            subtitle="Acting"
+            sizes={ SIZES }
+        />, '/');
+
+        const frame = container.querySelector('img')?.parentElement;
+
+        expect(frame).toHaveClass('outline-2', 'outline-transparent', 'transition-[box-shadow,outline-color]', 'group-hover:outline-lamp');
+        expect(frame).not.toHaveClass('group-hover:outline-2');
+    });
+
     test('initials without a photo', async () => {
         await renderAtUrl(<PersonTile
             person={ person('en', { name: 'Hoyeon', profile_path: null }) }

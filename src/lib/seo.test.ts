@@ -33,6 +33,27 @@ describe('seo', () => {
         expect(contentOf(meta, 'og:title')).toBe('Movies | Filmoteka');
     });
 
+    // document-shell «Title template»: назва сайту — мовою сторінки, лого — ні.
+    test('Ukrainian site name in the title, og:title and og:site_name', () => {
+        const meta = seo({ title: 'Фільми', locale: 'uk' });
+
+        expect(titleOf(meta)).toBe('Фільми | Фільмотека');
+        expect(contentOf(meta, 'og:title')).toBe('Фільми | Фільмотека');
+        expect(contentOf(meta, 'twitter:title')).toBe('Фільми | Фільмотека');
+        expect(contentOf(meta, 'og:site_name')).toBe('Фільмотека');
+    });
+
+    test('Ukrainian page without its own title is just "Фільмотека"', () => {
+        expect(titleOf(seo({ locale: 'uk' }))).toBe('Фільмотека');
+    });
+
+    test('English site name stays "Filmoteka"', () => {
+        const meta = seo({ title: 'Movies', locale: 'en' });
+
+        expect(titleOf(meta)).toBe('Movies | Filmoteka');
+        expect(contentOf(meta, 'og:site_name')).toBe('Filmoteka');
+    });
+
     test('og:type is website', () => {
         expect(contentOf(seo({ appUrl }), 'og:type')).toBe('website');
     });

@@ -37,6 +37,18 @@ test.describe('title template', () => {
         await expect(meta(page, 'property="og:image"')).toHaveCount(1);
         await expect(meta(page, 'property="og:image"')).toHaveAttribute('content', `${ baseURL }/og.png`);
     });
+
+    // Назва сайту в документі — мовою сторінки, лого — ні (page-home, D11).
+    test('Ukrainian site name', async ({ page }) => {
+        await page.goto('/uk/movies?type=popular');
+
+        await expect(page).toHaveTitle('Фільми: Популярні | Фільмотека');
+        await expect(meta(page, 'property="og:title"')).toHaveCount(1);
+        await expect(meta(page, 'property="og:title"')).toHaveAttribute('content', 'Фільми: Популярні | Фільмотека');
+        await expect(meta(page, 'property="og:site_name"')).toHaveCount(1);
+        await expect(meta(page, 'property="og:site_name"')).toHaveAttribute('content', 'Фільмотека');
+        await expect(page.getByRole('banner').getByRole('link', { name: 'Filmoteka' })).toBeVisible();
+    });
 });
 
 test.describe('closed from search indexing', () => {

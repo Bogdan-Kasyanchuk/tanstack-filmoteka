@@ -126,7 +126,7 @@ test.describe('error page', () => {
 
         await page.getByRole('button', { name: 'Try again' }).click();
 
-        await expect(page.getByTestId('popular-movies')).toBeVisible({ timeout: 10_000 });
+        await expect(page.getByTestId('home-hero')).toBeVisible({ timeout: 10_000 });
         expect(failing.requests).toBeGreaterThan(before);
         await expect(page.getByText('Something went wrong')).toHaveCount(0);
     });
@@ -160,7 +160,7 @@ test.describe('loading page', () => {
             await expect(page.getByRole('banner')).toBeVisible();
             await expect(page.getByRole('contentinfo')).toBeVisible();
 
-            await expect(page.getByTestId('popular-movies')).toBeVisible({ timeout: 10_000 });
+            await expect(page.getByTestId('home-hero')).toBeVisible({ timeout: 10_000 });
             await expect(page.getByRole('main').getByRole('status')).toHaveCount(0);
         });
     }

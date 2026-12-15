@@ -50,7 +50,8 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   `QueryClient` на кожен запит і вмикає `setupRouterSsrQueryIntegration`
   (дегідратація кешу в HTML).
 - **SEO** — `src/lib/seo.ts`: `seo({ appUrl?, title?, description?, image? })` →
-  масив `meta` (шаблон `X | Filmoteka`, OG, Twitter). Корінь передає `appUrl`,
+  масив `meta` (шаблон `X | <назва сайту>`, OG, Twitter; назва — `m.page_site_name()`
+  мовою сторінки: Filmoteka / Фільмотека, лого лишається «Filmoteka»). Корінь передає `appUrl`,
   дочірні роути — лише `title`.
 - **`head()` ізоморфний** — при клієнтській навігації він виконується в
   браузері. Серверні значення (`APP_URL`) приходять у нього через
@@ -63,7 +64,7 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   плагін у `vite.config.ts` перевіряє його на старті `yarn dev`.
   `tests/e2e/secrets.spec.ts` шукає ключ у `dist/client`.
 - **Тема** — один `@theme` у `src/styles/app.css` («Projector light»): кольори
-  `bg/surface/panel/raised/text/muted/dim/lamp/beam/adult`, шрифти `font-sans`
+  `bg/surface/panel/raised/text/muted/dim/lamp/beam/glow/adult`, шрифти `font-sans`
   (Manrope) і `font-display` (Fira Sans Extra Condensed 800), власні шкали
   `text-10…text-120`, `rounded-8/12/16`, брейкпоінти `sm 480 · md 768 · lg 1024 ·
   xl 1320 · xxl 1440`. Стандартні `text-sm`, `rounded-lg` тощо **скинуті** — не
@@ -194,13 +195,17 @@ uk — `/uk/movies`; шляхи однакові.
   `Breadcrumbs`, `PageHeading`, `Pagination`, `SearchParamTabs`, `TmdbImage`. Іконки —
   `src/components/icons/` (inline SVG, `aria-hidden`).
 - **Картки** — `src/components/cards/`: `MediaCard`, `PersonCard`, `PersonTile`,
-  `MultiCard` (змішані списки), `CardGrid`, `CardGridSkeleton`. **Сторінки не
-  пишуть своїх карток і сіток** — беруть ці. Доступне ім'я картки — текст
+  `MultiCard` (змішані списки), `CardGrid`, `CardGridSkeleton`; ряд-карусель —
+  `CardRow` (`src/components/ui/`). **Сторінки не пишуть своїх карток, сіток і
+  рядів** — беруть ці. Доступне ім'я картки — текст
   посилання (назва + мета + рейтинг), тому `alt=""` у постера.
 - **Картинки TMDB** — лише через `TmdbImage` / `src/lib/tmdbImage.ts`
   (`srcset` з ширин свого типу, без `original`); `sizes` — константи
   `src/lib/imageSizes.ts`. Перший ряд сітки — `priority`.
-- **Рух** — анімації з `@theme` (`animate-shimmer/reel/progress/drift/film/fly`);
+- **Рух** — переходи тривають 0.25 s (`--default-transition-duration` в `@theme`:
+  його беруть `transition`, `transition-*` і `poster-lit`; `duration-*` у
+  компонентах не писати, виняток — поворот кільця hero, 0.8 s);
+  анімації з `@theme` (`animate-shimmer/reel/progress/drift/film/fly`);
   `prefers-reduced-motion: reduce` вимикає все одним правилом у `@layer base`,
   тож у компонентах `motion-reduce:` потрібен лише там, де стан без анімації
   має виглядати інакше (лінія прогресу).
@@ -242,6 +247,49 @@ Movies, TV Shows, People, Trending (`/trending` — без пункту в ме�
 - **`FIRST_ROW`** (`src/components/cards/grid.ts`) — перший ряд сітки з `priority`.
 - **e2e** — `tests/e2e/lists.spec.ts`; посилання «Invalid movie list» в
   `/e2e-titled` — для клієнтського переходу на `/movies?type=550`.
+
+## Головна
+
+Зміна `page-home`, вимоги — spec `home-page`, ui-kit «Card row», document-shell
+«Title template». Компоненти — `src/components/home/`.
+
+- **Роут** `src/routes/index.tsx`: фабрика `homeQueries()` (hero + три тренди,
+  мова в момент виклику) → `loader` з чотирма `ensureQueryData` паралельно →
+  чотири `useSuspenseQuery` → `HomeHero` + `TrendingRows`. `head` — лише опис;
+  заголовок — назва сайту від `seo()`.
+- **Спільний кеш з `/trending`:** вхід трендів (`type: 'all'`, `page: 1`) — рівно
+  той, що будує `/trending`, тож «Show all» не робить запиту. Людей з рядів
+  фільмів прибирає `TrendingRows`, а не сервер — не розщеплювати ключ.
+- **Стан hero** — `useHeroCarousel({ total, canAutoplay })` (писав користувач):
+  необмежена `position` (кільце крутиться на −36° · position), `index` =
+  `mod(position, total)`, автокрок — один `setTimeout` в ефекті з залежністю
+  від `position`, `lastChange` для live-області. Поточний фільм — не в адресі.
+- **`canAutoplay`** у `HomeHero` = не reduced motion · hero на екрані · вкладка
+  видима · немає фокуса з клавіатури (`:focus-visible`) всередині hero.
+  Браузерні хуки — `src/lib/hooks/` (`useReducedMotion`, `useInView`,
+  `useDocumentVisible`, `useSyncExternalStore` де можна); перевикористовувати.
+- **`PosterRing`** — CSS-3D-кільце (10 слотів над 20 фільмами, `ringSlots`),
+  декоративне (`aria-hidden`, без кліків); у зміні 13 стане fallback'ом
+  R3F-сцени з тими самими пропсами. Шари світла — утиліти `beam` / `motes` /
+  `pool` (`--clip` — форма променя), анімації `animate-sway` / `animate-dust`.
+- **Висота hero від md — рівно 486** (`md:h-121.5`), щоб ряди під ним не
+  стрибали: h1 — `hero-title` (72 → 100 px плавно, до 3 рядків), опис —
+  `fit-lines` (обрізка по цілих рядках у висоту, що лишилась; «…» — число
+  рядків у `--fit-lines` від хука `useFitLines`). Обидві утиліти — в `app.css`;
+  решта блоків hero — `shrink-0`. Mobile — висота за вмістом; хедер на дошках
+  лежить поверх сторінки, тож їхні відступи hero рахуються мінус 60.
+- **Live-область hero** — `aria-live` `off`, після дії користувача `polite`;
+  кнопки поза нею. Керування hero і стрілки `CardRow` — лише після
+  `useHydrated()`: без JS їх немає, ряди гортаються браузером.
+- **`CardRow`** — scroll-snap + `scrollBy` на одну картку (з проміжком) + `IntersectionObserver`
+  на крайніх `li` для стану стрілок; `variant` `media` (5 на desktop,
+  `card-row-5`) чи `people` (6, `card-row-6`), mobile — 128 px.
+- **Тести:** jsdom-стаби `tests/unit/intersectionObserver.ts`,
+  `tests/unit/resizeObserver.ts`, `tests/unit/matchMedia.ts`; hero в RTL — фільми з `loadHomeHero` на MSW
+  (`vi.mock('@/tmdb/cache.server')`). e2e `tests/e2e/home.spec.ts` — автопрокрутка
+  через `page.clock` (пауза після гідратації, далі `runFor`). Опора головної в
+  інших e2e — `data-testid="home-hero"`. **Playwright WebKit на macOS не
+  рендерить `preserve-3d`** — кільце в Safari звіряти вручну.
 
 ## Код
 

@@ -179,7 +179,7 @@ describe('head', () => {
         overwriteGetLocale(() => 'uk');
 
         expect(metaOf({ type: 'popular', page: 3 })).toEqual({
-            title: 'Фільми: Популярні, сторінка 3 | Filmoteka',
+            title: 'Фільми: Популярні, сторінка 3 | Фільмотека',
             description: 'Популярні фільми'
         });
     });

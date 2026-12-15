@@ -63,6 +63,20 @@ describe('TmdbImage', () => {
         expect(img).toHaveAttribute('fetchpriority', 'low');
     });
 
+    // Декоративні постери кільця hero (page-home, D3): у черзі після вмісту.
+    test('a poster marked low priority is lazy and low', () => {
+        const img = image(<TmdbImage
+            kind="poster"
+            path="/a.jpg"
+            alt=""
+            sizes="100vw"
+            lowPriority
+        />);
+
+        expect(img).toHaveAttribute('loading', 'lazy');
+        expect(img).toHaveAttribute('fetchpriority', 'low');
+    });
+
     test.each([ 'poster', 'backdrop' ] as const)('priority %s: eager and high', kind => {
         const img = image(<TmdbImage
             kind={ kind }

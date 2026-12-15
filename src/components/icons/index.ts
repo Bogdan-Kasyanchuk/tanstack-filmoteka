@@ -6,6 +6,7 @@ export { default as ChevronRight } from './ChevronRight';
 export { default as Film } from './Film';
 export { default as Home } from './Home';
 export { default as NoImage } from './NoImage';
+export { default as Pause } from './Pause';
 export { default as People } from './People';
 export { default as Play } from './Play';
 export { default as Retry } from './Retry';
