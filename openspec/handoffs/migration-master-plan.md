@@ -149,7 +149,7 @@
 |---|---|---|---|
 | 5.1 | ✔M Невідоме значення показується як нуль: runtime «0 min», епізод «0min» (без пробілу), budget/revenue «$0.00», рецензія без оцінки «0%» | `MovieDetails.tsx:122,153,160`, `EpisodeCard.tsx:84`, `ReviewCard.tsx:43` | 2 ✅ дані (2026-12-11) |
 | 5.2 | ✔L Порожні рамки відгуків (контент `null`, а `<li>` рендериться) | `Reviews.tsx:60`, `ReviewCard.tsx:22` | 7 |
-| 5.3 | ✔M Країни TV і мереж — ISO-коди замість назв | `helpers/transformData.ts:169-173,202-204` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
+| 5.3 | ✔M Країни TV і мереж — ISO-коди замість назв | `helpers/transformData.ts:169-173,202-204` | 2 ✅ (2026-12-11) |
 | 5.4 | ✔L Порожні рядки «Type:» і «Original language:» на TV | `TVShowDetails.tsx:175-178,198-201` | 7 |
 | 5.5 | ✔L Фільмографія: TV-ролі датуються датою старту шоу; весь crew підписаний «Producing» | `transformData.ts:372-376`, `Timeline.tsx:40` | 2 ✅ дані (2026-12-11), 10 |
 
@@ -157,7 +157,7 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 6.1 | ✔M uk-сторінки без Overview/Biography: TMDB віддає `""` без uk-перекладу, fallback на en немає | `MovieDetails`, `TVShowDetails`, `CurrentSeason`, `PersonDetails`, `EpisodeCard` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
+| 6.1 | ✔M uk-сторінки без Overview/Biography: TMDB віддає `""` без uk-перекладу, fallback на en немає | `MovieDetails`, `TVShowDetails`, `CurrentSeason`, `PersonDetails`, `EpisodeCard` | 2 ✅ (2026-12-11) |
 | 6.2 | ✔M Мови, країни, посади crew англійською в uk; movie і TV показують spoken languages по-різному | `transformData.ts:91-93,165-167`, `MovieDetails.tsx:208`, `TVShowDetails.tsx:213` | 2 ✅ дані: `Intl.DisplayNames` (2026-12-11), 3 ✅ відділи crew, типи шоу, епізодів і відео — `src/lib/tmdbLabels.ts` (2026-12-14); посади crew (`job`) свідомо англійською — `i18n-routing` design.md, Non-Goals |
 | 6.3 | ✔L Глобальні 404 і error — тільки англійською, `lang="en"` | `app/global-not-found.tsx`, `app/global-error.tsx` | 3 ✅ `lang` документа, зокрема 404 і помилки (2026-12-14), 4 ✅ тексти 404 і помилки через `m.*` (2026-12-14) |
 | 6.4 | ?L `airing_today`/`now_playing`/`upcoming` без `timezone`/`region` (дефолт America/New_York) | `services/tmdb/*` | 2 ✅ (2026-12-11): TV-списки з `timezone=Europe/Kyiv`; `region` не задаємо — з `region=UA` `now_playing` дає 47 фільмів, `upcoming` — 10, тож лишаємо світовий список, як у старому |
@@ -167,8 +167,8 @@
 | # | Баг | Де | Зміна |
 |---|---|---|---|
 | 7.1 | ✔M Rate limit в пам'яті інстансу; при 10k IP скидається всім | `app/api/tmdb/[...path]/route.ts:33,42-44` | зникає з проксі |
-| 7.2 | ✔M Серверний fetch без таймауту (у проксі 8 с) | `services/tmdb/api.ts:59` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
-| 7.3 | ✔L `page` до 999 при капі 500; серверні виклики минають валідацію (`include_adult=foo`) | `route.ts:12`, `search/[[...page]]/page.tsx:53` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
+| 7.2 | ✔M Серверний fetch без таймауту (у проксі 8 с) | `services/tmdb/api.ts:59` | 2 ✅ (2026-12-11) |
+| 7.3 | ✔L `page` до 999 при капі 500; серверні виклики минають валідацію (`include_adult=foo`) | `route.ts:12`, `search/[[...page]]/page.tsx:53` | 2 ✅ (2026-12-11) |
 
 ### 8. Картинки
 
@@ -192,23 +192,23 @@
 
 | # | Що в старому | Ціна | Рішення | Зміна |
 |---|---|---|---|---|
-| O1 | Сирий TMDB дегідратується в HTML, `select: transform*` повторюється на клієнті | **висока**: credits 100–300 KB, combined_credits, епізоди з crew/guest_stars | трансформація на сервері, у кеш — тільки view model; обрізання полів | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
-| O2 | `similar` в `append_to_response` лише заради `total_results > 0` | 10–15 KB на сторінку | `hasSimilar: boolean` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
-| O3 | 3 запити на детальну сторінку | | `recommendations` в `append_to_response` як page 1 | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
-| O4 | Сезон тягне повні деталі шоу заради назви й року | +1 запит | `tv/{id}?append_to_response=season/{n}` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
+| O1 | Сирий TMDB дегідратується в HTML, `select: transform*` повторюється на клієнті | **висока**: credits 100–300 KB, combined_credits, епізоди з crew/guest_stars | трансформація на сервері, у кеш — тільки view model; обрізання полів | 2 ✅ (2026-12-11) |
+| O2 | `similar` в `append_to_response` лише заради `total_results > 0` | 10–15 KB на сторінку | `hasSimilar: boolean` | 2 ✅ (2026-12-11) |
+| O3 | 3 запити на детальну сторінку | | `recommendations` в `append_to_response` як page 1 | 2 ✅ (2026-12-11) |
+| O4 | Сезон тягне повні деталі шоу заради назви й року | +1 запит | `tv/{id}?append_to_response=season/{n}` | 2 ✅ (2026-12-11) |
 | O5 | Similar робить окремий запит «current» | +1 запит | читати з кешу деталей | 8 |
 | O6 | Home і `/trending/day` p1 — різні ключі; reviews з locale в ключі | дубль кешу | одна фабрика на ендпоінт | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
 | O7 | ~15 ручних пар key+fn між `page.tsx` і `Content.tsx`; `PrefetchSuspense`, `withNotFound`, boilerplate | **висока** для підтримки | `queryOptions` + loader + `useSuspenseQuery` | 2, 5 ✅ (2026-12-14): сторінки списків — `loaderDeps` → `ensureQueryData` → `useSuspenseQuery` з тими самими опціями; 6 ✅ (2026-12-15): головна — чотири `ensureQueryData` паралельно, без `useQueries` + `combine` |
-| O8 | Проксі + allow-list шляхів + allow-list параметрів — три джерела правди | **висока** | `createServerFn` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
+| O8 | Проксі + allow-list шляхів + allow-list параметрів — три джерела правди | **висока** | `createServerFn` | 2 ✅ (2026-12-11) |
 | O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7, 8 |
 | O10 | YouTube-iframe на кожне відео | **висока** | фасад | 7 |
 | O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки |
 | O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver`; 6 ✅ (2026-12-15): ряди-каруселі — `CardRow` на scroll-snap + `scrollBy` + `IntersectionObserver` замість Swiper |
 | O13 | Плейсхолдер data-URI в `style` кожної картки, імпорт із `next/dist/...` | низька | CSS-фон обгортки | 4 ✅ (2026-12-14): плейсхолдер — фон обгортки постера |
 | O14 | Власний `NavigationProgress` з подіями | середня | `useRouterState` | 4 ✅ (2026-12-14): `ProgressBar` на `useRouterState` |
-| O15 | `staleTime: Infinity` vs revalidate vs `Cache-Control` max-age 60; `gcTime` 5 хв | середня | одна таблиця | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
+| O15 | `staleTime: Infinity` vs revalidate vs `Cache-Control` max-age 60; `gcTime` 5 хв | середня | одна таблиця | 2 ✅ (2026-12-11) |
 | O16 | Timeline рендерить 500+ карток | середня | ліміт + `content-visibility: auto` | 10 |
-| O17 | `shemas.ts` бреше про nullable; `as`/`any`; ручний `types.ts` | середня | zod + `z.output` | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`» |
+| O17 | `shemas.ts` бреше про nullable; `as`/`any`; ручний `types.ts` | середня | zod + `z.output` | 2 ✅ (2026-12-11) |
 | O18 | Брейкпоінти в трьох місцях; CSS movie/TV продубльовано; PostCSS-тулчейн з insiders-пакетом | середня | `@theme` + TS-константи; `@tailwindcss/vite` | 1, 4 ✅ (2026-12-14): `@theme` + `src/lib/breakpoints.ts`, спільні картки для movie і TV |
 | O19 | ESLint 8 legacy; немає тестів; немає валідації env | низька | ESLint 9 flat, `yarn check`, zod-env | 1 |
 
