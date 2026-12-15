@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
 
+import { m } from '@/paraglide/messages';
+
 import { type Locale, ogLocale } from './locale';
 
 type Meta = JSX.IntrinsicElements[ 'meta' ];
@@ -16,7 +18,12 @@ type Options = {
 };
 
 export function seo({ appUrl, title, description, image, url, locale }: Options): Meta[] {
-    const fullTitle = title ? `${ title } | Filmoteka` : 'Filmoteka';
+    // Назва сайту — мовою сторінки (page-home, D11), у момент виклику: на
+    // сервері модуль один на всі запити. Без `locale` (дочірні роути) мову дає
+    // контекст запиту, як і `m.*` у їхніх заголовках.
+    const siteName = locale ? m.page_site_name({}, { locale }) : m.page_site_name();
+
+    const fullTitle = title ? `${ title } | ${ siteName }` : siteName;
 
     const src = image ?? (appUrl ? '/og.png' : undefined);
 
@@ -60,7 +67,7 @@ export function seo({ appUrl, title, description, image, url, locale }: Options)
         },
         {
             property: 'og:site_name',
-            content: 'Filmoteka'
+            content: siteName
         },
         ...(
             pageUrl ?

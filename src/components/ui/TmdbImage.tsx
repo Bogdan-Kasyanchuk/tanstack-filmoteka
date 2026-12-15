@@ -18,6 +18,8 @@ type Props = {
     sizes: string,
     // Головна картинка сторінки (LCP): одразу й з високим пріоритетом.
     priority?: boolean,
+    // Декор, що може почекати на вміст сторінки (постери кільця hero).
+    lowPriority?: boolean,
     className?: string
 };
 
@@ -30,7 +32,7 @@ export default function TmdbImage(props: Props) {
     }
 
     const [ width, height ] = BOX[ props.kind ];
-    const fetchPriority = props.priority ? 'high' : props.kind === 'backdrop' ? 'low' : undefined;
+    const fetchPriority = props.priority ? 'high' : props.lowPriority || props.kind === 'backdrop' ? 'low' : undefined;
 
     return (
         <img

@@ -1,75 +1,67 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';
 
-import CardGrid from '@/components/cards/CardGrid';
-import { FIRST_ROW } from '@/components/cards/grid';
-import MediaCard from '@/components/cards/MediaCard';
-import { CONTAINER } from '@/components/ui/classes';
-import cn from '@/lib/cn';
-import { CARD_GRID_SIZES } from '@/lib/imageSizes';
+import HomeHero from '@/components/home/HomeHero';
+import TrendingRows from '@/components/home/TrendingRows';
+import { seo } from '@/lib/seo';
 import { m } from '@/paraglide/messages';
 import { getLocale } from '@/paraglide/runtime';
-import { mediaListQueryOptions } from '@/tmdb/lists';
+import { homeHeroQueryOptions, trendingQueryOptions } from '@/tmdb/lists';
 
-// Заглушка головної: перевірка SSR, шрифтів і кирилиці, а з tmdb-data-layer —
-// наскрізна перевірка даних (design.md, D12): loader → server fn → TMDB →
-// дегідратація в HTML → гідратація → useSuspenseQuery без повторного запиту.
-// З app-shell-design-system — популярні фільми сіткою карток; перемикач мови
-// живе в хедері. Справжня головна — у зміні з hero.
-
-// Ті самі опції в loader'і й компоненті — один запис кешу.
+// Головна (page-home, D8): hero популярних фільмів і три ряди трендів.
 //
-// Фабрика, а не константа модуля (i18n-routing, D2): мова береться з
-// `getLocale()` у момент виклику. На сервері модуль один на всі запити —
-// константа «заморозила» б мову першого запиту для всіх наступних.
-// У loaderDeps мова не потрібна: вона змінюється лише разом із документом,
-// а в ключі Query вона вже є.
-const popularMovies = () => mediaListQueryOptions({ media: 'movie', type: 'popular', page: 1, locale: getLocale() });
+// Фабрика, а не константа модуля (i18n-routing, D2): мова — з `getLocale()`
+// у момент виклику. Ті самі опції в loader'і й компоненті — один запис кешу.
+//
+// Вхід трендів «сьогодні» і «цього тижня» — рівно той, що будує `/trending`
+// для першої сторінки (`type: 'all'`, `page: 1`): ключ Query той самий, і
+// «Show all» не робить нового запиту (O6). Людей з цих рядів прибирає
+// `TrendingRows`, а не сервер — щоб не розщепити запис кешу.
+function homeQueries() {
+    const locale = getLocale();
+
+    return {
+        hero: homeHeroQueryOptions({ locale }),
+        today: trendingQueryOptions({ type: 'all', time: 'day', page: 1, locale }),
+        people: trendingQueryOptions({ type: 'person', time: 'day', page: 1, locale }),
+        week: trendingQueryOptions({ type: 'all', time: 'week', page: 1, locale })
+    };
+}
 
 export const Route = createFileRoute('/')({
-    loader: ({ context }) => context.queryClient.ensureQueryData(popularMovies()),
-    component: Index
+    // Чотири запити паралельно (O7): без водоспаду і без `useQueries` + `combine`.
+    loader: async ({ context }) => {
+        const queries = homeQueries();
+
+        await Promise.all([
+            context.queryClient.ensureQueryData(queries.hero),
+            context.queryClient.ensureQueryData(queries.today),
+            context.queryClient.ensureQueryData(queries.people),
+            context.queryClient.ensureQueryData(queries.week)
+        ]);
+    },
+    // Заголовок — назва сайту від `seo()` без `title` (D11).
+    head: () => ({
+        meta: seo({ description: m.page_home_description() })
+    }),
+    component: Home
 });
 
-function Index() {
-    const { data } = useSuspenseQuery(popularMovies());
+function Home() {
+    const queries = homeQueries();
+    const { data: hero } = useSuspenseQuery(queries.hero);
+    const { data: today } = useSuspenseQuery(queries.today);
+    const { data: people } = useSuspenseQuery(queries.people);
+    const { data: week } = useSuspenseQuery(queries.week);
 
     return (
-        <div
-            className={
-                cn([
-                    CONTAINER,
-                    'flex flex-col gap-5 pt-4',
-                    'md:pt-8'
-                ])
-            }
-        >
-            <div>
-                <h1
-                    className={
-                        cn([
-                            'font-display text-44 leading-[1.05] font-extrabold',
-                            'md:text-72'
-                        ])
-                    }
-                >
-                    { m.page_home_title() }
-                </h1>
-                <p className="mt-3 text-16 text-muted">{ m.page_site_description() }</p>
-            </div>
-
-            <h2 className="font-display text-32 font-extrabold">{ m.section_popular_movies() }</h2>
-            <CardGrid
-                items={ data.results }
-                render={ (movie, index) => (
-                    <MediaCard
-                        card={ movie }
-                        sizes={ CARD_GRID_SIZES }
-                        priority={ index < FIRST_ROW }
-                    />
-                ) }
-                testId="popular-movies"
+        <>
+            <HomeHero items={ hero } />
+            <TrendingRows
+                today={ today.results }
+                people={ people.results }
+                week={ week.results }
             />
-        </div>
+        </>
     );
 }

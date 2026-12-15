@@ -12,7 +12,7 @@ const twMerge = extendTailwindMerge({
         theme: {
             text: [ '10', '12', '14', '16', '20', '24', '32', '36', '44', '48', '56', '72', '88', '104', '120', '168' ],
             radius: [ '8', '12', '16' ],
-            shadow: [ 'poster', 'poster-lit', 'lamp' ]
+            shadow: [ 'poster', 'poster-lit', 'lamp', 'ring-poster', 'ring-poster-lit' ]
         }
     }
 });

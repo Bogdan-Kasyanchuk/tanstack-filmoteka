@@ -63,7 +63,7 @@ test.describe('Movies', () => {
 
         await expect(group.getByRole('link', { name: 'Зараз у прокаті' })).toHaveAttribute('href', '/uk/movies');
         await expect(group.getByRole('link', { name: 'Популярні' })).toHaveAttribute('aria-current', 'page');
-        await expect(page).toHaveTitle('Фільми: Популярні | Filmoteka');
+        await expect(page).toHaveTitle('Фільми: Популярні | Фільмотека');
     });
 
     test('filters and pagination keep each other’s rules', async ({ page }) => {
@@ -122,7 +122,7 @@ test.describe('Movies', () => {
         await page.goto('/uk/movies?type=popular&page=3', { waitUntil: 'networkidle' });
 
         await expect(main(page).getByRole('heading', { level: 1 })).toHaveText('Фільми');
-        await expect(page).toHaveTitle('Фільми: Популярні, сторінка 3 | Filmoteka');
+        await expect(page).toHaveTitle('Фільми: Популярні, сторінка 3 | Фільмотека');
         expect(hydrationErrors).toEqual([]);
     });
 
@@ -164,7 +164,7 @@ test.describe('TV Shows', () => {
         await expect(main(page).getByRole('heading', { level: 1 })).toHaveText('Телешоу');
         await expect(main(page).getByText('Телешоу в ефірі сьогодні', { exact: true })).toBeVisible();
         await expect(filters(page, 'Списки телешоу').getByRole('link', { name: 'В ефірі сьогодні' })).toHaveAttribute('aria-current', 'page');
-        await expect(page).toHaveTitle('Телешоу: В ефірі сьогодні | Filmoteka');
+        await expect(page).toHaveTitle('Телешоу: В ефірі сьогодні | Фільмотека');
     });
 
     test.describe('without JavaScript', () => {

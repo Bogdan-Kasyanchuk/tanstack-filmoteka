@@ -248,7 +248,7 @@ test.describe('navigation progress', () => {
 
         await expect(line).toBeVisible();
         await expect(line).toHaveAttribute('aria-hidden', 'true');
-        await expect(page.getByTestId('popular-movies')).toBeVisible({ timeout: 10_000 });
+        await expect(page.getByTestId('home-hero')).toBeVisible({ timeout: 10_000 });
         await expect(line).toHaveCount(0);
     });
 });

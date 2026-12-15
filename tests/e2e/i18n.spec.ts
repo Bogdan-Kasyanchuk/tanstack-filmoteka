@@ -8,12 +8,19 @@ import { readFixture } from '../fixtures/tmdb/lookup.ts';
 // Як і data.spec.ts, назви фільмів звіряються з фікстурами мока TMDB: якщо
 // Playwright узяв уже запущений `yarn dev`, назви не збіжуться.
 
-type Popular = { results: { title: string }[] };
+type Raw = { results: { title?: string, name?: string }[] };
 
-const titlesOf = (file: string) => (readFixture(file) as Popular).results.slice(0, 5).map(movie => movie.title);
+const titlesOf = (file: string) => (readFixture(file) as Raw).results.slice(0, 5).map(item => item.title ?? item.name ?? '');
 
-const enTitles = titlesOf('movie-popular.en.json');
-const ukTitles = titlesOf('movie-popular.uk.json');
+// Перший популярний фільм — h1 hero головної.
+const enMovie = titlesOf('movie-popular.en.json')[ 0 ]!;
+const ukMovie = titlesOf('movie-popular.uk.json')[ 0 ]!;
+// Ряд «Trending today» не змінюється сам (на відміну від hero з
+// автопрокруткою), тож мову після переходу перевіряємо по ньому.
+const enTrending = titlesOf('trending-all-day.en.json');
+const ukTrending = titlesOf('trending-all-day.uk.json');
+
+const trendingToday = (page: Page) => page.getByRole('region', { name: /^(Trending today|У тренді сьогодні)$/ });
 
 const meta = (page: Page, selector: string) => page.locator(`head meta[${ selector }]`);
 
@@ -32,8 +39,8 @@ test.describe('language is part of the URL (JS disabled)', () => {
 
         expect(response?.status()).toBe(200);
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-        await expect(page.getByRole('heading', { level: 1 })).toHaveText('Filmoteka');
-        await expect(page.getByTestId('popular-movies')).toContainText(enTitles[ 0 ]!);
+        await expect(page.getByRole('heading', { level: 1 })).toHaveText(enMovie);
+        await expect(trendingToday(page)).toContainText(enTrending[ 0 ]!);
     });
 
     test('/uk is the same page in Ukrainian', async ({ page }) => {
@@ -41,17 +48,15 @@ test.describe('language is part of the URL (JS disabled)', () => {
 
         expect(response?.status()).toBe(200);
         await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
-        await expect(page.getByRole('heading', { level: 1 })).toHaveText('Фільмотека');
-        await expect(page.getByRole('heading', { name: 'Популярні фільми' })).toBeVisible();
+        await expect(page.getByRole('heading', { level: 1 })).toHaveText(ukMovie);
+        await expect(page.getByRole('region', { name: 'Популярні фільми' })).toBeVisible();
     });
 
-    test('/uk lists popular movies with Ukrainian titles from TMDB', async ({ page }) => {
+    test('/uk lists trends with Ukrainian titles from TMDB', async ({ page }) => {
         await page.goto('/uk');
 
-        const list = page.getByTestId('popular-movies');
-
-        for (const title of ukTitles) {
-            await expect(list).toContainText(title);
+        for (const title of ukTrending) {
+            await expect(trendingToday(page)).toContainText(title);
         }
     });
 
@@ -136,7 +141,7 @@ test.describe('links stay in the current language', () => {
         await link.click();
 
         await expect(page).toHaveURL(/\/uk$/);
-        await expect(page.getByTestId('popular-movies')).toContainText(ukTitles[ 0 ]!);
+        await expect(trendingToday(page)).toContainText(ukTrending[ 0 ]!);
         expect(await page.evaluate(() => (window as { e2eMarker?: boolean }).e2eMarker)).toBe(true);
         await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
     });
@@ -209,7 +214,7 @@ test.describe('language switcher', () => {
 
         await expect(page).toHaveURL(/\/uk\?page=2$/);
         await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
-        await expect(page.getByTestId('popular-movies')).toContainText(ukTitles[ 0 ]!);
+        await expect(trendingToday(page)).toContainText(ukTrending[ 0 ]!);
     });
 
     test('switching back to English', async ({ page }) => {
@@ -218,7 +223,7 @@ test.describe('language switcher', () => {
 
         await expect(page).toHaveURL(/\/\?page=2$/);
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-        await expect(page.getByTestId('popular-movies')).toContainText(enTitles[ 0 ]!);
+        await expect(trendingToday(page)).toContainText(enTrending[ 0 ]!);
     });
 
     test('the switcher shows and announces the target language', async ({ page }) => {
@@ -268,7 +273,7 @@ test.describe('language switcher', () => {
 
             await expect(page).toHaveURL(/\/uk\?page=2$/);
             await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
-            await expect(page.getByRole('heading', { level: 1 })).toHaveText('Фільмотека');
+            await expect(page.getByRole('heading', { level: 1 })).toHaveText(ukMovie);
         });
     });
 });

@@ -21,6 +21,8 @@
     --color-lamp: #f5b301;
     --color-lamp-ink: #0b0b0f;
     --color-beam: #ffe2a0;
+    /* Тепла пляма за кільцем hero (page-home, дошки Main / Mobile). */
+    --color-glow: #1d1810;
     --color-adult: #d6383e;
 
     --font-sans: 'Manrope Variable', system-ui, sans-serif;
@@ -64,6 +66,16 @@
     --shadow-poster: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 12px 24px -12px rgb(0 0 0 / 0.6);
     --shadow-poster-lit: inset 0 1px 0 rgb(255 255 255 / 0.06), 18px 24px 40px -16px rgb(0 0 0 / 0.8), 0 0 0 2px var(--color-lamp);
     --shadow-lamp: 0 0 12px var(--color-lamp);
+    /* Постер кільця hero (page-home, D3): тонка рамка; передній — рамка й
+       світіння лампи. */
+    --shadow-ring-poster: 0 0 0 1px rgb(255 255 255 / 0.08);
+    --shadow-ring-poster-lit: 0 0 0 2px var(--color-lamp), 0 0 64px -8px rgb(245 179 1 / 0.55), 0 30px 60px -20px rgb(0 0 0 / 0.9);
+
+    /* Тривалість переходів (`transition`, `transition-*`, `poster-lit`) —
+       0.25 s на весь сайт (рішення користувача 2026-12-15; типово в Tailwind —
+       150 ms). Поворот кільця hero (0.8 s) — рух каруселі, а не стан, і має
+       власну `duration-800`. */
+    --default-transition-duration: 250ms;
 
     /* Анімації дошок. Під `prefers-reduced-motion` їх вимикає правило в
        `@layer base` нижче. */
@@ -73,6 +85,10 @@
     --animate-drift: drift 6s ease-in-out infinite alternate;
     --animate-film: film 0.8s linear infinite;
     --animate-fly: fly 3.6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+    /* Кільце hero (page-home, D3) похитується до світла лампи; пил у промені
+       дрейфує. Обидва гасить правило reduced motion. */
+    --animate-sway: sway 6s ease-in-out infinite alternate;
+    --animate-dust: dust 14s linear infinite alternate;
 
     @keyframes shimmer {
         from {
@@ -121,6 +137,26 @@
         }
     }
 
+    @keyframes sway {
+        from {
+            transform: rotateX(-8deg) rotateY(5deg);
+        }
+
+        to {
+            transform: rotateX(-8deg) rotateY(-5deg);
+        }
+    }
+
+    @keyframes dust {
+        from {
+            transform: translate(0, 0);
+        }
+
+        to {
+            transform: translate(-40px, 28px);
+        }
+    }
+
     /* Постери біля бобіни завантаження вилітають з глибини. */
     @keyframes fly {
         0% {
@@ -150,6 +186,87 @@
 }
 
 /*
+ * Ширина картки в ряду-каруселі від `md` (page-home, D7): у контенті видно
+ * рівно 5 медіа-карток (gap 24) або 6 людей (gap 16). Як `card-grid` —
+ * значення дошки в темі, а не `basis-[calc(…)]` у JSX. Gap ряду в JSX
+ * (`md:gap-6` / `md:gap-4`) мусить збігатися з тим, що віднімається тут.
+ */
+@utility card-row-5 {
+    flex: 0 0 calc((100% - 4 * 24px) / 5);
+}
+
+@utility card-row-6 {
+    flex: 0 0 calc((100% - 5 * 16px) / 6);
+}
+
+/*
+ * Світло проектора в hero (page-home, D9; дошки Main / Mobile). Форма
+ * променя — трикутник у `--clip`, його задає JSX (desktop і mobile різні).
+ * `beam` — розмитий промінь, `motes` — пил у ньому, `pool` — пляма лампи
+ * (розмір і місце — класами в JSX). Усе декоративне, без кліків.
+ */
+@utility beam {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    filter: blur(14px);
+
+    &::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        clip-path: var(--clip);
+        background: linear-gradient(242deg, rgb(255 232 170 / 0.34) 0%, rgb(255 214 140 / 0.16) 40%, rgb(255 214 140 / 0) 78%);
+    }
+}
+
+@utility motes {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    clip-path: var(--clip);
+    opacity: 0.32;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgb(255 240 205 / 0.9) 0 1px, transparent 1.6px),
+        radial-gradient(circle at 70% 60%, rgb(255 240 205 / 0.7) 0 0.8px, transparent 1.4px),
+        radial-gradient(circle at 40% 80%, rgb(255 240 205 / 0.5) 0 1.2px, transparent 2px);
+    background-size: 97px 89px, 61px 73px, 131px 113px;
+    background-position: 0 0, 23px 41px, 57px 13px;
+    mask-image: linear-gradient(242deg, #000 10%, transparent 70%);
+    animation: var(--animate-dust);
+}
+
+@utility pool {
+    position: absolute;
+    pointer-events: none;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgb(245 179 1 / 0.18), rgb(245 179 1 / 0));
+}
+
+/*
+ * Назва фільму в hero від `md` (рішення користувача 2026-12-15): 72px на 768,
+ * далі плавно до 100px на 1320 (xl, де контент досягає 1280), вище — 100.
+ * Нахил: (100 − 72) / (1320 − 768) = 28 / 552 ≈ 0.0507 px на px вікна.
+ */
+@utility hero-title {
+    font-size: clamp(4.5rem, calc(4.5rem + (100vw - 48rem) * 0.0507), 6.25rem);
+}
+
+/*
+ * Текст, що займає лише місце, яке лишилось у flex-колонці фіксованої висоти,
+ * і обрізається по цілих рядках (опис hero): висота — найближча менша
+ * кратна висоті рядка. Батько — flex-елемент з `min-h-0`, тоді його висота
+ * після стискання визначена, і `100%` від неї працює (Chromium і WebKit).
+ */
+@utility fit-lines {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: var(--fit-lines, none);
+    max-height: round(down, 100%, 1lh);
+    overflow: hidden;
+}
+
+/*
  * Затухання країв рядка з горизонтальною прокруткою (page-lists, D7; чипи
  * фільтрів на mobile): 20px зліва, 40px справа — з дошки MobileTrending.
  * Вбудовані `mask-l-from-*` / `mask-r-from-*` рахують позицію від
@@ -172,7 +289,9 @@
 @utility poster-lit {
     isolation: isolate;
     transform-origin: 50% 60%;
-    transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.35s;
+    transition:
+        transform var(--default-transition-duration) cubic-bezier(0.2, 0.7, 0.2, 1),
+        box-shadow var(--default-transition-duration);
 
     &::after {
         content: '';
@@ -181,7 +300,7 @@
         pointer-events: none;
         background: linear-gradient(115deg, rgb(255 226 160 / 0) 30%, rgb(255 226 160 / 0.28) 47%, rgb(255 226 160 / 0) 62%);
         opacity: 0;
-        transition: opacity 0.35s;
+        transition: opacity var(--default-transition-duration);
     }
 
     @media (prefers-reduced-motion: no-preference) {
@@ -208,6 +327,15 @@
 
     :focus-visible {
         @apply outline-2 outline-offset-2 outline-white;
+    }
+
+    /* Preflight Tailwind v4 дає кнопкам `cursor: default` (посиланням руку
+       ставить браузер). Повертаємо руку всім активним кнопкам одним правилом —
+       рецепт з документації v4; вимкненим лишається `cursor-not-allowed` з
+       `buttonClasses` / `iconButtonClasses`. */
+    button:not(:disabled),
+    [role='button']:not(:disabled) {
+        cursor: pointer;
     }
 
     /* Як блок «states» дошок: жодного руху під `reduce`. `!important` —

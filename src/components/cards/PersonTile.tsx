@@ -17,16 +17,22 @@ type Props = {
 };
 
 // Плитка людини в рядах Cast і Trending people (D7, дошки Main / Mobile,
-// `.pc`): фото 3:4, на hover — рамка лампи всередину. Ширину задає ряд
-// (зміна 6).
+// `.pc`): фото 2:3, р12, тінь як у постера — пізніше правило дошок
+// `.pc .ph` перекриває базове 3:4 / 16 (page-home). На hover — рамка лампи
+// всередину замість тіні. Ширину задає ряд (`CardRow`).
+//
+// Рамка є завжди, прозора, і на hover міняє лише колір: стиль `outline`
+// (none → solid) не анімується. Тривалість — спільна для сайту
+// (`--default-transition-duration`); під reduced motion перехід гасить
+// правило з app.css.
 export default function PersonTile(props: Props) {
     return (
         <Link
             to="/people/$id"
             params={ { id: String(props.person.id) } }
-            className="group flex min-w-0 flex-col gap-2 rounded-16 text-text transition hover:text-white focus-visible:outline-offset-4"
+            className="group flex min-w-0 flex-col gap-2 rounded-12 text-text transition hover:text-white focus-visible:outline-offset-4"
         >
-            <div className="relative aspect-3/4 overflow-hidden rounded-16 bg-panel group-hover:outline-2 group-hover:-outline-offset-2 group-hover:outline-lamp">
+            <div className="relative aspect-2/3 overflow-hidden rounded-12 bg-panel shadow-poster outline-2 -outline-offset-2 outline-transparent transition-[box-shadow,outline-color] group-hover:shadow-none group-hover:outline-lamp">
                 { props.person.profilePath ? (
                     <TmdbImage
                         kind="profile"
