@@ -1,7 +1,16 @@
 import { describe, expect, test } from 'vitest';
 
 import { breakpoints } from './breakpoints';
-import { CARD_GRID_SIZES, CARD_ROW_SIZES, PERSON_TILE_SIZES, RING_POSTER_SIZES } from './imageSizes';
+import {
+    CARD_GRID_SIZES,
+    CARD_ROW_SIZES,
+    CAST_ROW_SIZES,
+    HERO_POSTER_SIZES,
+    PERSON_TILE_SIZES,
+    RING_POSTER_SIZES,
+    SEASON_POSTER_SIZES,
+    VIDEO_ROW_SIZES
+} from './imageSizes';
 import { type ImageKind, tmdbPreloadLink, tmdbSrc, tmdbSrcSet } from './tmdbImage';
 
 // Requirement «TMDB images sized by kind» (specs/ui-kit; app-shell-design-system,
@@ -72,7 +81,16 @@ describe('sizes', () => {
     const minWidths = (sizes: string) => [ ...sizes.matchAll(/min-width: (\d+)px/g) ].map(match => Number(match[ 1 ]));
     const known = Object.values(breakpoints) as number[];
 
-    test.each([ CARD_GRID_SIZES, CARD_ROW_SIZES, PERSON_TILE_SIZES, RING_POSTER_SIZES ])('%s uses only theme breakpoints', sizes => {
+    test.each([
+        CARD_GRID_SIZES,
+        CARD_ROW_SIZES,
+        PERSON_TILE_SIZES,
+        RING_POSTER_SIZES,
+        HERO_POSTER_SIZES,
+        CAST_ROW_SIZES,
+        VIDEO_ROW_SIZES,
+        SEASON_POSTER_SIZES
+    ])('%s uses only theme breakpoints', sizes => {
         expect(minWidths(sizes).length).toBeGreaterThan(0);
 
         for (const width of minWidths(sizes)) {
@@ -85,5 +103,14 @@ describe('sizes', () => {
     // по ~30vw; на mobile — 3 колонки ≈ 33vw.
     test('card grid', () => {
         expect(CARD_GRID_SIZES).toBe('(min-width: 1320px) 237px, (min-width: 768px) 30vw, 33vw');
+    });
+
+    // Сторінка деталей (page-movie-tv-details, D9–D11): постер hero, ряди
+    // Cast (8 на 1280, gap 16) і відео (4, gap 24), постер сезону.
+    test('details page', () => {
+        expect(HERO_POSTER_SIZES).toBe('(min-width: 768px) 350px, 136px');
+        expect(CAST_ROW_SIZES).toBe('(min-width: 1320px) 146px, (min-width: 768px) 12vw, 128px');
+        expect(VIDEO_ROW_SIZES).toBe('(min-width: 1320px) 302px, (min-width: 768px) 24vw, 270px');
+        expect(SEASON_POSTER_SIZES).toBe('(min-width: 768px) 95px, 80px');
     });
 });

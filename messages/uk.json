@@ -1,7 +1,9 @@
 {
     "$schema": "https://inlang.com/schema/inlang-message-format",
+    "a11y_about": "Про {name}",
     "a11y_breadcrumb": "Навігаційний ланцюжок",
     "a11y_clear_search": "Очистити пошук",
+    "a11y_close": "Закрити",
     "a11y_error": "Помилка",
     "a11y_language_switcher": "Перемикач мов",
     "a11y_main_navigation": "Основна навігація",
@@ -10,19 +12,25 @@
     "a11y_next": "Наступні",
     "a11y_next_movie": "Наступний фільм",
     "a11y_next_page": "Наступна сторінка",
+    "a11y_next_video": "Наступне відео",
     "a11y_overview": "Огляд",
     "a11y_pagination": "Пагінація",
     "a11y_pause_autoplay": "Призупинити автопрокрутку",
     "a11y_period": "Період",
+    "a11y_play_video": "Відтворити {name}",
     "a11y_popular_movies_carousel": "Карусель популярних фільмів",
     "a11y_previous": "Попередні",
     "a11y_previous_movie": "Попередній фільм",
     "a11y_previous_page": "Попередня сторінка",
+    "a11y_previous_video": "Попереднє відео",
     "a11y_rating": "Оцінка",
     "a11y_scroll_to_top": "Прокрутити вгору",
     "a11y_search_open": "Пошук фільмів, телешоу та людей",
+    "a11y_sections": "Розділи сторінки",
     "a11y_tv_lists": "Списки телешоу",
     "action_all_popular": "Усі популярні",
+    "action_all_trending_movies_today": "Усі фільми в тренді сьогодні",
+    "action_all_trending_tv_today": "Усі телешоу в тренді сьогодні",
     "action_back_home": "Назад на головну сторінку",
     "action_load_more": "Завантажити ще",
     "action_more_details": "Детальніше",
@@ -31,7 +39,13 @@
     "action_show_all_trending_people": "Показати всіх людей у тренді",
     "action_show_all_trending_this_week": "Показати все, що у тренді цього тижня",
     "action_show_all_trending_today": "Показати все, що у тренді сьогодні",
+    "action_show_less": "Показати менше",
+    "action_show_more": "Показати більше",
+    "action_similar_movies": "Схожі фільми",
+    "action_similar_tv": "Схожі телешоу",
     "action_try_again": "Спробуйте ще раз",
+    "action_watch_on_youtube": "Дивитися на YouTube",
+    "action_watch_trailer": "Дивитися трейлер",
     "count_episodes": [
         {
             "declarations": [
@@ -102,6 +116,16 @@
     "episode_type_finale": "Фінал",
     "episode_type_mid_season": "Середина сезону",
     "episode_type_standard": "Звичайний",
+    "fact_budget": "Бюджет",
+    "fact_countries": "Країни",
+    "fact_first_air_date": "Перший ефір",
+    "fact_last_air_date": "Останній ефір",
+    "fact_original_language": "Мова оригіналу",
+    "fact_release": "Дата виходу",
+    "fact_revenue": "Дохід",
+    "fact_spoken_languages": "Мови",
+    "fact_type": "Тип",
+    "fact_website": "Вебсайт",
     "field_air_date": "Дата ефіру:",
     "field_also_known_as": "Також відомий як:",
     "field_biography": "Біографія:",
@@ -147,19 +171,58 @@
     "filter_upcoming": "Скоро у прокаті",
     "label_as_character": "як {character}",
     "label_as_job": "як {job}",
+    "label_created_by": "Творці",
+    "label_episodes_count": [
+        {
+            "declarations": [
+                "input count",
+                "local countPlural = count: plural"
+            ],
+            "selectors": [
+                "countPlural"
+            ],
+            "match": {
+                "countPlural=one": "епізод",
+                "countPlural=few": "епізоди",
+                "countPlural=many": "епізодів",
+                "countPlural=other": "епізоду"
+            }
+        }
+    ],
     "label_error": "ПОМИЛКА",
     "label_minutes": "хв",
     "label_no": "Ні",
     "label_page": "сторінка {page}",
     "label_popular_rank": "#{rank} серед популярних",
     "label_popularity": "популярність",
+    "label_runtime": "тривалість",
     "label_season_number": "Сезон: {season}",
+    "label_seasons_count": [
+        {
+            "declarations": [
+                "input count",
+                "local countPlural = count: plural"
+            ],
+            "selectors": [
+                "countPlural"
+            ],
+            "match": {
+                "countPlural=one": "сезон",
+                "countPlural=few": "сезони",
+                "countPlural=many": "сезонів",
+                "countPlural=other": "сезону"
+            }
+        }
+    ],
     "label_tmdb_attribution": "Дані з TMDB. Цей продукт використовує TMDB API, але не схвалений і не сертифікований TMDB.",
+    "label_user_score": "Оцінка глядачів",
+    "label_video_source": "YouTube",
     "label_yes": "Так",
     "language_name": "Українська",
     "media_movie": "Фільм",
     "media_person": "Персона",
     "media_tv": "Телешоу",
+    "media_tv_show": "Телешоу",
     "nav_home": "Головна",
     "nav_movies": "Фільми",
     "nav_people": "Персони",
@@ -198,12 +261,15 @@
     "section_career": "Акторська та продюсерська кар'єра",
     "section_cast": "Акторський склад",
     "section_crew": "Знімальна група",
+    "section_networks": "Мережі",
     "section_now_playing_movies": "Фільми, які зараз йдуть у кінотеатрах",
     "section_on_the_air_tv": "Телешоу, що виходять протягом наступних 7 днів",
+    "section_overview": "Огляд",
     "section_photo_gallery": "Фотогалерея",
     "section_popular_movies": "Популярні фільми",
     "section_popular_tv": "Популярні телешоу",
     "section_producing": "Продюсування",
+    "section_production_companies": "Продакшн-компанії",
     "section_recommendations": "Рекомендації",
     "section_reviews": "Відгуки",
     "section_seasons": "Сезони",
@@ -223,6 +289,8 @@
     "show_type_scripted": "Ігровий",
     "show_type_talk_show": "Ток-шоу",
     "show_type_video": "Відео",
+    "status_load_error": "Не вдалося завантажити дані. Перевірте з’єднання і спробуйте знову.",
+    "status_load_more_error": "Не вдалося завантажити ще. Перевірте з’єднання і спробуйте знову.",
     "status_loading": "Завантаження…",
     "status_loading_more": "Завантаження...",
     "status_no_data": "Дані не знайдено",

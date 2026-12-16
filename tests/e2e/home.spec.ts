@@ -209,6 +209,30 @@ test.describe('hero carousel', () => {
         await expectCounter(page, '1 / 20');
     });
 
+    // На mobile висота hero — за текстом фільму: крок під час прокрутки зсував
+    // би все, що нижче. Тож автопрокрутка стає, щойно кільце почало ховатися
+    // під хедер, хоч hero ще на екрані.
+    test('scrolled a little — the ring under the header — holds the movie', async ({ page }) => {
+        await openWithPausedClock(page);
+
+        await page.evaluate(() => {
+            window.scrollTo(0, 60);
+        });
+        await expect(hero(page)).toBeInViewport();
+        await page.waitForTimeout(200);
+
+        await page.clock.runFor(10_000);
+        await expectCounter(page, '1 / 20');
+
+        // Назад угору — автопрокрутка продовжується.
+        await page.evaluate(() => {
+            window.scrollTo(0, 0);
+        });
+        await page.waitForTimeout(200);
+        await page.clock.runFor(5000);
+        await expectCounter(page, '2 / 20');
+    });
+
     test('reduced motion: no autoplay and no pause button, arrows work', async ({ page }) => {
         await page.emulateMedia({ reducedMotion: 'reduce' });
         await openWithPausedClock(page);
@@ -222,8 +246,8 @@ test.describe('hero carousel', () => {
     });
 });
 
-// Від планшета hero має сталу висоту 486 (рішення користувача 2026-12-15):
-// контент під ним не стрибає. Назва — 72px на 768, плавно до 100px на 1320;
+// Від планшета hero має сталу висоту 440 (рішення користувача 2026-12-15,
+// 2026-12-16): контент під ним не стрибає. Назва — 56px на 768, плавно до 88px на 1320;
 // опис бере, що лишилось, і обрізається по цілих рядках; обрізаний — з «…»
 // (`useFitLines` пише число видимих рядків у `--fit-lines`).
 test.describe('hero layout from tablet', () => {
@@ -231,7 +255,7 @@ test.describe('hero layout from tablet', () => {
         test.skip(mobileProject || testInfo.project.name === 'mobile', 'tablet and desktop layout only');
     });
 
-    for (const [ width, titleSize ] of [ [ 768, 72 ], [ 1024, 85 ], [ 1440, 100 ] ] as const) {
+    for (const [ width, titleSize ] of [ [ 768, 56 ], [ 1024, 70.8 ], [ 1440, 88 ] ] as const) {
         test(`${ width }: the same height for every movie, nothing overflows`, async ({ page }) => {
             await page.setViewportSize({ width, height: 900 });
             // Без автопрокрутки: фільми перебираємо самі.
@@ -251,19 +275,27 @@ test.describe('hero layout from tablet', () => {
                     const badge = section.querySelector('[aria-live] span')!.getBoundingClientRect();
                     const overview = section.querySelector('[aria-live] h1 + div p');
                     const buttons = section.querySelector('a[href^="/movies/"]')!.getBoundingClientRect();
-                    const lines = overview ? overview.getBoundingClientRect().height / parseFloat(getComputedStyle(overview).lineHeight) : 0;
+                    const fitLines = overview instanceof HTMLElement ? overview.style.getPropertyValue('--fit-lines') : '';
+                    const lineHeight = overview ? parseFloat(getComputedStyle(overview).lineHeight) : 1;
+                    // Опис — цілі рядки (інакше видно верх наступного), а його
+                    // обгортка тримає місце, що лишилось (`useFitLines`: залишок
+                    // під текстом, як без JS) — менше за рядок.
+                    const room = overview ? overview.parentElement!.getBoundingClientRect().height : 0;
+                    const height = overview ? overview.getBoundingClientRect().height : 0;
+                    const lines = height / lineHeight;
 
                     return {
                         height: Math.round(box.height),
                         badgeInside: badge.top >= box.top,
                         overviewAboveButtons: overview ? overview.getBoundingClientRect().bottom <= buttons.top : true,
                         wholeLines: Math.abs(lines - Math.round(lines)) < 0.01,
-                        fitLines: overview instanceof HTMLElement ? overview.style.getPropertyValue('--fit-lines') : '',
+                        keepsRoom: room - height >= 0 && room - height < lineHeight,
+                        fitLines,
                         lines: Math.round(lines)
                     };
                 });
 
-                expect(layout, `movie ${ movie + 1 }`).toMatchObject({ height: 486, badgeInside: true, overviewAboveButtons: true, wholeLines: true });
+                expect(layout, `movie ${ movie + 1 }`).toMatchObject({ height: 440, badgeInside: true, overviewAboveButtons: true, wholeLines: true, keepsRoom: true });
 
                 // «…» стоїть рівно на останньому видимому рядку.
                 if (fitLines) {
@@ -280,6 +312,33 @@ test.describe('hero layout from tablet', () => {
             }
         });
     }
+
+    // HTML з сервера — це розкладка без JS. Обрізка опису з «…» після
+    // гідратації не має зсувати текст hero (залишок під описом лишається там).
+    test('1440: the text stands where it stood without JS', async ({ page, browser }) => {
+        const layout = (section: Element) => {
+            const top = section.getBoundingClientRect().top;
+            const badge = section.querySelector('[aria-live] span')!.getBoundingClientRect();
+            const buttons = section.querySelector('a[href^="/movies/"]')!.getBoundingClientRect();
+
+            return { badge: Math.round(badge.top - top), buttons: Math.round(buttons.top - top) };
+        };
+        const noScript = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 1440, height: 900 } });
+        const staticPage = await noScript.newPage();
+
+        await staticPage.goto('/', { waitUntil: 'networkidle' });
+
+        const expected = await hero(staticPage).evaluate(layout);
+
+        await noScript.close();
+
+        await page.setViewportSize({ width: 1440, height: 900 });
+        await page.emulateMedia({ reducedMotion: 'reduce' });
+        await page.goto('/', { waitUntil: 'networkidle' });
+
+        await expect(hero(page).locator('[aria-live] h1 + div p')).toHaveCSS('--fit-lines', /\d/);
+        expect(await hero(page).evaluate(layout)).toEqual(expected);
+    });
 });
 
 // Mobile — висота за вмістом. Хедер на дошці лежить поверх сторінки, тож її
@@ -296,6 +355,47 @@ test('hero on mobile 390: controls at 250, text at 310 from the hero top', async
     });
 
     expect(offsets).toEqual([ 250, 310 ]);
+});
+
+// На mobile опис — не більше п'яти рядків (`fit-lines-max-5`); висота hero
+// там — за вмістом. Від 768 межі немає — рядків, скільки влазить.
+test('hero on mobile 390: the overview is at most five whole lines', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/', { waitUntil: 'networkidle' });
+
+    const next = carousel(page).getByRole('button', { name: 'Next movie' });
+    let clamped = 0;
+
+    for (let movie = 0; movie < popularEn.length; movie++) {
+        const overview = await hero(page).evaluate(section => {
+            const text = section.querySelector('[aria-live] h1 + div p');
+
+            if (!text) {
+                return null;
+            }
+
+            const lineHeight = parseFloat(getComputedStyle(text).lineHeight);
+
+            return {
+                lines: text.getBoundingClientRect().height / lineHeight,
+                total: Math.round(text.scrollHeight / lineHeight)
+            };
+        });
+
+        if (overview) {
+            expect(overview.lines, `movie ${ movie + 1 }`).toBeLessThanOrEqual(5.01);
+            expect(Math.abs(overview.lines - Math.round(overview.lines)), `movie ${ movie + 1 }`).toBeLessThan(0.01);
+
+            if (overview.total > 5) {
+                clamped++;
+            }
+        }
+
+        await next.click();
+    }
+
+    expect(clamped).toBeGreaterThan(0);
 });
 
 test.describe('card rows on desktop 1440', () => {

@@ -26,7 +26,8 @@ export default function PageHeading(props: Props) {
                 className={
                     cn([
                         'mt-5 font-display text-44 leading-[1.05] font-extrabold',
-                        'md:text-72'
+                        'md:text-56',
+                        'lg:text-72'
                     ])
                 }
             >

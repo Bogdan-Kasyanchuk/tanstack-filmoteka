@@ -20,6 +20,9 @@ import { Route as PeopleIndexRouteImport } from './routes/people/index'
 import { Route as PeopleIdRouteImport } from './routes/people/$id'
 import { Route as TvShowsIndexRouteImport } from './routes/tv-shows/index'
 import { Route as TvShowsIdRouteImport } from './routes/tv-shows/$id'
+import { Route as MoviesIdSimilarRouteImport } from './routes/movies/$id_.similar'
+import { Route as TvShowsIdSimilarRouteImport } from './routes/tv-shows/$id_.similar'
+import { Route as TvShowsIdSeasonSeasonRouteImport } from './routes/tv-shows/$id_.season.$season'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -76,6 +79,21 @@ const TvShowsIdRoute = TvShowsIdRouteImport.update({
   path: '/tv-shows/$id',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MoviesIdSimilarRoute = MoviesIdSimilarRouteImport.update({
+  id: '/movies/$id_/similar',
+  path: '/movies/$id/similar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TvShowsIdSimilarRoute = TvShowsIdSimilarRouteImport.update({
+  id: '/tv-shows/$id_/similar',
+  path: '/tv-shows/$id/similar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TvShowsIdSeasonSeasonRoute = TvShowsIdSeasonSeasonRouteImport.update({
+  id: '/tv-shows/$id_/season/$season',
+  path: '/tv-shows/$id/season/$season',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -89,6 +107,9 @@ export interface FileRoutesByFullPath {
   '/movies/': typeof MoviesIndexRoute
   '/people/': typeof PeopleIndexRoute
   '/tv-shows/': typeof TvShowsIndexRoute
+  '/movies/$id/similar': typeof MoviesIdSimilarRoute
+  '/tv-shows/$id/similar': typeof TvShowsIdSimilarRoute
+  '/tv-shows/$id/season/$season': typeof TvShowsIdSeasonSeasonRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -102,6 +123,9 @@ export interface FileRoutesByTo {
   '/movies': typeof MoviesIndexRoute
   '/people': typeof PeopleIndexRoute
   '/tv-shows': typeof TvShowsIndexRoute
+  '/movies/$id/similar': typeof MoviesIdSimilarRoute
+  '/tv-shows/$id/similar': typeof TvShowsIdSimilarRoute
+  '/tv-shows/$id/season/$season': typeof TvShowsIdSeasonSeasonRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -116,6 +140,9 @@ export interface FileRoutesById {
   '/movies/': typeof MoviesIndexRoute
   '/people/': typeof PeopleIndexRoute
   '/tv-shows/': typeof TvShowsIndexRoute
+  '/movies/$id_/similar': typeof MoviesIdSimilarRoute
+  '/tv-shows/$id_/similar': typeof TvShowsIdSimilarRoute
+  '/tv-shows/$id_/season/$season': typeof TvShowsIdSeasonSeasonRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -131,6 +158,9 @@ export interface FileRouteTypes {
     | '/movies/'
     | '/people/'
     | '/tv-shows/'
+    | '/movies/$id/similar'
+    | '/tv-shows/$id/similar'
+    | '/tv-shows/$id/season/$season'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -144,6 +174,9 @@ export interface FileRouteTypes {
     | '/movies'
     | '/people'
     | '/tv-shows'
+    | '/movies/$id/similar'
+    | '/tv-shows/$id/similar'
+    | '/tv-shows/$id/season/$season'
   id:
     | '__root__'
     | '/'
@@ -157,6 +190,9 @@ export interface FileRouteTypes {
     | '/movies/'
     | '/people/'
     | '/tv-shows/'
+    | '/movies/$id_/similar'
+    | '/tv-shows/$id_/similar'
+    | '/tv-shows/$id_/season/$season'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -171,6 +207,9 @@ export interface RootRouteChildren {
   MoviesIndexRoute: typeof MoviesIndexRoute
   PeopleIndexRoute: typeof PeopleIndexRoute
   TvShowsIndexRoute: typeof TvShowsIndexRoute
+  MoviesIdSimilarRoute: typeof MoviesIdSimilarRoute
+  TvShowsIdSimilarRoute: typeof TvShowsIdSimilarRoute
+  TvShowsIdSeasonSeasonRoute: typeof TvShowsIdSeasonSeasonRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -252,6 +291,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TvShowsIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/movies/$id_/similar': {
+      id: '/movies/$id_/similar'
+      path: '/movies/$id/similar'
+      fullPath: '/movies/$id/similar'
+      preLoaderRoute: typeof MoviesIdSimilarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tv-shows/$id_/similar': {
+      id: '/tv-shows/$id_/similar'
+      path: '/tv-shows/$id/similar'
+      fullPath: '/tv-shows/$id/similar'
+      preLoaderRoute: typeof TvShowsIdSimilarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tv-shows/$id_/season/$season': {
+      id: '/tv-shows/$id_/season/$season'
+      path: '/tv-shows/$id/season/$season'
+      fullPath: '/tv-shows/$id/season/$season'
+      preLoaderRoute: typeof TvShowsIdSeasonSeasonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -267,6 +327,9 @@ const rootRouteChildren: RootRouteChildren = {
   MoviesIndexRoute: MoviesIndexRoute,
   PeopleIndexRoute: PeopleIndexRoute,
   TvShowsIndexRoute: TvShowsIndexRoute,
+  MoviesIdSimilarRoute: MoviesIdSimilarRoute,
+  TvShowsIdSimilarRoute: TvShowsIdSimilarRoute,
+  TvShowsIdSeasonSeasonRoute: TvShowsIdSeasonSeasonRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

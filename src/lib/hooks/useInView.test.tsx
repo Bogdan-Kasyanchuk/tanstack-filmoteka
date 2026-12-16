@@ -6,9 +6,9 @@ import { stubIntersectionObserver } from '../../../tests/unit/intersectionObserv
 
 import { useInView } from './useInView';
 
-function Probe() {
+function Probe(props: { options?: Parameters<typeof useInView>[ 1 ] }) {
     const ref = useRef<HTMLDivElement>(null);
-    const inView = useInView(ref);
+    const inView = useInView(ref, props.options);
 
     return (
         <div
@@ -53,6 +53,28 @@ describe('useInView', () => {
 
         act(() => {
             observers[ 0 ]?.report(target, true);
+        });
+
+        expect(target).toHaveTextContent('true');
+    });
+
+    test('threshold and rootMargin: a partly visible element is not in view', () => {
+        const observers = stubIntersectionObserver();
+
+        render(<Probe options={ { threshold: 0.95, rootMargin: '-60px 0px 0px 0px' } } />);
+
+        const target = screen.getByTestId('target');
+
+        expect(observers[ 0 ]?.options).toEqual({ threshold: 0.95, rootMargin: '-60px 0px 0px 0px' });
+
+        act(() => {
+            observers[ 0 ]?.report(target, true, 0.9);
+        });
+
+        expect(target).toHaveTextContent('false');
+
+        act(() => {
+            observers[ 0 ]?.report(target, true, 0.991);
         });
 
         expect(target).toHaveTextContent('true');

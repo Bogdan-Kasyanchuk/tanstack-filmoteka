@@ -11,8 +11,9 @@ import { server } from '../../tests/setup';
 
 import { cacheFor } from './cache.server';
 import { FRESHNESS } from './freshness';
-import { mediaDetailsInput, mediaDetailsQueryOptions, reviewsInput, reviewsQueryOptions } from './media';
+import { mediaDetailsInput, mediaDetailsQueryOptions, reviewsInfiniteQueryOptions, reviewsInput, reviewsQueryOptions } from './media';
 import { loadMediaDetails, loadRecommendations, loadReviews, loadSimilar } from './media.server';
+import type { MediaCard, Page } from './schemas/cards';
 import type { MovieDetails, TvDetails } from './schemas/media';
 
 vi.mock('./cache.server', () => {
@@ -382,5 +383,85 @@ describe('reviews', () => {
 
         expect(JSON.stringify(options.queryKey)).not.toMatch(/"(en|uk)"/);
         expect(options.staleTime).toBe(FRESHNESS.details.staleTime);
+    });
+});
+
+// Червоні тести 👤-задачі 6.2 (spec «Recommendations with load more»; D3;
+// баг 4.1). Опції читаються через вузький тип: тест мусить компілюватися й
+// до того, як `recommendationsInfiniteQueryOptions` з'явиться в `./media`.
+type InfiniteOptionsUnderTest = (
+    input: typeof fightClub,
+    first: { page: Page<MediaCard>, updatedAt: number }
+) => {
+    queryKey: unknown,
+    initialPageParam?: unknown,
+    getNextPageParam?: (last: Page<MediaCard>, all: Page<MediaCard>[], lastParam: number, allParams: number[]) => unknown,
+    initialData?: { pages: Page<MediaCard>[], pageParams: unknown[] },
+    initialDataUpdatedAt?: number,
+    staleTime?: unknown
+};
+
+async function recommendationsInfinite() {
+    const module = await import('./media') as unknown as { recommendationsInfiniteQueryOptions?: InfiniteOptionsUnderTest };
+
+    expect(module.recommendationsInfiniteQueryOptions, 'recommendationsInfiniteQueryOptions is exported').toBeTypeOf('function');
+
+    return module.recommendationsInfiniteQueryOptions!;
+}
+
+describe('recommendationsInfiniteQueryOptions', () => {
+    const UPDATED_AT = 1_765_000_000_000;
+
+    async function firstPage() {
+        return (await loadMediaDetails(fightClub)).recommendations;
+    }
+
+    test('own key, details freshness, starts from page 1', async () => {
+        const options = (await recommendationsInfinite())(fightClub, { page: await firstPage(), updatedAt: UPDATED_AT });
+
+        expect(options.queryKey).toEqual([ 'tmdb', 'recommendations-infinite', fightClub ]);
+        expect(options.initialPageParam).toBe(1);
+        expect(options.staleTime).toBe(FRESHNESS.details.staleTime);
+    });
+
+    test('the first page from details is the initial data, fresh from when details came', async () => {
+        const page = await firstPage();
+        const options = (await recommendationsInfinite())(fightClub, { page, updatedAt: UPDATED_AT });
+
+        expect(options.initialData?.pages[ 0 ]).toBe(page);
+        expect(options.initialData?.pageParams).toEqual([ 1 ]);
+        expect(options.initialDataUpdatedAt).toBe(UPDATED_AT);
+    });
+
+    test('next page — 2 after page 1 of 17, none after the last', async () => {
+        const page = await firstPage();
+        const options = (await recommendationsInfinite())(fightClub, { page, updatedAt: UPDATED_AT });
+        const next = options.getNextPageParam;
+
+        expect(page).toMatchObject({ page: 1, totalPages: 17 });
+        expect(next?.(page, [ page ], 1, [ 1 ])).toBe(2);
+
+        const last = { ...page, page: 17 };
+
+        expect(next?.(last, [ page, last ], 17, [ 1, 17 ])).toBeUndefined();
+    });
+});
+
+describe('reviewsInfiniteQueryOptions', () => {
+    test('own key without the language, details freshness, starts from page 1', () => {
+        const options = reviewsInfiniteQueryOptions({ media: 'movie', id: 550 });
+
+        expect(options.queryKey).toEqual([ 'tmdb', 'reviews-infinite', { media: 'movie', id: 550 } ]);
+        expect(options.initialPageParam).toBe(1);
+        expect(options.staleTime).toBe(FRESHNESS.details.staleTime);
+    });
+
+    test('next page — 2 after page 1 of 3, none after the last', async () => {
+        const first = await loadReviews({ media: 'movie', id: 550, page: 1 });
+        const next = reviewsInfiniteQueryOptions({ media: 'movie', id: 550 }).getNextPageParam;
+
+        expect(first).toMatchObject({ page: 1, totalPages: 1 });
+        expect(next({ ...first, totalPages: 3 }, [ first ], 1, [ 1 ])).toBe(2);
+        expect(next(first, [ first ], 1, [ 1 ])).toBeUndefined();
     });
 });

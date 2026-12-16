@@ -272,12 +272,15 @@ Movies, TV Shows, People, Trending (`/trending` — без пункту в ме�
   декоративне (`aria-hidden`, без кліків); у зміні 13 стане fallback'ом
   R3F-сцени з тими самими пропсами. Шари світла — утиліти `beam` / `motes` /
   `pool` (`--clip` — форма променя), анімації `animate-sway` / `animate-dust`.
-- **Висота hero від md — рівно 486** (`md:h-121.5`), щоб ряди під ним не
-  стрибали: h1 — `hero-title` (72 → 100 px плавно, до 3 рядків), опис —
+- **Висота hero від md — рівно 440** (`md:h-110`), щоб ряди під ним не
+  стрибали: h1 — `hero-title` (56 → 88 px плавно, до 3 рядків), опис —
   `fit-lines` (обрізка по цілих рядках у висоту, що лишилась; «…» — число
-  рядків у `--fit-lines` від хука `useFitLines`). Обидві утиліти — в `app.css`;
-  решта блоків hero — `shrink-0`. Mobile — висота за вмістом; хедер на дошках
-  лежить поверх сторінки, тож їхні відступи hero рахуються мінус 60.
+  рядків у `--fit-lines` від хука `useFitLines`, який тримає висоту обгортки
+  опису, як без JS). Обидві утиліти — в `app.css`; решта блоків hero —
+  `shrink-0`. Mobile — висота за вмістом, опис до 5 рядків (`fit-lines-max-5`);
+  хедер на дошках лежить поверх сторінки, тож їхні відступи hero рахуються мінус 60.
+- **Автопрокрутка hero** стоїть, щойно кільце почало ховатися під хедер
+  (`useInView` з `threshold` / `rootMargin`): на mobile крок змінює висоту hero.
 - **Live-область hero** — `aria-live` `off`, після дії користувача `polite`;
   кнопки поза нею. Керування hero і стрілки `CardRow` — лише після
   `useHydrated()`: без JS їх немає, ряди гортаються браузером.
@@ -290,6 +293,59 @@ Movies, TV Shows, People, Trending (`/trending` — без пункту в ме�
   через `page.clock` (пауза після гідратації, далі `runFor`). Опора головної в
   інших e2e — `data-testid="home-hero"`. **Playwright WebKit на macOS не
   рендерить `preserve-3d`** — кільце в Safari звіряти вручну.
+
+## Сторінки деталей
+
+Зміна `page-movie-tv-details`, вимоги — spec `media-details-page`, ui-kit
+«Expandable text», «Section tabs», «Video previews and player», «Person rows»;
+дошки `Detail`, `TVShow`, `MobileDetail`, `MobileTV`, `VideoModal`.
+`/movies/$id` і `/tv-shows/$id` — один `MediaDetailsPage`
+(`src/components/details/`), роути відрізняються лише `media`.
+
+- **Роут** (зразок — `src/routes/movies/$id.tsx`, його писав користувач):
+  - `params: { parse, stringify }` — `parseId` (`src/lib/routeParams.ts`) кидає
+    `notFound()` на не-число, `0` і ведучі нулі (одна адреса на тайтл).
+    `notFound()` з `parse` роутер не загортає, тож `onError` не потрібен;
+  - `loader` — **паралельно** три запити `detailsQueries(media, id)`: деталі й
+    тренди — `ensureQueryData` (кидають: без них сторінки чи CDN-класу
+    немає), відгуки — `prefetchInfiniteQuery` (не кидає: помилка лишається в
+    кеші, сторінка без Reviews). Повертає деталі;
+  - `head({ loaderData })` — `loaderData` буває `undefined` (loader кинув),
+    тоді `{}`; preload постера з тими самими `HERO_POSTER_SIZES`.
+- **Без стрімінгу** (D2): усе в HTML, документ кешується CDN за найкоротшим
+  класом (тренди — `list`). Відгуки сторінка читає `useInfiniteQuery` без
+  Suspense: `hasReviews` = успіх + `visibleReviews(data)` не порожній — **одна
+  умова** і для секції, і для пункту табу.
+- **`detailsQueries(media, id)`** — фабрика (мова в момент виклику): `details`,
+  `trending` (вхід рівно як у `/trending?type=…` — «All trending … today» без
+  запиту), `reviews` (без мови: en і uk ділять запис).
+- **Таби** — `detailsSections(details, reviewsTotal)` (`sections.ts`) з тих
+  самих умов, що й рендер секцій; секція — `DetailsSection` (`id`-якір +
+  `scroll-mt` під липкі хедер і таби).
+- **«Load more»**: Recommendations — `recommendationsInfiniteQueryOptions(input,
+  first)`, перша сторінка з деталей як `initialData` +
+  `initialDataUpdatedAt` = `dataUpdatedAt` деталей (свіжість від деталей, а не
+  від монтування); Reviews — `reviewsInfiniteQueryOptions`, по 6 поверх
+  сторінок TMDB по 20. Низ обох — `LoadMore`: помилка дотягування
+  (`isFetchNextPageError`) не ховає показане, повтор — `fetchNextPage()`, не
+  `refetch()`. Дублі між сторінками — геть за `key`.
+- **UI kit, нове**: `Modal` (нативний `<dialog>` + `showModal()`),
+  `ExpandableText` (`line-clamp` + `ResizeObserver`; без JS `<noscript>`-стиль
+  кореня знімає обрізання з `[data-expandable]` — і приховування з
+  `[data-collapsible]`: Crew згорнутий утилітою `crew-folded` до першого ряду
+  відділів по три людини, одна «Show more»), `SectionTabs` (якорі +
+  `navigate` з `hashScrollIntoView`, поточний — `IntersectionObserver`),
+  `PersonRow`, `VideoPreview` (без JS — посилання на YouTube), `SectionTitle`.
+  Попап організації — `popover="auto"` + `@floating-ui/dom`, дані — після
+  першого відкриття.
+- **Заглушки** `$id_.similar.tsx` і `tv-shows/$id_.season.$season.tsx` —
+  невкладені (`_`), наповнять зміни 8 і 9.
+- **Тести:** server fn у Vitest не працюють — тест, що рендерить infinite-запит,
+  підміняє його `queryFn` на `load*` (`vi.mock('@/tmdb/media')`, зразок —
+  `Reviews.test.tsx`). e2e — `tests/e2e/details.spec.ts`; сценарії мока TMDB —
+  `tests/e2e/tmdb-mock/scenarios.ts` (`REVIEWS_FAIL_ID`: деталі 550, відгуки
+  500); посилання «Invalid movie id» і «Missing TV show» в `/e2e-titled` — для
+  клієнтських 404.
 
 ## Код
 

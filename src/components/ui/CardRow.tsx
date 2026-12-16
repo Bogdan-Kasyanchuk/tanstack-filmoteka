@@ -10,9 +10,13 @@ import IconButton from './IconButton';
 
 // Ширина картки й проміжок від `md` (дошка Main): 5 медіа-карток з gap 24 або
 // 6 людей з gap 16. `card-row-*` (app.css) віднімає саме ці проміжки.
+// Сторінка деталей (page-movie-tv-details, D13): Cast — 8 плиток з gap 16,
+// відео — 4 прев'ю з gap 24, а на mobile прев'ю 270, а не 128.
 const VARIANTS = {
     media: { list: 'md:gap-6', item: 'md:card-row-5' },
-    people: { list: 'md:gap-4', item: 'md:card-row-6' }
+    people: { list: 'md:gap-4', item: 'md:card-row-6' },
+    cast: { list: 'md:gap-4', item: 'md:card-row-8' },
+    videos: { list: 'md:gap-6', item: 'basis-67.5 md:card-row-4' }
 } as const;
 
 // Перший і останній запис «видимі», коли вміщуються майже повністю: ширина
@@ -119,7 +123,8 @@ export default function CardRow<TItem extends { key: string }>(props: Props<TIte
                     className={
                         cn([
                             'font-display text-32 leading-[1.05] font-extrabold',
-                            'md:text-48'
+                            'md:text-42',
+                            'lg:text-48'
                         ])
                     }
                 >

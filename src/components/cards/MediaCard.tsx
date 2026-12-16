@@ -32,7 +32,7 @@ export default function MediaCard(props: Props) {
     return (
         <Link
             to={ props.card.media === 'movie' ? '/movies/$id' : '/tv-shows/$id' }
-            params={ { id: String(props.card.id) } }
+            params={ { id: props.card.id } }
             className={ CARD_LINK }
         >
             <PosterFrame>

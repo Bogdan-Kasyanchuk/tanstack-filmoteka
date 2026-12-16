@@ -15,7 +15,7 @@
 - `cacheFor(клас)` звужує `Netlify-CDN-Cache-Control` документа під час SSR. Працює, лише поки заголовки не відправлено.
 - Модалок і попапів у проекті ще немає. `@floating-ui/dom` не встановлено.
 
-**Канвас «Filmoteka Redesign» `1797342557-1c59`** (2026-12-15). Звірено з дошками `Detail`, `MobileDetail`, `TVShow`, `MobileTV`, `Projector`, `R3F` («Depth poster») і з журналом (`handoff`, `handoff2`). На початку зміни додано дошки `VideoModal` / `MobileVideoModal` і запис журналу «ВІДЕО (15.12)» (рішення користувача: модалка для відео, каркас — модалка епізоду). Далі на дошках `Detail`, `MobileDetail`, `TVShow`, `MobileTV` Production companies переставлено спершу перед Reviews, потім — на місце Recommendations, одразу після Videos, і додано таб «Production companies» з лічильником (якір `#companies`). Порядок блоків — як на дошках (рішення користувача 2026-12-15): hero (TV: з Creators) → Overview і факти → таби → [TV: Seasons] → Cast → Crew → Videos → [TV: Networks] → Production companies → Recommendations → Reviews → Trending today. Networks на TV — над Production companies і в табах (з лічильником, якір `#networks`). Creators на TV — у hero (дошки `TVShow` 6045 і `MobileTV` 7352 заввишки). Старіший запис журналу «таби одразу після Overview» (рев'ю 8.12) для TV не діє. Попередня версія канвасу (`page-home`) — `1797240528-36ba`.
+**Канвас «Filmoteka Redesign» `1797344113-df9b`** (перезвірено 2026-12-16 на старті apply; планувалося на `1797342557-1c59` від 2026-12-15). Нових записів журналу після «ВІДЕО (15.12)» немає; на дошках `Detail`, `MobileDetail`, `TVShow`, `MobileTV`, `VideoModal`, `MobileVideoModal` порядок h2, таби, висоти дошок (5473 / 6399 / 6045 / 7352), keyframes `tilt`, відблиск і затемнення hero — як описано нижче, розбіжностей з артефактами немає. Дрібниці модалки для верстки: на mobile шапка без лінії знизу, тіло `0 20 20`, бейджі h20/12, «Watch on YouTube» 12. Звірено з дошками `Detail`, `MobileDetail`, `TVShow`, `MobileTV`, `Projector`, `R3F` («Depth poster») і з журналом (`handoff`, `handoff2`). На початку зміни додано дошки `VideoModal` / `MobileVideoModal` і запис журналу «ВІДЕО (15.12)» (рішення користувача: модалка для відео, каркас — модалка епізоду). Далі на дошках `Detail`, `MobileDetail`, `TVShow`, `MobileTV` Production companies переставлено спершу перед Reviews, потім — на місце Recommendations, одразу після Videos, і додано таб «Production companies» з лічильником (якір `#companies`). Порядок блоків — як на дошках (рішення користувача 2026-12-15): hero (TV: з Creators) → Overview і факти → таби → [TV: Seasons] → Cast → Crew → Videos → [TV: Networks] → Production companies → Recommendations → Reviews → Trending today. Networks на TV — над Production companies і в табах (з лічильником, якір `#networks`). Creators на TV — у hero (дошки `TVShow` 6045 і `MobileTV` 7352 заввишки). Старіший запис журналу «таби одразу після Overview» (рев'ю 8.12) для TV не діє. Попередня версія канвасу (`page-home`) — `1797240528-36ba`.
 
 Що звідти береться:
 - **Hero desktop:** бекдроп `object-position: center 30%` із трьома шарами: градієнт зліва `.92 → .85 @45% → .55`, теплий radial лампи `rgba(245,179,1,.12)` на 18%/30%, низ `bg → 0 @45%`. Контейнер 1280, падінги `92 20 20` (мінус хедер 60 — див. «Відхилення»). Крихти окремим рядком (→ 32 / 20). Постер 350×525, р12, `perspective 1000`, `tilt 7s ease-in-out infinite alternate` (`rotateY(-16°) rotateX(6°)` → `rotateY(12°) rotateX(-3°)`), задня пластина `translateZ(-14px)`, відблиск `linear-gradient(115deg, …rgba(255,226,160,.28)…)`. Постер → інфо 40, колонка gap 20. Бейджі h24/14 → [h1 Fira 88/.92 капсом · слоган 16 italic `#b4b4c0`] gap 12 → плитки → жанри h24/14 → соцмережі 40 (без фону, іконки .72 → 1) → кнопки (primary «Watch trailer», ghost «Similar»).
@@ -126,16 +126,17 @@ reviewsInfiniteQueryOptions({ media, id })   // без мови, як і reviews
 ```
 
 - Стан `visible` (6, 12, …) — у компоненті. «Load more»: якщо отриманих відгуків (з непорожнім текстом) більше за `visible`, то `visible += 6`. Інакше, коли є `hasNextPage`, спершу `fetchNextPage()`, потім `+6`. Кнопки немає, коли показано всі отримані й наступної сторінки немає.
-- Відгуки з порожнім текстом (`content.trim() === ''`) відфільтровує `visibleReviews(data)` (`src/components/details/reviews.ts`, баг 5.2). Ним користуються і `Reviews`, і умова `hasReviews` сторінки (D2). Лічильник табу — `totalResults` TMDB (spec «Details section tabs»). Він може бути більшим за видиме на кількість порожніх; у фікстурі порожніх немає.
+- Відгуки з порожнім текстом (`content.trim() === ''`) відфільтровує `visibleReviews(data)` (`src/components/details/visibleReviews.ts`, баг 5.2). Ним користуються і `Reviews`, і умова `hasReviews` сторінки (D2). Лічильник табу — `totalResults` TMDB (spec «Details section tabs»). Він може бути більшим за видиме на кількість порожніх; у фікстурі порожніх немає.
 - Помилка дотягування — як у D3: показане лишається, є повтор. 🤖 повторює патерн користувача з D3.
 - `visible` не в адресі: дозавантажене не переживає перезавантаження, як і в Recommendations.
 
 ### D5. Таби секцій — `<Link hash>` + `IntersectionObserver`
 
-`src/components/ui/SectionTabs.tsx`: `<nav aria-label={ m.a11y_sections() }>` → посилання `<Link to="." hash={ id } hashScrollIntoView={ { behavior } } resetScroll={ false }>`.
-- Без JS це звичайне `<a href="/movies/550#crew">`, і браузер сам переходить до якоря. З JS роутер оновлює `#` в адресі без перезапуску `loader`, а прокрутку робить `hashScrollIntoView`. `behavior` — `smooth`, під reduced motion `auto`, як у `CardRow`.
+`src/components/ui/SectionTabs.tsx`: `<nav aria-label={ m.a11y_sections() }>` → посилання `<a href="#crew">`, після гідратації `onClick` → `navigate({ to: '.', hash: id, hashScrollIntoView: { behavior }, resetScroll: false })`.
+- Без JS це звичайний якір, і браузер сам переходить до секції. З JS роутер оновлює `#` в адресі без перезапуску сторінки, а прокрутку робить `hashScrollIntoView`. `behavior` — `smooth`, під reduced motion `auto`, як у `CardRow`.
+- **Не `<Link>`** (змінено на apply, 2026-12-16): `<Link>` сам ставить `aria-current="page"` активному посиланню, а на одній адресі «активні» всі пункти (`includeHash` робить активним пункт з `#` в адресі, навіть коли сторінку вже прокрутили далі). Пропом це не перебити, тож позначка поточної секції (`aria-current="true"` за `IntersectionObserver`) розійшлася б з ним. Обрано запасний шлях з Risks нижче — якір + `navigate`.
 - Відступ під липкі хедер і таби — `scroll-mt-*` на секціях (60 хедер + 40 таби + 20). На mobile таби не липкі, тож `scroll-mt` лише під хедер.
-- **Поточний пункт:** `IntersectionObserver` на секціях з `rootMargin` «смуга під табами» (`-120px 0px -60% 0px`). Поточною стає остання секція, що перетнула смугу. Без подій на кожен піксель (як у `CardRow`). Позначка — `aria-current="true"` + лінія лампи. До гідратації поточного пункту немає.
+- **Поточний пункт:** `IntersectionObserver` на секціях з `rootMargin` «смуга під табами» (`-120px 0px -60% 0px`). Поточною стає перша секція в смузі — та, що вгорі (spec: «секція, що зараз угорі видимої області»); не остання: під низькою секцією в смугу заходить і наступна, і позначка перескакувала б на неї. Без подій на кожен піксель (як у `CardRow`). Позначка — `aria-current="true"` + лінія лампи. До гідратації поточного пункту немає.
 - Липкість: `md:sticky md:top-15 md:z-20`. Mobile — `overflow-x-auto edge-fade`.
 - Секції самі кажуть табам, чи вони є: сторінка будує список табів з тих самих умов, що й рендер секцій (`sections.ts`: `{ id, label, count } | null` на кожну). Так таб і секція не розходяться. Пункти: `seasons`, `cast`, `crew`, `videos`, `networks` (TV, лічильник — кількість мереж, підпис `section_networks`), `companies` (лічильник — кількість компаній, підпис `section_production_companies`), `recommendations` (без лічильника), `reviews` (лічильник `totalResults`, другий аргумент `detailsSections`; `null` — пункту немає, D2). Creators пункту не має: він стоїть над табами.
 
@@ -154,7 +155,7 @@ reviewsInfiniteQueryOptions({ media, id })   // без мови, як і reviews
 
 `src/components/details/OrganizationPopover.tsx`:
 - Кнопка «i» — `<button popoverTarget={ panelId } aria-label={ m.a11y_about({ name }) }>`. `popover="auto"` дає Esc, клік поза панеллю, «один відкритий» і `aria-expanded` на кнопці без нашого коду. Кнопка рендериться після `useHydrated()`: без JS даних однаково не завантажити (spec).
-- **Позиція:** на подію `toggle` (`newState === 'open'`) — `autoUpdate(button, panel, () => computePosition(button, panel, { placement: 'bottom', strategy: 'fixed', middleware: [ offset(8 + 6), flip(), shift({ padding: 20 }), arrow({ element: arrowEl }) ] }))`. На `closed` — cleanup. Панель у top layer, тож `overflow` карток її не обрізає. Ширина: desktop 320, на mobile — ширина картки (`size` middleware з шириною reference-картки, а не кнопки). Anchor positioning у Firefox немає — рішення master plan.
+- **Позиція:** на подію `toggle` (`newState === 'open'`) — `autoUpdate(button, panel, () => computePosition(button, panel, { placement: 'bottom', strategy: 'fixed', middleware: [ offset(8 + 6), flip(), shift({ padding: 20 }), arrow({ element: arrowEl }) ] }))`. На `closed` — cleanup. Панель у top layer, тож `overflow` карток її не обрізає. Ширина: desktop 320, на mobile — ширина картки: перед кожним `computePosition` панелі ставиться ширина картки (`cardRef`), а не кнопки; `size` middleware не потрібен, бо reference для нього — кнопка. Anchor positioning у Firefox немає — рішення master plan.
 - **Дані:** `useQuery({ ...organizationQueryOptions({ kind, id, locale }), enabled: opened })`. `opened` стає `true` на першому `toggle` і більше не скидається, тож повторне відкриття бере кеш. Стани: `isPending` → «Loading…», `isError` → повідомлення + «Try again» (`refetch`), усі поля `null` → «No data». Порядок полів — WebSite, Headquarters, Parent company, опис (журнал 3.12).
 - «i» відкритого попапа — білий: `[aria-expanded=true]` у класах.
 
@@ -181,6 +182,7 @@ reviewsInfiniteQueryOptions({ media, id })   // без мови, як і reviews
 ### D10. Crew, Cast, Creators
 
 - **Порядок відділів:** `orderDepartments(crew)` — спершу Directing, Writing, Production (якщо є), далі як прийшло з даних (за кількістю людей). Назва відділу — `departmentLabel`. Посади — `jobs.join(', ')`, англійською (Non-Goal `i18n-routing`).
+- **Згортання Crew** (одне на секцію, у `Crew`): колонки сітки явні — 1 / md 2 / lg 3 / xl 4 (≈ те, що давав `minmax(260px, 1fr)` на ширині контенту; так CSS знає, де кінчається перший ряд). Згорнуто — утиліта `crew-folded` (app.css): ховає відділи з другого ряду (`> :nth-child(n + 2)`, на брейкпоінтах відкриває 2-й / 3-й / 4-й) і людей з четвертого (`li:nth-child(n + 4)`). Одна «Show more» / «Show less» під сіткою — `Button variant="line"` по центру, як `LoadMore` (`expanded`, `controls` — нові пропси `Button`), після гідратації; на брейкпоінтах, де ховати нічого, обгортка `md:hidden` / `lg:hidden` / `xl:hidden`. Без JS — `<noscript>`-стиль `[data-collapsible]>div`, `[data-collapsible] li` (Відхилення 13).
 - **Лічильники табів:** Cast — `cast.length` (люди вже злиті). Crew — кількість різних `id` у всіх відділах: людина в Directing і Writing — одна.
 - **`PersonRow`** (`src/components/ui/PersonRow.tsx`): `<Link to="/people/$id">`, аватар 44 р12 (`TmdbImage kind="profile"` з `sizes="44px"` або `Initials`), ім'я 14/700, `subtitle` 12/500. Hover — `opacity-70` (журнал `.prow`). Його беруть Crew, Creators, у зміні 9 — модалка епізоду.
 - **Cast** — `CardRow variant="cast"` + `PersonTile` (`subtitle` = `character`), `sizes` — новий `CAST_ROW_SIZES` (`(min-width: 1320px) 146px, (min-width: 768px) 12vw, 128px`).
@@ -204,12 +206,12 @@ src/components/details/
   detailsQueries.ts      — фабрика опцій (D1)
   sections.ts(+test)     — які секції є, їхні id, підписи й лічильники (D5)
   DetailsHero.tsx, HeroPoster.tsx, ScoreRing.tsx, StatTile.tsx, SocialLinks.tsx
-  Overview.tsx, Facts.tsx(+facts.ts: рядки фактів movie / tv)
+  Overview.tsx, Facts.tsx(+detailsFacts.ts: рядки фактів movie / tv)
   Seasons.tsx, SeasonCard.tsx, orderSeasons.ts(+test)
   Cast.tsx, Crew.tsx, orderDepartments.ts(+test)
   Videos.tsx, VideoDialog.tsx
   Recommendations.tsx    — 👤 (D3)
-  Reviews.tsx, ReviewCard.tsx, reviews.ts(+test: visibleReviews — відгуки з текстом)
+  Reviews.tsx, ReviewCard.tsx, visibleReviews.ts(+test: відгуки з текстом), LoadMore.tsx (низ Recommendations і Reviews)
   Organizations.tsx, OrganizationCard.tsx, OrganizationPopover.tsx
   HeroCreators.tsx       — Creators у hero (D9)
   TrendingToday.tsx
@@ -225,7 +227,7 @@ src/lib/routeParams.ts(+test), src/lib/imageSizes.ts (+HERO_POSTER, CAST_ROW, VI
 
 Наявні: `field_*` (усі факти, Air date, Episodes, Rating, Created, Updated, Headquarters, Parent company, WebSite), `section_cast/crew/videos/recommendations/reviews/seasons/trending_today`, `count_votes/seasons/episodes`, `page_movie_description`, `page_tv_show_description`, `action_load_more`, `action_read_more/less`, `action_try_again`, `status_loading`, `status_no_data`, `media_movie`, `media_tv`.
 
-Нові (en + uk): `section_overview`, `section_networks`, `section_production_companies`, `action_watch_trailer`, `action_similar_movies`, `action_similar_tv`, `action_all_trending_movies_today`, `action_all_trending_tv_today`, `action_watch_on_youtube`, `label_user_score`, `label_created_by` («Created by» / «Творці»), `label_runtime`, `label_seasons_count`, `label_episodes_count` (плюрали — лише слово), `a11y_sections`, `a11y_about` (`About {name}`), `a11y_previous_video`, `a11y_next_video`, `a11y_close`, `a11y_play_video` (`Play {name}`), `label_video_source` («YouTube»), `status_load_more_error`. Перевірка — `src/lib/messages.test.ts`.
+Нові (en + uk): `section_overview`, `section_networks`, `section_production_companies`, `action_watch_trailer`, `action_similar_movies`, `action_similar_tv`, `action_all_trending_movies_today`, `action_all_trending_tv_today`, `action_watch_on_youtube`, `label_user_score`, `label_created_by` («Created by» / «Творці»), `label_runtime`, `label_seasons_count`, `label_episodes_count` (плюрали — лише слово), `a11y_sections`, `a11y_about` (`About {name}`), `a11y_previous_video`, `a11y_next_video`, `a11y_close`, `a11y_play_video` (`Play {name}`), `label_video_source` («YouTube»), `status_load_more_error`, `status_load_error` (помилка попапа організації: «Couldn’t load data…» — `status_load_more_error` говорить про «load more»), `media_tv_show` («TV show» — бейдж hero; `media_tv` «TV» лишається на картках). Перевірка — `src/lib/messages.test.ts`.
 
 Підписи полів з двокрапкою (`field_release_date: "Release date:"`) у фактах-`dt` (дошка: без двокрапки, капсом) — нові ключі `fact_*` без двокрапки. Старі `field_*` з двокрапкою лишаються для рядків картки сезону («Air date: …»), де двокрапка є на дошці.
 
@@ -254,6 +256,12 @@ src/lib/routeParams.ts(+test), src/lib/imageSizes.ts (+HERO_POSTER, CAST_ROW, VI
 8. **Specials — останнім** серед сезонів. Дошка показує лише нумеровані сезони, а TMDB віддає Specials першим.
 9. **Лого організації 50×50** (журнал «Картки компаній: лого 50×50 р12»), а не 56 з базового `.logo-tile`: пізніше правило дошки перекриває базове. «i» — 24 (журнал), а не 28.
 10. **Кнопка «i» з'являється після гідратації**, ряди — з тим самим правилом, що стрілки (page-home D6). Без JS дані організації не завантажити.
+11. **Дати відгуків — повним форматом** («Created: July 5, 2018», `formatDateTime` за Києвом), а не «Jul 18, 2026» з дошки: так само, як інші дати сторінки (факти, сезони), і сервер з браузером дають той самий рядок.
+12. **Підпис рядка картки сезону не ламається** («Air date:» цілим), вузька картка переносить значення на наступний рядок. На дошці дати короткі («Mar 30, 2025») і вміщуються в рядок.
+13. **Crew згортається до трьох рядів людей** — перший ряд відділів, по три в кожному, — з однією «Show more» / «Show less» по центру під секцією (рішення користувача 2026-12-16): на дошках відділи короткі, а в справжніх даних — десятки відділів і людей, секція розтягувалася на кілька екранів. Колонки сітки тепер явні (1 / 2 / 3 / 4), бо CSS мусить знати, де кінчається перший ряд. Решта — у HTML, ховає `crew-folded`; без JS `<noscript>`-стиль кореня показує всіх (`[data-collapsible]`), як у `ExpandableText` (D8).
+14. **Соцмережі hero — кнопки як іконки хедера** (`iconButtonClasses`: рамка `white/10`, фон `white/8`, hover `white/16`; рішення користувача 2026-12-16), а не `.soc` дошок без фону з лого `.72`.
+
+Звірка 10.1 (2026-12-16) виправила, а не записала сюди: блок бейджів і назви hero від md стояв праворуч (`self-end` з сітки mobile діяв у flex-стовпчику); картки сезонів мали ширину вмісту, а не колонки; на mobile User score серіалу тепер на весь ряд над парою плиток, як на `MobileTV` (у фільму — поруч з runtime, як на `MobileDetail`).
 
 ## Risks / Trade-offs
 

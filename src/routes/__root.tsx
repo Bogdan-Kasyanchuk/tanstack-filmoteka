@@ -88,6 +88,13 @@ function publicPath(match: Match | undefined) {
     return localizeHref(`${ match.pathname }${ defaultStringifySearch(match.search) }`, { locale: getLocale() });
 }
 
+// Без JS обрізаний текст (`ExpandableText`, ui-kit «Expandable text») і
+// згорнута секція Crew показано повністю: кнопок «Read
+// more» і «Show more» без JS немає, тож обрізання сховало б їх назавжди
+// (page-movie-tv-details, D8). Стиль поза шарами — він перемагає `line-clamp-*`
+// і `hidden` з `@layer utilities` незалежно від порядку в документі.
+const NO_SCRIPT_CSS = '[data-expandable]{-webkit-line-clamp:unset;line-clamp:none;display:block}[data-collapsible]>div{display:block}[data-collapsible] li{display:list-item}';
+
 type Props = {
     children: ReactNode
 };
@@ -105,6 +112,9 @@ function RootDocument(props: Props) {
         <html lang={ getLocale() }>
             <head>
                 <HeadContent />
+                <noscript>
+                    <style>{ NO_SCRIPT_CSS }</style>
+                </noscript>
             </head>
 
             <body className="flex min-h-dvh flex-col">

@@ -13,6 +13,12 @@ import HeroInfo from './HeroInfo';
 import PosterRing from './PosterRing';
 import { useHeroCarousel } from './useHeroCarousel';
 
+// Коли кільце «на екрані» для автопрокрутки: 95 % його сцени нижче хедера
+// (`h-15`, липкий). Сцена мусить лежати всередині hero: частину, що виступає
+// за край, обрізає `overflow-hidden` секції, і частка вгорі сторінки була б
+// менша за поріг. Автопрокрутка стає після ~20px прокрутки.
+const RING_IN_VIEW = { threshold: 0.95, rootMargin: '-60px 0px 0px 0px' };
+
 type Props = {
     // Популярні фільми першої сторінки (`homeHeroQueryOptions`).
     items: HeroItem[]
@@ -26,7 +32,8 @@ type Props = {
 //
 // Автопрокрутка дозволена (D4), коли:
 // - користувач не просить менше руху;
-// - hero хоч трохи на екрані;
+// - кільце (майже) цілком на екрані під липким хедером: на mobile висота
+//   hero — за текстом, і крок під час прокрутки зсував би все, що нижче;
 // - вкладка видима;
 // - фокус з клавіатури не всередині hero — інакше «More details» змінив би
 //   ціль під фокусом. Клавіатура від миші відрізняється через `:focus-visible`:
@@ -36,15 +43,15 @@ type Props = {
 // промінь і пил (`--clip` — форма променя, desktop і mobile різні), градієнти,
 // що гасять кільце під текстом, текст і керування.
 export default function HomeHero(props: Props) {
-    const sectionRef = useRef<HTMLElement>(null);
+    const ringRef = useRef<HTMLDivElement>(null);
     const reducedMotion = useReducedMotion();
-    const inView = useInView(sectionRef);
+    const ringInView = useInView(ringRef, RING_IN_VIEW);
     const documentVisible = useDocumentVisible();
     const [ keyboardFocus, setKeyboardFocus ] = useState(false);
 
     const carousel = useHeroCarousel({
         total: props.items.length,
-        canAutoplay: !reducedMotion && inView && documentVisible && !keyboardFocus
+        canAutoplay: !reducedMotion && ringInView && documentVisible && !keyboardFocus
     });
 
     const onFocus = (event: FocusEvent<HTMLElement>) => {
@@ -66,13 +73,12 @@ export default function HomeHero(props: Props) {
 
     return (
         <section
-            ref={ sectionRef }
             aria-label={ m.section_popular_movies() }
             data-testid="home-hero"
             className={
                 cn([
                     'relative isolate overflow-hidden bg-radial-[100%_60%_at_50%_30%] from-glow to-bg to-75% [--clip:polygon(108%_-2%,18%_16%,72%_44%)]',
-                    'md:h-121.5 md:bg-radial-[80%_80%_at_72%_50%] md:to-72% md:[--clip:polygon(102%_-6%,56%_12%,70%_84%)]'
+                    'md:h-110 md:bg-radial-[80%_80%_at_72%_50%] md:to-72% md:[--clip:polygon(102%_-6%,56%_12%,70%_84%)]'
                 ])
             }
             onFocus={ onFocus }
@@ -91,10 +97,11 @@ export default function HomeHero(props: Props) {
                     }
                 >
                     <div
+                        ref={ ringRef }
                         className={
                             cn([
                                 'absolute inset-x-0 top-4 h-41',
-                                'md:-top-1 md:right-5 md:left-auto md:h-113 md:w-191.5'
+                                'md:top-0 md:right-5 md:left-auto md:h-86 md:w-191.5'
                             ])
                         }
                     >

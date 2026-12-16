@@ -8,6 +8,10 @@ export type IconProps = {
 type Props = IconProps & {
     // Розмір за замовчуванням — той, у якому іконка стоїть на дошках.
     defaultSize: number,
+    // Логотипи соцмереж приходять у своїх координатах (не 24 × 24) і не
+    // квадратні: рамка лишається квадратом `size`, а лого вписується по центру
+    // (`preserveAspectRatio` за замовчуванням — `xMidYMid meet`).
+    viewBox?: string,
     strokeWidth?: number,
     filled?: boolean,
     children: ReactNode
@@ -23,7 +27,7 @@ export default function Svg(props: Props) {
         <svg
             width={ size }
             height={ size }
-            viewBox="0 0 24 24"
+            viewBox={ props.viewBox ?? '0 0 24 24' }
             fill={ props.filled ? 'currentColor' : 'none' }
             stroke={ props.filled ? 'none' : 'currentColor' }
             strokeWidth={ props.strokeWidth }

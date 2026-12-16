@@ -18,6 +18,15 @@ test.describe('server-rendered document (JS disabled)', () => {
     });
 });
 
+// Без JS обрізаний текст розгортається (page-movie-tv-details, D8): стиль у
+// `<noscript>` в `<head>` кожного документа. Поведінку перевіряє details.spec.ts.
+test('noscript style unclamps expandable text', async ({ request }) => {
+    const html = await (await request.get('/')).text();
+    const head = html.slice(0, html.indexOf('</head>'));
+
+    expect(head).toMatch(/<noscript><style>\[data-expandable\]\{[^<]*line-clamp:none[^<]*\}<\/style><\/noscript>/);
+});
+
 test.describe('title template', () => {
     test('page without its own title', async ({ page }) => {
         await page.goto('/');
