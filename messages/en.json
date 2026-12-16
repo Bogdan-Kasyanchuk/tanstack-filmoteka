@@ -1,7 +1,9 @@
 {
     "$schema": "https://inlang.com/schema/inlang-message-format",
+    "a11y_about": "About {name}",
     "a11y_breadcrumb": "Breadcrumb",
     "a11y_clear_search": "Clear search",
+    "a11y_close": "Close",
     "a11y_error": "Error",
     "a11y_language_switcher": "Language switcher",
     "a11y_main_navigation": "Main",
@@ -10,19 +12,25 @@
     "a11y_next": "Next",
     "a11y_next_movie": "Next movie",
     "a11y_next_page": "Next page",
+    "a11y_next_video": "Next video",
     "a11y_overview": "Overview",
     "a11y_pagination": "Pagination",
     "a11y_pause_autoplay": "Pause autoplay",
     "a11y_period": "Period",
+    "a11y_play_video": "Play {name}",
     "a11y_popular_movies_carousel": "Popular movies carousel",
     "a11y_previous": "Previous",
     "a11y_previous_movie": "Previous movie",
     "a11y_previous_page": "Previous page",
+    "a11y_previous_video": "Previous video",
     "a11y_rating": "Rating",
     "a11y_scroll_to_top": "Scroll to top",
     "a11y_search_open": "Search movies, TV shows and people",
+    "a11y_sections": "Sections",
     "a11y_tv_lists": "TV show lists",
     "action_all_popular": "All popular",
+    "action_all_trending_movies_today": "All trending movies today",
+    "action_all_trending_tv_today": "All trending TV shows today",
     "action_back_home": "Back to home page",
     "action_load_more": "Load more",
     "action_more_details": "More details",
@@ -31,7 +39,13 @@
     "action_show_all_trending_people": "Show all trending people",
     "action_show_all_trending_this_week": "Show all trending this week",
     "action_show_all_trending_today": "Show all trending today",
+    "action_show_less": "Show less",
+    "action_show_more": "Show more",
+    "action_similar_movies": "Similar movies",
+    "action_similar_tv": "Similar TV shows",
     "action_try_again": "Try again",
+    "action_watch_on_youtube": "Watch on YouTube",
+    "action_watch_trailer": "Watch trailer",
     "count_episodes": [
         {
             "declarations": [
@@ -96,6 +110,16 @@
     "episode_type_finale": "Finale",
     "episode_type_mid_season": "Mid-season",
     "episode_type_standard": "Standard",
+    "fact_budget": "Budget",
+    "fact_countries": "Countries",
+    "fact_first_air_date": "First air date",
+    "fact_last_air_date": "Last air date",
+    "fact_original_language": "Original language",
+    "fact_release": "Release",
+    "fact_revenue": "Revenue",
+    "fact_spoken_languages": "Spoken languages",
+    "fact_type": "Type",
+    "fact_website": "WebSite",
     "field_air_date": "Air date:",
     "field_also_known_as": "Also known as:",
     "field_biography": "Biography:",
@@ -141,19 +165,54 @@
     "filter_upcoming": "Upcoming",
     "label_as_character": "as {character}",
     "label_as_job": "as {job}",
+    "label_created_by": "Created by",
+    "label_episodes_count": [
+        {
+            "declarations": [
+                "input count",
+                "local countPlural = count: plural"
+            ],
+            "selectors": [
+                "countPlural"
+            ],
+            "match": {
+                "countPlural=one": "episode",
+                "countPlural=other": "episodes"
+            }
+        }
+    ],
     "label_error": "ERROR",
     "label_minutes": "min",
     "label_no": "No",
     "label_page": "page {page}",
     "label_popular_rank": "#{rank} Popular movie",
     "label_popularity": "popularity",
+    "label_runtime": "runtime",
     "label_season_number": "Season: {season}",
+    "label_seasons_count": [
+        {
+            "declarations": [
+                "input count",
+                "local countPlural = count: plural"
+            ],
+            "selectors": [
+                "countPlural"
+            ],
+            "match": {
+                "countPlural=one": "season",
+                "countPlural=other": "seasons"
+            }
+        }
+    ],
     "label_tmdb_attribution": "Data from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.",
+    "label_user_score": "User score",
+    "label_video_source": "YouTube",
     "label_yes": "Yes",
     "language_name": "English",
     "media_movie": "Movie",
     "media_person": "Person",
     "media_tv": "TV",
+    "media_tv_show": "TV show",
     "nav_home": "Home",
     "nav_movies": "Movies",
     "nav_people": "People",
@@ -192,12 +251,15 @@
     "section_career": "Acting and producing career",
     "section_cast": "Cast",
     "section_crew": "Crew",
+    "section_networks": "Networks",
     "section_now_playing_movies": "Movies that are currently in theatres",
     "section_on_the_air_tv": "TV Shows that air in the next 7 days",
+    "section_overview": "Overview",
     "section_photo_gallery": "Photo gallery",
     "section_popular_movies": "Popular movies",
     "section_popular_tv": "Popular TV Shows",
     "section_producing": "Producing",
+    "section_production_companies": "Production companies",
     "section_recommendations": "Recommendations",
     "section_reviews": "Reviews",
     "section_seasons": "Seasons",
@@ -217,6 +279,8 @@
     "show_type_scripted": "Scripted",
     "show_type_talk_show": "Talk Show",
     "show_type_video": "Video",
+    "status_load_error": "Couldn’t load data. Check your connection and try again.",
+    "status_load_more_error": "Couldn’t load more. Check your connection and try again.",
     "status_loading": "Loading…",
     "status_loading_more": "Loading...",
     "status_no_data": "Data not found",

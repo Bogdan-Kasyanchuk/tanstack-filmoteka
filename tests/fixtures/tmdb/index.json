@@ -97,6 +97,14 @@
     "params": {}
   },
   {
+    "file": "tv-1396-reviews.en.json",
+    "path": "tv/1396/reviews",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
     "file": "tv-1396-s1e1.en.json",
     "path": "tv/1396/season/1/episode/1",
     "params": {
@@ -285,6 +293,38 @@
   {
     "file": "trending-person-day.uk.json",
     "path": "trending/person/day",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-movie-day.en.json",
+    "path": "trending/movie/day",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-movie-day.uk.json",
+    "path": "trending/movie/day",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-tv-day.en.json",
+    "path": "trending/tv/day",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "trending-tv-day.uk.json",
+    "path": "trending/tv/day",
     "params": {
       "language": "uk-UA",
       "page": "1"

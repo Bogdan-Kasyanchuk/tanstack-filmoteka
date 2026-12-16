@@ -15,12 +15,12 @@ type Item = { key: string, title: string };
 
 const items: Item[] = Array.from({ length: 8 }, (_, index) => ({ key: `movie-${ index }`, title: `Movie ${ index }` }));
 
-function Row(props: { items?: Item[] }) {
+function Row(props: { items?: Item[], variant?: 'media' | 'people' | 'cast' | 'videos' }) {
     return (
         <CardRow
             title="Trending today"
             items={ props.items ?? items }
-            variant="media"
+            variant={ props.variant ?? 'media' }
             render={ item => <a href={ `/movies/${ item.key }` }>{ item.title }</a> }
         />
     );
@@ -159,5 +159,29 @@ describe('CardRow', () => {
         expect(html).toContain('Movie 7');
         expect(html).not.toContain('aria-label="Next"');
         expect(html).not.toContain('aria-label="Previous"');
+    });
+
+    // Скільки записів видно від md і ширина на mobile (spec ui-kit «Card row»,
+    // таблиця варіантів; page-movie-tv-details, D13).
+    test.each([
+        [ 'media', 'md:gap-6', [ 'basis-32', 'md:card-row-5' ] ],
+        [ 'people', 'md:gap-4', [ 'basis-32', 'md:card-row-6' ] ],
+        [ 'cast', 'md:gap-4', [ 'basis-32', 'md:card-row-8' ] ],
+        [ 'videos', 'md:gap-6', [ 'basis-67.5', 'md:card-row-4' ] ]
+    ] as const)('variant %s: list %s, items %j', (variant, gap, widths) => {
+        stubIntersectionObserver();
+        render(<Row variant={ variant } />);
+
+        const { list, cards } = rowParts();
+
+        expect(list).toHaveClass(gap);
+        expect(cards[ 0 ]).toHaveClass(...widths);
+    });
+
+    test('the videos item drops the 128 px mobile width', () => {
+        stubIntersectionObserver();
+        render(<Row variant="videos" />);
+
+        expect(rowParts().cards[ 0 ]).not.toHaveClass('basis-32');
     });
 });

@@ -6,7 +6,8 @@ import { seo } from '@/lib/seo';
 // посилання — для префікса мови в `<Link>` і `og:url` після клієнтської
 // навігації (i18n.spec.ts), стани завантаження й помилки та клієнтський
 // «не знайдено» (states.spec.ts), невалідний search списку при клієнтському
-// переході (lists.spec.ts).
+// переході (lists.spec.ts), невалідний id і неіснуючий серіал при клієнтському
+// переході (details.spec.ts).
 export const Route = createFileRoute('/e2e-titled')({
     head: () => ({ meta: seo({ title: 'Movies' }) }),
     component: RouteComponent
@@ -24,6 +25,19 @@ function RouteComponent() {
                 search={ { type: 550 } as never }
             >
                 Invalid movie list
+            </Link>
+            { /* `as never`: id не числом навмисно — `params.parse` має дати 404. */ }
+            <Link
+                to="/movies/$id"
+                params={ { id: 'abc' } as never }
+            >
+                Invalid movie id
+            </Link>
+            <Link
+                to="/tv-shows/$id"
+                params={ { id: 999999999 } }
+            >
+                Missing TV show
             </Link>
         </div>
     );

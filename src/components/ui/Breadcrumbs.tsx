@@ -5,7 +5,9 @@ import { m } from '@/paraglide/messages';
 
 export type Crumb = {
     label: string,
-    to?: LinkComponentProps[ 'to' ]
+    to?: LinkComponentProps[ 'to' ],
+    // параметри шляху `to` — крихта на сторінку тайтлу (`/movies/$id`)
+    params?: LinkComponentProps[ 'params' ]
 };
 
 type Props = {
@@ -41,6 +43,7 @@ export default function Breadcrumbs(props: Props) {
                             { level.to && !current ? (
                                 <Link
                                     to={ level.to }
+                                    params={ level.params }
                                     className="rounded-8 transition hover:text-white"
                                 >
                                     { level.label }

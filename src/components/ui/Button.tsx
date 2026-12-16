@@ -12,6 +12,9 @@ type Props = {
     icon?: ReactNode,
     loading?: boolean,
     disabled?: boolean,
+    // Кнопка-перемикач розгортання: `aria-expanded` і id того, що вона розгортає.
+    expanded?: boolean,
+    controls?: string,
     type?: 'button' | 'submit',
     onClick?: () => void,
     className?: string,
@@ -31,6 +34,8 @@ export default function Button(props: Props) {
             type={ props.type ?? 'button' }
             disabled={ props.disabled || props.loading }
             aria-busy={ props.loading || undefined }
+            aria-expanded={ props.expanded }
+            aria-controls={ props.controls }
             className={ buttonClasses({ variant: props.variant, block: props.block, className: props.className }) }
             onClick={ props.onClick }
         >

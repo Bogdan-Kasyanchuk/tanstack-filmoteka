@@ -35,6 +35,10 @@ type Props = {
 //   (до трьох рядків) і кнопки; опис бере, що лишилось, — ланцюжок `min-h-0`
 //   до його обгортки, а `fit-lines` обрізає його по цілих рядках — чистий
 //   CSS, працює й без JS. «…» в кінці дописує `useFitLines` після гідратації.
+// - На mobile опис — не більше п'яти рядків (`fit-lines-max-5`, рішення
+//   користувача 2026-12-16): висота hero там — за вмістом, обгортка не
+//   стискається, `100%` у `fit-lines` не визначене, і лишається сама межа.
+//   Від `md` межі немає (`md:fit-lines-max-none`) — рядків, скільки влазить.
 export default function HeroInfo(props: Props) {
     const overview = useRef<HTMLParagraphElement>(null);
     const locale = getLocale();
@@ -144,7 +148,7 @@ export default function HeroInfo(props: Props) {
                     <h1
                         className={
                             cn([
-                                'font-display text-56 leading-[0.9] font-extrabold wrap-break-word uppercase',
+                                'font-display text-48 leading-[0.9] font-extrabold wrap-break-word uppercase',
                                 'md:line-clamp-3 md:max-w-190 md:shrink-0 md:hero-title'
                             ])
                         }
@@ -157,8 +161,8 @@ export default function HeroInfo(props: Props) {
                                 ref={ overview }
                                 className={
                                     cn([
-                                        'text-14 leading-[1.6] text-text/80',
-                                        'md:max-w-130 md:text-16 md:fit-lines'
+                                        'text-14 leading-[1.6] text-text/80 fit-lines fit-lines-max-5',
+                                        'md:max-w-130 md:text-16 md:fit-lines-max-none'
                                     ])
                                 }
                             >
@@ -178,7 +182,7 @@ export default function HeroInfo(props: Props) {
             >
                 <ButtonLink
                     to="/movies/$id"
-                    params={ { id: String(props.item.id) } }
+                    params={ { id: props.item.id } }
                     className={
                         cn([
                             'flex-1',

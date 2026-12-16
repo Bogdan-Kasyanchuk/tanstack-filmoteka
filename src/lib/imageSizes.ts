@@ -22,3 +22,19 @@ export const CARD_ROW_SIZES = `(min-width: ${ breakpoints.xl }px) 237px, (min-wi
 // Постер CSS-кільця hero (PosterRing, page-home D3): 150 × 225 на desktop,
 // 100 × 150 на mobile.
 export const RING_POSTER_SIZES = `(min-width: ${ breakpoints.md }px) 150px, 100px`;
+
+// Постер hero деталей (page-movie-tv-details, D9): 350 × 525 від md, 136 × 204
+// на mobile. Той самий рядок іде в preload з `head()` — інакше браузер
+// завантажив би інший варіант, ніж потім показав.
+export const HERO_POSTER_SIZES = `(min-width: ${ breakpoints.md }px) 350px, 136px`;
+
+// Плитка Cast (CardRow `cast`, D10): на xl — 8 у ряду, (1280 − 7 × 16) / 8 =
+// 146px; між md і xl — восьма частина вікна; на mobile — 128.
+export const CAST_ROW_SIZES = `(min-width: ${ breakpoints.xl }px) 146px, (min-width: ${ breakpoints.md }px) 12vw, 128px`;
+
+// Кадр прев'ю відео (CardRow `videos`, D6): на xl — 4 у ряду, (1280 − 3 × 24) / 4
+// = 302px; між md і xl — чверть вікна; на mobile — 270 (`basis-67.5`).
+export const VIDEO_ROW_SIZES = `(min-width: ${ breakpoints.xl }px) 302px, (min-width: ${ breakpoints.md }px) 24vw, 270px`;
+
+// Постер картки сезону (D11): 95 від md, 80 на mobile.
+export const SEASON_POSTER_SIZES = `(min-width: ${ breakpoints.md }px) 95px, 80px`;

@@ -24,7 +24,8 @@ export default function NotFoundPage() {
                     className={
                         cn([
                             'font-display text-104 leading-[0.9] font-extrabold',
-                            'md:text-168'
+                            'md:text-120',
+                            'lg:text-168'
                         ])
                     }
                 >

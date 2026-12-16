@@ -35,12 +35,13 @@ export class FakeIntersectionObserver {
         return [];
     }
 
-    // Подія «target став видимим / зник», як від браузера.
-    report(target: Element, isIntersecting: boolean) {
+    // Подія «target став видимим / зник», як від браузера. `ratio` — частка
+    // елемента на екрані, для спостерігачів з `threshold` більше нуля.
+    report(target: Element, isIntersecting: boolean, ratio = isIntersecting ? 1 : 0) {
         const entry = {
             target,
             isIntersecting,
-            intersectionRatio: isIntersecting ? 1 : 0
+            intersectionRatio: ratio
         } as IntersectionObserverEntry;
 
         this.callback([ entry ], this as unknown as IntersectionObserver);

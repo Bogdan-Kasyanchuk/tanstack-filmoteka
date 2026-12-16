@@ -20,6 +20,9 @@ type Props = {
     priority?: boolean,
     // Декор, що може почекати на вміст сторінки (постери кільця hero).
     lowPriority?: boolean,
+    // Одразу, хоч і не першочергово: бекдроп hero деталей — нагорі сторінки,
+    // тож `lazy` лише відклав би його (page-movie-tv-details, D9).
+    eager?: boolean,
     className?: string
 };
 
@@ -42,7 +45,7 @@ export default function TmdbImage(props: Props) {
             alt={ props.alt }
             width={ width }
             height={ height }
-            loading={ props.priority ? 'eager' : 'lazy' }
+            loading={ props.priority || props.eager ? 'eager' : 'lazy' }
             fetchPriority={ fetchPriority }
             decoding="async"
             className={ props.className }

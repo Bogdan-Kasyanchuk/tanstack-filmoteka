@@ -38,6 +38,13 @@ describe('lookup', () => {
         expect(lookup('tv/1396/season/1/translations', params({})).status).toBe(200);
     });
 
+    test('details pages find trending of their type and TV reviews', () => {
+        expect(lookup('trending/movie/day', params({ language: 'en-US', page: '1' })).status).toBe(200);
+        expect(lookup('trending/tv/day', params({ language: 'uk-UA', page: '1' })).status).toBe(200);
+        expect(lookup('tv/1396/reviews', params({ language: 'en-US', page: '1' })))
+            .toMatchObject({ status: 200, body: { id: 1396, total_results: 8 } });
+    });
+
     test('an unknown path is the TMDB 404', () => {
         expect(lookup('movie/99999999', params({ language: 'en-US' })))
             .toEqual({ status: 404, body: TMDB_NOT_FOUND });

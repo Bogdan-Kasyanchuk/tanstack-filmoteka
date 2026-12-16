@@ -38,6 +38,7 @@
     --text-24: 1.5rem;
     --text-32: 2rem;
     --text-36: 2.25rem;
+    --text-42: 2.625rem;
     --text-44: 2.75rem;
     --text-48: 3rem;
     --text-56: 3.5rem;
@@ -70,6 +71,18 @@
        світіння лампи. */
     --shadow-ring-poster: 0 0 0 1px rgb(255 255 255 / 0.08);
     --shadow-ring-poster-lit: 0 0 0 2px var(--color-lamp), 0 0 64px -8px rgb(245 179 1 / 0.55), 0 30px 60px -20px rgb(0 0 0 / 0.9);
+    /* Постер hero деталей (page-movie-tv-details, D9): глибока тінь, тонка
+       рамка і тепле світло лампи згори праворуч. */
+    --shadow-hero-poster: 0 40px 60px -20px rgb(0 0 0 / 0.9), 0 0 0 1px rgb(255 255 255 / 0.1), 24px -16px 80px -24px rgb(245 179 1 / 0.35);
+    /* Модалка (D6): desktop — вікно, mobile — панель знизу. */
+    --shadow-modal: 0 24px 64px rgb(0 0 0 / 0.6), inset 0 0 0 1px rgb(255 255 255 / 0.08);
+    --shadow-sheet: 0 -12px 40px rgb(0 0 0 / 0.6), inset 0 1px 0 rgb(255 255 255 / 0.08);
+    /* Попап організації (D7): тінь і рамка .12 всередину. */
+    --shadow-popover: 0 24px 48px -12px rgb(0 0 0 / 0.8), inset 0 0 0 1px rgb(255 255 255 / 0.12);
+
+    /* Перспектива постера hero деталей (D9): 1000px з дошки — між
+       стандартними `midrange` (800) і `distant` (1200). */
+    --perspective-hero: 1000px;
 
     /* Тривалість переходів (`transition`, `transition-*`, `poster-lit`) —
        0.25 s на весь сайт (рішення користувача 2026-12-15; типово в Tailwind —
@@ -89,6 +102,8 @@
        дрейфує. Обидва гасить правило reduced motion. */
     --animate-sway: sway 6s ease-in-out infinite alternate;
     --animate-dust: dust 14s linear infinite alternate;
+    /* Постер hero деталей повертається в просторі (page-movie-tv-details, D9). */
+    --animate-tilt: tilt 7s ease-in-out infinite alternate;
 
     @keyframes shimmer {
         from {
@@ -157,6 +172,16 @@
         }
     }
 
+    @keyframes tilt {
+        from {
+            transform: rotateY(-16deg) rotateX(6deg);
+        }
+
+        to {
+            transform: rotateY(12deg) rotateX(-3deg);
+        }
+    }
+
     /* Постери біля бобіни завантаження вилітають з глибини. */
     @keyframes fly {
         0% {
@@ -197,6 +222,78 @@
 
 @utility card-row-6 {
     flex: 0 0 calc((100% - 5 * 16px) / 6);
+}
+
+/* Ряди сторінки деталей (page-movie-tv-details, D13): 4 прев'ю відео (gap 24)
+   і 8 плиток Cast (gap 16). */
+@utility card-row-4 {
+    flex: 0 0 calc((100% - 3 * 24px) / 4);
+}
+
+@utility card-row-8 {
+    flex: 0 0 calc((100% - 7 * 16px) / 8);
+}
+
+/*
+ * Згорнутий Crew (page-movie-tv-details, Відхилення 13): видно три ряди людей
+ * — перший ряд відділів сітки, у кожному по три. Колонок у сітці Crew 1 / md 2
+ * / lg 3 / xl 4 (`Crew.tsx`), тож тут ті самі числа: з якого відділу
+ * починається другий ряд. Сховане — `display: none`, тож Tab його минає.
+ */
+@utility crew-folded {
+    & > :nth-child(n + 2),
+    & li:nth-child(n + 4) {
+        display: none;
+    }
+
+    @variant md {
+        & > :nth-child(2) {
+            display: block;
+        }
+    }
+
+    @variant lg {
+        & > :nth-child(3) {
+            display: block;
+        }
+    }
+
+    @variant xl {
+        & > :nth-child(4) {
+            display: block;
+        }
+    }
+}
+
+/*
+ * Затемнення бекдропа hero деталей (page-movie-tv-details, D9; дошки Detail /
+ * MobileDetail). Mobile — низ у фон над рядом постера. Від `md` — три шари
+ * дошки (згори донизу): низ у фон до 45 %, теплий відсвіт лампи на 18 / 30 %,
+ * градієнт зліва .92 → .85 → .55 під текстом.
+ */
+@utility hero-shade {
+    background: linear-gradient(0deg, var(--color-bg) 0%, rgb(11 11 15 / 0.85) 40%);
+
+    @variant md {
+        background:
+            linear-gradient(0deg, var(--color-bg) 0%, rgb(11 11 15 / 0) 45%),
+            radial-gradient(40% 60% at 18% 30%, rgb(245 179 1 / 0.12), rgb(245 179 1 / 0)),
+            linear-gradient(90deg, rgb(11 11 15 / 0.92) 0%, rgb(11 11 15 / 0.85) 45%, rgb(11 11 15 / 0.55) 100%);
+    }
+}
+
+/*
+ * Теплий відблиск на постері hero (дошка Projector, «Hero Movie/TV: теплий
+ * відблиск»): шар поверх картинки, на 1px ближче за неї в 3D, щоб не
+ * мерехтів з нею в одній площині під нахилом.
+ */
+@utility poster-glint {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    transform: translateZ(1px);
+    background: linear-gradient(115deg, rgb(255 226 160 / 0) 30%, rgb(255 226 160 / 0.32) 47%, rgb(255 226 160 / 0) 62%);
 }
 
 /*
@@ -244,12 +341,13 @@
 }
 
 /*
- * Назва фільму в hero від `md` (рішення користувача 2026-12-15): 72px на 768,
- * далі плавно до 100px на 1320 (xl, де контент досягає 1280), вище — 100.
- * Нахил: (100 − 72) / (1320 − 768) = 28 / 552 ≈ 0.0507 px на px вікна.
+ * Назва фільму в hero від `md` (рішення користувача 2026-12-15, 2026-12-16):
+ * 56px на 768 (між 48 mobile і desktop), далі плавно до 88px на 1320 (xl, де
+ * контент досягає 1280), вище — 88, як h1 деталей. Нахил: (88 − 56) /
+ * (1320 − 768) = 32 / 552 ≈ 0.058 px на px вікна.
  */
 @utility hero-title {
-    font-size: clamp(4.5rem, calc(4.5rem + (100vw - 48rem) * 0.0507), 6.25rem);
+    font-size: clamp(3.5rem, calc(3.5rem + (100vw - 48rem) * 0.058), 5.5rem);
 }
 
 /*
@@ -257,13 +355,27 @@
  * і обрізається по цілих рядках (опис hero): висота — найближча менша
  * кратна висоті рядка. Батько — flex-елемент з `min-h-0`, тоді його висота
  * після стискання визначена, і `100%` від неї працює (Chromium і WebKit).
+ *
+ * `fit-lines-max-N` — не більше N рядків, навіть коли влазить більше: це
+ * `line-clamp` за замовчуванням, тож «…» на N-му рядку є й без JS, а висота
+ * тексту (і обгортки) — N рядків, решта місця йде нагору hero. Число з
+ * `useFitLines` (`--fit-lines`, коли місця менше) його перекриває.
  */
 @utility fit-lines {
     display: -webkit-box;
     -webkit-box-orient: vertical;
-    -webkit-line-clamp: var(--fit-lines, none);
+    -webkit-line-clamp: var(--fit-lines, var(--fit-lines-max, none));
     max-height: round(down, 100%, 1lh);
     overflow: hidden;
+}
+
+@utility fit-lines-max-* {
+    --fit-lines-max: --value(integer);
+}
+
+/* Скасувати межу з меншого брейкпоінта: рядків — скільки влазить. */
+@utility fit-lines-max-none {
+    --fit-lines-max: none;
 }
 
 /*
@@ -323,6 +435,12 @@
 
     body {
         @apply bg-bg font-sans text-text antialiased;
+    }
+
+    /* Під відкритою модалкою (`<dialog>.showModal()`) сторінка не
+       прокручується (page-movie-tv-details, D6). */
+    html:has(dialog[open]) {
+        overflow: hidden;
     }
 
     :focus-visible {

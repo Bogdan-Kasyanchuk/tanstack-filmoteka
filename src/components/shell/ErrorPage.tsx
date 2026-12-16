@@ -50,7 +50,8 @@ export default function ErrorPage(props: ErrorComponentProps) {
                     className={
                         cn([
                             'font-display text-44 leading-[1.05] font-extrabold',
-                            'md:text-72'
+                            'md:text-56',
+                            'lg:text-72'
                         ])
                     }
                 >

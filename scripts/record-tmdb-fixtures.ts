@@ -1,6 +1,11 @@
 // Перезапис фікстур TMDB для тестів (design.md, D11).
 //
 //   node --env-file=.env scripts/record-tmdb-fixtures.ts
+//   node --env-file=.env scripts/record-tmdb-fixtures.ts --only trending-movie-day,tv-1396-reviews
+//
+// `--only` дописує лише названі записи: решта файлів і записів маніфесту
+// лишаються як були. Так нова фікстура не зрушує дані, на які вже спираються
+// тести (голоси, рекомендації), — повний перезапис робиться свідомо, окремо.
 //
 // Ходить у справжній TMDB з ключем з .env і кладе сирі відповіді в
 // tests/fixtures/tmdb/: `<назва>.<locale>.json` (або `<назва>.json`, якщо
@@ -13,7 +18,7 @@
 // Змінив append в операції — додай його тут і перезапиши фікстури;
 // тест «кожна фікстура проходить свою схему» покаже дрейф TMDB.
 
-import { mkdir, readdir, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 import { LOCALES, type Locale, tmdbLanguage } from '../src/lib/locale.ts';
@@ -61,6 +66,7 @@ const REQUESTS: FixtureRequest[] = [
     },
     { name: 'tv-1396-season-1', path: 'tv/1396', locales: LOCALES, params: () => ({ append_to_response: 'season/1' }) },
     { name: 'tv-1396-season-1-translations', path: 'tv/1396/season/1/translations', locales: null },
+    { name: 'tv-1396-reviews', path: 'tv/1396/reviews', locales: [ 'en' ], params: () => ({ page: '1' }) },
     {
         name: 'tv-1396-s1e1',
         path: 'tv/1396/season/1/episode/1',
@@ -99,6 +105,9 @@ const REQUESTS: FixtureRequest[] = [
     { name: 'trending-all-week', path: 'trending/all/week', locales: LOCALES, params: () => ({ page: '1' }) },
     // У трендах за день немає жодної людини — /trending?type=person бере окремий список.
     { name: 'trending-person-day', path: 'trending/person/day', locales: LOCALES, params: () => ({ page: '1' }) },
+    // Trending today на сторінках деталей (page-movie-tv-details, D12).
+    { name: 'trending-movie-day', path: 'trending/movie/day', locales: LOCALES, params: () => ({ page: '1' }) },
+    { name: 'trending-tv-day', path: 'trending/tv/day', locales: LOCALES, params: () => ({ page: '1' }) },
 
     ...([ 'multi', 'movie', 'tv', 'person' ] as const).map(type => ({
         name: `search-${ type }`,
@@ -110,20 +119,36 @@ const REQUESTS: FixtureRequest[] = [
     { name: 'genre-movie-list', path: 'genre/movie/list', locales: LOCALES }
 ];
 
-async function record(key: string) {
+async function record(key: string, only: ReadonlySet<string> | null) {
     await mkdir(OUT_DIR, { recursive: true });
 
-    // Старі фікстури прибираються, щоб у теці не лишилося файлів поза маніфестом.
+    const requests = only ? REQUESTS.filter(request => only.has(request.name)) : REQUESTS;
+    const unknown = only ? [ ...only ].filter(name => !REQUESTS.some(request => request.name === name)) : [];
+
+    if (unknown.length > 0) {
+        throw new Error(`Unknown fixtures: ${ unknown.join(', ') }`);
+    }
+
+    const fileNames = (request: FixtureRequest) => {
+        return (request.locales ?? [ null ]).map(locale => (locale ? `${ request.name }.${ locale }.json` : `${ request.name }.json`));
+    };
+    const rewritten = new Set(requests.flatMap(fileNames));
+
+    // Повний перезапис прибирає старі фікстури, щоб у теці не лишилося файлів
+    // поза маніфестом; `--only` — лише ті, що пише заново.
     for (const file of await readdir(OUT_DIR)) {
-        if (file.endsWith('.json')) {
+        if (file.endsWith('.json') && (only ? rewritten.has(file) : true)) {
             await rm(join(OUT_DIR, file));
         }
     }
 
-    const manifest: ManifestEntry[] = [];
+    const manifest: ManifestEntry[] = only
+        ? (JSON.parse(await readFile(join(OUT_DIR, 'index.json'), 'utf8').catch(() => '[]')) as ManifestEntry[])
+            .filter(entry => !rewritten.has(entry.file))
+        : [];
     let bytes = 0;
 
-    for (const request of REQUESTS) {
+    for (const request of requests) {
         for (const locale of request.locales ?? [ null ]) {
             const params: Params = {
                 ...(locale ? { language: tmdbLanguage(locale) } : {}),
@@ -154,8 +179,12 @@ async function record(key: string) {
         }
     }
 
+    // Порядок маніфесту — порядок REQUESTS, тож `--only` не перемішує його.
+    const order = REQUESTS.flatMap(fileNames);
+
+    manifest.sort((a, b) => order.indexOf(a.file) - order.indexOf(b.file));
     await writeFile(join(OUT_DIR, 'index.json'), `${ JSON.stringify(manifest, null, 2) }\n`);
-    log(`\n${ manifest.length } fixtures, ${ (bytes / 1024 / 1024).toFixed(1) } MB → ${ OUT_DIR }`);
+    log(`\n${ requests.length } requests, ${ (bytes / 1024 / 1024).toFixed(1) } MB → ${ OUT_DIR }; manifest: ${ manifest.length } fixtures`);
 }
 
 function log(line: string) {
@@ -169,4 +198,11 @@ if (!key) {
     throw new Error('TMDB_API_KEY is not set. Run: node --env-file=.env scripts/record-tmdb-fixtures.ts');
 }
 
-await record(key);
+const onlyIndex = process.argv.indexOf('--only');
+const only = onlyIndex === -1 ? null : new Set((process.argv[ onlyIndex + 1 ] ?? '').split(',').filter(Boolean));
+
+if (only?.size === 0) {
+    throw new Error('--only needs a comma-separated list of fixture names');
+}
+
+await record(key, only);
