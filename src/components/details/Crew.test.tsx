@@ -8,7 +8,8 @@ import { renderAtUrl } from '../../../tests/unit/router';
 import Crew from './Crew';
 
 // spec media-details-page «Cast and crew»: секція згорнута до трьох рядів
-// людей (перший ряд відділів, по три в кожному — утиліта `crew-folded`), одна
+// людей (від md — перший ряд відділів, по три в кожному; mobile — троє підряд
+// з відділів, `data-fold-mobile`; утиліта `crew-folded`), одна
 // «Show more» на всю секцію; уся розмітка в DOM, ховають лише стилі (jsdom їх
 // не рахує — видимість перевіряє e2e).
 
@@ -78,6 +79,28 @@ describe('Crew', () => {
         const wrapper = screen.getByRole('button', { name: 'Show more' }).parentElement!;
 
         expect(grid()).toHaveClass(FOLDED);
+        expect(wrapper).toHaveClass('lg:hidden');
+        expect(wrapper).not.toHaveClass('md:hidden');
+    });
+
+    test('mobile: three people in a row, borrowed from the next departments', async () => {
+        await renderAtUrl(<Crew crew={ [ department('Directing', 1), department('Writing', 3), department('Sound', 2) ] } />, '/movies/550');
+
+        const departments = [ ...grid().children ];
+        const folded = (element: Element) => element.hasAttribute('data-fold-mobile');
+
+        // Directing — 1, Writing — ще двоє; третій з Writing і весь Sound — сховані.
+        expect(departments.map(folded)).toEqual([ false, false, true ]);
+        expect(screen.getAllByRole('listitem').map(folded)).toEqual([ false, false, false, true, true, true ]);
+    });
+
+    test('three people in all: nothing folds on mobile, the button is only from md', async () => {
+        await renderAtUrl(<Crew crew={ [ department('Directing', 1), department('Writing', 1), department('Sound', 1) ] } />, '/movies/550');
+
+        const wrapper = screen.getByRole('button', { name: 'Show more' }).parentElement!;
+
+        expect(grid().querySelector('[data-fold-mobile]')).toBeNull();
+        expect(wrapper).toHaveClass('max-md:hidden');
         expect(wrapper).toHaveClass('lg:hidden');
         expect(wrapper).not.toHaveClass('md:hidden');
     });
