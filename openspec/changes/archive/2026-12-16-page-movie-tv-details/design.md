@@ -96,6 +96,15 @@ loader: async ({ context, params }) => {
 
 **Альтернатива — стрімінг відгуків** (`void prefetchInfiniteQuery` у `loader`, `useSuspenseInfiniteQuery` у `<Suspense>` + межа помилок). Перший байт раніше, але Reviews стоять над Trending today: скелетон невідомої висоти дає стрибок трендів, коли відгуки приходять. У більшості тайтлів TMDB відгуків немає, тож скелетон показувався б даремно й зникав разом з усією висотою. Пункт Reviews у табах з'являвся б пізніше за інші. Якщо заміри після деплою (10.3) покажуть, що відгуки помітно гальмують відповідь, — повернути стрімінг з fallback `null`: секція з'являється лише тоді, коли відгуки є.
 
+**Заміри після деплою (10.3, 2026-12-16, production `tanstack-filmoteka.netlify.app`, з Києва).** Час сервера — від надісланого запиту до першого байта (`time_starttransfer − time_pretransfer`), по 6 запитів:
+
+| | промах CDN (`?ttfb=<випадкове>`, `fwd=vary-miss`) | влучання CDN |
+|---|---|---|
+| `/movies/550` | 360–620 ms | 160–370 ms |
+| `/tv-shows/1396` | 250–540 ms | 160–230 ms |
+
+TMDB напряму (5 запитів; перший — без кешу TMDB, далі з ним): деталі з `append_to_response` 130–160 → 20–45 ms, відгуки 240–255 → 20–95 ms, тренди 130 → 20–45 ms. Відгуки не повільніші за деталі, а три запити `loader` ідуть паралельно, тож відповідь чекає найдовшого, а не суми; функція з TMDB додає до влучання ~100–300 ms. **Стрімінг не потрібен** — лишаємо паралельний `loader`. TTL документа деталей у `Cache-Status` ≈ 3600 (клас `list` від трендів), як і очікувалось.
+
 ### D3. «Load more» рекомендацій — `infiniteQueryOptions` з першою сторінкою з деталей
 
 ```ts
@@ -182,7 +191,7 @@ reviewsInfiniteQueryOptions({ media, id })   // без мови, як і reviews
 ### D10. Crew, Cast, Creators
 
 - **Порядок відділів:** `orderDepartments(crew)` — спершу Directing, Writing, Production (якщо є), далі як прийшло з даних (за кількістю людей). Назва відділу — `departmentLabel`. Посади — `jobs.join(', ')`, англійською (Non-Goal `i18n-routing`).
-- **Згортання Crew** (одне на секцію, у `Crew`): колонки сітки явні — 1 / md 2 / lg 3 / xl 4 (≈ те, що давав `minmax(260px, 1fr)` на ширині контенту; так CSS знає, де кінчається перший ряд). Згорнуто — утиліта `crew-folded` (app.css): ховає відділи з другого ряду (`> :nth-child(n + 2)`, на брейкпоінтах відкриває 2-й / 3-й / 4-й) і людей з четвертого (`li:nth-child(n + 4)`). Одна «Show more» / «Show less» під сіткою — `Button variant="line"` по центру, як `LoadMore` (`expanded`, `controls` — нові пропси `Button`), після гідратації; на брейкпоінтах, де ховати нічого, обгортка `md:hidden` / `lg:hidden` / `xl:hidden`. Без JS — `<noscript>`-стиль `[data-collapsible]>div`, `[data-collapsible] li` (Відхилення 13).
+- **Згортання Crew** (одне на секцію, у `Crew`): колонки сітки явні — 1 / md 2 / lg 3 / xl 4 (≈ те, що давав `minmax(260px, 1fr)` на ширині контенту; так CSS знає, де кінчається перший ряд). Згорнуто — утиліта `crew-folded` (app.css): від md ховає відділи з другого ряду (`> :nth-child(n + 3)`, lg / xl відкривають 3-й / 4-й) і людей з четвертого (`li:nth-child(n + 4)`); на mobile — `[data-fold-mobile]`: `Crew` позначає людей, що йдуть після перших трьох підряд, і відділи, що цілком після них (з даних, тож SSR і гідратація збігаються). Одна «Show more» / «Show less» під сіткою — `Button variant="line"` по центру, як `LoadMore` (`expanded`, `controls` — нові пропси `Button`), після гідратації; на брейкпоінтах, де ховати нічого, обгортка `max-md:hidden` / `md:hidden` / `lg:hidden` / `xl:hidden`. Без JS — `<noscript>`-стиль `[data-collapsible]>div`, `[data-collapsible] li` (Відхилення 13).
 - **Лічильники табів:** Cast — `cast.length` (люди вже злиті). Crew — кількість різних `id` у всіх відділах: людина в Directing і Writing — одна.
 - **`PersonRow`** (`src/components/ui/PersonRow.tsx`): `<Link to="/people/$id">`, аватар 44 р12 (`TmdbImage kind="profile"` з `sizes="44px"` або `Initials`), ім'я 14/700, `subtitle` 12/500. Hover — `opacity-70` (журнал `.prow`). Його беруть Crew, Creators, у зміні 9 — модалка епізоду.
 - **Cast** — `CardRow variant="cast"` + `PersonTile` (`subtitle` = `character`), `sizes` — новий `CAST_ROW_SIZES` (`(min-width: 1320px) 146px, (min-width: 768px) 12vw, 128px`).

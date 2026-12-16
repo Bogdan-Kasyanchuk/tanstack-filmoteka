@@ -235,20 +235,24 @@
 }
 
 /*
- * Згорнутий Crew (page-movie-tv-details, Відхилення 13): видно три ряди людей
- * — перший ряд відділів сітки, у кожному по три. Колонок у сітці Crew 1 / md 2
- * / lg 3 / xl 4 (`Crew.tsx`), тож тут ті самі числа: з якого відділу
- * починається другий ряд. Сховане — `display: none`, тож Tab його минає.
+ * Згорнутий Crew (page-movie-tv-details, Відхилення 13). Mobile (стовпчик
+ * відділів) — перші три людини підряд, хоч з кількох відділів: решту `Crew.tsx`
+ * позначає `data-fold-mobile` (людей за трійкою й відділи, що цілком за нею).
+ * Від md — перший ряд відділів сітки, у кожному по три. Колонок у сітці Crew
+ * md 2 / lg 3 / xl 4 (`Crew.tsx`), тож тут ті самі числа. Сховане —
+ * `display: none`, тож Tab його минає.
  */
 @utility crew-folded {
-    & > :nth-child(n + 2),
-    & li:nth-child(n + 4) {
-        display: none;
+    @variant max-md {
+        & [data-fold-mobile] {
+            display: none;
+        }
     }
 
     @variant md {
-        & > :nth-child(2) {
-            display: block;
+        & > :nth-child(n + 3),
+        & li:nth-child(n + 4) {
+            display: none;
         }
     }
 

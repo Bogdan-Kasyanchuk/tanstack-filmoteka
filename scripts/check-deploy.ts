@@ -1,4 +1,5 @@
-// Перевірка задеплоєного сайту (задача 9.1 tmdb-data-layer).
+// Перевірка задеплоєного сайту (задача 9.1 tmdb-data-layer; сторінки деталей —
+// page-movie-tv-details, 10.3).
 //
 //   node scripts/check-deploy.ts https://develop--<сайт>.netlify.app
 //   node --env-file=.env scripts/check-deploy.ts <url>   # + пошук самого ключа
@@ -115,6 +116,72 @@ const checks: Check[] = [
             }
 
             return location && new URL(location, base).pathname === '/' ? null : `Location is ${ JSON.stringify(location) }`;
+        }
+    },
+    {
+        // Сторінки деталей (page-movie-tv-details): назва в h1 і `<title>` мовою
+        // адреси, деталі з TMDB за ключем з Netlify.
+        name: 'details pages show their titles in both languages',
+        run: async () => {
+            const pages = [
+                [ '/movies/550', 'en', 'Fight Club | Filmoteka' ],
+                [ '/tv-shows/1396', 'en', 'Breaking Bad | Filmoteka' ],
+                [ '/uk/movies/550', 'uk', 'Бійцівський клуб | Фільмотека' ],
+                [ '/uk/tv-shows/1396', 'uk', 'Пуститися берега | Фільмотека' ]
+            ] as const;
+
+            for (const [ path, lang, title ] of pages) {
+                const { response, body } = await get(path);
+                const actualLang = /<html[^>]*\slang="([^"]*)"/.exec(body)?.[ 1 ];
+                const actualTitle = /<title>([^<]*)<\/title>/.exec(body)?.[ 1 ];
+
+                if (response.status !== 200 || actualLang !== lang || actualTitle !== title) {
+                    return `${ path }: status ${ response.status }, lang ${ JSON.stringify(actualLang) }, title ${ JSON.stringify(actualTitle) }`;
+                }
+            }
+
+            return null;
+        }
+    },
+    {
+        // Відгуки — у тому самому HTML (D2: паралельний loader без стрімінгу).
+        name: 'reviews of /movies/550 are in the HTML',
+        run: async () => {
+            const { body } = await get('/movies/550');
+
+            return /<h2[^>]*>Reviews<\/h2>/.test(body) && body.includes('<article') ? null : 'no Reviews section with articles';
+        }
+    },
+    {
+        // `params.parse` (не число, 0, ведучі нулі) і невідомий TMDB id — 404.
+        name: 'wrong details addresses answer 404',
+        run: async () => {
+            for (const path of [ '/movies/abc', '/movies/0550', '/movies/999999999', '/tv-shows/0' ]) {
+                const { response } = await get(path);
+
+                if (response.status !== 404) {
+                    return `${ path }: status ${ response.status }`;
+                }
+            }
+
+            return null;
+        }
+    },
+    {
+        // Документ деталей кешується за найкоротшим класом — тренди (`list`, 3600).
+        name: 'the second request of /movies/550 is a CDN hit for at most an hour',
+        run: async () => {
+            await get('/movies/550');
+
+            const { response } = await get('/movies/550');
+            const status = response.headers.get('cache-status') ?? '';
+            const ttl = Number(/ttl=(\d+)/.exec(status)?.[ 1 ]);
+
+            if (!/;\s*hit\b/i.test(status)) {
+                return `Cache-Status is ${ JSON.stringify(status) }`;
+            }
+
+            return Number.isNaN(ttl) || ttl <= 3600 ? null : `ttl ${ ttl } is longer than an hour`;
         }
     },
     {

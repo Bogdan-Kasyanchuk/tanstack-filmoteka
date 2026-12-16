@@ -290,7 +290,7 @@ test.describe('organization popup', () => {
 });
 
 test.describe('crew', () => {
-    test('folded to three rows of people: the first row of departments, three each; one "Show more" opens everything', async ({ page }) => {
+    test('folded to three rows of people (from md the first row of departments, on mobile three in a row); one "Show more" opens everything', async ({ page }) => {
         await page.goto('/movies/550', { waitUntil: 'networkidle' });
 
         const crew = page.getByRole('region', { name: 'Crew' });
@@ -300,13 +300,21 @@ test.describe('crew', () => {
         const columns = await crew.locator('[data-collapsible]').evaluate(grid => {
             return getComputedStyle(grid).gridTemplateColumns.split(' ').length;
         });
-        const folded = await crew.locator('[data-collapsible] > div').evaluateAll((departments, columns) => {
-            return departments.slice(0, columns).reduce((sum, department) => {
-                return sum + Math.min(department.querySelectorAll('li').length, 3);
-            }, 0);
+        // Від md — перший ряд відділів, по три в кожному; mobile (одна колонка) —
+        // троє підряд, хоч з кількох відділів.
+        const [ folded, headings ] = await crew.locator('[data-collapsible] > div').evaluateAll((departments, columns) => {
+            const sizes = departments.map(department => department.querySelectorAll('li').length);
+
+            if (columns === 1) {
+                const starts = sizes.map((_, index) => sizes.slice(0, index).reduce((sum, size) => sum + size, 0));
+
+                return [ Math.min(sizes.reduce((sum, size) => sum + size, 0), 3), starts.filter(start => start < 3).length ];
+            }
+
+            return [ sizes.slice(0, columns).reduce((sum, size) => sum + Math.min(size, 3), 0), Math.min(columns, sizes.length) ];
         }, columns);
 
-        await expect(crew.getByRole('heading', { level: 3 }).filter({ visible: true })).toHaveCount(columns);
+        await expect(crew.getByRole('heading', { level: 3 }).filter({ visible: true })).toHaveCount(headings);
         await expect(people.filter({ visible: true })).toHaveCount(folded);
         await expect(crew.getByRole('button')).toHaveCount(1);
 

@@ -66,7 +66,7 @@
    - Trending — один роут `/trending?time=day|week` замість `/trending/$time` (page-lists, design.md D1): період — такий самий фільтр, як тип.
 6. **`page-home`** ✅ (2026-12-15) — hero (плоский fallback), ряди Trending today / people / this week.
    - 👤 Стан поточного постера hero — `useHeroCarousel` ✅.
-7. **`page-movie-tv-details`** — hero, статистика, факти, Overview, таби секцій, Cast, Crew за відділами, Videos-фасад, Reviews, Production companies + попап, Creators, Networks, Seasons, Trending today.
+7. **`page-movie-tv-details`** ✅ (2026-12-16) — hero, статистика, факти, Overview, таби секцій, Cast, Crew за відділами, Videos-фасад, Reviews, Production companies + попап, Creators, Networks, Seasons, Trending today.
    - 👤 Паралельний `loader` (рішення 2026-12-15 замість стрімінгу другорядних блоків — design.md D2) ✅ (2026-12-16).
 8. **`page-similar`** — Similar movies і Similar TV.
    - Заглушки `movies/$id_.similar.tsx` і `tv-shows/$id_.similar.tsx` уже є — невкладені, «Similar» з деталей веде на них.
