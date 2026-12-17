@@ -1,5 +1,5 @@
 // Перевірка задеплоєного сайту (задача 9.1 tmdb-data-layer; сторінки деталей —
-// page-movie-tv-details, 10.3).
+// page-movie-tv-details, 10.3; сторінки схожих — page-similar, 7.5).
 //
 //   node scripts/check-deploy.ts https://develop--<сайт>.netlify.app
 //   node --env-file=.env scripts/check-deploy.ts <url>   # + пошук самого ключа
@@ -182,6 +182,45 @@ const checks: Check[] = [
             }
 
             return Number.isNaN(ttl) || ttl <= 3600 ? null : `ttl ${ ttl } is longer than an hour`;
+        }
+    },
+    {
+        // Сторінки схожих (page-similar): назва тайтлу в `<title>` мовою адреси —
+        // з деталей і схожих з TMDB за ключем з Netlify.
+        name: 'similar pages show their titles in both languages',
+        run: async () => {
+            const pages = [
+                [ '/movies/550/similar', 'Similar movies: Fight Club | Filmoteka' ],
+                [ '/uk/movies/550/similar', 'Схожі фільми: Бійцівський клуб | Фільмотека' ]
+            ] as const;
+
+            for (const [ path, title ] of pages) {
+                const { response, body } = await get(path);
+                const actualTitle = /<title>([^<]*)<\/title>/.exec(body)?.[ 1 ];
+
+                if (response.status !== 200 || actualTitle !== title) {
+                    return `${ path }: status ${ response.status }, title ${ JSON.stringify(actualTitle) }`;
+                }
+            }
+
+            return null;
+        }
+    },
+    {
+        // Обидва запити схожих — клас `details` (86400): документ кешується на добу.
+        name: 'the second request of /movies/550/similar is a CDN hit for at most a day',
+        run: async () => {
+            await get('/movies/550/similar');
+
+            const { response } = await get('/movies/550/similar');
+            const status = response.headers.get('cache-status') ?? '';
+            const ttl = Number(/ttl=(\d+)/.exec(status)?.[ 1 ]);
+
+            if (!/;\s*hit\b/i.test(status)) {
+                return `Cache-Status is ${ JSON.stringify(status) }`;
+            }
+
+            return Number.isNaN(ttl) || ttl <= 86400 ? null : `ttl ${ ttl } is longer than a day`;
         }
     },
     {

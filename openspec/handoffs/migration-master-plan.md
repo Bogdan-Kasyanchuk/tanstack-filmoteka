@@ -68,8 +68,9 @@
    - 👤 Стан поточного постера hero — `useHeroCarousel` ✅.
 7. **`page-movie-tv-details`** ✅ (2026-12-16) — hero, статистика, факти, Overview, таби секцій, Cast, Crew за відділами, Videos-фасад, Reviews, Production companies + попап, Creators, Networks, Seasons, Trending today.
    - 👤 Паралельний `loader` (рішення 2026-12-15 замість стрімінгу другорядних блоків — design.md D2) ✅ (2026-12-16).
-8. **`page-similar`** — Similar movies і Similar TV.
-   - Заглушки `movies/$id_.similar.tsx` і `tv-shows/$id_.similar.tsx` уже є — невкладені, «Similar» з деталей веде на них.
+8. **`page-similar`** ✅ (2026-12-17) — Similar movies і Similar TV: крихти з назвою, картка тайтлу, h1, сітка з пагінацією; 404 на тайтл без схожих.
+   - Роути лишились невкладеними (`$id_`): деталі спільні зі сторінкою деталей через кеш Query (design.md D3).
+   - 👤 Роут Similar movies (`validateSearch` + паралельний `loader` з `notFound()` за даними + `head` з `loaderData` і `match.search`) ✅ (2026-12-17).
 9. **`page-season-episode-modal`** — сезон, картки епізодів.
    - Готове з page-movie-tv-details: `Modal` (`<dialog>`), `PersonRow`, заглушка `tv-shows/$id_.season.$season.tsx`.
    - 👤 Модалка епізоду в search params.
@@ -200,11 +201,11 @@
 | O2 | `similar` в `append_to_response` лише заради `total_results > 0` | 10–15 KB на сторінку | `hasSimilar: boolean` | 2 ✅ (2026-12-11) |
 | O3 | 3 запити на детальну сторінку | | `recommendations` в `append_to_response` як page 1 | 2 ✅ (2026-12-11) |
 | O4 | Сезон тягне повні деталі шоу заради назви й року | +1 запит | `tv/{id}?append_to_response=season/{n}` | 2 ✅ (2026-12-11) |
-| O5 | Similar робить окремий запит «current» | +1 запит | читати з кешу деталей | 8 |
+| O5 | Similar робить окремий запит «current» | +1 запит | читати з кешу деталей | 8 ✅ (2026-12-17): `similarQueries` бере ключ деталей рівно як `detailsQueries`; перехід деталі ↔ схожі без повторного запиту деталей (e2e) |
 | O6 | Home і `/trending/day` p1 — різні ключі; reviews з locale в ключі | дубль кешу | одна фабрика на ендпоінт | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`»; 7 ✅ (2026-12-16): «All trending … today» на деталях — той самий запис, що `/trending?type=…`; відгуки без мови в ключі |
 | O7 | ~15 ручних пар key+fn між `page.tsx` і `Content.tsx`; `PrefetchSuspense`, `withNotFound`, boilerplate | **висока** для підтримки | `queryOptions` + loader + `useSuspenseQuery` | 2, 5 ✅ (2026-12-14): сторінки списків — `loaderDeps` → `ensureQueryData` → `useSuspenseQuery` з тими самими опціями; 6 ✅ (2026-12-15): головна — чотири `ensureQueryData` паралельно, без `useQueries` + `combine`; 7 ✅ (2026-12-16): деталі — `detailsQueries` (деталі, тренди, відгуки) паралельно в `loader` |
 | O8 | Проксі + allow-list шляхів + allow-list параметрів — три джерела правди | **висока** | `createServerFn` | 2 ✅ (2026-12-11) |
-| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7 ✅ (2026-12-16): один `MediaDetailsPage` на `/movies/$id` і `/tv-shows/$id`; 8 |
+| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7 ✅ (2026-12-16): один `MediaDetailsPage` на `/movies/$id` і `/tv-shows/$id`; 8 ✅ (2026-12-17): один `SimilarPage` на обидві сторінки схожих |
 | O10 | YouTube-iframe на кожне відео | **висока** | фасад | 7 ✅ (2026-12-16): `VideoPreview` — обкладинка, iframe `youtube-nocookie` лише в `Modal` після кліку; без JS — посилання на YouTube |
 | O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки; 7 ✅ (2026-12-16): деталі — preload постера hero з `HERO_POSTER_SIZES`, бекдроп ≤ w1280 |
 | O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver`; 6 ✅ (2026-12-15): ряди-каруселі — `CardRow` на scroll-snap + `scrollBy` + `IntersectionObserver` замість Swiper; 7 ✅ (2026-12-16): деталі — `ExpandableText` (`line-clamp`) замість react-truncate, `Modal` на `<dialog>`, попап на `popover` + `@floating-ui/dom` замість Radix |

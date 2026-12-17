@@ -1,36 +1,65 @@
-import { createFileRoute } from '@tanstack/react-router';
+import { createFileRoute, notFound, stripSearchParams } from '@tanstack/react-router';
+import { z } from 'zod';
 
-import { CONTAINER } from '@/components/ui/classes';
-import PageHeading from '@/components/ui/PageHeading';
+import SimilarPage from '@/components/similar/SimilarPage';
+import { similarQueries } from '@/components/similar/similarQueries';
+import { notFoundOnInvalidSearch } from '@/lib/listSearch';
+import { listTitle } from '@/lib/listTitle';
 import { parseId } from '@/lib/routeParams';
+import { seo } from '@/lib/seo';
 import { m } from '@/paraglide/messages';
+import { page } from '@/tmdb/input';
 
-// Заглушка «Similar movies» (page-movie-tv-details, D11): кнопці Similar у hero
-// треба куди вести. Наповнить зміна 8 (`page-similar`).
-//
-// `$id_` — невкладений роут: сторінка деталей не рендерить `<Outlet />`, а її
-// `loader` тут не біжить. Чи лишити так — вирішить зміна 8.
+// `$id_` — невкладений роут (D3): деталі фільму ділить з `/movies/$id`
+// кеш Query (той самий ключ у `similarQueries`), а не layout.
 export const Route = createFileRoute('/movies/$id_/similar')({
     params: {
         parse: raw => ({ id: parseId(raw.id) }),
         stringify: params => ({ id: String(params.id) })
+    },
+    validateSearch: z.object({ page: page.default(1) }),
+    search: { middlewares: [ stripSearchParams({ page: 1 }) ] },
+    onError: notFoundOnInvalidSearch,
+    loaderDeps: ({ search }) => ({ page: search.page }),
+    loader: async ({ context, params, deps }) => {
+        const queries = similarQueries('movie', params.id, deps.page);
+        const [ details, similar ] = await Promise.all([
+            context.queryClient.ensureQueryData(queries.details),
+            context.queryClient.ensureQueryData(queries.similar)
+        ]);
+
+        if (!details.hasSimilar || similar.results.length === 0) {
+            throw notFound();
+        }
+
+        return details;
+    },
+    head: ({ loaderData, match }) => {
+        if (!loaderData) {
+            return {};
+        }
+
+        const title = loaderData.title;
+
+        return {
+            meta: seo({
+                title: listTitle(m.section_similar_movies(), [ title ], match.search.page),
+                description: m.page_similar_movies_description({ title })
+            })
+        };
     },
     component: RouteComponent
 });
 
 function RouteComponent() {
     const params = Route.useParams();
+    const deps = Route.useLoaderDeps();
 
     return (
-        <div className={ CONTAINER }>
-            <PageHeading
-                crumbs={ [
-                    { label: m.nav_movies(), to: '/movies' },
-                    { label: `#${ params.id }`, to: '/movies/$id', params: { id: params.id } },
-                    { label: m.section_similar_movies() }
-                ] }
-                title={ m.section_similar_movies() }
-            />
-        </div>
+        <SimilarPage
+            media="movie"
+            id={ params.id }
+            page={ deps.page }
+        />
     );
 }

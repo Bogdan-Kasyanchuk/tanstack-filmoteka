@@ -1,0 +1,449 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/ifPh3xY6HJUBTvEe2GXQCVi0g3M.jpg",
+      "genre_ids": [
+        18,
+        9648
+      ],
+      "id": 67740,
+      "origin_country": [
+        "KR"
+      ],
+      "original_language": "ko",
+      "original_name": "28개의 달",
+      "overview": "",
+      "popularity": 1.4379,
+      "poster_path": "/grKZOhhDVBdVytx3f81pJ3E5JSd.jpg",
+      "first_air_date": "2016-06-16",
+      "softcore": false,
+      "name": "28개의 달",
+      "vote_average": 5.3,
+      "vote_count": 3
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/b9bTAULS5coAm9UYh3DGA8SoZuk.jpg",
+      "genre_ids": [
+        80,
+        18
+      ],
+      "id": 67743,
+      "origin_country": [
+        "CA"
+      ],
+      "original_language": "en",
+      "original_name": "Cardinal",
+      "overview": "",
+      "popularity": 13.574,
+      "poster_path": "/c1ZSmaRsqV8WSgwkWkeW3E1vFbg.jpg",
+      "first_air_date": "2017-01-25",
+      "softcore": false,
+      "name": "Cardinal",
+      "vote_average": 6.917,
+      "vote_count": 175
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/lpDVJuIro21gtMj9iXMFKHuroZN.jpg",
+      "genre_ids": [
+        18,
+        80
+      ],
+      "id": 67744,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "MINDHUNTER",
+      "overview": "У кінці 1970-х років двоє агентів ФБР розширюють межі криміналістики, вивчаючи психологію вбивць і глибоко поринаючи у свідомість справжніх монстрів.",
+      "popularity": 29.0211,
+      "poster_path": "/1khg06IroGBMSy0eQ52Vepm3xn.jpg",
+      "first_air_date": "2017-10-13",
+      "softcore": false,
+      "name": "Мисливець за розумом",
+      "vote_average": 8.152,
+      "vote_count": 3266
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wN4GLvHfEzWGDgdBUP5aZwvk2Vi.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 101897,
+      "origin_country": [],
+      "original_language": "ar",
+      "original_name": "دموع فرح",
+      "overview": "",
+      "popularity": 0.2063,
+      "poster_path": "/qMvmTiD5kSAKymLtBzFiCSiisWo.jpg",
+      "first_air_date": "2020-03-22",
+      "softcore": false,
+      "name": "دموع فرح",
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/zSoBMuC8aaEqjv1zDmHCkh2nzv5.jpg",
+      "genre_ids": [
+        99,
+        80
+      ],
+      "id": 36105,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Drugs, Inc.",
+      "overview": "",
+      "popularity": 2.658,
+      "poster_path": "/qGZlkIMVyV3Jnh2L3zvnSF8A8gW.jpg",
+      "first_air_date": "2010-07-11",
+      "softcore": false,
+      "name": "Drugs, Inc.",
+      "vote_average": 8.276,
+      "vote_count": 29
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nrdC85gC7TkT1BHLRn9YldQcJFw.jpg",
+      "genre_ids": [
+        10759,
+        18
+      ],
+      "id": 35962,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Aftershock: Earthquake in New York",
+      "overview": "Керівництво міста  впроваджує план надзвичайних ситуацій у зв’язку з землетрусом.",
+      "popularity": 3.3714,
+      "poster_path": "/xhl5AuYBpbUtz8X0XSECcUq6amH.jpg",
+      "first_air_date": "1999-11-14",
+      "softcore": false,
+      "name": "Aftershock: Землетрус у Нью-Йорку",
+      "vote_average": 7,
+      "vote_count": 44
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/vHfjniSlsK2t7jgJ6sDAK8uZST8.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 61304,
+      "origin_country": [
+        "CA"
+      ],
+      "original_language": "fr",
+      "original_name": "Nouvelle adresse",
+      "overview": "",
+      "popularity": 4.9303,
+      "poster_path": "/IZiwzTSEdQOp91EkHPfp1171KA.jpg",
+      "first_air_date": "2014-09-08",
+      "softcore": false,
+      "name": "Nouvelle adresse",
+      "vote_average": 8,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xxxu5Quakd1ZRrBQ476U6o1mEVj.jpg",
+      "genre_ids": [
+        10759,
+        80,
+        18
+      ],
+      "id": 61437,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Cleaners",
+      "overview": "",
+      "popularity": 4.3805,
+      "poster_path": "/nIR6rJCrOZfprUEsvfRyO66kUgf.jpg",
+      "first_air_date": "2013-10-02",
+      "softcore": false,
+      "name": "Cleaners",
+      "vote_average": 7.4,
+      "vote_count": 15
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/mSlpZ5H62HdpkoWCthKhpIsihVU.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 129673,
+      "origin_country": [
+        "KR"
+      ],
+      "original_language": "ko",
+      "original_name": "피치 오브 타임",
+      "overview": "",
+      "popularity": 2.7685,
+      "poster_path": "/mLuyqAWUWeY9lWiZtlggn1Bu3Ev.jpg",
+      "first_air_date": "2021-08-30",
+      "softcore": false,
+      "name": "피치 오브 타임",
+      "vote_average": 6.727,
+      "vote_count": 11
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gklrevVndG98GHGDwfm8y8kxESo.jpg",
+      "genre_ids": [
+        10759,
+        18,
+        9648
+      ],
+      "id": 129552,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "The Night Agent",
+      "overview": "Обʼєднані опівнічним дзвінком агент ФБР і спеціалістка з кібербезпеки намагаються розкрити заплутану політичну змову, яка із часом лише ускладнюється.",
+      "popularity": 46.4804,
+      "poster_path": "/7uJJBFPThEfU2v0m09ylkXVI35P.jpg",
+      "first_air_date": "2023-03-23",
+      "softcore": false,
+      "name": "Нічний агент",
+      "vote_average": 7.672,
+      "vote_count": 1345
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7IsJDr77F46fhy1aZT3S5HD2stv.jpg",
+      "genre_ids": [
+        16,
+        18
+      ],
+      "id": 30083,
+      "origin_country": [
+        "JP"
+      ],
+      "original_language": "ja",
+      "original_name": "ブラック・ジャック",
+      "overview": "",
+      "popularity": 10.2275,
+      "poster_path": "/z89cVdqBTq2j0ZGVt7QVJCZbRql.jpg",
+      "first_air_date": "1993-12-12",
+      "softcore": false,
+      "name": "ブラック・ジャック",
+      "vote_average": 6.7,
+      "vote_count": 12
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/lt5rC0GcXVmHEjXzRruNIdbca8B.jpg",
+      "genre_ids": [
+        16,
+        18,
+        9648,
+        80
+      ],
+      "id": 61421,
+      "origin_country": [
+        "JP"
+      ],
+      "original_language": "ja",
+      "original_name": "残響のテロル",
+      "overview": "В альтернативному сьогоденні Токіо вразила серія загадкових терористичних атак. Єдиним натяком на злочинця було хлоп’яцьке відео, завантажене в інтернет, хоча і здавалося це простим збігом. Поліція була збита з пантелику цим відео, та не в змозі була зупинити розповсюдження параної серед населення. У той час, коли світ розшукує винуватців трагедії, двоє загадкових дітей — яких взагалі не мало б існувати — майстерно втілюють свій грізний план. Приречені йти по світу з іменами Дев’ять та Дванадцять, ці двоє об’єднуються, аби створити «Сфінкс» — підпільне угрупування, спрямоване на те, щоб розбудити людей від дрімоти та спустити курок по цьому світові.",
+      "popularity": 11.7541,
+      "poster_path": "/4rMaEmCiNNZ1uwncAFExbrScpBQ.jpg",
+      "first_air_date": "2014-07-11",
+      "softcore": false,
+      "name": "Відлуння терору",
+      "vote_average": 7.722,
+      "vote_count": 496
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wIoxMHbyUJnx5Fm9tI26hIYGI1D.jpg",
+      "genre_ids": [
+        18,
+        80,
+        9648
+      ],
+      "id": 245703,
+      "origin_country": [
+        "GB",
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Dept. Q",
+      "overview": "Зухвалий і геніальний детектив стає головою нового поліцейського відділку в Единбурзі, у якому команда ексцентричних спеціалістів розплутує старі справи.",
+      "popularity": 12.3192,
+      "poster_path": "/z7b9xlwYX1bwYjMQBG2YvOAyfXm.jpg",
+      "first_air_date": "2025-05-29",
+      "softcore": false,
+      "name": "Відділ нерозкритих справ",
+      "vote_average": 7.858,
+      "vote_count": 550
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/3MGdFb7WSSv7Sg2XDhsRjCIkuuk.jpg",
+      "genre_ids": [
+        80
+      ],
+      "id": 95868,
+      "origin_country": [
+        "DE",
+        "SE"
+      ],
+      "original_language": "de",
+      "original_name": "West of Liberty",
+      "overview": "",
+      "popularity": 2.3303,
+      "poster_path": "/t7LdNxpuh179mxoN8sd0s7EXsbd.jpg",
+      "first_air_date": "2019-11-24",
+      "softcore": false,
+      "name": "West of Liberty",
+      "vote_average": 6.6,
+      "vote_count": 9
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/1T1wQLcNZEXCJFgAYw0T2sMeket.jpg",
+      "genre_ids": [
+        35,
+        10751,
+        18
+      ],
+      "id": 283079,
+      "origin_country": [
+        "JO"
+      ],
+      "original_language": "ar",
+      "original_name": "سوكاج",
+      "overview": "",
+      "popularity": 1.3272,
+      "poster_path": "/pbmdh6BL8W0IWBwcZVcuABZMXHl.jpg",
+      "first_air_date": "2015-09-08",
+      "softcore": false,
+      "name": "سوكاج",
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18
+      ],
+      "id": 789,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "Hope and Glory",
+      "overview": "",
+      "popularity": 2.5804,
+      "poster_path": "/95iKJqvvZt8KXwXrEtx3UAo0C3w.jpg",
+      "first_air_date": "1999-06-22",
+      "softcore": false,
+      "name": "Hope and Glory",
+      "vote_average": 7.5,
+      "vote_count": 2
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/uKpkhYcGCgyV8P7ZuZ7WPO35Xiu.jpg",
+      "genre_ids": [
+        9648,
+        18,
+        35
+      ],
+      "id": 245893,
+      "origin_country": [
+        "GB"
+      ],
+      "original_language": "en",
+      "original_name": "Dead Hot",
+      "overview": "Молодий хлопець зник зі своєї квартири — від нього залишилися лише калюжа крові та відрізаний палець. Його бойфренд Елліот і сестра-близнючка Джесс могли тільки гадати, що з ним сталося. Минуло п’ять років, і тепер, коли, здавалося б, рани вже загоїлися, низка дивних подій і збігів знову тягне їх обох на дно життя.",
+      "popularity": 2.3831,
+      "poster_path": "/8CExe21AQ7fNrZ0NJt2JmDkUITz.jpg",
+      "first_air_date": "2024-03-01",
+      "softcore": false,
+      "name": "До смерті гарячий",
+      "vote_average": 7.6,
+      "vote_count": 7
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/7VkfARBnoqGHwJ0RNNG3y74REob.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 623,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Profit",
+      "overview": "",
+      "popularity": 5.341,
+      "poster_path": "/1bdVeDCo92oe09pbZ0e7IROhvil.jpg",
+      "first_air_date": "1996-04-08",
+      "softcore": false,
+      "name": "Profit",
+      "vote_average": 7.923,
+      "vote_count": 26
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/aWJ69UgwuksIt055n1Z9eyV1aND.jpg",
+      "genre_ids": [
+        18,
+        10765,
+        9648
+      ],
+      "id": 314669,
+      "origin_country": [
+        "KR"
+      ],
+      "original_language": "ko",
+      "original_name": "닥터신",
+      "overview": "",
+      "popularity": 3.788,
+      "poster_path": "/mPOtEq4nC5Hxtehd3ljm4REjKzd.jpg",
+      "first_air_date": "2026-03-14",
+      "softcore": false,
+      "name": "닥터신",
+      "vote_average": 6,
+      "vote_count": 3
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xXxEGhjQ3gAKQReDNVCmIbYOoev.jpg",
+      "genre_ids": [
+        10766,
+        18
+      ],
+      "id": 61216,
+      "origin_country": [
+        "TH"
+      ],
+      "original_language": "en",
+      "original_name": "รากบุญ",
+      "overview": "",
+      "popularity": 3.0657,
+      "poster_path": "/bJ3fJxXDwwMsWbYcz7WDxiK54k0.jpg",
+      "first_air_date": "2012-11-16",
+      "softcore": false,
+      "name": "รากบุญ",
+      "vote_average": 4.3,
+      "vote_count": 3
+    }
+  ],
+  "total_pages": 1001,
+  "total_results": 20001
+}

@@ -23,10 +23,12 @@ import { episode, showWithSeason } from './tv';
 const SCHEMAS: Record<string, (locale: Locale) => z.ZodType[]> = {
     'movie-550': locale => [ movieDetails(locale) ],
     'movie-550-recommendations-p2': () => [ pageOf(mediaCard('movie')) ],
+    'movie-550-similar-p1': () => [ pageOf(mediaCard('movie')) ],
     'movie-550-similar-p2': () => [ pageOf(mediaCard('movie')) ],
     'movie-550-reviews': () => [ pageOf(review) ],
     'tv-1396': locale => [ tvDetails(locale) ],
     'tv-1396-reviews': () => [ pageOf(review) ],
+    'tv-1396-similar-p1': () => [ pageOf(mediaCard('tv')) ],
     'tv-1396-season-1': () => [ showWithSeason(1).refine(result => result.season !== null, 'season/1 is missing') ],
     'tv-1396-season-1-translations': () => [ translations ],
     'tv-1396-s1e1': locale => [ episode(locale) ],

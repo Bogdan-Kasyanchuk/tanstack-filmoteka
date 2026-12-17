@@ -34,6 +34,22 @@
     }
   },
   {
+    "file": "movie-550-similar-p1.en.json",
+    "path": "movie/550/similar",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "movie-550-similar-p1.uk.json",
+    "path": "movie/550/similar",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
+    }
+  },
+  {
     "file": "movie-550-similar-p2.en.json",
     "path": "movie/550/similar",
     "params": {
@@ -89,6 +105,22 @@
     "params": {
       "language": "uk-UA",
       "append_to_response": "season/1"
+    }
+  },
+  {
+    "file": "tv-1396-similar-p1.en.json",
+    "path": "tv/1396/similar",
+    "params": {
+      "language": "en-US",
+      "page": "1"
+    }
+  },
+  {
+    "file": "tv-1396-similar-p1.uk.json",
+    "path": "tv/1396/similar",
+    "params": {
+      "language": "uk-UA",
+      "page": "1"
     }
   },
   {

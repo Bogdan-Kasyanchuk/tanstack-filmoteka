@@ -45,6 +45,18 @@ describe('lookup', () => {
             .toMatchObject({ status: 200, body: { id: 1396, total_results: 8 } });
     });
 
+    // Схожі 550 записані двома сторінками (page-similar, D9): кожна — своєю.
+    // Сторінка без свого запису бере будь-який запис ресурсу, як і раніше.
+    test('page picks its own fixture where several pages are recorded', () => {
+        const first = lookup('movie/550/similar', params({ language: 'en-US', page: '1' }));
+        const second = lookup('movie/550/similar', params({ language: 'en-US', page: '2' }));
+
+        expect(first).toMatchObject({ status: 200, body: { page: 1 } });
+        expect(second).toMatchObject({ status: 200, body: { page: 2 } });
+        expect(lookup('tv/1396/similar', params({ language: 'uk-UA', page: '1' }))).toMatchObject({ status: 200, body: { page: 1 } });
+        expect(lookup('movie/popular', params({ language: 'en-US', page: '2' }))).toMatchObject({ status: 200, body: { page: 1 } });
+    });
+
     test('an unknown path is the TMDB 404', () => {
         expect(lookup('movie/99999999', params({ language: 'en-US' })))
             .toEqual({ status: 404, body: TMDB_NOT_FOUND });
