@@ -3,16 +3,21 @@ import type { ReactNode } from 'react';
 import cn from '@/lib/cn';
 
 type Props = {
+    // `h1` — заголовок сторінки схожих (page-similar, D7): ті самі розміри, що
+    // в секції, інший рівень.
+    as?: 'h1' | 'h2',
     id?: string,
     className?: string,
     children: ReactNode
 };
 
-// Заголовок секції сторінки (h2): Fira 48 / mobile 32 (дошки, журнал «Projector
+// Заголовок секції сторінки (h2, або h1 через `as`): Fira 48 / mobile 32 (дошки, журнал «Projector
 // light»). Той самий ритм, що в заголовка `CardRow`.
 export default function SectionTitle(props: Props) {
+    const Heading = props.as ?? 'h2';
+
     return (
-        <h2
+        <Heading
             id={ props.id }
             className={
                 cn(
@@ -26,6 +31,6 @@ export default function SectionTitle(props: Props) {
             }
         >
             { props.children }
-        </h2>
+        </Heading>
     );
 }

@@ -9,6 +9,7 @@ import {
     PERSON_TILE_SIZES,
     RING_POSTER_SIZES,
     SEASON_POSTER_SIZES,
+    SIMILAR_POSTER_SIZES,
     VIDEO_ROW_SIZES
 } from './imageSizes';
 import { type ImageKind, tmdbPreloadLink, tmdbSrc, tmdbSrcSet } from './tmdbImage';
@@ -89,7 +90,8 @@ describe('sizes', () => {
         HERO_POSTER_SIZES,
         CAST_ROW_SIZES,
         VIDEO_ROW_SIZES,
-        SEASON_POSTER_SIZES
+        SEASON_POSTER_SIZES,
+        SIMILAR_POSTER_SIZES
     ])('%s uses only theme breakpoints', sizes => {
         expect(minWidths(sizes).length).toBeGreaterThan(0);
 
@@ -112,5 +114,6 @@ describe('sizes', () => {
         expect(CAST_ROW_SIZES).toBe('(min-width: 1320px) 146px, (min-width: 768px) 12vw, 128px');
         expect(VIDEO_ROW_SIZES).toBe('(min-width: 1320px) 302px, (min-width: 768px) 24vw, 270px');
         expect(SEASON_POSTER_SIZES).toBe('(min-width: 768px) 95px, 80px');
+        expect(SIMILAR_POSTER_SIZES).toBe('(min-width: 768px) 80px, 60px');
     });
 });

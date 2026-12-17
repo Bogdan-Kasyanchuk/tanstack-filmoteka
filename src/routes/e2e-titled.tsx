@@ -7,7 +7,8 @@ import { seo } from '@/lib/seo';
 // навігації (i18n.spec.ts), стани завантаження й помилки та клієнтський
 // «не знайдено» (states.spec.ts), невалідний search списку при клієнтському
 // переході (lists.spec.ts), невалідний id і неіснуючий серіал при клієнтському
-// переході (details.spec.ts).
+// переході (details.spec.ts), тайтл без схожих при клієнтському переході
+// (similar.spec.ts; 550551 — `SIMILAR_NONE_ID` мока TMDB).
 export const Route = createFileRoute('/e2e-titled')({
     head: () => ({ meta: seo({ title: 'Movies' }) }),
     component: RouteComponent
@@ -38,6 +39,12 @@ function RouteComponent() {
                 params={ { id: 999999999 } }
             >
                 Missing TV show
+            </Link>
+            <Link
+                to="/movies/$id/similar"
+                params={ { id: 550551 } }
+            >
+                Movie without similar
             </Link>
         </div>
     );

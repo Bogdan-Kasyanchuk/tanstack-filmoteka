@@ -38,3 +38,7 @@ export const VIDEO_ROW_SIZES = `(min-width: ${ breakpoints.xl }px) 302px, (min-w
 
 // Постер картки сезону (D11): 95 від md, 80 на mobile.
 export const SEASON_POSTER_SIZES = `(min-width: ${ breakpoints.md }px) 95px, 80px`;
+
+// Постер картки тайтлу на сторінці схожих (page-similar, D6): 80 від md, 60 на
+// mobile.
+export const SIMILAR_POSTER_SIZES = `(min-width: ${ breakpoints.md }px) 80px, 60px`;

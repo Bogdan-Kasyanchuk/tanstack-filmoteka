@@ -53,6 +53,8 @@ const REQUESTS: FixtureRequest[] = [
         params: locale => ({ append_to_response: DETAILS_APPEND, include_video_language: mediaLanguages(locale) })
     },
     { name: 'movie-550-recommendations-p2', path: 'movie/550/recommendations', locales: LOCALES, params: () => ({ page: '2' }) },
+    // Перша сторінка схожих — для /movies/550/similar (page-similar, D9).
+    { name: 'movie-550-similar-p1', path: 'movie/550/similar', locales: LOCALES, params: () => ({ page: '1' }) },
     { name: 'movie-550-similar-p2', path: 'movie/550/similar', locales: LOCALES, params: () => ({ page: '2' }) },
     // Відгуки завжди англійською (design.md, D6).
     { name: 'movie-550-reviews', path: 'movie/550/reviews', locales: [ 'en' ], params: () => ({ page: '1' }) },
@@ -65,6 +67,7 @@ const REQUESTS: FixtureRequest[] = [
         params: locale => ({ append_to_response: DETAILS_APPEND, include_video_language: mediaLanguages(locale) })
     },
     { name: 'tv-1396-season-1', path: 'tv/1396', locales: LOCALES, params: () => ({ append_to_response: 'season/1' }) },
+    { name: 'tv-1396-similar-p1', path: 'tv/1396/similar', locales: LOCALES, params: () => ({ page: '1' }) },
     { name: 'tv-1396-season-1-translations', path: 'tv/1396/season/1/translations', locales: null },
     { name: 'tv-1396-reviews', path: 'tv/1396/reviews', locales: [ 'en' ], params: () => ({ page: '1' }) },
     {

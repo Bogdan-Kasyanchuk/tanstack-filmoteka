@@ -1,0 +1,418 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/40JNQ4FOekM1LDgUC5mDcM8bZyl.jpg",
+      "genre_ids": [
+        18,
+        35,
+        10749
+      ],
+      "id": 802,
+      "title": "Лоліта",
+      "original_language": "en",
+      "original_title": "Lolita",
+      "overview": "Емігрант із Європи Гумберт Гумберт, що недавно приїхав у Рамсдейл, Нью-Хемпшир, у сум'ятті почуттів розробив хитромудрий план. Він збирається одружитися з Шарлоттою Хейз. У такий спосіб він завжди зможе перебувати поруч зі своєю коханою - чарівною дочкою Шарлотти! Кінорежисер Стенлі Кубрик досліджує тему сексуальної одержимості (до якої він повернеться через 37 років у \"Широко закритих очах\") у цій, наповненій чорним гумором глибоко хвилюючій екранізації роману Володимира Набокова. За допомогою видатного таланта кінозірок, у багатьох з яких він широко розкрився саме в цьому фільмі, Кубрик створив фільм, скандальний для свого часу, і не менш провокаційний для наших днів.",
+      "popularity": 8.3108,
+      "poster_path": "/kzqKX7uWCEqvlqYKrzXBn8ZUne6.jpg",
+      "release_date": "1962-06-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.289,
+      "vote_count": 2370
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/qszuXKhzYR24oRpsmh7eZaPbvL8.jpg",
+      "genre_ids": [
+        18,
+        27,
+        53
+      ],
+      "id": 805,
+      "title": "Дитина Розмарі",
+      "original_language": "en",
+      "original_title": "Rosemary's Baby",
+      "overview": "Молода пара Розмарі та Гай переїжджає в нову квартиру. На вигляд милі сусіди виявилися жерцями сатанинського культу, а коханий чоловік продав свою душу дияволу в обмін на успіх в акторській кар'єрі. Хто би знав, що життя Розмарі піде під укіс, до того ж вона вагітна. Тільки від кого?",
+      "popularity": 7.3942,
+      "poster_path": "/VmRwZkEvkseAqidjxSMBuAymV5.jpg",
+      "release_date": "1968-06-12",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.817,
+      "vote_count": 4634
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+      "genre_ids": [
+        80,
+        9648,
+        53
+      ],
+      "id": 807,
+      "title": "Сім",
+      "original_language": "en",
+      "original_title": "Se7en",
+      "overview": "В основі фільму лежить поліцейське розслідування серії кривавих убивств, здійснених маніяком. Кожне вбивство карає жертву за певні смертні гріхи. У Біблії описано сім таких гріхів, і зупинити страшний ланцюг убивств під силу тільки ветерану Нью-Йоркської поліції та його енергійному молодому напарнику. Захопливий сюжет, яскрава акторська гра, натуралізм фільму — все це тримає глядача в напрузі до останнього кадру.",
+      "popularity": 30.8412,
+      "poster_path": "/1KXP5L2l5IQW3jK86s4rM5Ps4K2.jpg",
+      "release_date": "1995-09-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 8.383,
+      "vote_count": 24458
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/iapOB1ZbZbrxmGaCKc9ndAv7M1a.jpg",
+      "genre_ids": [
+        878,
+        12,
+        18
+      ],
+      "id": 811,
+      "title": "Мовчазна втеча",
+      "original_language": "en",
+      "original_title": "Silent Running",
+      "overview": "Далеке майбутнє. Екологічна катастрофа знищила всю рослинність на Землі. Аби зберегти зразки рослинного та тваринного світу, що вижили, прийнято рішення відправити їх на космічну станцію разом із вченими-біологами, створивши при цьому всі необхідні умови. Згодом виявляється, що їхня праця була марною.",
+      "popularity": 3.7014,
+      "poster_path": "/6Rsx9hl79s95Muo4UmDWy5NNYcz.jpg",
+      "release_date": "1972-03-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.38,
+      "vote_count": 696
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hh35rkki4XHbAYXPqsSumyQ9Ns7.jpg",
+      "genre_ids": [
+        18,
+        35
+      ],
+      "id": 815,
+      "title": "Ферма тварин",
+      "original_language": "en",
+      "original_title": "Animal Farm",
+      "overview": "Одного разу звірі, що мешкають на фермі п'яниці містера Джонса, вирішили здійснити переворот і позбутися від кривдників - людей. Їм набридло терпіти приниження і відчувати постійний страх перетворитися в обід для жорстоких двоногих гнобителів. Піднявши повстання, звірі прогнали господаря і його працівників з панського двору, створили свою партію і вирішили почати будувати нове життя по власній теорії під назвою «скотизм» ...",
+      "popularity": 1.7915,
+      "poster_path": "/vFQo4DdhgHBr0Jy06VpzCYaZaPI.jpg",
+      "release_date": "1999-10-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.759,
+      "vote_count": 172
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/sDhABATFQX8nfTHShTfH8HeqKY1.jpg",
+      "genre_ids": [
+        80,
+        18,
+        53
+      ],
+      "id": 819,
+      "title": "Сплячі",
+      "original_language": "en",
+      "original_title": "Sleepers",
+      "overview": "У шістдесяті роки Нью-Йоркский квартал «пекельна кухня» був місцем, де правили священики й мафіозі, безвинність і жорстокість. Тут росли чотири друзі, безтурботне дитинство яких було перервано витівкою, яка обернулася страшним лихом, що штовхнуло їх у дорослий світ насильства й підлості. Пройшло півтора десятиліття, але жахливі спогади про минуле усе ще живі, і тепер уроки, засвоєні в «пекельній кухні», допоможуть їм звести рахунки з долею, що обійшлася з ними настільки суворо...",
+      "popularity": 8.3467,
+      "poster_path": "/zGeKT2vRaA5QVWeViDrLYzylNGs.jpg",
+      "release_date": "1996-10-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.608,
+      "vote_count": 4183
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6HtIoLN8VQ5IQQo9VU9HmM4jSFc.jpg",
+      "genre_ids": [
+        16,
+        53,
+        878
+      ],
+      "id": 823,
+      "title": "Люди-вовки",
+      "original_language": "ja",
+      "original_title": "人狼 JIN-ROH",
+      "overview": "На одному з завдань спецпризначенець Фусе з елітного «Бронеозагону Цербери» мимоволі стає причиною загибелі юної терористки — дівчина підриває себе у нього на очах. А незабаром він, здавалося б, випадково знайомиться з її старшою сестрою, і у них починається роман… Роман, схожий на страшну казку про Червону Шапочку, старовинну книгу з якою дарує Фусе його нова подруга. І з кожною прочитаною сторінкою світ навколо них починає змінюватися і руйнуватися. Вир подій — обман і правда, яку не відрізнити від обману, зрада і політичні інтриги, сни і галюцинації, хижаки і жертви — все разом виливається у трагічний фінал, що зайвий раз доводить, що найбільш небезпечна з усіх тварин — людина.",
+      "popularity": 3.7958,
+      "poster_path": "/nC1PUOAWUirtCdnBJ0W34arU18d.jpg",
+      "release_date": "1999-11-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.406,
+      "vote_count": 609
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hPsCR1ny6GnctJkWqeJwihTDD7T.jpg",
+      "genre_ids": [
+        878,
+        18
+      ],
+      "id": 782,
+      "title": "Ґаттака",
+      "original_language": "en",
+      "original_title": "Gattaca",
+      "overview": "Події розвиваються у світі майбутнього. Тут усі люди діляться на два соціальних класи — «Придатних» та «Непридатних». Вінсент Фрімен відноситься до класу «Непридатних» і мріє полетіти в космос. Він вирішує підробити свої аналізи та йде на угоду з «придатним», але раптово знаходять труп і підозра падає на нього.",
+      "popularity": 9.8729,
+      "poster_path": "/vjLvLbea1tHaVwvasw8fDmBUfJB.jpg",
+      "release_date": "1997-07-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.568,
+      "vote_count": 7360
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/s1CBwblInR0ZBIv59CSko2QdLD3.jpg",
+      "genre_ids": [
+        9648,
+        53,
+        80
+      ],
+      "id": 793,
+      "title": "Синій оксамит",
+      "original_language": "en",
+      "original_title": "Blue Velvet",
+      "overview": "Джеффрі доводиться взяти позапланову перерву в своїх заняттях в коледжі, щоб повернутися додому, коли його батько захворів. У рідному містечку хлопець потрапляє в низку загадкових і страшних подій, які починаються з моторошної знахідки - людського вуха.",
+      "popularity": 8.5976,
+      "poster_path": "/4TAF4tOv0ovR5r8BLERX1tACls3.jpg",
+      "release_date": "1986-09-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.6,
+      "vote_count": 4098
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/m2QvGozzKz5ux74gKocn4kFTGz1.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 796,
+      "title": "Жорстокі ігри",
+      "original_language": "en",
+      "original_title": "Cruel Intentions",
+      "overview": "Себастьян знає солодкий присмак легких перемог. У його руках - чужі таємниці і ключі від неприступних спалень. Катрін втомилася від простих інтриг і банальних визнань. Тоді сучасний Казанова і нудьгуюча красуня придумують собі нову розвагу. У їх жорстокій грі не вистачає тільки жертви...",
+      "popularity": 7.1317,
+      "poster_path": "/ms4eHYxvhIkWdoCeygeQbpfi2fL.jpg",
+      "release_date": "1999-03-05",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.866,
+      "vote_count": 3841
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        35,
+        14,
+        18
+      ],
+      "id": 1244229,
+      "title": "Alice in Funderland",
+      "original_language": "en",
+      "original_title": "Alice in Funderland",
+      "overview": "",
+      "popularity": 0.316,
+      "poster_path": null,
+      "release_date": "",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18,
+        99
+      ],
+      "id": 270353,
+      "title": "Klíč k určování trpaslíků aneb Poslední cesta Lemuela Gullivera",
+      "original_language": "cs",
+      "original_title": "Klíč k určování trpaslíků aneb Poslední cesta Lemuela Gullivera",
+      "overview": "",
+      "popularity": 0.4176,
+      "poster_path": "/ecMHYV8W4bQreZCPUkTzw9zh6Ng.jpg",
+      "release_date": "2002-09-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.667,
+      "vote_count": 6
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/bIv1kaxb7tsiZYPO27PHfVb5eSF.jpg",
+      "genre_ids": [
+        80,
+        28,
+        18,
+        53
+      ],
+      "id": 877,
+      "title": "Обличчя зі шрамом",
+      "original_language": "en",
+      "original_title": "Scarface",
+      "overview": "США, 1932 рік. Суспільство звинувачує уряд в злочинній байдужості до постійно зростаючої загрози безпеці та свободі громадян із боку мафії. Сьогодні ця проблема актуальна не тільки для США. Творці фільму ставлять питання: що уряд буде з цим робити? Та оскільки уряд вибирають самі громадяни, то питання правильніше було б поставити так: що суспільство має з цим робити?",
+      "popularity": 3.8361,
+      "poster_path": "/y4E5oRiHMTFkEB12IIcpbKbKzDW.jpg",
+      "release_date": "1932-04-09",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.395,
+      "vote_count": 745
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18
+      ],
+      "id": 1642473,
+      "title": "(Ce N'est Pas) Une Histoire D'amour",
+      "original_language": "fr",
+      "original_title": "(Ce N'est Pas) Une Histoire D'amour",
+      "overview": "",
+      "popularity": 0.3259,
+      "poster_path": null,
+      "release_date": "2025-03-28",
+      "softcore": false,
+      "video": false,
+      "vote_average": 0,
+      "vote_count": 0
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9TDi0FPOSAePfVLZXAUgFZhiMLf.jpg",
+      "genre_ids": [
+        18,
+        80
+      ],
+      "id": 903,
+      "title": "Холоднокровний Люк",
+      "original_language": "en",
+      "original_title": "Cool Hand Luke",
+      "overview": "Одного разу вночі, перебуваючи напідпитку, герой війни Лукас Джексон (або просто Люк) заради розваги на одній з автостоянок зламав дюжину паркувальних стовпчиків. За таке навмисне нищення муніципальної власності його було засуджено на 2 роки примусових робіт на дорогах південних штатів.Після того як директор тюрми не дозволив відвідати похорон матері,Люк вирішує утекти...",
+      "popularity": 5.5237,
+      "poster_path": "/kIy8QTxSPpwJ18C0AmLFpFYGlDF.jpg",
+      "release_date": "1967-11-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.734,
+      "vote_count": 1733
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wUaDgHfW7fViru7IubWa6Nronq9.jpg",
+      "genre_ids": [
+        18,
+        10749,
+        10752
+      ],
+      "id": 907,
+      "title": "Доктор Живаго",
+      "original_language": "en",
+      "original_title": "Doctor Zhivago",
+      "overview": "Сюжет оповідає про долю поета і лікаря Юрія Живаго в період приблизно з 1902 по 1929 роки. Всі події картини відбуваються спочатку в Росії і потім у СРСР. Драмі всередині любовний трикутник головних героїв протиставлено історичний перелом воєн і революцій, через які пройшло держава. Соціальний підтекст, пов'язаний з забороненим у СРСР романом Бориса Пастернака, російська тема, порушена в сюжеті, викликали значний резонанс у всьому світі. Популярність придбав саундтрек картини, написаний Морісом Жарро.",
+      "popularity": 5.7101,
+      "poster_path": "/r0Iv2BiCFYDnzc6uU1q3AJ56igT.jpg",
+      "release_date": "1965-12-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.6,
+      "vote_count": 1353
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yxMgxS0NlmkG5RhatQE8MUjxT2C.jpg",
+      "genre_ids": [
+        9648,
+        80,
+        53
+      ],
+      "id": 910,
+      "title": "Великий сон",
+      "original_language": "en",
+      "original_title": "The Big Sleep",
+      "overview": "Хтось шантажує Кармен, розпутну молодшу дочку старого генерала Стернвуда, і той наймає приватного детектива Марлоу, щоб знайти і віднадити здирників. Тому ніяк не вдається виконати завдання - всіх підозрюваних по черзі вбивають.  Старша дочка генерала Вівіан - пропонує свою допомогу Марлоу, але на чиєму вона боці? Таємнича, жорстка, непередбачувана і сексапільна красуня, вона постійно опиняється там, де не треба. Отримати від неї правдиву інформацію - все одно що пограбувати форт Нокс...",
+      "popularity": 4.3277,
+      "poster_path": "/oNrWTMgOUbyp1U76A1HudV9CgPU.jpg",
+      "release_date": "1946-08-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.6,
+      "vote_count": 1237
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/glvwKs7zwGh6G3hoCYJexwEfPfT.jpg",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "id": 916,
+      "title": "Детектив Буліт",
+      "original_language": "en",
+      "original_title": "Bullitt",
+      "overview": "Нове завдання детектива Френка Буліта на перший погляд виглядає цілком звичайне: охороняти відомого свідка під час слухання гучної справи. Проте до настання наступного дня свідка вбивають. Холоднокровний і рішучий Буліт не заспокоїться, поки вбивці і той, хто за ними стоїть, не будуть покарані.",
+      "popularity": 6.8212,
+      "poster_path": "/kcsv7Oi8CbtIE6O1VKYDjBMfUod.jpg",
+      "release_date": "1968-10-17",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.156,
+      "vote_count": 1391
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/bkzPygcInZMOKpnNhSHlbqVNinJ.jpg",
+      "genre_ids": [
+        18
+      ],
+      "id": 917,
+      "title": "Мати Індія",
+      "original_language": "hi",
+      "original_title": "मदर इण्डिया",
+      "overview": "Проста жінка Радха змушена в бідності й самоті виживати й ростити дітей. Залишена чоловіком, який втратив працездатність після нещасного випадку в полі, вона стикається з додатковими проблемами: неможливістю виплатити сімейний борг місцевому лихвареві, втратою дитини під час бурі.  Сини, що вижили, ростуть зовсім різними. Один - спокійним і працьовитим, другий - більш буйним і небезпечним: він зв'язується з бандитами і постійно чіпляється до сільських дівчат, особливо до доньки лихваря.",
+      "popularity": 1.2587,
+      "poster_path": "/m6zRH8SPypN5jouG5PU2EOMoZXl.jpg",
+      "release_date": "1957-02-13",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.053,
+      "vote_count": 113
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xH9mjObdAatWoHpT912DDK8hEYG.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 859,
+      "title": "Небезпечні зв’язки",
+      "original_language": "en",
+      "original_title": "Dangerous Liaisons",
+      "overview": "Події відбуваються у Франції в XVIII столітті. Маркіза де Мертей вирішує помститися своєму коханцю Жеркуру, скориставшись допомогою віконта Вальмона, який за її задумом повинен закохати в себе молоду наречену Жеркура. Але непомітно для себе гульвіса Вальмонт закохується у дружину президента Турвела, розуміючи, що всім учасникам інтриги доведеться розплачуватись...",
+      "popularity": 4.3113,
+      "poster_path": "/NGYECksnx9fdfh7b7C9RY80s0a.jpg",
+      "release_date": "1988-12-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.207,
+      "vote_count": 1344
+    }
+  ],
+  "total_pages": 1001,
+  "total_results": 20001
+}

@@ -1,0 +1,420 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "adult": false,
+      "backdrop_path": "/xy7lAlRJh3aQCoqjdc5UpOQhaPt.jpg",
+      "genre_ids": [
+        878,
+        18
+      ],
+      "id": 13317,
+      "title": "The Aerial",
+      "original_language": "es",
+      "original_title": "La antena",
+      "overview": "An entire city has lost its voice. Mr. TV, the owner of the city's only television channel, is carrying out a sinister plan to control all of the city's inhabitants.",
+      "popularity": 0.8452,
+      "poster_path": "/yzIQjYVETJUVESS7H4ULZXj2gCf.jpg",
+      "release_date": "2007-04-19",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.169,
+      "vote_count": 121
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/6kSYRDUO1YVLfLeRxBqB7TcBUw4.jpg",
+      "genre_ids": [
+        35,
+        18,
+        14
+      ],
+      "id": 13318,
+      "title": "The Bothersome Man",
+      "original_language": "no",
+      "original_title": "Den brysomme mannen",
+      "overview": "Forty-year-old Andreas arrives in a strange city with no memory of how he got there. He is presented with a job, an apartment - even a wife. But before long, Andreas notices that something is wrong. Andreas makes an attempt to escape the city, but he discovers there's no way out. Andreas meets Hugo, who has found a crack in a wall in his cellar. Beautiful music streams out from the crack. Maybe it leads to \"the other side\"? A new plan for escape is hatched.",
+      "popularity": 2.0879,
+      "poster_path": "/eP7B0Xsg0MlV3KPweVRBt2jCkUx.jpg",
+      "release_date": "2006-05-26",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.083,
+      "vote_count": 289
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/TE5CVXntRDFF2VleOQh7c7Gnrd.jpg",
+      "genre_ids": [
+        28,
+        53,
+        80,
+        878
+      ],
+      "id": 13336,
+      "title": "Chrysalis",
+      "original_language": "fr",
+      "original_title": "Chrysalis",
+      "overview": "Paris 2020, a high tech surgeon and her daughter are involved in a horrific car accident, the surgeon saves her daughter's life at the cost of manipulating her dreams and memories.",
+      "popularity": 1.0358,
+      "poster_path": "/kXcr4eCpyt1Lan00znjRJKO7SVm.jpg",
+      "release_date": "2007-06-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.32,
+      "vote_count": 97
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/tiEFeRZmsnftBWc88mbcEFlF2AJ.jpg",
+      "genre_ids": [
+        18,
+        28
+      ],
+      "id": 281954,
+      "title": "Johnny",
+      "original_language": "te",
+      "original_title": "జాని",
+      "overview": "A martial arts coach struggles to earn money through fights in order to save his wife suffering from blood cancer.",
+      "popularity": 1.0729,
+      "poster_path": "/ptRvbdotZP4uhS5hM1jsm3OLFgZ.jpg",
+      "release_date": "2003-04-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.6,
+      "vote_count": 9
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/hEQYZq2CDB2LSJVxxlazdBOKeyW.jpg",
+      "genre_ids": [
+        37,
+        18,
+        12
+      ],
+      "id": 281957,
+      "title": "The Revenant",
+      "original_language": "en",
+      "original_title": "The Revenant",
+      "overview": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
+      "popularity": 16.5234,
+      "poster_path": "/ji3ecJphATlVgWNY0B0RVXZizdf.jpg",
+      "release_date": "2015-12-25",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.542,
+      "vote_count": 20081
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/Vj7v7S4B5winYCxfWwyJTKjNPL.jpg",
+      "genre_ids": [
+        27,
+        53,
+        9648
+      ],
+      "id": 13549,
+      "title": "Burnt Offerings",
+      "original_language": "en",
+      "original_title": "Burnt Offerings",
+      "overview": "A family moves into a large old mansion in the countryside which seems to have a mysterious and sinister power over its new residents.",
+      "popularity": 2.6453,
+      "poster_path": "/2ipG69lXOjGMX7F7qxJQzUoiUsd.jpg",
+      "release_date": "1976-10-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.426,
+      "vote_count": 304
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/9mHvO0PzmEgxDtmRq3VeTVELYqb.jpg",
+      "genre_ids": [
+        35,
+        18,
+        80
+      ],
+      "id": 13552,
+      "title": "The Doom Generation",
+      "original_language": "en",
+      "original_title": "The Doom Generation",
+      "overview": "Jordan White and Amy Blue, two troubled teens, pick up an adolescent drifter, Xavier Red. Together, the threesome embarks on a sex- and violence-filled journey through a United States of psychos and quickie marts.",
+      "popularity": 3.5143,
+      "poster_path": "/cRzRj2UBvIH8ryWhu5PNL2PzV7j.jpg",
+      "release_date": "1995-10-20",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.522,
+      "vote_count": 345
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/2bDawbSxgGi84iPJ6lUVogLi5r8.jpg",
+      "genre_ids": [
+        18,
+        10751
+      ],
+      "id": 1257438,
+      "title": "The Actor The Liar The Murderer",
+      "original_language": "de",
+      "original_title": "The Actor The Liar The Murderer",
+      "overview": "In the last days of their tumultuous relationship Julian and Lara are confronted with a life changing event and now must bear the consequences.",
+      "popularity": 0.6264,
+      "poster_path": "/cvqLDjE79oAReucGkeNkhCRQV0c.jpg",
+      "release_date": "2024-04-11",
+      "softcore": false,
+      "video": false,
+      "vote_average": 10,
+      "vote_count": 1
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nnSjkUOJGfKTy4bnVPsbl4pyL0x.jpg",
+      "genre_ids": [
+        18,
+        28,
+        53,
+        80
+      ],
+      "id": 13635,
+      "title": "Mesrine: Killer Instinct",
+      "original_language": "fr",
+      "original_title": "L'Instinct de mort",
+      "overview": "Jacques Mesrine, a loyal son and dedicated soldier, is back home and living with his parents after serving in the Algerian War. Soon he is seduced by the neon glamour of sixties Paris and the easy money it presents. Mentored by Guido, Mesrine turns his back on middle class law-abiding and soon moves swiftly up the criminal ladder.",
+      "popularity": 3.044,
+      "poster_path": "/zCyuiyIhbhgEOZde81qTgXbO0pw.jpg",
+      "release_date": "2008-10-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.318,
+      "vote_count": 1055
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18
+      ],
+      "id": 282148,
+      "title": "Down in the Coal Mines",
+      "original_language": "fr",
+      "original_title": "Au pays noir",
+      "overview": "A father and son are working in a coal mine. An explosion occurs, which kills the son.",
+      "popularity": 0.2089,
+      "poster_path": null,
+      "release_date": "1905-05-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.7,
+      "vote_count": 6
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/gKmJyCgnqOvQcJk1d95p8mxgxnf.jpg",
+      "genre_ids": [
+        10751,
+        18,
+        35
+      ],
+      "id": 282153,
+      "title": "How to Steal a Dog",
+      "original_language": "ko",
+      "original_title": "개를 훔치는 완벽한 방법",
+      "overview": "Ji-so is a young girl who doesn't have a house because of her bankrupted dad. In order to get money to buy a house she plans to steal a wealthy person's dogs to earn reward money when she returns them.",
+      "popularity": 0.9715,
+      "poster_path": "/aBomvKPqmsNL3iZi1MNKV3rtieU.jpg",
+      "release_date": "2014-12-31",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.2,
+      "vote_count": 20
+    },
+    {
+      "adult": false,
+      "backdrop_path": null,
+      "genre_ids": [
+        18
+      ],
+      "id": 282170,
+      "title": "Narayana",
+      "original_language": "fr",
+      "original_title": "Narayana",
+      "overview": "Loosely based on Balzac's novel \"La peau de chagrin\", the story revolves around a man who steals a small, magical figurine named Narayana.",
+      "popularity": 0.6115,
+      "poster_path": "/3MB6sZmBRHQTLnHAvRfPkNDiGaI.jpg",
+      "release_date": "1920-10-22",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.8,
+      "vote_count": 5
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/kEz7krdprsaYDUXIAIgLuPJ15o5.jpg",
+      "genre_ids": [
+        10749,
+        18,
+        35
+      ],
+      "id": 862401,
+      "title": "Lupin's Daughter: The Movie",
+      "original_language": "ja",
+      "original_title": "ルパンの娘 劇場版",
+      "overview": "Hana Mikumo (Kyoko Fukada), born into the \"L Family,\" a family of thieves for generations, falls in love with Kazuma Sakuraba (Koji Seto), the son of a family of police officers for generations. While hiding her true identity, she dreams of living a normal life.  Eventually, Kazuma discovers her true identity, but the two overcome numerous difficulties, accept their fate, and finally get married. They are blessed with a child, An, and live happily, despite the problems that arise between their two families.  Then one day, Hana's father, Takashi (Atsuro Watabe), declares his \"retirement from thievery\" after a certain incident. He then gives Hana and Kazuma a slightly belated honeymoon as a gift for all the trouble he has caused them.  However, this turns out to be the \"L Family's\" final job in search of the greatest treasure in history, and a grand adventure that will uncover a family secret that even Hana is unaware of.",
+      "popularity": 1.0687,
+      "poster_path": "/btRNAf42stJOhnGzUwNZhv13uTR.jpg",
+      "release_date": "2021-10-15",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.4,
+      "vote_count": 8
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/Pbr2ImzoDbE8CdGyencQpdEOdw.jpg",
+      "genre_ids": [
+        18,
+        36,
+        10752
+      ],
+      "id": 13614,
+      "title": "Katyn",
+      "original_language": "pl",
+      "original_title": "Katyń",
+      "overview": "On September 1st, 1939, Nazi Germany invades Poland, unleashing World War II. On September 17th, the Soviet Red Army crosses the border. The Polish army, unable to fight on two fronts, is defeated. Thousands of Polish men, both military and government officials, are captured by the invaders. Their fate will only be known several years later.",
+      "popularity": 2.7022,
+      "poster_path": "/g9yyF5zC2pel0gG6vxlVpkDgZgC.jpg",
+      "release_date": "2007-09-21",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.7,
+      "vote_count": 302
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fi7gBF2nfIGWF9MuOhuEr6rkgBQ.jpg",
+      "genre_ids": [
+        18,
+        10749
+      ],
+      "id": 18183,
+      "title": "Like Water for Chocolate",
+      "original_language": "es",
+      "original_title": "Como agua para chocolate",
+      "overview": "Tita is passionately in love with Pedro, but her controlling mother forbids her from marrying him. When Pedro marries her sister, Tita throws herself into her cooking and discovers she can transfer her emotions through the food she prepares, infecting all who eat it with her intense heartbreak.",
+      "popularity": 3.1068,
+      "poster_path": "/itwUdMqLmPfhtGJ44hiDxkqZhiq.jpg",
+      "release_date": "1992-04-16",
+      "softcore": false,
+      "video": false,
+      "vote_average": 7.264,
+      "vote_count": 583
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wRqyerpR1vhnaK4xhTDyq0Kuik6.jpg",
+      "genre_ids": [
+        28,
+        18
+      ],
+      "id": 18214,
+      "title": "Black Eagle",
+      "original_language": "en",
+      "original_title": "Black Eagle",
+      "overview": "One of the US Air Force's most modern tactical aircrafts, an F-100 with a new laser guidance system, crashes into the sea near Malta - a region where the Soviet forces are highly present, too. The CIA immediately sends out their best secret agent, Ken Tani, to salvage the system before it falls into enemy hands. To ensure his loyalty, they bring his two young sons to a nearby hotel on the island.",
+      "popularity": 2.6681,
+      "poster_path": "/hMm9hIhErPcgONWknYBgfQP2Z00.jpg",
+      "release_date": "1988-05-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5,
+      "vote_count": 286
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
+      "genre_ids": [
+        12,
+        14,
+        18,
+        10749
+      ],
+      "id": 18239,
+      "title": "The Twilight Saga: New Moon",
+      "original_language": "en",
+      "original_title": "The Twilight Saga: New Moon",
+      "overview": "Forks, Washington resident Bella Swan is reeling from the departure of her vampire love, Edward Cullen, and finds comfort in her friendship with Jacob Black, a werewolf. But before she knows it, she's thrust into a centuries-old conflict, and her desire to be with Edward at any cost leads her to take greater and greater risks.",
+      "popularity": 12.6293,
+      "poster_path": "/k2qTooPlHffgNABNWxeJdGMglPK.jpg",
+      "release_date": "2009-11-18",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.975,
+      "vote_count": 10082
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/nRBt4c7X56HexYhgt9Exl7upvRo.jpg",
+      "genre_ids": [
+        28,
+        53,
+        878
+      ],
+      "id": 18501,
+      "title": "Gamer",
+      "original_language": "en",
+      "original_title": "Gamer",
+      "overview": "Mind-control technology has taken society by storm, and an online multiplayer game called \"Slayers\" allows players to remotely control human prisoners on a mass scale. Simon controls Kable, the online champion of the game. Kable's ultimate challenge becomes regaining his identity and independence by defeating the game's mastermind.",
+      "popularity": 5.8392,
+      "poster_path": "/d5BTNmr87p7EvguTFW72vlL9l9H.jpg",
+      "release_date": "2009-09-03",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.691,
+      "vote_count": 2780
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/jBhZq4RpXnVA7mcpjgsGwIwXjnq.jpg",
+      "genre_ids": [
+        18,
+        10752
+      ],
+      "id": 18516,
+      "title": "Adam Resurrected",
+      "original_language": "en",
+      "original_title": "Adam Resurrected",
+      "overview": "After again attempting to commit murder, a Jewish man with a mysterious past and extraordinary intelligence, charisma, and body control returns to an insane asylum, where he makes a startling discovery.",
+      "popularity": 1.4383,
+      "poster_path": "/k0Di5lSe0oIzpJle2O9T5di4w3M.jpg",
+      "release_date": "2008-08-08",
+      "softcore": false,
+      "video": false,
+      "vote_average": 6.1,
+      "vote_count": 114
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fvY93fnx6QR9moPqGC9lDlw2GAU.jpg",
+      "genre_ids": [
+        10749,
+        18,
+        12
+      ],
+      "id": 18524,
+      "title": "The Celestine Prophecy",
+      "original_language": "en",
+      "original_title": "The Celestine Prophecy",
+      "overview": "A spiritual adventure film chronicling the discovery of ancient scrolls in the rainforests of Peru. The prophecy and its nine key insights predict a worldwide awakening, arising within all religious traditions, that moves humanity toward a deeper experience of spirituality.",
+      "popularity": 2.2162,
+      "poster_path": "/hI6gIW203lNGSF9qzoqQEuYjpEP.jpg",
+      "release_date": "2006-06-01",
+      "softcore": false,
+      "video": false,
+      "vote_average": 5.173,
+      "vote_count": 84
+    }
+  ],
+  "total_pages": 1001,
+  "total_results": 20001
+}
