@@ -157,6 +157,26 @@
     }
   },
   {
+    "file": "tv-1396-s1e2.en.json",
+    "path": "tv/1396/season/1/episode/2",
+    "params": {
+      "language": "en-US",
+      "append_to_response": "credits,external_ids,images,videos,translations",
+      "include_image_language": "en,null",
+      "include_video_language": "en,null"
+    }
+  },
+  {
+    "file": "tv-1396-s1e2.uk.json",
+    "path": "tv/1396/season/1/episode/2",
+    "params": {
+      "language": "uk-UA",
+      "append_to_response": "credits,external_ids,images,videos,translations",
+      "include_image_language": "uk,en,null",
+      "include_video_language": "uk,en,null"
+    }
+  },
+  {
     "file": "person-17288.en.json",
     "path": "person/17288",
     "params": {

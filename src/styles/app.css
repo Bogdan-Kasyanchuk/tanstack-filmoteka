@@ -430,6 +430,18 @@
     }
 }
 
+/* Модалка, відкрита сервером до гідратації (page-season-episode-modal, D3):
+   `<dialog open>` без `showModal()` — не в top layer і без `::backdrop`.
+   Стилізується як модальна: fixed по центру над хедером і таб-баром, тінь на
+   весь екран замість `::backdrop`. Поза шаром навмисно: утиліта
+   `shadow-modal` на самому діалозі інакше перемогла б цю тінь. */
+dialog[open]:not(:modal) {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    box-shadow: var(--shadow-modal), 0 0 0 100vmax rgb(11 11 15 / 0.72);
+}
+
 @layer base {
     :root {
         color-scheme: dark;

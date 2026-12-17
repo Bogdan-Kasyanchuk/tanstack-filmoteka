@@ -70,17 +70,18 @@ const REQUESTS: FixtureRequest[] = [
     { name: 'tv-1396-similar-p1', path: 'tv/1396/similar', locales: LOCALES, params: () => ({ page: '1' }) },
     { name: 'tv-1396-season-1-translations', path: 'tv/1396/season/1/translations', locales: null },
     { name: 'tv-1396-reviews', path: 'tv/1396/reviews', locales: [ 'en' ], params: () => ({ page: '1' }) },
-    {
-        name: 'tv-1396-s1e1',
-        path: 'tv/1396/season/1/episode/1',
+    // S1E2 — крок «Next episode» у модалці (page-season-episode-modal, D13).
+    ...[ 1, 2 ].map(number => ({
+        name: `tv-1396-s1e${ number }`,
+        path: `tv/1396/season/1/episode/${ number }`,
         locales: LOCALES,
         // Без include_image_language TMDB віддає в uk нуль кадрів (перевірено 2026-12-11).
-        params: locale => ({
+        params: (locale: Locale | null) => ({
             append_to_response: 'credits,external_ids,images,videos,translations',
             include_image_language: mediaLanguages(locale),
             include_video_language: mediaLanguages(locale)
         })
-    },
+    })),
 
     // person 17288 — Michael Fassbender (дошка Person)
     {

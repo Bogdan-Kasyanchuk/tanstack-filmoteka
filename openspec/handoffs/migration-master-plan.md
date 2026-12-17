@@ -72,9 +72,11 @@
    - Роути лишились невкладеними (`$id_`): деталі спільні зі сторінкою деталей через кеш Query (design.md D3).
    - 👤 Роут Similar movies (`validateSearch` + паралельний `loader` з `notFound()` за даними + `head` з `loaderData` і `match.search`) ✅ (2026-12-17).
    - ⏳ Перевірка деплою (`check-deploy` на продакшні) відкладена: Netlify — 503 `usage_exceeded` на весь сайт (2026-12-17). Прогнати з наступною зміною.
-9. **`page-season-episode-modal`** — сезон, картки епізодів.
-   - Готове з page-movie-tv-details: `Modal` (`<dialog>`), `PersonRow`, заглушка `tv-shows/$id_.season.$season.tsx`.
-   - 👤 Модалка епізоду в search params.
+9. **`page-season-episode-modal`** ✅ (2026-12-17) — сторінка сезону (hero, сітка карток епізодів) і модалка епізоду в адресі (`?episode`): кроки між епізодами, таби Overview / Cast & crew / Media, відео на місці прев'ю; з сервера й без JS.
+   - `Modal` став високим (`tall`), відкритим з SSR і закривається без JS (`<form method="dialog">`).
+   - 👤 Роут сезону (`validateSearch` з необов'язковим `episode` + паралельний `loader` + `head` з назвою епізоду) ✅ (2026-12-17).
+   - Навігація модалки в історії (`useEpisodeNavigation`: push з позначкою в `HistoryState`, кроки — replace, закриття — `back()` або replace) ✅ (2026-12-17) — 👤-задачу на прохання користувача дописав Claude.
+   - ⏳ Preview-деплой і `check-deploy` (👤 9.6) — разом із відкладеною перевіркою зміни 8.
 10. **`page-person`** — hero, Biography, факти, галерея (ряд/кільце), фільмографія, Trending this week.
 11. **`search`** — сторінка пошуку.
     - 👤 Попап пошуку в `<dialog>`.
@@ -152,7 +154,7 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 5.1 | ✔M Невідоме значення показується як нуль: runtime «0 min», епізод «0min» (без пробілу), budget/revenue «$0.00», рецензія без оцінки «0%» | `MovieDetails.tsx:122,153,160`, `EpisodeCard.tsx:84`, `ReviewCard.tsx:43` | 2 ✅ дані (2026-12-11), 7 ✅ (2026-12-16): на деталях `null` не рендериться (runtime, бюджет, оцінка відгуку); 9 — епізод |
+| 5.1 | ✔M Невідоме значення показується як нуль: runtime «0 min», епізод «0min» (без пробілу), budget/revenue «$0.00», рецензія без оцінки «0%» | `MovieDetails.tsx:122,153,160`, `EpisodeCard.tsx:84`, `ReviewCard.tsx:43` | 2 ✅ дані (2026-12-11), 7 ✅ (2026-12-16): на деталях `null` не рендериться (runtime, бюджет, оцінка відгуку); 9 — епізод; 9 ✅ (2026-12-17): картка й модалка епізоду — невідомі тривалість, рейтинг, дата, голоси не дають бейджа (RTL) |
 | 5.2 | ✔L Порожні рамки відгуків (контент `null`, а `<li>` рендериться) | `Reviews.tsx:60`, `ReviewCard.tsx:22` | 7 ✅ (2026-12-16): `visibleReviews` — лише відгуки з текстом; немає жодного — немає ні секції, ні пункту табу |
 | 5.3 | ✔M Країни TV і мереж — ISO-коди замість назв | `helpers/transformData.ts:169-173,202-204` | 2 ✅ (2026-12-11) |
 | 5.4 | ✔L Порожні рядки «Type:» і «Original language:» на TV | `TVShowDetails.tsx:175-178,198-201` | 7 ✅ (2026-12-16): факти — лише рядки зі значенням (`detailsFacts`) |
@@ -163,7 +165,7 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 6.1 | ✔M uk-сторінки без Overview/Biography: TMDB віддає `""` без uk-перекладу, fallback на en немає | `MovieDetails`, `TVShowDetails`, `CurrentSeason`, `PersonDetails`, `EpisodeCard` | 2 ✅ (2026-12-11), 7 ✅ (2026-12-16): деталі без опису — лише факти, без порожньої Overview |
+| 6.1 | ✔M uk-сторінки без Overview/Biography: TMDB віддає `""` без uk-перекладу, fallback на en немає | `MovieDetails`, `TVShowDetails`, `CurrentSeason`, `PersonDetails`, `EpisodeCard` | 2 ✅ (2026-12-11), 7 ✅ (2026-12-16): деталі без опису — лише факти, без порожньої Overview; 9 ✅ (2026-12-17): опис сезону й епізоду без uk-перекладу — англійською (`withEnglishFallback`) |
 | 6.2 | ✔M Мови, країни, посади crew англійською в uk; movie і TV показують spoken languages по-різному | `transformData.ts:91-93,165-167`, `MovieDetails.tsx:208`, `TVShowDetails.tsx:213` | 2 ✅ дані: `Intl.DisplayNames` (2026-12-11), 3 ✅ відділи crew, типи шоу, епізодів і відео — `src/lib/tmdbLabels.ts` (2026-12-14); посади crew (`job`) свідомо англійською — `i18n-routing` design.md, Non-Goals; 7 ✅ (2026-12-16): movie і TV — ті самі рядки мов у фактах |
 | 6.3 | ✔L Глобальні 404 і error — тільки англійською, `lang="en"` | `app/global-not-found.tsx`, `app/global-error.tsx` | 3 ✅ `lang` документа, зокрема 404 і помилки (2026-12-14), 4 ✅ тексти 404 і помилки через `m.*` (2026-12-14) |
 | 6.4 | ?L `airing_today`/`now_playing`/`upcoming` без `timezone`/`region` (дефолт America/New_York) | `services/tmdb/*` | 2 ✅ (2026-12-11): TV-списки з `timezone=Europe/Kyiv`; `region` не задаємо — з `region=UA` `now_playing` дає 47 фільмів, `upcoming` — 10, тож лишаємо світовий список, як у старому |
@@ -198,10 +200,10 @@
 
 | # | Що в старому | Ціна | Рішення | Зміна |
 |---|---|---|---|---|
-| O1 | Сирий TMDB дегідратується в HTML, `select: transform*` повторюється на клієнті | **висока**: credits 100–300 KB, combined_credits, епізоди з crew/guest_stars | трансформація на сервері, у кеш — тільки view model; обрізання полів | 2 ✅ (2026-12-11) |
+| O1 | Сирий TMDB дегідратується в HTML, `select: transform*` повторюється на клієнті | **висока**: credits 100–300 KB, combined_credits, епізоди з crew/guest_stars | трансформація на сервері, у кеш — тільки view model; обрізання полів | 2 ✅ (2026-12-11); 9 ✅ (2026-12-17): сезон без crew і гостей, епізод — лише view model; HTML сезону 6.9 КБ gzip, з модалкою 16.4 КБ |
 | O2 | `similar` в `append_to_response` лише заради `total_results > 0` | 10–15 KB на сторінку | `hasSimilar: boolean` | 2 ✅ (2026-12-11) |
 | O3 | 3 запити на детальну сторінку | | `recommendations` в `append_to_response` як page 1 | 2 ✅ (2026-12-11) |
-| O4 | Сезон тягне повні деталі шоу заради назви й року | +1 запит | `tv/{id}?append_to_response=season/{n}` | 2 ✅ (2026-12-11) |
+| O4 | Сезон тягне повні деталі шоу заради назви й року | +1 запит | `tv/{id}?append_to_response=season/{n}` | 2 ✅ (2026-12-11); 9 ✅ (2026-12-17): сторінка сезону — один запит (+ бекдроп шоу) |
 | O5 | Similar робить окремий запит «current» | +1 запит | читати з кешу деталей | 8 ✅ (2026-12-17): `similarQueries` бере ключ деталей рівно як `detailsQueries`; перехід деталі ↔ схожі без повторного запиту деталей (e2e) |
 | O6 | Home і `/trending/day` p1 — різні ключі; reviews з locale в ключі | дубль кешу | одна фабрика на ендпоінт | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`»; 7 ✅ (2026-12-16): «All trending … today» на деталях — той самий запис, що `/trending?type=…`; відгуки без мови в ключі |
 | O7 | ~15 ручних пар key+fn між `page.tsx` і `Content.tsx`; `PrefetchSuspense`, `withNotFound`, boilerplate | **висока** для підтримки | `queryOptions` + loader + `useSuspenseQuery` | 2, 5 ✅ (2026-12-14): сторінки списків — `loaderDeps` → `ensureQueryData` → `useSuspenseQuery` з тими самими опціями; 6 ✅ (2026-12-15): головна — чотири `ensureQueryData` паралельно, без `useQueries` + `combine`; 7 ✅ (2026-12-16): деталі — `detailsQueries` (деталі, тренди, відгуки) паралельно в `loader` |
@@ -209,7 +211,7 @@
 | O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7 ✅ (2026-12-16): один `MediaDetailsPage` на `/movies/$id` і `/tv-shows/$id`; 8 ✅ (2026-12-17): один `SimilarPage` на обидві сторінки схожих |
 | O10 | YouTube-iframe на кожне відео | **висока** | фасад | 7 ✅ (2026-12-16): `VideoPreview` — обкладинка, iframe `youtube-nocookie` лише в `Modal` після кліку; без JS — посилання на YouTube |
 | O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки; 7 ✅ (2026-12-16): деталі — preload постера hero з `HERO_POSTER_SIZES`, бекдроп ≤ w1280 |
-| O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver`; 6 ✅ (2026-12-15): ряди-каруселі — `CardRow` на scroll-snap + `scrollBy` + `IntersectionObserver` замість Swiper; 7 ✅ (2026-12-16): деталі — `ExpandableText` (`line-clamp`) замість react-truncate, `Modal` на `<dialog>`, попап на `popover` + `@floating-ui/dom` замість Radix |
+| O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver`; 6 ✅ (2026-12-15): ряди-каруселі — `CardRow` на scroll-snap + `scrollBy` + `IntersectionObserver` замість Swiper; 7 ✅ (2026-12-16): деталі — `ExpandableText` (`line-clamp`) замість react-truncate, `Modal` на `<dialog>`, попап на `popover` + `@floating-ui/dom` замість Radix; 9 ✅ (2026-12-17): модалка епізоду — `<dialog>` з SSR, ARIA-таби без бібліотек, відео на місці прев'ю |
 | O13 | Плейсхолдер data-URI в `style` кожної картки, імпорт із `next/dist/...` | низька | CSS-фон обгортки | 4 ✅ (2026-12-14): плейсхолдер — фон обгортки постера |
 | O14 | Власний `NavigationProgress` з подіями | середня | `useRouterState` | 4 ✅ (2026-12-14): `ProgressBar` на `useRouterState` |
 | O15 | `staleTime: Infinity` vs revalidate vs `Cache-Control` max-age 60; `gcTime` 5 хв | середня | одна таблиця | 2 ✅ (2026-12-11) |

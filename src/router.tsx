@@ -59,8 +59,19 @@ function shouldRetry(failureCount: number, error: unknown) {
 
 // Реєстрація типу роутера вмикає типобезпеку `Link to`, `params`,
 // `search` по всьому проекту.
+//
+// `HistoryState` — дані запису історії браузера, що не лягають в адресу
+// (page-season-episode-modal, D2). `episodeFromSeason`: модалку епізоду
+// відкрила картка на сторінці сезону, тож попередній запис — та сама сторінка
+// без модалки, і закриття — це `history.back()`. Без позначки (пряма адреса,
+// перехід ззовні) закриття замінює адресу. Позначка переживає оновлення
+// сторінки й Back/Forward, на відміну від стану React.
 declare module '@tanstack/react-router' {
     interface Register {
         router: ReturnType<typeof getRouter>
+    }
+
+    interface HistoryState {
+        episodeFromSeason?: boolean
     }
 }

@@ -57,6 +57,15 @@ describe('lookup', () => {
         expect(lookup('movie/popular', params({ language: 'en-US', page: '2' }))).toMatchObject({ status: 200, body: { page: 1 } });
     });
 
+    // S1E2 — крок «Next episode» сторінки сезону (page-season-episode-modal, D13).
+    test('each recorded episode gets its own fixture; an unrecorded one is the TMDB 404', () => {
+        const append = 'credits,external_ids,images,videos,translations';
+        const second = lookup('tv/1396/season/1/episode/2', params({ language: 'uk-UA', append_to_response: append }));
+
+        expect(second).toMatchObject({ status: 200, body: { episode_number: 2 } });
+        expect(lookup('tv/1396/season/1/episode/99', params({ language: 'en-US', append_to_response: append })).status).toBe(404);
+    });
+
     test('an unknown path is the TMDB 404', () => {
         expect(lookup('movie/99999999', params({ language: 'en-US' })))
             .toEqual({ status: 404, body: TMDB_NOT_FOUND });

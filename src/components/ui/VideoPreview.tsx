@@ -8,11 +8,16 @@ import { m } from '@/paraglide/messages';
 import { getLocale } from '@/paraglide/runtime';
 import type { Video } from '@/tmdb/schemas/details';
 
+import YouTubePlayer from './YouTubePlayer';
+
 type Props = {
     video: Video,
     sizes: string,
     // Відкрити програвач на сторінці. Без нього (чи без JS) — посилання на YouTube.
-    onOpen?: () => void
+    onOpen?: () => void,
+    // Відео грає тут же (модалка епізоду, page-season-episode-modal, D8):
+    // програвач на місці кадру, підпис під ним той самий, фокус — на програвач.
+    playing?: boolean
 };
 
 // Кадри YouTube: mqdefault 320 × 180 (16:9) і hqdefault 480 × 360 (4:3, поля
@@ -38,6 +43,26 @@ export default function VideoPreview(props: Props) {
         formatDateTime(props.video.publishedAt, locale)
     ].filter(Boolean).join(' · ');
     const onOpen = hydrated ? props.onOpen : undefined;
+    const caption = (
+        <span className="flex min-w-0 flex-col gap-0.5">
+            <span className="line-clamp-2 text-16 leading-[1.3] font-bold wrap-anywhere">{ props.video.name }</span>
+            <span className="truncate text-12 font-medium text-muted">{ meta }</span>
+        </span>
+    );
+
+    // Програвач — не всередині посилання: iframe у `<a>` — невалідна розмітка.
+    if (props.playing) {
+        return (
+            <div className="flex min-w-0 flex-1 flex-col gap-2 text-text">
+                <YouTubePlayer
+                    videoKey={ props.video.key }
+                    title={ props.video.name }
+                    autoFocus
+                />
+                { caption }
+            </div>
+        );
+    }
 
     return (
         <a
@@ -71,10 +96,7 @@ export default function VideoPreview(props: Props) {
                     <Play size={ 36 } />
                 </span>
             </span>
-            <span className="flex min-w-0 flex-col gap-0.5">
-                <span className="line-clamp-2 text-16 leading-[1.3] font-bold wrap-anywhere">{ props.video.name }</span>
-                <span className="truncate text-12 font-medium text-muted">{ meta }</span>
-            </span>
+            { caption }
         </a>
     );
 }

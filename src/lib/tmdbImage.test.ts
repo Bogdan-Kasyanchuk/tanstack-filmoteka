@@ -5,6 +5,10 @@ import {
     CARD_GRID_SIZES,
     CARD_ROW_SIZES,
     CAST_ROW_SIZES,
+    EPISODE_CARD_SIZES,
+    EPISODE_DIALOG_STILL_SIZES,
+    EPISODE_STILL_GRID_SIZES,
+    EPISODE_VIDEO_GRID_SIZES,
     HERO_POSTER_SIZES,
     PERSON_TILE_SIZES,
     RING_POSTER_SIZES,
@@ -91,7 +95,11 @@ describe('sizes', () => {
         CAST_ROW_SIZES,
         VIDEO_ROW_SIZES,
         SEASON_POSTER_SIZES,
-        SIMILAR_POSTER_SIZES
+        SIMILAR_POSTER_SIZES,
+        EPISODE_CARD_SIZES,
+        EPISODE_DIALOG_STILL_SIZES,
+        EPISODE_STILL_GRID_SIZES,
+        EPISODE_VIDEO_GRID_SIZES
     ])('%s uses only theme breakpoints', sizes => {
         expect(minWidths(sizes).length).toBeGreaterThan(0);
 
@@ -115,5 +123,14 @@ describe('sizes', () => {
         expect(VIDEO_ROW_SIZES).toBe('(min-width: 1320px) 302px, (min-width: 768px) 24vw, 270px');
         expect(SEASON_POSTER_SIZES).toBe('(min-width: 768px) 95px, 80px');
         expect(SIMILAR_POSTER_SIZES).toBe('(min-width: 768px) 80px, 60px');
+    });
+
+    // Сторінка сезону (page-season-episode-modal, D10): картка епізоду (4 / 3 / 2
+    // колонки), кадр модалки (320 / 150), кадри (4 по 178 / 2) і відео (2 по 372 / 1) таба Media.
+    test('season page', () => {
+        expect(EPISODE_CARD_SIZES).toBe('(min-width: 1320px) 302px, (min-width: 1024px) 23vw, (min-width: 768px) 31vw, 50vw');
+        expect(EPISODE_DIALOG_STILL_SIZES).toBe('(min-width: 768px) 320px, 150px');
+        expect(EPISODE_STILL_GRID_SIZES).toBe('(min-width: 768px) 178px, 50vw');
+        expect(EPISODE_VIDEO_GRID_SIZES).toBe('(min-width: 768px) 372px, 100vw');
     });
 });

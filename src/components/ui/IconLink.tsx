@@ -3,7 +3,10 @@ import type { ReactNode } from 'react';
 
 import { type IconButtonShape, iconButtonClasses } from './classes';
 
-type Props = Pick<LinkComponentProps, 'to' | 'params' | 'search'> & {
+// `state`, `replace`, `resetScroll` — стрілки модалки епізоду (`stepOptions`,
+// page-season-episode-modal, D2).
+type Props = Pick<LinkComponentProps, 'to' | 'params' | 'search' | 'state' | 'replace' | 'resetScroll'> & {
+    id?: string,
     // Доступне ім'я: у посилання лише іконка.
     label: string,
     shape?: IconButtonShape,
@@ -17,6 +20,10 @@ export default function IconLink(props: Props) {
             to={ props.to }
             params={ props.params }
             search={ props.search }
+            state={ props.state }
+            replace={ props.replace }
+            resetScroll={ props.resetScroll }
+            id={ props.id }
             aria-label={ props.label }
             className={ iconButtonClasses(props.shape, props.className) }
         >
