@@ -69,6 +69,14 @@ describe('loadSeason', () => {
         expect(cacheFor).toHaveBeenCalledWith('details');
     });
 
+    test('the show backdrop comes with the season (D9)', async () => {
+        const season = await loadSeason(seasonOne);
+        const fixture = readFixture('tv-1396-season-1.en.json');
+
+        expect(season.show.backdropPath).toBe(fixture.backdrop_path);
+        expect(season.show.backdropPath).toMatch(/^\/.+\.jpg$/);
+    });
+
     test('episode cards carry no overview, crew or guests', async () => {
         const season = await loadSeason(seasonOne);
 

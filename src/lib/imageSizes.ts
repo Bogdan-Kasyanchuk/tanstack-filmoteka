@@ -42,3 +42,19 @@ export const SEASON_POSTER_SIZES = `(min-width: ${ breakpoints.md }px) 95px, 80p
 // Постер картки тайтлу на сторінці схожих (page-similar, D6): 80 від md, 60 на
 // mobile.
 export const SIMILAR_POSTER_SIZES = `(min-width: ${ breakpoints.md }px) 80px, 60px`;
+
+// Картка епізоду в сітці сезону (page-season-episode-modal, D10): на xl —
+// 4 колонки, (1280 − 3 × 24) / 4 = 302px; від lg — 4 колонки, ~23vw; від md —
+// 3 колонки, ~31vw; на mobile — 2 колонки, ~50vw.
+export const EPISODE_CARD_SIZES = `(min-width: ${ breakpoints.xl }px) 302px, (min-width: ${ breakpoints.lg }px) 23vw, (min-width: ${ breakpoints.md }px) 31vw, 50vw`;
+
+// Кадр угорі модалки епізоду (D10): 320 від md, 150 на mobile.
+export const EPISODE_DIALOG_STILL_SIZES = `(min-width: ${ breakpoints.md }px) 320px, 150px`;
+
+// Кадри таба Media (D10): модалка 800 з падінгами 20 — 760; 4 колонки з
+// проміжком 16 — (760 − 3 × 16) / 4 = 178px; на mobile 2 колонки, ~50vw.
+export const EPISODE_STILL_GRID_SIZES = `(min-width: ${ breakpoints.md }px) 178px, 50vw`;
+
+// Прев'ю відео таба Media (D10): 2 колонки від md, (760 − 16) / 2 = 372px; на
+// mobile — одна, на всю ширину панелі.
+export const EPISODE_VIDEO_GRID_SIZES = `(min-width: ${ breakpoints.md }px) 372px, 100vw`;

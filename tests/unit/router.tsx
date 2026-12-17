@@ -20,8 +20,14 @@ import { deLocalizeHref } from '@/paraglide/runtime';
 // - роутер — у пам'яті, з внутрішньою адресою (без префікса) і тим самим
 //   `rewrite`, що й застосунок, тож `<Link>` дістає префікс мови.
 //
+//
+// `before` — адреси, що лежать в історії перед `url` (Back з `url` веде на
+// останню з них). Результат несе й `router`: його історію (`router.history`) і
+// навігації перевіряє тест навігації модалки епізоду (page-season-episode-modal).
+//
 //   await renderAtUrl(<LocaleSwitcher />, '/uk?page=2');
-export async function renderAtUrl(ui: ReactNode, url: string) {
+//   const { router } = await renderAtUrl(<Nav />, '/tv-shows/1396/season/1', { before: [ '/tv-shows/1396' ] });
+export async function renderAtUrl(ui: ReactNode, url: string, options: { before?: string[] } = {}) {
     window.history.replaceState(null, '', url);
 
     const rootRoute = createRootRoute({
@@ -41,11 +47,11 @@ export async function renderAtUrl(ui: ReactNode, url: string) {
 
     const router = createRouter({
         routeTree,
-        history: createMemoryHistory({ initialEntries: [ deLocalizeHref(url) ] }),
+        history: createMemoryHistory({ initialEntries: [ ...options.before ?? [], url ].map(entry => deLocalizeHref(entry)) }),
         rewrite: localeRewrite
     });
 
     await router.load();
 
-    return render(<RouterProvider router={ router } />);
+    return { ...render(<RouterProvider router={ router } />), router };
 }

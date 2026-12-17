@@ -1,4 +1,5 @@
-import { type ReactNode, useEffect, useRef } from 'react';
+import { useHydrated } from '@tanstack/react-router';
+import { type ReactNode, useLayoutEffect, useRef } from 'react';
 
 import { Close } from '@/components/icons';
 import cn from '@/lib/cn';
@@ -8,35 +9,54 @@ import IconButton from './IconButton';
 
 type Props = {
     open: boolean,
-    // Модалку закрили: Esc, «Close» чи клік поза вікном. Стан відкриття —
-    // у власника, `Modal` лише повідомляє.
+    // Модалку закрив користувач: Esc, «Close» чи клік поза вікном. Стан
+    // відкриття — у власника, `Modal` лише повідомляє. Закриття пропом
+    // (`open` → `false`) сюди не приходить.
     onClose: () => void,
     // id заголовка всередині — доступне ім'я модалки
     labelledBy: string,
+    // `fit` — висота за вмістом (відео); `tall` — майже на весь екран, шапка
+    // нерухома, тіло прокручується (епізод).
+    size?: 'fit' | 'tall',
     // Керування зліва в шапці (стрілки й лічильник відео, епізоду)
     controls?: ReactNode,
+    // `aria-busy` тіла: вміст оновлюється (крок до іншого епізоду)
+    busy?: boolean,
     children: ReactNode
 };
 
 // Модалка (spec ui-kit «Video previews and player»; page-movie-tv-details, D6;
-// каркас — дошки модалки епізоду, `VideoModal` / `MobileVideoModal`).
+// page-season-episode-modal, D3; каркас — дошки модалки епізоду,
+// `VideoModal` / `MobileVideoModal`).
 //
 // - Нативний `<dialog>` з `showModal()`: фокус-пастку, Esc, `::backdrop`,
 //   top layer і повернення фокуса на елемент, що відкрив модалку, дає браузер.
 //   Прокрутку сторінки під нею зупиняє `html:has(dialog[open])` в app.css.
-// - Проп `open` керує `showModal()` / `close()`; будь-яке закриття (Esc теж)
-//   приходить подією `close` → `onClose`, і власник скидає свій стан.
+// - До гідратації відкрита модалка приходить з сервера з атрибутом `open`:
+//   видима, але ще не модальна (вигляд — `dialog[open]:not(:modal)` в app.css).
+//   Після гідратації React знімає атрибут (події `close` це не дає), а ефект
+//   кличе `showModal()`. Layout-ефект — щоб між ними не було кадру без модалки.
+// - «Close» — кнопка `<form method="dialog">`: без JS браузер закриває діалог
+//   сам. З JS сабміт перехоплюється й іде тим самим `close()`.
+// - Будь-яке закриття користувачем (Esc теж) приходить подією `close` →
+//   `onClose`. Закриття пропом позначене заздалегідь і `onClose` не кличе:
+//   інакше Back, що закрив модалку, через `onClose` дав би ще одну навігацію.
 // - Клік поза вікном: подія з `target === dialog` — це `::backdrop`, бо
 //   вміст займає весь діалог без падінгів. `closedby="any"` Safari не знає.
 // - Desktop — вікно 800 по центру з лінією під шапкою; mobile — панель,
-//   прибита донизу, з ручкою, без лінії, тіло `0 20 20`.
+//   прибита донизу, з ручкою, без лінії, тіло `0 20 20`. `tall` — на 40 від
+//   країв вікна на desktop і від 120 згори на mobile; внизу тіла — затухання 80.
+// - `busy` — `aria-busy` і приглушене тіло: вміст ще старий, новий вантажиться.
 export default function Modal(props: Props) {
     const dialogRef = useRef<HTMLDialogElement>(null);
+    const closingByProp = useRef(false);
+    const hydrated = useHydrated();
+    const tall = props.size === 'tall';
 
-    useEffect(() => {
+    useLayoutEffect(() => {
         const dialog = dialogRef.current;
 
-        if (!dialog) {
+        if (!dialog || !hydrated) {
             return;
         }
 
@@ -45,9 +65,10 @@ export default function Modal(props: Props) {
         }
 
         if (!props.open && dialog.open) {
+            closingByProp.current = true;
             dialog.close();
         }
-    }, [ props.open ]);
+    }, [ props.open, hydrated ]);
 
     const close = () => {
         dialogRef.current?.close();
@@ -56,14 +77,22 @@ export default function Modal(props: Props) {
     return (
         <dialog
             ref={ dialogRef }
+            open={ !hydrated && props.open ? true : undefined }
             aria-labelledby={ props.labelledBy }
             className={
                 cn([
                     'm-auto w-[calc(100%-40px)] max-w-200 overflow-hidden rounded-16 bg-surface p-0 text-text shadow-modal backdrop:bg-bg/72 backdrop:backdrop-blur-xl',
+                    { 'h-[calc(100dvh-80px)] max-h-none max-md:h-[calc(100dvh-120px)]': tall },
                     'max-md:mb-0 max-md:w-full max-md:max-w-full max-md:rounded-b-none max-md:shadow-sheet'
                 ])
             }
             onClose={ () => {
+                if (closingByProp.current) {
+                    closingByProp.current = false;
+
+                    return;
+                }
+
                 props.onClose();
             } }
             onClick={ event => {
@@ -72,7 +101,14 @@ export default function Modal(props: Props) {
                 }
             } }
         >
-            <div className="relative flex flex-col">
+            <div
+                className={
+                    cn([
+                        'relative flex flex-col',
+                        { 'h-full': tall }
+                    ])
+                }
+            >
                 <span
                     aria-hidden="true"
                     className={
@@ -85,25 +121,35 @@ export default function Modal(props: Props) {
                 <div
                     className={
                         cn([
-                            'flex items-center gap-2 p-5',
+                            'flex shrink-0 items-center gap-2 p-5',
                             'md:border-b md:border-white/6'
                         ])
                     }
                 >
                     { props.controls }
-                    <IconButton
-                        label={ m.a11y_close() }
-                        shape="round"
+                    <form
+                        method="dialog"
                         className="ml-auto"
-                        onClick={ close }
+                        onSubmit={ event => {
+                            event.preventDefault();
+                            close();
+                        } }
                     >
-                        <Close />
-                    </IconButton>
+                        <IconButton
+                            type="submit"
+                            label={ m.a11y_close() }
+                            shape="round"
+                        >
+                            <Close />
+                        </IconButton>
+                    </form>
                 </div>
                 <div
+                    aria-busy={ props.busy || undefined }
                     className={
                         cn([
-                            'flex flex-col gap-5 px-5 pb-5',
+                            'flex flex-col gap-5 px-5 pb-5 transition-opacity aria-busy:opacity-60',
+                            { 'min-h-0 flex-1 overflow-y-auto overscroll-contain pb-0 after:pointer-events-none after:sticky after:bottom-0 after:-mt-5 after:h-20 after:shrink-0 after:bg-linear-to-t after:from-surface after:to-transparent': tall },
                             'md:pt-5'
                         ])
                     }

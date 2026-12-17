@@ -93,7 +93,20 @@ function publicPath(match: Match | undefined) {
 // more» і «Show more» без JS немає, тож обрізання сховало б їх назавжди
 // (page-movie-tv-details, D8). Стиль поза шарами — він перемагає `line-clamp-*`
 // і `hidden` з `@layer utilities` незалежно від порядку в документі.
-const NO_SCRIPT_CSS = '[data-expandable]{-webkit-line-clamp:unset;line-clamp:none;display:block}[data-collapsible]>div{display:block}[data-collapsible] li{display:list-item}';
+//
+// Таби (`[data-tabs]`, модалка епізоду; page-season-episode-modal, D5): без JS
+// перемикача немає, тож список табів сховано, а всі панелі видно підряд.
+// Неактивну панель ховає атрибут `hidden`, а preflight Tailwind робить це
+// `display: none !important` у `@layer base` — важливе з шару перемагає будь-яке
+// нешарове правило. Тому це правило — у тому ж `base`, з `!important` і вищою
+// специфічністю.
+const NO_SCRIPT_CSS = [
+    '[data-expandable]{-webkit-line-clamp:unset;line-clamp:none;display:block}',
+    '[data-collapsible]>div{display:block}',
+    '[data-collapsible] li{display:list-item}',
+    '[data-tabs] [role=tablist]{display:none}',
+    '@layer base{[data-tabs] [role=tabpanel][hidden]{display:block!important}}'
+].join('');
 
 type Props = {
     children: ReactNode

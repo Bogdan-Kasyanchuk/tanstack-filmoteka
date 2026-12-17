@@ -1,0 +1,1310 @@
+{
+  "id": 62086,
+  "air_date": "2008-01-27",
+  "crew": [
+    {
+      "department": "Writing",
+      "job": "Writer",
+      "credit_id": "52542275760ee313280006ce",
+      "adult": false,
+      "gender": 2,
+      "id": 66633,
+      "known_for_department": "Writing",
+      "name": "Vince Gilligan",
+      "original_name": "Vince Gilligan",
+      "popularity": 2.071,
+      "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+    },
+    {
+      "department": "Directing",
+      "job": "Director",
+      "credit_id": "52542275760ee31328000725",
+      "adult": false,
+      "gender": 2,
+      "id": 111338,
+      "known_for_department": "Directing",
+      "name": "Adam Bernstein",
+      "original_name": "Adam Bernstein",
+      "popularity": 0.882,
+      "profile_path": "/mnob89jXPcPfW85PPw7tTPCKSig.jpg"
+    },
+    {
+      "job": "Editor",
+      "department": "Editing",
+      "credit_id": "52b702ea19c2955402183a66",
+      "adult": false,
+      "gender": 1,
+      "id": 1280071,
+      "known_for_department": "Editing",
+      "name": "Lynne Willingham",
+      "original_name": "Lynne Willingham",
+      "popularity": 0.1723,
+      "profile_path": null
+    },
+    {
+      "job": "Director of Photography",
+      "department": "Camera",
+      "credit_id": "52b7049c19c2953b63015013",
+      "adult": false,
+      "gender": 2,
+      "id": 17948,
+      "known_for_department": "Camera",
+      "name": "Reynaldo Villalobos",
+      "original_name": "Reynaldo Villalobos",
+      "popularity": 0.4797,
+      "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
+    },
+    {
+      "job": "Producer",
+      "department": "Production",
+      "credit_id": "6418a01d0d5d8500f2d7be70",
+      "adult": false,
+      "gender": 1,
+      "id": 1218856,
+      "known_for_department": "Writing",
+      "name": "Patty Lin",
+      "original_name": "Patty Lin",
+      "popularity": 0.4235,
+      "profile_path": null
+    },
+    {
+      "job": "Associate Producer",
+      "department": "Production",
+      "credit_id": "6418a04de7414600b96bf1bd",
+      "adult": false,
+      "gender": 1,
+      "id": 1808170,
+      "known_for_department": "Production",
+      "name": "Gina Scheerer",
+      "original_name": "Gina Scheerer",
+      "popularity": 0.1573,
+      "profile_path": null
+    },
+    {
+      "job": "Property Master",
+      "department": "Art",
+      "credit_id": "690e57d45b452b4483a0be22",
+      "adult": false,
+      "gender": 0,
+      "id": 1446556,
+      "known_for_department": "Art",
+      "name": "Jeffri Welsh",
+      "original_name": "Jeffri Welsh",
+      "popularity": 0.2194,
+      "profile_path": null
+    },
+    {
+      "job": "Co-Producer",
+      "department": "Production",
+      "credit_id": "69d7fe88ada9fb8ec244a066",
+      "adult": false,
+      "gender": 2,
+      "id": 1223200,
+      "known_for_department": "Production",
+      "name": "Stewart Lyons",
+      "original_name": "Stewart Lyons",
+      "popularity": 0.2924,
+      "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
+    }
+  ],
+  "episode_number": 2,
+  "episode_type": "standard",
+  "guest_stars": [
+    {
+      "character": "Krazy-8",
+      "credit_id": "52725845760ee3046b09426e",
+      "order": 504,
+      "adult": false,
+      "gender": 2,
+      "id": 1046460,
+      "known_for_department": "Acting",
+      "name": "Max Arciniega",
+      "original_name": "Max Arciniega",
+      "popularity": 1.0344,
+      "profile_path": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg"
+    },
+    {
+      "character": "Ob-Gyn",
+      "credit_id": "63012c9c5f4b73008267ba53",
+      "order": 682,
+      "adult": false,
+      "gender": 0,
+      "id": 1448105,
+      "known_for_department": "Acting",
+      "name": "Shane Marinson",
+      "original_name": "Shane Marinson",
+      "popularity": 0.2027,
+      "profile_path": null
+    },
+    {
+      "character": "Ben",
+      "credit_id": "63012d2111c066007cbc37b1",
+      "order": 683,
+      "adult": false,
+      "gender": 0,
+      "id": 3670897,
+      "known_for_department": "Acting",
+      "name": "Jason Byrd",
+      "original_name": "Jason Byrd",
+      "popularity": 0.2177,
+      "profile_path": null
+    },
+    {
+      "character": "Backhoe Operator",
+      "credit_id": "63012d2abb2602007ceea8d2",
+      "order": 684,
+      "adult": false,
+      "gender": 0,
+      "id": 3670933,
+      "known_for_department": "Acting",
+      "name": "Anthony Wamego",
+      "original_name": "Anthony Wamego",
+      "popularity": 0.0691,
+      "profile_path": null
+    },
+    {
+      "character": "Emilio Koyama",
+      "credit_id": "631aff1f62f335007ed32cb3",
+      "order": 703,
+      "adult": false,
+      "gender": 2,
+      "id": 92495,
+      "known_for_department": "Acting",
+      "name": "John Koyama",
+      "original_name": "John Koyama",
+      "popularity": 0.7822,
+      "profile_path": "/AwtHbt8qO7D3EFonG5lqml8xgwb.jpg"
+    }
+  ],
+  "name": "Cat's in the Bag...",
+  "overview": "Walt and Jesse attempt to tie up loose ends. The desperate situation gets more complicated with the flip of a coin. Walt's wife, Skyler, becomes suspicious of Walt's strange behavior.",
+  "production_code": null,
+  "runtime": 49,
+  "season_number": 1,
+  "still_path": "/AbMoecO0ZZio0LcgeLxlzdyGs6X.jpg",
+  "vote_average": 8.3,
+  "vote_count": 314,
+  "credits": {
+    "cast": [
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 17419,
+        "known_for_department": "Acting",
+        "name": "Bryan Cranston",
+        "original_name": "Bryan Cranston",
+        "popularity": 4.4363,
+        "profile_path": "/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg",
+        "character": "Walter White",
+        "credit_id": "52542282760ee313280017f9",
+        "order": 0
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 84497,
+        "known_for_department": "Acting",
+        "name": "Aaron Paul",
+        "original_name": "Aaron Paul",
+        "popularity": 3.5574,
+        "profile_path": "/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg",
+        "character": "Jesse Pinkman",
+        "credit_id": "52542282760ee31328001845",
+        "order": 1
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 134531,
+        "known_for_department": "Acting",
+        "name": "Anna Gunn",
+        "original_name": "Anna Gunn",
+        "popularity": 3.478,
+        "profile_path": "/adppyeu1a4REN3khtgmXusrapFi.jpg",
+        "character": "Skyler White",
+        "credit_id": "52542282760ee3132800181b",
+        "order": 2
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 209674,
+        "known_for_department": "Acting",
+        "name": "RJ Mitte",
+        "original_name": "RJ Mitte",
+        "popularity": 2.8187,
+        "profile_path": "/sNPA92ZrssYhlaB1UA2pWcLD9db.jpg",
+        "character": "Walter White Jr.",
+        "credit_id": "52542284760ee313280018a9",
+        "order": 3
+      },
+      {
+        "adult": false,
+        "gender": 2,
+        "id": 14329,
+        "known_for_department": "Acting",
+        "name": "Dean Norris",
+        "original_name": "Dean Norris",
+        "popularity": 4.2081,
+        "profile_path": "/mKRrEbsxAX3ro700HsViFArRM7l.jpg",
+        "character": "Hank Schrader",
+        "credit_id": "52542283760ee3132800187b",
+        "order": 4
+      },
+      {
+        "adult": false,
+        "gender": 1,
+        "id": 1217934,
+        "known_for_department": "Acting",
+        "name": "Betsy Brandt",
+        "original_name": "Betsy Brandt",
+        "popularity": 2.0022,
+        "profile_path": "/xAnuzyjdMbQq9L1c4JNwXL52Wm4.jpg",
+        "character": "Marie Schrader",
+        "credit_id": "52542283760ee31328001891",
+        "order": 5
+      }
+    ],
+    "crew": [
+      {
+        "department": "Writing",
+        "job": "Writer",
+        "credit_id": "52542275760ee313280006ce",
+        "adult": false,
+        "gender": 2,
+        "id": 66633,
+        "known_for_department": "Writing",
+        "name": "Vince Gilligan",
+        "original_name": "Vince Gilligan",
+        "popularity": 2.071,
+        "profile_path": "/wJIxATESjzsjSgvRhVavOmdamXc.jpg"
+      },
+      {
+        "department": "Directing",
+        "job": "Director",
+        "credit_id": "52542275760ee31328000725",
+        "adult": false,
+        "gender": 2,
+        "id": 111338,
+        "known_for_department": "Directing",
+        "name": "Adam Bernstein",
+        "original_name": "Adam Bernstein",
+        "popularity": 0.882,
+        "profile_path": "/mnob89jXPcPfW85PPw7tTPCKSig.jpg"
+      },
+      {
+        "job": "Editor",
+        "department": "Editing",
+        "credit_id": "52b702ea19c2955402183a66",
+        "adult": false,
+        "gender": 1,
+        "id": 1280071,
+        "known_for_department": "Editing",
+        "name": "Lynne Willingham",
+        "original_name": "Lynne Willingham",
+        "popularity": 0.1723,
+        "profile_path": null
+      },
+      {
+        "job": "Director of Photography",
+        "department": "Camera",
+        "credit_id": "52b7049c19c2953b63015013",
+        "adult": false,
+        "gender": 2,
+        "id": 17948,
+        "known_for_department": "Camera",
+        "name": "Reynaldo Villalobos",
+        "original_name": "Reynaldo Villalobos",
+        "popularity": 0.4797,
+        "profile_path": "/4YlfhHDRZWhbRgeqT2Bwl1u5p9j.jpg"
+      },
+      {
+        "job": "Producer",
+        "department": "Production",
+        "credit_id": "6418a01d0d5d8500f2d7be70",
+        "adult": false,
+        "gender": 1,
+        "id": 1218856,
+        "known_for_department": "Writing",
+        "name": "Patty Lin",
+        "original_name": "Patty Lin",
+        "popularity": 0.4235,
+        "profile_path": null
+      },
+      {
+        "job": "Associate Producer",
+        "department": "Production",
+        "credit_id": "6418a04de7414600b96bf1bd",
+        "adult": false,
+        "gender": 1,
+        "id": 1808170,
+        "known_for_department": "Production",
+        "name": "Gina Scheerer",
+        "original_name": "Gina Scheerer",
+        "popularity": 0.1573,
+        "profile_path": null
+      },
+      {
+        "job": "Property Master",
+        "department": "Art",
+        "credit_id": "690e57d45b452b4483a0be22",
+        "adult": false,
+        "gender": 0,
+        "id": 1446556,
+        "known_for_department": "Art",
+        "name": "Jeffri Welsh",
+        "original_name": "Jeffri Welsh",
+        "popularity": 0.2194,
+        "profile_path": null
+      },
+      {
+        "job": "Co-Producer",
+        "department": "Production",
+        "credit_id": "69d7fe88ada9fb8ec244a066",
+        "adult": false,
+        "gender": 2,
+        "id": 1223200,
+        "known_for_department": "Production",
+        "name": "Stewart Lyons",
+        "original_name": "Stewart Lyons",
+        "popularity": 0.2924,
+        "profile_path": "/dCAN4EMn8rsqALwDIjf9aNjuVTm.jpg"
+      }
+    ],
+    "guest_stars": [
+      {
+        "character": "Krazy-8",
+        "credit_id": "52725845760ee3046b09426e",
+        "order": 504,
+        "adult": false,
+        "gender": 2,
+        "id": 1046460,
+        "known_for_department": "Acting",
+        "name": "Max Arciniega",
+        "original_name": "Max Arciniega",
+        "popularity": 1.0344,
+        "profile_path": "/eqKAJKPpt41KpsLIkkBnAY4HMAL.jpg"
+      },
+      {
+        "character": "Ob-Gyn",
+        "credit_id": "63012c9c5f4b73008267ba53",
+        "order": 682,
+        "adult": false,
+        "gender": 0,
+        "id": 1448105,
+        "known_for_department": "Acting",
+        "name": "Shane Marinson",
+        "original_name": "Shane Marinson",
+        "popularity": 0.2027,
+        "profile_path": null
+      },
+      {
+        "character": "Ben",
+        "credit_id": "63012d2111c066007cbc37b1",
+        "order": 683,
+        "adult": false,
+        "gender": 0,
+        "id": 3670897,
+        "known_for_department": "Acting",
+        "name": "Jason Byrd",
+        "original_name": "Jason Byrd",
+        "popularity": 0.2177,
+        "profile_path": null
+      },
+      {
+        "character": "Backhoe Operator",
+        "credit_id": "63012d2abb2602007ceea8d2",
+        "order": 684,
+        "adult": false,
+        "gender": 0,
+        "id": 3670933,
+        "known_for_department": "Acting",
+        "name": "Anthony Wamego",
+        "original_name": "Anthony Wamego",
+        "popularity": 0.0691,
+        "profile_path": null
+      },
+      {
+        "character": "Emilio Koyama",
+        "credit_id": "631aff1f62f335007ed32cb3",
+        "order": 703,
+        "adult": false,
+        "gender": 2,
+        "id": 92495,
+        "known_for_department": "Acting",
+        "name": "John Koyama",
+        "original_name": "John Koyama",
+        "popularity": 0.7822,
+        "profile_path": "/AwtHbt8qO7D3EFonG5lqml8xgwb.jpg"
+      }
+    ]
+  },
+  "external_ids": {
+    "imdb_id": "tt1054724",
+    "freebase_mid": "/m/03mb6gd",
+    "freebase_id": null,
+    "tvdb_id": 349233,
+    "tvrage_id": 637494,
+    "wikidata_id": "Q13456973"
+  },
+  "images": {
+    "stills": [
+      {
+        "aspect_ratio": 1.777,
+        "height": 1182,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/AbMoecO0ZZio0LcgeLxlzdyGs6X.jpg",
+        "vote_average": 5.778,
+        "vote_count": 9,
+        "width": 2100
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/tjDNvbokPLtEnpFyFPyXMOd6Zr1.jpg",
+        "vote_average": 4.722,
+        "vote_count": 18,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/xwQRVskT9IK7ktbrrWc2xoT4nPv.jpg",
+        "vote_average": 4.062,
+        "vote_count": 16,
+        "width": 1920
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1045,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/wjARgqxCRTb9mbrhpkStZ7FF61A.jpg",
+        "vote_average": 3.334,
+        "vote_count": 1,
+        "width": 1858
+      },
+      {
+        "aspect_ratio": 1.778,
+        "height": 1080,
+        "iso_3166_1": null,
+        "iso_639_1": null,
+        "file_path": "/2v0kPL1ARB9YCegUmT57cjT1KPm.jpg",
+        "vote_average": 0.972,
+        "vote_count": 6,
+        "width": 1920
+      }
+    ]
+  },
+  "videos": {
+    "results": [
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "RV Crash Aftermath - Cat's In The Bag",
+        "key": "lyknnOgm3Vw",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65637815b234b900ff23bdd7",
+        "published_at": "2023-11-26T16:30:06.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Heads or Tails - Cat's In The Bag",
+        "key": "JHu7DqvO6hg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64e65aa9e894a6010120187c",
+        "published_at": "2023-08-23T15:30:05.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "\"Do Not Touch Me\" - Cat's In The Bag",
+        "key": "ZHGgtd7TyLg",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "64484ac52fdec604b8a096d9",
+        "published_at": "2023-04-25T16:00:22.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Chemical Disincorporation (Recap) - Cat's In The Bag...",
+        "key": "4l0PUYQ5dIE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Recap",
+        "official": true,
+        "id": "65ff7ab1b84cdd017df4c93c",
+        "published_at": "2018-01-28T19:11:12.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "The Importance Of Polyethylene - Cat's In The Bag...",
+        "key": "nTVG4f4prQE",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff7aa404733f0164e9d34a",
+        "published_at": "2018-01-27T21:28:41.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Head Or Tails? (Teaser) - Cat's In The Bag...",
+        "key": "E5UMjqSBGJQ",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Teaser",
+        "official": true,
+        "id": "65ff7a6f770700017c0d1eef",
+        "published_at": "2018-01-22T16:10:51.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Jesse Disposes Of The Bodies - Cat's in the Bag...",
+        "key": "jM_opVYR_R0",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff79f260620a017c2be15a",
+        "published_at": "2018-01-17T02:32:01.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Walt's Science Lesson - Cat's in the Bag",
+        "key": "BYjAbGLp1m4",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff79c93520e8017ed7fdd5",
+        "published_at": "2018-01-17T02:32:00.000Z"
+      },
+      {
+        "iso_639_1": "en",
+        "iso_3166_1": "US",
+        "name": "Hydrofluoric Acid Burns The Bathtub - Cat's in the Bag...",
+        "key": "RfO-54me-jY",
+        "site": "YouTube",
+        "size": 1080,
+        "type": "Clip",
+        "official": true,
+        "id": "65ff79d3226c56017d70eb6e",
+        "published_at": "2018-01-17T02:32:00.000Z"
+      }
+    ]
+  },
+  "translations": {
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "name": "Cat's in the Bag...",
+          "overview": "Walt and Jesse attempt to tie up loose ends. The desperate situation gets more complicated with the flip of a coin. Walt's wife, Skyler, becomes suspicious of Walt's strange behavior."
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "name": "Die Katze ist im Sack ...",
+          "overview": "Nach ihrem ersten geplatzten Drogendeal müssen Walt und Jesse ein paar Leichen wegschaffen. Währenddessen bekommt Skyler Wind davon, dass ihr Mann etwas im Schilde führt."
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "name": "Le Choix",
+          "overview": "Alors qu'ils viennent de rater un deal, Walt et Jesse doivent se débarrasser de deux corps, tandis que Skyler soupçonne son mari de mijoter quelque chose."
+        }
+      },
+      {
+        "iso_3166_1": "NL",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "name": "The Cat's in the Bag",
+          "overview": "Na hun eerste misgelopen drugsdeal moeten Walt en Jesse een paar lijken opruimen. Ondertussen vermoedt Skyler dat haar man een kwaadaardig plan heeft."
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "tr",
+        "name": "Türkçe",
+        "english_name": "Turkish",
+        "data": {
+          "name": "Yazı Tura",
+          "overview": "Ters giden ilk uyuşturucu işi, Walt ve Jesse'yi iki cesedi ortadan kaldırmak zorunda bırakır. Skyler ise, kocasının bir haltlar karıştırdığından şüphelenmektedir."
+        }
+      },
+      {
+        "iso_3166_1": "SK",
+        "iso_639_1": "sk",
+        "name": "slovenčina",
+        "english_name": "Slovak",
+        "data": {
+          "name": "Mačka vo vreci...",
+          "overview": "Walt a Jesse sa pokúšajú dotiahnuť nedoriešené veci. Zúfalú situáciu ešte skomplikuje hod mincou. Waltova manželka Skyler začne byť podozrievavá kvôli jeho zvláštnemu správaniu."
+        }
+      },
+      {
+        "iso_3166_1": "RU",
+        "iso_639_1": "ru",
+        "name": "русский",
+        "english_name": "Russian",
+        "data": {
+          "name": "Кот в мешке...",
+          "overview": "Задумав избавиться от тел своих преследователей, Уайт и не подозревает, как осложнит его жизнь невежество и беспечность подельника-неудачника Джесси Пинкмана, не научившегося на его уроках, казалось бы, элементарным вещам. Между тем изменившееся поведение супруга начинает серьёзно беспокоить жену Уайта Скайлер, волнующуюся, что тот впутался в какие-то неприятности, что заставляет её начать собственное расследование. Проблемы Уолтера только начинаются, ведь помимо всего прочего один из вроде бы убитых преступников вскоре приходит в себя."
+        }
+      },
+      {
+        "iso_3166_1": "HU",
+        "iso_639_1": "hu",
+        "name": "magyar",
+        "english_name": "Hungarian",
+        "data": {
+          "name": "Minden kezdet nehéz",
+          "overview": "Első sikertelen drogüzletük után Walt és Jesse kénytelen megszabadulni két hullától. Eközben Skyler gyanakodni kezd a férjére."
+        }
+      },
+      {
+        "iso_3166_1": "CN",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "猫在袋子里……",
+          "overview": "沃尔特和杰西试图捆绑松散的衣服。随着硬币的翻转，绝望的情况变得更加复杂。沃尔特的妻子斯凯勒开始怀疑沃尔特的奇怪行为。"
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "name": "El gato está en la bolsa...",
+          "overview": "Walter y Jesse tratan de atar cabos sueltos, pero la situación se vuelve cada vez más compleja rápidamente. Mientras, Skyler empieza a sospechar del comportamiento de Walt."
+        }
+      },
+      {
+        "iso_3166_1": "GR",
+        "iso_639_1": "el",
+        "name": "Ελληνικά",
+        "english_name": "Greek",
+        "data": {
+          "name": "Η Γάτα είναι μέσα στην Τσάντα...",
+          "overview": "Μετά την πρώτη τους αποτυχημένη προσπάθεια να \"σπρώξουν\", ο Γουόλτ και ο Τζέσι πρέπει να ξεφορτωθούν κάποια πτώματα. Η Σκάιλερ υποπτεύεται ότι ο άντρας της έχει μπλέξει."
+        }
+      },
+      {
+        "iso_3166_1": "PT",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "name": "O gato está no saco",
+          "overview": "Após o fracasso da primeira venda, Walter e Jesse têm de se ver livres de dois cadáveres. Entretanto, Skyler suspeita que o marido esteja envolvido num esquema duvidoso."
+        }
+      },
+      {
+        "iso_3166_1": "IT",
+        "iso_639_1": "it",
+        "name": "Italiano",
+        "english_name": "Italian",
+        "data": {
+          "name": "Senza ritorno",
+          "overview": "Il primo traffico di droga fallito costringe Walt e Jesse a sbarazzarsi di un paio di cadaveri. Nel frattempo, Skyler sospetta che il marito sia sulla cattiva strada."
+        }
+      },
+      {
+        "iso_3166_1": "BG",
+        "iso_639_1": "bg",
+        "name": "Български",
+        "english_name": "Bulgarian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "RO",
+        "iso_639_1": "ro",
+        "name": "Română",
+        "english_name": "Romanian",
+        "data": {
+          "name": "Alegerea",
+          "overview": "Prima lor tranzacție cu droguri eșuează, iar Walt și Jesse sunt forțați să scape de câteva cadavre. Skyler suspectează că soțul ei pune ceva necurat la cale."
+        }
+      },
+      {
+        "iso_3166_1": "KR",
+        "iso_639_1": "ko",
+        "name": "한국어",
+        "english_name": "Korean",
+        "data": {
+          "name": "완전범죄",
+          "overview": "월터와 제시는 첫 마약 거래가 무산되면서 시신 두 구를 처리해야만 한다. 한편 스카일러는 그녀의 남편이 나쁜 일을 꾸미고 있다고 의심한다."
+        }
+      },
+      {
+        "iso_3166_1": "IL",
+        "iso_639_1": "he",
+        "name": "עברית",
+        "english_name": "Hebrew",
+        "data": {
+          "name": "החתול בשק",
+          "overview": "עסקת הסמים הראשונה מחייבת את וולט וג'סי להיפטר משתי גופות. סקיילר חושדת שבעלה חורש רעות."
+        }
+      },
+      {
+        "iso_3166_1": "PL",
+        "iso_639_1": "pl",
+        "name": "polski",
+        "english_name": "Polish",
+        "data": {
+          "name": "Ptaszek w klatce",
+          "overview": "Po pierwszej nieudanej transakcji Walt i Jesse muszą się pozbyć dwóch trupów. Tymczasem Skyler podejrzewa, że jej mąż coś knuje."
+        }
+      },
+      {
+        "iso_3166_1": "DK",
+        "iso_639_1": "da",
+        "name": "dansk",
+        "english_name": "Danish",
+        "data": {
+          "name": "Cat's in the Bag...",
+          "overview": "Walt og Jesse havde ikke held med at få afsat deres hjemmelavede crystal meth, så nu står de med et par lig, de skal have skaffet sig af med."
+        }
+      },
+      {
+        "iso_3166_1": "CZ",
+        "iso_639_1": "cs",
+        "name": "čeština",
+        "english_name": "Czech",
+        "data": {
+          "name": "Kočka v pytli",
+          "overview": "Kvůli prvnímu nepovedenému drogovému kšeftu se Walt a Jesse musí zbavit dvou mrtvol. Skyler má pocit, že její manžel má něco za lubem."
+        }
+      },
+      {
+        "iso_3166_1": "JP",
+        "iso_639_1": "ja",
+        "name": "日本語",
+        "english_name": "Japanese",
+        "data": {
+          "name": "新しい相棒",
+          "overview": "ウォルターがジェシーと組んだドラッグ売買は失敗に終わり、死体の処理をするはめになる2人。スカイラーは夫の行動を不審に思い始める。"
+        }
+      },
+      {
+        "iso_3166_1": "UA",
+        "iso_639_1": "uk",
+        "name": "українська",
+        "english_name": "Ukrainian",
+        "data": {
+          "name": "Кіт у мішку…",
+          "overview": "Волт і Джессі намагаються зв'язати кінці. Відчайдушна ситуація ускладнюється підкиданням монети. Дивна поведінка Волта викликає підозри в його дружини, Скайлер."
+        }
+      },
+      {
+        "iso_3166_1": "SE",
+        "iso_639_1": "sv",
+        "name": "Svenska",
+        "english_name": "Swedish",
+        "data": {
+          "name": "Cat's in the Bag...",
+          "overview": "Det första försöket att sälja drogen misslyckas och Walt och Jesse måste göra sig av med ett par lik. Skyler misstänker att hennes make har något skumt för sig."
+        }
+      },
+      {
+        "iso_3166_1": "BS",
+        "iso_639_1": "bs",
+        "name": "Bosanski",
+        "english_name": "Bosnian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "HR",
+        "iso_639_1": "hr",
+        "name": "hrvatski",
+        "english_name": "Croatian",
+        "data": {
+          "name": "",
+          "overview": "Sad kad je njegov početni pohod u svijet dilanja droge završio smrću Krazyja-8 i Emilija, Walt više nije siguran je li prikladan da bude Jessejev partner. Odlučan je prekinuti dogovor čim se riješe leševa, no sve se promijeni kada Krazy-8 polako oživljava. Spremivši svoj improvizirani kamper-laboratorij za drogu kod Jesseja, Walt odlazi kući kako bi isplanirao svoj sljedeći potez."
+        }
+      },
+      {
+        "iso_3166_1": "LT",
+        "iso_639_1": "lt",
+        "name": "Lietuvių",
+        "english_name": "Lithuanian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "EE",
+        "iso_639_1": "et",
+        "name": "Eesti",
+        "english_name": "Estonian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "SA",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "name": "القطة في الحقيبة",
+          "overview": "يحاول والت وجيسي ربط الأطراف السائبة. يصبح الوضع اليائس أكثر تعقيدًا مع قلب العملة. تشك زوجة والت ، سكايلر ، في سلوك والت الغريب."
+        }
+      },
+      {
+        "iso_3166_1": "IR",
+        "iso_639_1": "fa",
+        "name": "فارسی",
+        "english_name": "Persian",
+        "data": {
+          "name": "گربه در کیسه است...",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "FI",
+        "iso_639_1": "fi",
+        "name": "suomi",
+        "english_name": "Finnish",
+        "data": {
+          "name": "Salaisuus säkkiin",
+          "overview": "Kahden diilerin kuolemaan johtanut välikohtaus saa Waltin epäilemään kyvykkyyttään toimia huumekauppiaana, varsinkin kun ruumiiden hävittämisen kanssa ilmenee yllättäviä ongelmia. Skyler alkaa ihmetellä miehensä käytöstä ja yrittää selvittää mistä oikein on kyse."
+        }
+      },
+      {
+        "iso_3166_1": "TH",
+        "iso_639_1": "th",
+        "name": "ไทย",
+        "english_name": "Thai",
+        "data": {
+          "name": "แมวอยู่ในถุง",
+          "overview": "การทำข้อตกลงขายยาครั้งแรกที่ล้มเหลวบีบให้วอลต์กับเจสซี่ต้องหาทางกำจัดศพคู่หนึ่ง ขณะเดียวกัน สกายเลอร์ก็สงสัยว่าสามีของเธอกำลังแอบซ่อนอะไรอยู่"
+        }
+      },
+      {
+        "iso_3166_1": "BR",
+        "iso_639_1": "pt",
+        "name": "Português",
+        "english_name": "Portuguese",
+        "data": {
+          "name": "Cat's in the Bag...",
+          "overview": "Sua primeira venda de droga abortada faz Walt e Jesse se disporem de um par de cadáveres, enquanto Skyler suspeita que seu marido está metido em coisa errada."
+        }
+      },
+      {
+        "iso_3166_1": "CA",
+        "iso_639_1": "fr",
+        "name": "français",
+        "english_name": "French",
+        "data": {
+          "name": "Le choix",
+          "overview": "Alors qu'ils viennent de rater un deal, Walt et Jesse doivent se débarrasser de deux corps, tandis que Skyler soupçonne son mari de mijoter quelque chose."
+        }
+      },
+      {
+        "iso_3166_1": "MX",
+        "iso_639_1": "es",
+        "name": "Español",
+        "english_name": "Spanish",
+        "data": {
+          "name": "El gato en la bolsa",
+          "overview": "Luego del fracaso de su primer negocio de drogas, Walt y Jesse deben deshacerse de dos cadáveres. Skyler sospecha que su marido no está involucrado en nada bueno."
+        }
+      },
+      {
+        "iso_3166_1": "RS",
+        "iso_639_1": "sr",
+        "name": "српски",
+        "english_name": "Serbian",
+        "data": {
+          "name": "",
+          "overview": "Након што њихов први дил крене ужасно по злу, Волт и Џеси су приморани да се отарасе два леша. У међувремену, Скајлер постаје све сумњичавија према понашању свог мужа."
+        }
+      },
+      {
+        "iso_3166_1": "TW",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "毁屍",
+          "overview": "華特和傑斯的第一場毒品交易以失敗告終，兩人只得處理兩具屍體。在此同時，史凱勒懷疑丈夫圖謀不軌。"
+        }
+      },
+      {
+        "iso_3166_1": "VN",
+        "iso_639_1": "vi",
+        "name": "Tiếng Việt",
+        "english_name": "Vietnamese",
+        "data": {
+          "name": "Bí mật được giấu kín",
+          "overview": "Phi vụ buôn bán ma túy đầu tiên bị hủy bỏ khiến Walt và Jesse phải xử lý hai xác chết. Trong lúc đó, Skyler nghi ngờ chồng mình đang âm mưu làm chuyện xấu."
+        }
+      },
+      {
+        "iso_3166_1": "NO",
+        "iso_639_1": "no",
+        "name": "Norsk",
+        "english_name": "Norwegian",
+        "data": {
+          "name": "The Cat's in the Bag",
+          "overview": "Den første avbrutte stoffhandelen tvinger Walt og Jesse til å kvitte seg med to lik. I mellomtiden mistenker Skyler at mannen har noe på gang."
+        }
+      },
+      {
+        "iso_3166_1": "ES",
+        "iso_639_1": "ca",
+        "name": "català; valencià",
+        "english_name": "Catalan; Valencian",
+        "data": {
+          "name": "El gat és al sac...",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "ID",
+        "iso_639_1": "id",
+        "name": "Bahasa Indonesia",
+        "english_name": "Indonesian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "LV",
+        "iso_639_1": "lv",
+        "name": "Latviešu",
+        "english_name": "Latvian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "GE",
+        "iso_639_1": "ka",
+        "name": "ქართული",
+        "english_name": "Georgian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "SI",
+        "iso_639_1": "sl",
+        "name": "slovenščina",
+        "english_name": "Slovenian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "HK",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "毁屍",
+          "overview": "華特和傑斯的第一場毒品交易以失敗告終，兩人只得處理兩具屍體。在此同時，史凱勒懷疑丈夫圖謀不軌。"
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "my",
+        "name": "",
+        "english_name": "Burmese",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "UZ",
+        "iso_639_1": "uz",
+        "name": "ozbek",
+        "english_name": "Uzbek",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "AE",
+        "iso_639_1": "ar",
+        "name": "العربية",
+        "english_name": "Arabic",
+        "data": {
+          "name": "القطة في الحقيبة",
+          "overview": "تجبر أول صفقة مخدرات يتم إحباطها \"والت\" و \"جيسي\" على التخلص من جثتين. وفي الوقت نفسه، تشك \"سكايلر\" في سلوك زوجها."
+        }
+      },
+      {
+        "iso_3166_1": "SG",
+        "iso_639_1": "zh",
+        "name": "汉语",
+        "english_name": "Chinese",
+        "data": {
+          "name": "猫在袋中",
+          "overview": "他们第一次进行毒品交易就失败了，沃尔特和杰西不得不清理掉两具尸体。与此同时，斯凯勒怀疑她丈夫在干一些见不得人的勾当。"
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "hi",
+        "name": "हिंदी",
+        "english_name": "Hindi",
+        "data": {
+          "name": "The Cat's in the Bag",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "MY",
+        "iso_639_1": "ms",
+        "name": "Bahasa melayu",
+        "english_name": "Malay",
+        "data": {
+          "name": "The Cat's in the Bag",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "PH",
+        "iso_639_1": "tl",
+        "name": "",
+        "english_name": "Tagalog",
+        "data": {
+          "name": "The Cat's in the Bag",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "AZ",
+        "iso_639_1": "az",
+        "name": "Azərbaycan türkçəsi",
+        "english_name": "Azerbaijani",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "BY",
+        "iso_639_1": "be",
+        "name": "Беларуская",
+        "english_name": "Belarusian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "BD",
+        "iso_639_1": "bn",
+        "name": "বাংলা",
+        "english_name": "Bengali",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "TR",
+        "iso_639_1": "ku",
+        "name": "",
+        "english_name": "Kurdish",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "AM",
+        "iso_639_1": "hy",
+        "name": "",
+        "english_name": "Armenian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "KZ",
+        "iso_639_1": "kk",
+        "name": "қазақ",
+        "english_name": "Kazakh",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "kn",
+        "name": "ಕನ್ನಡ",
+        "english_name": "Kannada",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "KG",
+        "iso_639_1": "ky",
+        "name": "??????",
+        "english_name": "Kyrgyz",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "MK",
+        "iso_639_1": "mk",
+        "name": "Македонски",
+        "english_name": "Macedonian",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ml",
+        "name": "മലയാളം",
+        "english_name": "Malayalam",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "NP",
+        "iso_639_1": "ne",
+        "name": "",
+        "english_name": "Nepali",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "pa",
+        "name": "ਪੰਜਾਬੀ",
+        "english_name": "Punjabi",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "LK",
+        "iso_639_1": "si",
+        "name": "සිංහල",
+        "english_name": "Sinhala",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "IN",
+        "iso_639_1": "ta",
+        "name": "தமிழ்",
+        "english_name": "Tamil",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "TT",
+        "iso_639_1": "tt",
+        "name": "",
+        "english_name": "Tatar",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "UG",
+        "iso_639_1": "ug",
+        "name": "",
+        "english_name": "Uighur",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "PK",
+        "iso_639_1": "ur",
+        "name": "اردو",
+        "english_name": "Urdu",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      },
+      {
+        "iso_3166_1": "BE",
+        "iso_639_1": "nl",
+        "name": "Nederlands",
+        "english_name": "Dutch; Flemish",
+        "data": {
+          "name": "",
+          "overview": ""
+        }
+      }
+    ]
+  }
+}

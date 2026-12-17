@@ -1,5 +1,6 @@
 // Перевірка задеплоєного сайту (задача 9.1 tmdb-data-layer; сторінки деталей —
-// page-movie-tv-details, 10.3; сторінки схожих — page-similar, 7.5).
+// page-movie-tv-details, 10.3; сторінки схожих — page-similar, 7.5; сторінка
+// сезону й модалка епізоду — page-season-episode-modal, 9.5).
 //
 //   node scripts/check-deploy.ts https://develop--<сайт>.netlify.app
 //   node --env-file=.env scripts/check-deploy.ts <url>   # + пошук самого ключа
@@ -213,6 +214,46 @@ const checks: Check[] = [
             await get('/movies/550/similar');
 
             const { response } = await get('/movies/550/similar');
+            const status = response.headers.get('cache-status') ?? '';
+            const ttl = Number(/ttl=(\d+)/.exec(status)?.[ 1 ]);
+
+            if (!/;\s*hit\b/i.test(status)) {
+                return `Cache-Status is ${ JSON.stringify(status) }`;
+            }
+
+            return Number.isNaN(ttl) || ttl <= 86400 ? null : `ttl ${ ttl } is longer than a day`;
+        }
+    },
+    {
+        // Сторінка сезону (page-season-episode-modal): `<title>` сезону й, з
+        // `?episode`, епізоду мовою адреси — з TMDB за ключем з Netlify.
+        name: 'season pages show their titles in both languages',
+        run: async () => {
+            const pages = [
+                [ '/tv-shows/1396/season/1', 'Breaking Bad: Season 1 | Filmoteka' ],
+                [ '/tv-shows/1396/season/1?episode=1', 'Pilot — Breaking Bad: Season 1 | Filmoteka' ],
+                [ '/uk/tv-shows/1396/season/1', 'Пуститися берега: Сезон 1 | Фільмотека' ]
+            ] as const;
+
+            for (const [ path, title ] of pages) {
+                const { response, body } = await get(path);
+                const actualTitle = /<title>([^<]*)<\/title>/.exec(body)?.[ 1 ];
+
+                if (response.status !== 200 || actualTitle !== title) {
+                    return `${ path }: status ${ response.status }, title ${ JSON.stringify(actualTitle) }`;
+                }
+            }
+
+            return null;
+        }
+    },
+    {
+        // Сезон і епізод — клас `details` (86400): документ кешується на добу.
+        name: 'the second request of /tv-shows/1396/season/1?episode=1 is a CDN hit for at most a day',
+        run: async () => {
+            await get('/tv-shows/1396/season/1?episode=1');
+
+            const { response } = await get('/tv-shows/1396/season/1?episode=1');
             const status = response.headers.get('cache-status') ?? '';
             const ttl = Number(/ttl=(\d+)/.exec(status)?.[ 1 ]);
 

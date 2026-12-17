@@ -65,6 +65,8 @@ const showWithSeasonRaw = z.object({
     name: text,
     original_name: text,
     first_air_date: date,
+    // фон hero сезону (D9): той самий запит, без деталей шоу
+    backdrop_path: text,
     // неіснуючий сезон TMDB віддає як 200 без ключа — тому необов'язковий
     season: seasonRaw.nullish()
 });
@@ -81,13 +83,14 @@ export function showWithSeason(seasonNumber: number) {
         show: {
             id: raw.id,
             title: raw.name ?? raw.original_name ?? '',
-            year: raw.first_air_date ? Number(raw.first_air_date.slice(0, 4)) : null
+            year: raw.first_air_date ? Number(raw.first_air_date.slice(0, 4)) : null,
+            backdropPath: raw.backdrop_path
         },
         season: raw.season ?? null
     }));
 }
 
-export function toSeason(show: { id: number, title: string, year: number | null }, raw: z.output<typeof seasonRaw>, overview: string | null) {
+export function toSeason(show: { id: number, title: string, year: number | null, backdropPath: string | null }, raw: z.output<typeof seasonRaw>, overview: string | null) {
     return {
         show,
         name: raw.name ?? '',

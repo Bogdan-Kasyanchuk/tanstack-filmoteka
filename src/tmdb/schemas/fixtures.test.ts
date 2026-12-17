@@ -32,6 +32,7 @@ const SCHEMAS: Record<string, (locale: Locale) => z.ZodType[]> = {
     'tv-1396-season-1': () => [ showWithSeason(1).refine(result => result.season !== null, 'season/1 is missing') ],
     'tv-1396-season-1-translations': () => [ translations ],
     'tv-1396-s1e1': locale => [ episode(locale) ],
+    'tv-1396-s1e2': locale => [ episode(locale) ],
     'person-17288': locale => [ person(locale) ],
     'company-508': locale => [ organization('company', locale) ],
     'network-174': locale => [ organization('network', locale) ],

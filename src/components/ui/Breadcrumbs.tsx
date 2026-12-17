@@ -18,6 +18,11 @@ type Props = {
 
 // Хлібні крихти (spec ui-kit «Page heading», D8). Сірі дошки `#b4b4c0` /
 // `#e8e8ec` зведено до `muted` / `text` (Відхилення, 3).
+//
+// Mobile — один рядок, що гортається вбік із затемненням країв, як таби
+// секцій деталей (`edge-fade`). Рядок виходить у падінги контейнера
+// (`-mx-5 px-5`), тож затемнення лягає на поля, а не на «Home»; `py-1` — місце
+// для обводки фокуса, яку інакше обрізав би `overflow`. Від md — перенос.
 export default function Breadcrumbs(props: Props) {
     const levels: Crumb[] = [ { label: m.nav_home(), to: '/' }, ...props.items ];
 
@@ -26,8 +31,8 @@ export default function Breadcrumbs(props: Props) {
             <ol
                 className={
                     cn([
-                        'flex flex-wrap items-center gap-2 text-14 leading-4 font-semibold text-muted',
-                        'md:text-16 md:leading-5'
+                        '-mx-5 -my-1 flex items-center gap-2 overflow-x-auto scrollbar-none px-5 py-1 text-14 leading-4 font-semibold whitespace-nowrap text-muted edge-fade',
+                        'md:mx-0 md:my-0 md:flex-wrap md:overflow-visible md:px-0 md:py-0 md:text-16 md:leading-5 md:whitespace-normal md:mask-none'
                     ])
                 }
             >
@@ -37,7 +42,7 @@ export default function Breadcrumbs(props: Props) {
                     return (
                         <li
                             key={ `${ index }-${ level.label }` }
-                            className="flex items-center gap-2"
+                            className="flex shrink-0 items-center gap-2"
                         >
                             { index > 0 ? <span aria-hidden="true">/</span> : null }
                             { level.to && !current ? (

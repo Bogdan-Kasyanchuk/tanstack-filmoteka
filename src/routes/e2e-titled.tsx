@@ -8,7 +8,8 @@ import { seo } from '@/lib/seo';
 // «не знайдено» (states.spec.ts), невалідний search списку при клієнтському
 // переході (lists.spec.ts), невалідний id і неіснуючий серіал при клієнтському
 // переході (details.spec.ts), тайтл без схожих при клієнтському переході
-// (similar.spec.ts; 550551 — `SIMILAR_NONE_ID` мока TMDB).
+// (similar.spec.ts; 550551 — `SIMILAR_NONE_ID` мока TMDB), неіснуючий сезон
+// і епізод при клієнтському переході (season.spec.ts).
 export const Route = createFileRoute('/e2e-titled')({
     head: () => ({ meta: seo({ title: 'Movies' }) }),
     component: RouteComponent
@@ -45,6 +46,20 @@ function RouteComponent() {
                 params={ { id: 550551 } }
             >
                 Movie without similar
+            </Link>
+            <Link
+                to="/tv-shows/$id/season/$season"
+                params={ { id: 1396, season: 99 } }
+            >
+                Missing season
+            </Link>
+            { /* Епізод 99 — валідний за типом, але в сезоні його немає: 404 дає запит епізоду. */ }
+            <Link
+                to="/tv-shows/$id/season/$season"
+                params={ { id: 1396, season: 1 } }
+                search={ { episode: 99 } }
+            >
+                Invalid episode
             </Link>
         </div>
     );

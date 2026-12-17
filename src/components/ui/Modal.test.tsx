@@ -1,4 +1,5 @@
 import { fireEvent, render, screen } from '@testing-library/react';
+import { renderToString } from 'react-dom/server';
 import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 
 import { stubDialog, unstubDialog } from '../../../tests/unit/dialog';
@@ -17,10 +18,11 @@ afterEach(() => {
     unstubDialog();
 });
 
-function renderModal(open: boolean, onClose = vi.fn()) {
-    const view = render(
+function modal(open: boolean, onClose: () => void, size?: 'fit' | 'tall') {
+    return (
         <Modal
             open={ open }
+            size={ size }
             labelledBy="video-title"
             controls={ <span>1 / 3</span> }
             onClose={ onClose }
@@ -29,6 +31,10 @@ function renderModal(open: boolean, onClose = vi.fn()) {
             <p>Player</p>
         </Modal>
     );
+}
+
+function renderModal(open: boolean, onClose = vi.fn(), size?: 'fit' | 'tall') {
+    const view = render(modal(open, onClose, size));
 
     return { ...view, onClose };
 }
@@ -103,5 +109,77 @@ describe('Modal', () => {
         const dialog = screen.getByRole('dialog', { name: 'Fight Club trailer' });
 
         expect(dialog).toHaveClass('max-w-200', 'max-md:mb-0', 'max-md:w-full', 'max-md:rounded-b-none');
+    });
+
+    // page-season-episode-modal, D3: висока модалка епізоду.
+    test('tall — fixed header, the body scrolls on its own', () => {
+        renderModal(true, vi.fn(), 'tall');
+
+        const dialog = screen.getByRole('dialog', { name: 'Fight Club trailer' });
+        const body = screen.getByText('Player').parentElement!;
+
+        expect(dialog).toHaveClass('h-[calc(100dvh-80px)]', 'max-md:h-[calc(100dvh-120px)]');
+        expect(body).toHaveClass('overflow-y-auto', 'overscroll-contain', 'flex-1');
+    });
+
+    test('fit — no fixed height and no scrolling body', () => {
+        renderModal(true);
+
+        expect(screen.getByRole('dialog', { name: 'Fight Club trailer' })).not.toHaveClass('h-[calc(100dvh-80px)]');
+        expect(screen.getByText('Player').parentElement).not.toHaveClass('overflow-y-auto');
+    });
+
+    // Сервер віддає відкриту модалку видимою: атрибут `open` без `showModal()`.
+    test('server render of an open modal carries the open attribute', () => {
+        const html = renderToString(modal(true, vi.fn()));
+
+        expect(html).toMatch(/<dialog[^>]* open=""/);
+        expect(renderToString(modal(false, vi.fn()))).not.toMatch(/<dialog[^>]* open/);
+    });
+
+    // Без JS «Close» закриває діалог формою `method="dialog"`; з JS — той самий шлях.
+    test('"Close" is the submit button of a method="dialog" form; submitting it reports to the owner', () => {
+        const { onClose } = renderModal(true);
+        const button = screen.getByRole('button', { name: 'Close' });
+        const form = button.closest('form');
+
+        expect(button).toHaveAttribute('type', 'submit');
+        expect(form).toHaveAttribute('method', 'dialog');
+
+        fireEvent.submit(form!);
+
+        expect(dialogs.close).toHaveBeenCalled();
+        expect(onClose).toHaveBeenCalledTimes(1);
+    });
+
+    // Back закриває модалку пропом — `onClose` дав би ще одну навігацію.
+    test('closing by the prop does not call onClose; a later user close does', () => {
+        const onClose = vi.fn();
+        const { rerender } = render(modal(true, onClose));
+
+        rerender(modal(false, onClose));
+
+        expect(dialogs.close).toHaveBeenCalled();
+        expect(onClose).not.toHaveBeenCalled();
+
+        rerender(modal(true, onClose));
+        fireEvent.click(screen.getByRole('button', { name: 'Close' }));
+
+        expect(onClose).toHaveBeenCalledTimes(1);
+    });
+
+    test('busy marks the body for assistive technology', () => {
+        render(
+            <Modal
+                labelledBy="t"
+                open
+                busy
+                onClose={ vi.fn() }
+            >
+                <h2 id="t">Pilot</h2>
+            </Modal>
+        );
+
+        expect(screen.getByText('Pilot').parentElement).toHaveAttribute('aria-busy', 'true');
     });
 });

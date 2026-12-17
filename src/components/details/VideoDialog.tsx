@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight } from '@/components/icons';
 import Badge from '@/components/ui/Badge';
 import IconButton from '@/components/ui/IconButton';
 import Modal from '@/components/ui/Modal';
+import YouTubePlayer from '@/components/ui/YouTubePlayer';
 import cn from '@/lib/cn';
 import { formatDateTime } from '@/lib/format';
 import { videoTypeLabel } from '@/lib/tmdbLabels';
@@ -28,9 +29,9 @@ type Props = {
 
 // Програвач відео в модалці (spec ui-kit «Video previews and player»; D6):
 // ← N / M → у шапці (неактивні на краях), iframe YouTube без cookie, бейджі
-// типу й дати, «Watch on YouTube», назва — h2 і ім'я діалогу. Iframe є лише
-// у відкритій модалці й з `key` відео: закриття чи інше відео розмонтовує
-// його, і відтворення зупиняється.
+// типу й дати, «Watch on YouTube», назва — h2 і ім'я діалогу. Програвач
+// (`YouTubePlayer`) є лише у відкритій модалці й з `key` відео: закриття чи
+// інше відео розмонтовує його, і відтворення зупиняється.
 export default function VideoDialog(props: Props) {
     const titleId = useId();
     const locale = getLocale();
@@ -75,16 +76,11 @@ export default function VideoDialog(props: Props) {
         >
             { video ? (
                 <>
-                    <div className="aspect-video overflow-hidden rounded-12 bg-black">
-                        <iframe
-                            key={ video.key }
-                            src={ `https://www.youtube-nocookie.com/embed/${ video.key }?autoplay=1&rel=0` }
-                            title={ video.name }
-                            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
-                            className="size-full border-0"
-                            allowFullScreen
-                        />
-                    </div>
+                    <YouTubePlayer
+                        key={ video.key }
+                        videoKey={ video.key }
+                        title={ video.name }
+                    />
                     <div className="flex flex-col gap-3">
                         <div className="flex flex-wrap items-center gap-2">
                             <Badge
