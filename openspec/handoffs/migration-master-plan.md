@@ -71,6 +71,7 @@
 8. **`page-similar`** ✅ (2026-12-17) — Similar movies і Similar TV: крихти з назвою, картка тайтлу, h1, сітка з пагінацією; 404 на тайтл без схожих.
    - Роути лишились невкладеними (`$id_`): деталі спільні зі сторінкою деталей через кеш Query (design.md D3).
    - 👤 Роут Similar movies (`validateSearch` + паралельний `loader` з `notFound()` за даними + `head` з `loaderData` і `match.search`) ✅ (2026-12-17).
+   - ⏳ Перевірка деплою (`check-deploy` на продакшні) відкладена: Netlify — 503 `usage_exceeded` на весь сайт (2026-12-17). Прогнати з наступною зміною.
 9. **`page-season-episode-modal`** — сезон, картки епізодів.
    - Готове з page-movie-tv-details: `Modal` (`<dialog>`), `PersonRow`, заглушка `tv-shows/$id_.season.$season.tsx`.
    - 👤 Модалка епізоду в search params.
