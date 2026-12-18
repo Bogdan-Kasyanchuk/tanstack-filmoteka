@@ -77,7 +77,14 @@
    - 👤 Роут сезону (`validateSearch` з необов'язковим `episode` + паралельний `loader` + `head` з назвою епізоду) ✅ (2026-12-17).
    - Навігація модалки в історії (`useEpisodeNavigation`: push з позначкою в `HistoryState`, кроки — replace, закриття — `back()` або replace) ✅ (2026-12-17) — 👤-задачу на прохання користувача дописав Claude.
    - ⏳ Перевірка деплою (👤 9.6, `check-deploy` на продакшні) відкладена разом із перевіркою зміни 8: Netlify досі 503 `usage_exceeded` на весь сайт (2026-12-17). Прогнати з наступною зміною.
-10. **`page-person`** — hero, Biography, факти, галерея (ряд/кільце), фільмографія, Trending this week.
+10. **`page-person`** ✅ (2026-12-18) — hero, Biography і факти, фільмографія за справжніми відділами (12 рядків + «Show more»), галерея (ряд чи CSS-3D-кільце за шириною), Trending today (люди дня, як на дошках; у плані було «this week»).
+   - Плоскі списки `Filmography` — fallback карти кар'єри зі зміни 15: сцена стане між h2 і списками.
+   - ⏳ Перевірка деплою (`check-deploy` на продакшні) відкладена разом зі змінами 8 і 9: доступу до Netlify немає (2026-12-18).
+10а. **`gallery-viewer-and-crew`** (рішення користувача 2026-12-18) — невелика зміна після архіву `page-person`, до `search`. Номер з літерою, щоб не зсувати 11–19: на них посилаються design.md і коментарі в коді.
+   - **Перегляд фото в модалці** — клік по фото галереї, і в ряду, і в кільці; за зразком модалки відео (`VideoDialog`): той самий `Modal`, у шапці ← «N / M» → (на краях неактивні) і «Close», Esc, клік поза вікном, повернення фокуса. Фото — через `TmdbImage` з ширин `profile`, без `original`.
+   - **Клавіатура й закриття** (рішення користувача 2026-12-18): у кільці кнопка — лише центральне фото (зараз усі `aria-hidden` і не у фокусі), до решти доходять стрілками; після закриття модалки кільце стає на фото, яке дивилися останнім, і фокус — на ньому.
+   - **Свайп кільця** — pointer-події пальцем і мишею над тією самою `position` з `useHeroCarousel`, прилипання до найближчого фото; перетягування не відкриває модалку, вертикальний скрол сторінки не ламається. Кільце лишається на CSS, без three.js.
+   - **Crew на деталях** — у DOM перші 4 відділи по 3 людини, решту монтує «Show more» (`content-visibility`), без JS — у `<noscript>`, як `Filmography`. Змінює вимогу «Cast and crew» (media-details-page): зараз усі люди в розмітці, приховані стилями. Замір dev-HTML 2026-12-18: Avatar — 986 посилань, 82 % елементів сторінки; Endgame — 592, 63 %; Fight Club — 187, 50 %. Виправити й коментар `Crew.tsx`: пошук по сторінці `display: none` не бачить.
 11. **`search`** — сторінка пошуку.
     - 👤 Попап пошуку в `<dialog>`.
 
@@ -140,7 +147,7 @@
 | # | Баг | Де | Зміна |
 |---|---|---|---|
 | 3.1 | ✔M `key={id}` у змішаних списках (movie і tv id з різних просторів) і в recommendations між сторінками | trending/home/search `Content.tsx`, `Recommendations.tsx:25` | 2 ✅ дані (2026-12-11), 5 ✅ (2026-12-14): тренди — `MultiCard` з ключем `card.key`, RTL на однакових id; 6 ✅ (2026-12-15): ряди головної — `CardRow` з ключем `card.key`, RTL «фільм і серіал з однаковим id»; 7 ✅ (2026-12-16): рекомендації між сторінками — без дублів за `key` |
-| 3.2 | ✔L Дублі в combined credits (людина з кількома посадами) | `persons/[id]/components/Timeline.tsx`, crew-каруселі | 2 ✅ дані (2026-12-11), 7 ✅ (2026-12-16): Crew на деталях — людина з кількома посадами одним рядком (посади через кому); 10 |
+| 3.2 | ✔L Дублі в combined credits (людина з кількома посадами) | `persons/[id]/components/Timeline.tsx`, crew-каруселі | 2 ✅ дані (2026-12-11), 7 ✅ (2026-12-16): Crew на деталях — людина з кількома посадами одним рядком (посади через кому); 10 ✅ (2026-12-18): фільмографія — тайтл один раз у своєму відділі, ролі через « / », посади через кому |
 
 ### 4. Query і помилки
 
@@ -158,7 +165,7 @@
 | 5.2 | ✔L Порожні рамки відгуків (контент `null`, а `<li>` рендериться) | `Reviews.tsx:60`, `ReviewCard.tsx:22` | 7 ✅ (2026-12-16): `visibleReviews` — лише відгуки з текстом; немає жодного — немає ні секції, ні пункту табу |
 | 5.3 | ✔M Країни TV і мереж — ISO-коди замість назв | `helpers/transformData.ts:169-173,202-204` | 2 ✅ (2026-12-11) |
 | 5.4 | ✔L Порожні рядки «Type:» і «Original language:» на TV | `TVShowDetails.tsx:175-178,198-201` | 7 ✅ (2026-12-16): факти — лише рядки зі значенням (`detailsFacts`) |
-| 5.5 | ✔L Фільмографія: TV-ролі датуються датою старту шоу; весь crew підписаний «Producing» | `transformData.ts:372-376`, `Timeline.tsx:40` | 2 ✅ дані (2026-12-11), 10 |
+| 5.5 | ✔L Фільмографія: TV-ролі датуються датою старту шоу; весь crew підписаний «Producing» | `transformData.ts:372-376`, `Timeline.tsx:40` | 2 ✅ дані (2026-12-11), 10 ✅ (2026-12-18): рік TV-ролі — перша участь людини, crew — справжні відділи TMDB |
 | 5.6 | ✔H Текст відгуку TMDB показується сирим: HTML (`<em>Fight Club</em>`) і markdown (`**…**`, `_…_`) видно як є. Безпечно (React екранує), але виглядає зламано; у Fight Club — відгуки r96sk, Wuchak. Варіанти: на сервері в схемі `review` звести до тексту (прибрати теги й markdown-розмітку) або рендерити безпечну підмножину markdown без HTML | `ReviewCard.tsx:103` (старий); новий — `src/components/details/ReviewCard.tsx`, схема `src/tmdb/schemas/reviews.ts` | відкладено (знайдено в 7, 2026-12-16): 19 або окремо |
 
 ### 6. i18n
@@ -210,12 +217,12 @@
 | O8 | Проксі + allow-list шляхів + allow-list параметрів — три джерела правди | **висока** | `createServerFn` | 2 ✅ (2026-12-11) |
 | O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7 ✅ (2026-12-16): один `MediaDetailsPage` на `/movies/$id` і `/tv-shows/$id`; 8 ✅ (2026-12-17): один `SimilarPage` на обидві сторінки схожих |
 | O10 | YouTube-iframe на кожне відео | **висока** | фасад | 7 ✅ (2026-12-16): `VideoPreview` — обкладинка, iframe `youtube-nocookie` лише в `Modal` після кліку; без JS — посилання на YouTube |
-| O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки; 7 ✅ (2026-12-16): деталі — preload постера hero з `HERO_POSTER_SIZES`, бекдроп ≤ w1280 |
+| O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки; 7 ✅ (2026-12-16): деталі — preload постера hero з `HERO_POSTER_SIZES`, бекдроп ≤ w1280; 10 ✅ (2026-12-18): фото людини в hero й на фоні — з ширин `profile` (до h632), preload одного файлу |
 | O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver`; 6 ✅ (2026-12-15): ряди-каруселі — `CardRow` на scroll-snap + `scrollBy` + `IntersectionObserver` замість Swiper; 7 ✅ (2026-12-16): деталі — `ExpandableText` (`line-clamp`) замість react-truncate, `Modal` на `<dialog>`, попап на `popover` + `@floating-ui/dom` замість Radix; 9 ✅ (2026-12-17): модалка епізоду — `<dialog>` з SSR, ARIA-таби без бібліотек, відео на місці прев'ю |
 | O13 | Плейсхолдер data-URI в `style` кожної картки, імпорт із `next/dist/...` | низька | CSS-фон обгортки | 4 ✅ (2026-12-14): плейсхолдер — фон обгортки постера |
 | O14 | Власний `NavigationProgress` з подіями | середня | `useRouterState` | 4 ✅ (2026-12-14): `ProgressBar` на `useRouterState` |
 | O15 | `staleTime: Infinity` vs revalidate vs `Cache-Control` max-age 60; `gcTime` 5 хв | середня | одна таблиця | 2 ✅ (2026-12-11) |
-| O16 | Timeline рендерить 500+ карток | середня | ліміт + `content-visibility: auto` | 10 |
+| O16 | Timeline рендерить 500+ карток | середня | ліміт + `content-visibility: auto` | 10 ✅ (2026-12-18): 12 рядків відділу, решта — «Show more» з `credit-lazy`; без JS — у `<noscript>` |
 | O17 | `shemas.ts` бреше про nullable; `as`/`any`; ручний `types.ts` | середня | zod + `z.output` | 2 ✅ (2026-12-11) |
 | O18 | Брейкпоінти в трьох місцях; CSS movie/TV продубльовано; PostCSS-тулчейн з insiders-пакетом | середня | `@theme` + TS-константи; `@tailwindcss/vite` | 1, 4 ✅ (2026-12-14): `@theme` + `src/lib/breakpoints.ts`, спільні картки для movie і TV |
 | O19 | ESLint 8 legacy; немає тестів; немає валідації env | низька | ESLint 9 flat, `yarn check`, zod-env | 1 |

@@ -58,3 +58,15 @@ export const EPISODE_STILL_GRID_SIZES = `(min-width: ${ breakpoints.md }px) 178p
 // Прев'ю відео таба Media (D10): 2 колонки від md, (760 − 16) / 2 = 372px; на
 // mobile — одна, на всю ширину панелі.
 export const EPISODE_VIDEO_GRID_SIZES = `(min-width: ${ breakpoints.md }px) 372px, 100vw`;
+
+// Фото в ряду галереї людини (page-person, D5): на xl — 8 колонок з проміжком
+// 12, (1280 − 7 × 12) / 8 ≈ 150px; від lg — 6, ~16vw; від md — 5 з проміжком
+// 8, ~19vw; на mobile — 3, ~31vw.
+export const PHOTO_ROW_SIZES = `(min-width: ${ breakpoints.xl }px) 150px, (min-width: ${ breakpoints.lg }px) 16vw, (min-width: ${ breakpoints.md }px) 19vw, 31vw`;
+
+// Фото CSS-кільця галереї (PhotoRing, page-person, D6): 160 × 240 від md,
+// 124 × 186 на mobile.
+export const PHOTO_RING_SIZES = `(min-width: ${ breakpoints.md }px) 160px, 124px`;
+
+// Постер рядка фільмографії (page-person, D4): 44 × 66 на всіх ширинах.
+export const CREDIT_POSTER_SIZES = '44px';

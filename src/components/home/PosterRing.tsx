@@ -1,6 +1,7 @@
 import TmdbImage from '@/components/ui/TmdbImage';
 import cn from '@/lib/cn';
 import { RING_POSTER_SIZES } from '@/lib/imageSizes';
+import { mod } from '@/lib/mod';
 import type { HeroItem } from '@/tmdb/schemas/hero';
 
 import { ringSlots } from './ringSlots';
@@ -31,7 +32,7 @@ type Props = {
 export default function PosterRing(props: Props) {
     const slots = ringSlots(props.position, props.items.length);
     const step = slots.length ? 360 / slots.length : 0;
-    const front = slots.length ? ((props.position % slots.length) + slots.length) % slots.length : -1;
+    const front = slots.length ? mod(props.position, slots.length) : -1;
 
     return (
         <div

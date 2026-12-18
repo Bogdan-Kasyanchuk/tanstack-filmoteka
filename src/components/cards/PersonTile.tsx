@@ -29,7 +29,7 @@ export default function PersonTile(props: Props) {
     return (
         <Link
             to="/people/$id"
-            params={ { id: String(props.person.id) } }
+            params={ { id: props.person.id } }
             className="group flex min-w-0 flex-col gap-2 rounded-12 text-text transition hover:text-white focus-visible:outline-offset-4"
         >
             <div className="relative aspect-2/3 overflow-hidden rounded-12 bg-panel shadow-poster outline-2 -outline-offset-2 outline-transparent transition-[box-shadow,outline-color] group-hover:shadow-none group-hover:outline-lamp">

@@ -7,8 +7,9 @@ import type { MediaDetails } from '@/tmdb/schemas/media';
 // Рядки фактів біля Overview (spec «Overview and facts»): `dt` — підпис
 // без двокрапки (`fact_*`, D14), `dd` — значення або посилання (WebSite).
 // Невідоме значення рядка не дає (баг 5.4) — розмітці лишається лише
-// намалювати список.
-export type Fact = { key: string, label: string } & ({ value: string } | { href: string });
+// намалювати список. `wide` — рядок на обидві колонки сітки: довгі значення.
+// Ті самі рядки дає й людина (`personFacts`, page-person, D3).
+export type Fact = { key: string, label: string, wide?: boolean } & ({ value: string } | { href: string });
 
 // Мови й країни — повністю, через « • » (дошка).
 const LIST_SEPARATOR = ' • ';
@@ -44,6 +45,6 @@ export function detailsFacts(details: MediaDetails, locale: Locale): Fact[] {
     const facts: Fact[] = rows.flatMap(([ key, label, value ]) => (value ? [ { key, label, value } ] : []));
 
     return details.homepage
-        ? [ ...facts, { key: 'website', label: m.fact_website({}, options), href: details.homepage } ]
+        ? [ ...facts, { key: 'website', label: m.fact_website({}, options), href: details.homepage, wide: true } ]
         : facts;
 }

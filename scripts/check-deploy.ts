@@ -1,6 +1,7 @@
 // Перевірка задеплоєного сайту (задача 9.1 tmdb-data-layer; сторінки деталей —
 // page-movie-tv-details, 10.3; сторінки схожих — page-similar, 7.5; сторінка
-// сезону й модалка епізоду — page-season-episode-modal, 9.5).
+// сезону й модалка епізоду — page-season-episode-modal, 9.5; сторінка людини —
+// page-person, 8.2).
 //
 //   node scripts/check-deploy.ts https://develop--<сайт>.netlify.app
 //   node --env-file=.env scripts/check-deploy.ts <url>   # + пошук самого ключа
@@ -262,6 +263,53 @@ const checks: Check[] = [
             }
 
             return Number.isNaN(ttl) || ttl <= 86400 ? null : `ttl ${ ttl } is longer than a day`;
+        }
+    },
+    {
+        // Сторінка людини (page-person): ім'я в `<title>` мовою адреси — з TMDB
+        // за ключем з Netlify.
+        name: 'person pages show their titles in both languages',
+        run: async () => {
+            const pages = [
+                [ '/people/17288', 'Michael Fassbender | Filmoteka' ],
+                [ '/uk/people/17288', 'Майкл Фассбендер | Фільмотека' ]
+            ] as const;
+
+            for (const [ path, title ] of pages) {
+                const { response, body } = await get(path);
+                const actualTitle = /<title>([^<]*)<\/title>/.exec(body)?.[ 1 ];
+
+                if (response.status !== 200 || actualTitle !== title) {
+                    return `${ path }: status ${ response.status }, title ${ JSON.stringify(actualTitle) }`;
+                }
+            }
+
+            return null;
+        }
+    },
+    {
+        name: '/people/abc answers 404',
+        run: async () => {
+            const { response } = await get('/people/abc');
+
+            return response.status === 404 ? null : `status ${ response.status }`;
+        }
+    },
+    {
+        // Найкоротший клас документа — тренди (`list`, 3600).
+        name: 'the second request of /people/17288 is a CDN hit for at most an hour',
+        run: async () => {
+            await get('/people/17288');
+
+            const { response } = await get('/people/17288');
+            const status = response.headers.get('cache-status') ?? '';
+            const ttl = Number(/ttl=(\d+)/.exec(status)?.[ 1 ]);
+
+            if (!/;\s*hit\b/i.test(status)) {
+                return `Cache-Status is ${ JSON.stringify(status) }`;
+            }
+
+            return Number.isNaN(ttl) || ttl <= 3600 ? null : `ttl ${ ttl } is longer than an hour`;
         }
     },
     {

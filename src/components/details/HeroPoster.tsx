@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react';
+
 import { NoImage } from '@/components/icons';
 import TmdbImage from '@/components/ui/TmdbImage';
 import cn from '@/lib/cn';
@@ -5,7 +7,12 @@ import { HERO_POSTER_SIZES } from '@/lib/imageSizes';
 
 type Props = {
     posterPath: string | null,
-    title: string
+    title: string,
+    // `profile` — фото людини (page-person, D2): інший набір ширин TMDB.
+    kind?: 'poster' | 'profile',
+    // Замість картинки, якої немає: за замовчуванням — іконка, у людини —
+    // ініціали.
+    fallback?: ReactNode
 };
 
 // Постер hero деталей (spec «Details hero»; page-movie-tv-details, D9; дошки
@@ -37,14 +44,14 @@ export default function HeroPoster(props: Props) {
                 <div className="relative size-full overflow-hidden rounded-12 bg-panel shadow-hero-poster">
                     { props.posterPath ? (
                         <TmdbImage
-                            kind="poster"
+                            kind={ props.kind ?? 'poster' }
                             path={ props.posterPath }
                             alt=""
                             sizes={ HERO_POSTER_SIZES }
                             className="size-full object-cover"
                             priority
                         />
-                    ) : (
+                    ) : props.fallback ?? (
                         <span
                             aria-hidden="true"
                             className="flex size-full items-center justify-center bg-linear-160 from-raised to-surface"

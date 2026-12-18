@@ -100,12 +100,16 @@ function publicPath(match: Match | undefined) {
 // `display: none !important` у `@layer base` — важливе з шару перемагає будь-яке
 // нешарове правило. Тому це правило — у тому ж `base`, з `!important` і вищою
 // специфічністю.
+//
+// Галерея фото людини (page-person, D6): кільце без JS не крутиться, тож його
+// й ряд, що стоїть у парі з ним, сховано — усі фото показує сітка в `<noscript>`.
 const NO_SCRIPT_CSS = [
     '[data-expandable]{-webkit-line-clamp:unset;line-clamp:none;display:block}',
     '[data-collapsible]>div{display:block}',
     '[data-collapsible] li{display:list-item}',
     '[data-tabs] [role=tablist]{display:none}',
-    '@layer base{[data-tabs] [role=tabpanel][hidden]{display:block!important}}'
+    '@layer base{[data-tabs] [role=tabpanel][hidden]{display:block!important}}',
+    '[data-photo-ring],[data-photo-row]{display:none}'
 ].join('');
 
 type Props = {
