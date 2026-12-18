@@ -80,7 +80,10 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   `.server.ts` — захист: import protection Start не пускає такі файли в
   клієнтський бандл (build падає). `src/server.ts` імпортує env першим, а
   плагін у `vite.config.ts` перевіряє його на старті `yarn dev`.
-  `tests/e2e/secrets.spec.ts` шукає ключ у `dist/client`.
+  `tests/e2e/secrets.spec.ts` шукає ключ у `dist/client` — у своєму проєкті
+  Playwright `build`, що йде після решти: збірка переписує `src/paraglide`, і
+  dev-сервер перезавантажував би сторінки паралельних тестів. Окремо —
+  `yarn test:e2e secrets --no-deps`.
 - **Тема** — один `@theme` у `src/styles/app.css` («Projector light»): кольори
   `bg/surface/panel/raised/text/muted/dim/lamp/beam/glow/adult`, шрифти `font-sans`
   (Manrope) і `font-display` (Fira Sans Extra Condensed 800), власні шкали

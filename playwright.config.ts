@@ -2,6 +2,8 @@ import { defineConfig, devices } from '@playwright/test';
 
 const PORT = 3000;
 const TMDB_MOCK_PORT = 3101;
+// Тести продакшн-збірки: самі запускають `vite build`, браузер їм не потрібен.
+const BUILD_TESTS = 'secrets.spec.ts';
 
 export default defineConfig({
     testDir: './tests/e2e',
@@ -16,20 +18,30 @@ export default defineConfig({
     projects: [
         {
             name: 'chromium',
+            testIgnore: BUILD_TESTS,
             use: { ...devices[ 'Desktop Chrome' ] }
         },
         {
             name: 'webkit',
+            testIgnore: BUILD_TESTS,
             use: { ...devices[ 'Desktop Safari' ] }
         },
         {
             name: 'mobile',
+            testIgnore: BUILD_TESTS,
             use: {
                 ...devices[ 'Desktop Chrome' ],
                 viewport: { width: 390, height: 844 },
                 isMobile: true,
                 hasTouch: true
             }
+        },
+        {
+            // Після решти: `vite build` перекомпільовує src/paraglide, і dev-сервер
+            // перезавантажує відкриті сторінки — паралельні тести падали б.
+            name: 'build',
+            testMatch: BUILD_TESTS,
+            dependencies: [ 'chromium', 'webkit', 'mobile' ]
         }
     ],
     // Два процеси: мок TMDB на фікстурах і застосунок, що ходить у нього

@@ -4,7 +4,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 // Сценарій «Key absent from client assets» (specs/document-shell).
-// Браузер не потрібен — це перевірка продакшн-збірки, тому лише в одному проекті.
+// Браузер не потрібен — це перевірка продакшн-збірки, тому в неї свій проєкт
+// (`build` у playwright.config.ts), що йде після решти.
 
 const PROBE = '__leak_probe__';
 const CLIENT_DIR = 'dist/client';
@@ -18,7 +19,6 @@ function filesIn(dir: string): string[] {
 }
 
 test('TMDB key never reaches client assets', async () => {
-    test.skip(test.info().project.name !== 'chromium', 'build check runs once');
     test.setTimeout(180_000);
 
     execFileSync('yarn', [ 'vite', 'build', '--sourcemap' ], {
