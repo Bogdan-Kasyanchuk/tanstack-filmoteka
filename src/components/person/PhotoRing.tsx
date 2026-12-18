@@ -1,6 +1,6 @@
 import { useHydrated } from '@tanstack/react-router';
 
-import { useHeroCarousel } from '@/components/home/useHeroCarousel';
+import type { useHeroCarousel } from '@/components/home/useHeroCarousel';
 import { ChevronLeft, ChevronRight } from '@/components/icons';
 import IconButton from '@/components/ui/IconButton';
 import cn from '@/lib/cn';
@@ -10,9 +10,18 @@ import type { Photo } from '@/tmdb/schemas/details';
 
 import GalleryPhoto from './GalleryPhoto';
 import { ringWindow } from './ringWindow';
+import { useRingDrag } from './useRingDrag';
 
 type Props = {
     photos: readonly Photo[],
+    // Ім'я людини — для кнопки центрального фото.
+    name: string,
+    // Поточне фото ділять кільце, ряд і модалка, тож стан — у `PhotoGallery`.
+    carousel: ReturnType<typeof useHeroCarousel>,
+    // Відкрити фото, що стоїть у цій позиції кільця.
+    onOpen: (position: number) => void,
+    // id кнопки центрального фото: сюди повертається фокус з модалки.
+    buttonId?: string,
     className?: string
 };
 
@@ -30,13 +39,23 @@ type Props = {
 // - Курсор кільце приймає (hover фото), тож похитування спиняється, поки він
 //   на ньому: інакше фото тікало б з-під нього. `transform-3d` на слоті — для
 //   збільшеного фото: без нього Chromium обрізає його по межах шару слота.
-// - `aria-hidden`: номер поточного фото дає live-область — `off`, доки
-//   користувач не зробить кроку. Стрілки — після гідратації, абсолютні, тож
+// - Клік по будь-якому фото відкриває саме його: клік приймає слот. Для
+//   клавіатури й скрінрідера — одна кнопка над центральним місцем
+//   (gallery-viewer-and-crew, D4). Вона поза шаром, що крутиться: кільце їде
+//   під нею, а вона стоїть, і фокус лишається на ній. `pointer-events-none` —
+//   щоб курсор діставався фото (hover) і слота.
+// - Свайп — `useRingDrag` (D5): поки тягнуть, кут — позиція плюс частка фото,
+//   без переходу й похитування; відпустили — перехід доводить до найближчого.
+//   `touch-pan-y` лишає браузеру вертикальну прокрутку з кільця.
+// - Краї затухають плавно (`ring-fade` в app.css), на mobile — вужче.
+// - `aria-hidden` — лише на шарі, що крутиться. Номер поточного фото дає
+//   live-область — `off`, доки користувач не зробить кроку. Стрілки — після гідратації, абсолютні, тож
 //   нічого не зсувають. Без JS усе це ховає `[data-photo-ring]` (`__root.tsx`).
 export default function PhotoRing(props: Props) {
     const hydrated = useHydrated();
     const total = props.photos.length;
-    const carousel = useHeroCarousel({ total, canAutoplay: false });
+    const carousel = props.carousel;
+    const drag = useRingDrag(carousel.move);
 
     return (
         <div
@@ -52,8 +71,13 @@ export default function PhotoRing(props: Props) {
             }
         >
             <div
-                aria-hidden="true"
-                className="group/ring absolute inset-0 mask-x-from-88% perspective-photos"
+                { ...drag.handlers }
+                className={
+                    cn(
+                        'group/ring ring-fade absolute inset-0 touch-pan-y touch-pinch-zoom perspective-photos select-none',
+                        { 'cursor-grabbing': drag.dragging }
+                    )
+                }
             >
                 <div
                     className={
@@ -63,10 +87,23 @@ export default function PhotoRing(props: Props) {
                         ])
                     }
                 >
-                    <div className="size-0 animate-pan transform-3d group-hover/ring:[animation-play-state:paused]">
+                    <div
+                        className={
+                            cn(
+                                'size-0 animate-pan transform-3d group-hover/ring:[animation-play-state:paused]',
+                                { '[animation-play-state:paused]': drag.dragging }
+                            )
+                        }
+                    >
                         <div
-                            className="size-0 transition-transform duration-800 ease-out transform-3d"
-                            style={ { transform: `rotateY(calc(var(--photo-step) * ${ carousel.position }))` } }
+                            className={
+                                cn(
+                                    'size-0 transition-transform duration-800 ease-out transform-3d',
+                                    { 'transition-none': drag.dragging }
+                                )
+                            }
+                            style={ { transform: `rotateY(calc(var(--photo-step) * ${ carousel.position + drag.offset }))` } }
+                            aria-hidden="true"
                             data-ring
                         >
                             { ringWindow(carousel.position, total).map(({ position, index }) => (
@@ -80,6 +117,9 @@ export default function PhotoRing(props: Props) {
                                         ])
                                     }
                                     style={ { transform: `rotateY(calc(var(--photo-step) * ${ -position })) translateZ(var(--photo-radius))` } }
+                                    onClick={ () => {
+                                        props.onOpen(position);
+                                    } }
                                 >
                                     <GalleryPhoto
                                         photo={ props.photos[ index ]! }
@@ -89,6 +129,23 @@ export default function PhotoRing(props: Props) {
                                 </div>
                             )) }
                         </div>
+                        { hydrated ? (
+                            <button
+                                id={ props.buttonId }
+                                type="button"
+                                aria-label={ m.a11y_photo({ name: props.name, number: carousel.index + 1 }) }
+                                aria-haspopup="dialog"
+                                className={
+                                    cn([
+                                        'pointer-events-none absolute -top-23.25 -left-15.5 h-46.5 w-31 translate-z-[calc(var(--photo-radius)+1px)] rounded-12',
+                                        'md:-top-30 md:-left-20 md:h-60 md:w-40'
+                                    ])
+                                }
+                                onClick={ () => {
+                                    props.onOpen(carousel.position);
+                                } }
+                            />
+                        ) : null }
                     </div>
                 </div>
             </div>

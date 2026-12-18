@@ -49,13 +49,20 @@ paths:
   `refetch()`. Дублі між сторінками — геть за `key`.
 - **UI kit, нове**: `Modal` (нативний `<dialog>` + `showModal()`),
   `ExpandableText` (`line-clamp` + `ResizeObserver`; без JS `<noscript>`-стиль
-  кореня знімає обрізання з `[data-expandable]` — і приховування з
-  `[data-collapsible]`: Crew згорнутий утилітою `crew-folded` до першого ряду
-  відділів по три людини, одна «Show more»), `SectionTabs` (якорі +
+  кореня знімає обрізання з `[data-expandable]`), `ModalStepper` (← N / M → у шапці
+  модалок відео й фото; на краю переводить фокус на протилежну стрілку),
+  `SectionTabs` (якорі +
   `navigate` з `hashScrollIntoView`, поточний — `IntersectionObserver`),
   `PersonRow`, `VideoPreview` (без JS — посилання на YouTube), `SectionTitle`.
   Попап організації — `popover="auto"` + `@floating-ui/dom`, дані — після
   першого відкриття.
+- **Crew** (`gallery-viewer-and-crew`, D6): згорнутий тримає в DOM чотири відділи по
+  три людини (найширший вигляд, xl), зайве на вужчих екранах ховає `crew-folded` і
+  `data-fold-mobile`. Решту монтує одна «Show more» (`crew-lazy` —
+  `content-visibility`; поля 6 px — під зовнішню обводку `PersonRow`). Без JS решта
+  — у `<noscript>`: люди відділу другим списком, відділи — прямо в сітці
+  (`display: contents` і зняття приховування з `[data-collapsible]` —
+  `NO_SCRIPT_CSS`). Не повертати всіх у DOM: у «Avatar» це 986 посилань.
 - **Тести:** server fn у Vitest не працюють — тест, що рендерить infinite-запит,
   підміняє його `queryFn` на `load*` (`vi.mock('@/tmdb/media')`, зразок —
   `Reviews.test.tsx`). e2e — `tests/e2e/details.spec.ts`; сценарії мока TMDB —

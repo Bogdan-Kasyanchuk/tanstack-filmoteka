@@ -1,5 +1,7 @@
-import { useId } from 'react';
+import { useHydrated } from '@tanstack/react-router';
+import { useId, useState } from 'react';
 
+import { useHeroCarousel } from '@/components/home/useHeroCarousel';
 import { CONTAINER } from '@/components/ui/classes';
 import SectionTitle from '@/components/ui/SectionTitle';
 import cn from '@/lib/cn';
@@ -7,6 +9,7 @@ import { m } from '@/paraglide/messages';
 import type { Photo } from '@/tmdb/schemas/details';
 
 import { type RowFrom, galleryRowFrom } from './galleryRowFrom';
+import PhotoDialog from './PhotoDialog';
 import PhotoRing from './PhotoRing';
 import PhotoRow from './PhotoRow';
 
@@ -30,12 +33,26 @@ const VISIBILITY: Record<Exclude<RowFrom, 'base'>, { row: string, ring: string }
 // ховає `display: none`: нічого не стрибає після гідратації, а картинки
 // прихованого (`lazy`) не вантажаться. Без JS замість кільця — сітка всіх фото
 // з `<noscript>`; кільце й парний йому ряд ховає `NO_SCRIPT_CSS` (`__root.tsx`).
+//
+// Поточне фото — одна позиція каруселі на ряд, кільце й модалку
+// (gallery-viewer-and-crew, D1). Відкрити фото — зсунути карусель на нього; поки
+// модалка гортає, кільце крокує під нею й після закриття вже стоїть де треба.
+// Модалка — сусід ряду й кільця: один з них завжди схований, і в ньому вона
+// зникла б, коли вікно змінить ширину.
+//
+// Фокус після закриття: у ряду його повертає сам `<dialog>`; у кільці — кнопка
+// центрального фото явно, бо відкрити могли кліком по боковому.
 export default function PhotoGallery(props: Props) {
     const titleId = useId();
-    const from = galleryRowFrom(props.photos.length);
+    const hydrated = useHydrated();
+    const total = props.photos.length;
+    const carousel = useHeroCarousel({ total, canAutoplay: false });
+    const [ openedFrom, setOpenedFrom ] = useState<'row' | 'ring' | null>(null);
+    const ringButtonId = useId();
+    const from = galleryRowFrom(total);
 
     // Одне фото вже є в hero.
-    if (props.photos.length < 2) {
+    if (total < 2) {
         return null;
     }
 
@@ -58,13 +75,24 @@ export default function PhotoGallery(props: Props) {
                     name={ props.name }
                     paired={ visibility !== null }
                     className={ visibility?.row }
+                    onOpen={ index => {
+                        carousel.move(index - carousel.index);
+                        setOpenedFrom('row');
+                    } }
                 />
             ) : null }
             { from === 'base' ? null : (
                 <>
                     <PhotoRing
                         photos={ props.photos }
+                        name={ props.name }
+                        carousel={ carousel }
+                        buttonId={ ringButtonId }
                         className={ visibility?.ring }
+                        onOpen={ position => {
+                            carousel.move(position - carousel.position);
+                            setOpenedFrom('ring');
+                        } }
                     />
                     <noscript>
                         <PhotoRow
@@ -74,6 +102,22 @@ export default function PhotoGallery(props: Props) {
                     </noscript>
                 </>
             ) }
+            { hydrated ? (
+                <PhotoDialog
+                    photos={ props.photos }
+                    name={ props.name }
+                    index={ carousel.index }
+                    open={ openedFrom !== null }
+                    onStep={ carousel.move }
+                    onClose={ () => {
+                        setOpenedFrom(null);
+
+                        if (openedFrom === 'ring') {
+                            document.getElementById(ringButtonId)?.focus({ preventScroll: true });
+                        }
+                    } }
+                />
+            ) : null }
         </section>
     );
 }

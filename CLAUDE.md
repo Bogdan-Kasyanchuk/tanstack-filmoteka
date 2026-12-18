@@ -210,7 +210,8 @@ uk — `/uk/movies`; шляхи однакові.
 - **UI kit** — `src/components/ui/`: `Button`/`ButtonLink`/`IconButton`/`IconLink`
   (класи — `classes.ts`: `buttonClasses`, `iconButtonClasses`, `CONTAINER` —
   контейнер контенту 1280), `Badge`, `ImageBadge`, `Skeleton`, `Spinner`,
-  `Breadcrumbs`, `PageHeading`, `Pagination`, `SearchParamTabs`, `TmdbImage`. Іконки —
+  `Breadcrumbs`, `PageHeading`, `Pagination`, `SearchParamTabs`, `TmdbImage`,
+  `Modal`, `ModalStepper`. Іконки —
   `src/components/icons/` (inline SVG, `aria-hidden`).
 - **Картки** — `src/components/cards/`: `MediaCard`, `PersonCard`, `PersonTile`,
   `MultiCard` (змішані списки), `CardGrid`, `CardGridSkeleton`; ряд-карусель —
@@ -220,6 +221,9 @@ uk — `/uk/movies`; шляхи однакові.
 - **Картинки TMDB** — лише через `TmdbImage` / `src/lib/tmdbImage.ts`
   (`srcset` з ширин свого типу, без `original`); `sizes` — константи
   `src/lib/imageSizes.ts`. Перший ряд сітки — `priority`.
+- **Затемнення й затухання країв** — S-кривою, а не лінійним градієнтом (рішення
+  користувача 2026-12-18): `soft-shade` (колір, напрям і межі — змінні `--shade-*`),
+  `edge-fade` — рядки, що гортаються, `ring-fade` — кільце фото (`app.css`).
 - **Рух** — переходи тривають 0.25 s (`--default-transition-duration` в `@theme`:
   його беруть `transition`, `transition-*` і `poster-lit`; `duration-*` у
   компонентах не писати, виняток — поворот кільця hero, 0.8 s);

@@ -1,4 +1,4 @@
-import { type Page, expect, test } from '@playwright/test';
+import { type Locator, type Page, expect, test } from '@playwright/test';
 
 import { PERSON_SIX_PHOTOS_ID, PERSON_SIX_PHOTOS_NAME } from './tmdb-mock/scenarios.ts';
 
@@ -12,7 +12,8 @@ import { PERSON_SIX_PHOTOS_ID, PERSON_SIX_PHOTOS_NAME } from './tmdb-mock/scenar
 // `yarn dev`, той ходить у справжній TMDB — і числа не збіжуться.
 //
 // Геометрію кільця e2e не перевіряє: Playwright WebKit на macOS не рендерить
-// `preserve-3d`.
+// `preserve-3d`. Тому й клік по конкретному фото кільця — лише в Chromium, а
+// перетягування (обробники — на всій сцені) — усюди.
 
 const PERSON = '/people/17288';
 
@@ -30,6 +31,44 @@ function gallery(page: Page) {
 
 function counter(page: Page) {
     return gallery(page).getByRole('group', { name: 'Photo gallery carousel' });
+}
+
+// Фото-кнопка: у ряду — кожне, у кільці — лише центральне.
+function photoButton(page: Page, number: number, name = 'Michael Fassbender') {
+    return gallery(page).getByRole('button', { name: `${ name }, photo ${ number }`, exact: true });
+}
+
+function viewer(page: Page, number: number, name = 'Michael Fassbender') {
+    return page.getByRole('dialog', { name: `${ name }, photo ${ number }`, exact: true });
+}
+
+// З клавіатури: WebKit не фокусує кнопку кліком миші, а кнопка кільця кліків не
+// приймає (`pointer-events: none`) — їх приймає фото під нею.
+async function activate(button: Locator) {
+    await button.focus();
+    await button.press('Enter');
+}
+
+// Центр поточного фото кільця і його ширина.
+async function ringPhoto(page: Page) {
+    const ring = gallery(page).locator('[data-photo-ring]');
+
+    await ring.scrollIntoViewIfNeeded();
+
+    const box = (await ring.boundingBox())!;
+    const width = await ring.locator('[data-position]').first().evaluate(photo => (photo as HTMLElement).offsetWidth);
+
+    return { x: box.x + box.width / 2, y: box.y + 120, width };
+}
+
+// Перетягнути кільце на стільки фото: ліворуч — мінус.
+async function dragRing(page: Page, photos: number) {
+    const { x, y, width } = await ringPhoto(page);
+
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    await page.mouse.move(x + photos * width, y, { steps: 10 });
+    await page.mouse.up();
 }
 
 // Кнопка розгортання свого відділу — за `aria-controls`: підпис у всіх один.
@@ -218,13 +257,14 @@ test.describe('photo gallery', () => {
         for (const width of [ 390, 768 ]) {
             await page.setViewportSize({ width, height: 900 });
             await expect(counter(page)).toHaveText(/^1\s*\/\s*6/);
-            await expect(gallery(page).getByRole('img')).toHaveCount(0);
+            await expect(photoButton(page, 1, PERSON_SIX_PHOTOS_NAME)).toHaveCount(1);
+            await expect(photoButton(page, 2, PERSON_SIX_PHOTOS_NAME)).toHaveCount(0);
         }
 
         await page.setViewportSize({ width: 1024, height: 900 });
         await expect(counter(page)).toHaveCount(0);
-        await expect(gallery(page).getByRole('img')).toHaveCount(6);
-        await expect(gallery(page).getByRole('img', { name: `${ PERSON_SIX_PHOTOS_NAME }, photo 6` })).toBeVisible();
+        await expect(gallery(page).getByRole('button')).toHaveCount(6);
+        await expect(photoButton(page, 6, PERSON_SIX_PHOTOS_NAME)).toBeVisible();
 
         // Усі шість — в одному ряду.
         const tops = await gallery(page).getByRole('listitem').evaluateAll(items => items.map(item => item.getBoundingClientRect().top));
@@ -249,6 +289,182 @@ test.describe('photo gallery', () => {
 
         await expect(votes).toHaveCSS('opacity', '1');
         await expect(votes).toContainText('6.7');
+    });
+});
+
+// spec «Photo viewer».
+test.describe('photo viewer', () => {
+    test('from the ring: two steps, Esc — the ring stands on the third photo and has the focus', async ({ page }) => {
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+        await activate(photoButton(page, 1));
+
+        await expect(viewer(page, 1)).toContainText('1 / 21');
+        await expect(viewer(page, 1).getByRole('button', { name: 'Previous photo' })).toBeDisabled();
+
+        await viewer(page, 1).getByRole('button', { name: 'Next photo' }).click();
+        await viewer(page, 2).getByRole('button', { name: 'Next photo' }).click();
+
+        await expect(viewer(page, 3)).toContainText('3 / 21');
+        await expect(viewer(page, 3).locator('[aria-live]')).toHaveText('Photo 3 of 21');
+
+        const image = viewer(page, 3).locator('img');
+
+        await expect(image).toHaveAttribute('srcset', /\/h632\//);
+        await expect(image).not.toHaveAttribute('srcset', /original/);
+
+        await page.keyboard.press('Escape');
+
+        await expect(page.getByRole('dialog')).toHaveCount(0);
+        await expect(counter(page)).toHaveText(/^3\s*\/\s*21/);
+        await expect(photoButton(page, 3)).toBeFocused();
+        await expect(page).toHaveURL(new RegExp(`${ PERSON }$`));
+    });
+
+    test('the last step keeps the focus in the viewer', async ({ page }) => {
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+
+        // Останнє фото — на одне назад від першого, передостаннє — на два.
+        await gallery(page).getByRole('button', { name: 'Previous photo' }).click();
+        await gallery(page).getByRole('button', { name: 'Previous photo' }).click();
+        await activate(photoButton(page, 20));
+        await activate(viewer(page, 20).getByRole('button', { name: 'Next photo' }));
+
+        await expect(viewer(page, 21).getByRole('button', { name: 'Next photo' })).toBeDisabled();
+        await expect(viewer(page, 21).getByRole('button', { name: 'Previous photo' })).toBeFocused();
+    });
+
+    test('from the row: the focus returns to the photo that opened it', async ({ page }) => {
+        await page.setViewportSize({ width: 1024, height: 900 });
+        await page.goto(`/people/${ PERSON_SIX_PHOTOS_ID }`, { waitUntil: 'networkidle' });
+        await activate(photoButton(page, 2, PERSON_SIX_PHOTOS_NAME));
+        await viewer(page, 2, PERSON_SIX_PHOTOS_NAME).getByRole('button', { name: 'Next photo' }).click();
+        await viewer(page, 3, PERSON_SIX_PHOTOS_NAME).getByRole('button', { name: 'Close' }).click();
+
+        await expect(page.getByRole('dialog')).toHaveCount(0);
+        await expect(photoButton(page, 2, PERSON_SIX_PHOTOS_NAME)).toBeFocused();
+    });
+
+    test('a click on a photo of the row opens it, a click outside closes it', async ({ page }) => {
+        await page.setViewportSize({ width: 1024, height: 900 });
+        await page.goto(`/people/${ PERSON_SIX_PHOTOS_ID }`, { waitUntil: 'networkidle' });
+        await photoButton(page, 4, PERSON_SIX_PHOTOS_NAME).click();
+        await expect(viewer(page, 4, PERSON_SIX_PHOTOS_NAME)).toBeVisible();
+
+        await page.mouse.click(20, 20);
+
+        await expect(page.getByRole('dialog')).toHaveCount(0);
+        // І після кліку мишею: у WebKit кнопка сама його не взяла б.
+        await expect(photoButton(page, 4, PERSON_SIX_PHOTOS_NAME)).toBeFocused();
+    });
+
+    test('a click on a side photo of the ring opens that photo', async ({ page }, testInfo) => {
+        test.skip(testInfo.project.name !== 'chromium', 'the 3D ring is checked in Chromium');
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+
+        const { x, y, width } = await ringPhoto(page);
+
+        await page.mouse.click(x + width, y);
+
+        await expect(viewer(page, 2)).toContainText('2 / 21');
+    });
+
+    for (const [ width, height ] of [ [ 1440, 900 ], [ 1280, 720 ], [ 390, 844 ], [ 375, 667 ] ] as const) {
+        test(`fits ${ width } × ${ height } with the whole photo`, async ({ page }) => {
+            await page.setViewportSize({ width, height });
+            await page.goto(PERSON, { waitUntil: 'networkidle' });
+            await activate(photoButton(page, 1));
+
+            const dialog = viewer(page, 1);
+            const box = (await dialog.boundingBox())!;
+            const photo = (await dialog.locator('img').boundingBox())!;
+
+            expect(box.y).toBeGreaterThanOrEqual(0);
+            expect(box.y + box.height).toBeLessThanOrEqual(height);
+            expect(await dialog.evaluate(element => element.scrollHeight <= element.clientHeight)).toBe(true);
+            expect(photo.width / photo.height).toBeCloseTo(2 / 3, 2);
+            expect(photo.y + photo.height).toBeLessThanOrEqual(box.y + box.height);
+
+            // Вікно по центру від 768, панель знизу — нижче.
+            if (width >= 768) {
+                expect(Math.abs(box.y * 2 + box.height - height)).toBeLessThanOrEqual(1);
+            } else {
+                expect(box.y + box.height).toBeCloseTo(height, 0);
+                expect(box.width).toBe(width);
+            }
+        });
+    }
+});
+
+// spec «Photo ring swipe».
+test.describe('photo ring swipe', () => {
+    test('left by a photo — the next one; the viewer stays closed', async ({ page }) => {
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+        await dragRing(page, -1);
+
+        await expect(counter(page)).toHaveText(/^2\s*\/\s*21/);
+        await expect(page.getByRole('dialog')).toHaveCount(0);
+    });
+
+    test('right from the first photo — the last one', async ({ page }) => {
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+        await dragRing(page, 1);
+
+        await expect(counter(page)).toHaveText(/^21\s*\/\s*21/);
+    });
+
+    test('less than half a photo snaps back; the viewer stays closed', async ({ page }) => {
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+
+        const ring = gallery(page).locator('[data-ring]');
+        const { x, y, width } = await ringPhoto(page);
+
+        await page.mouse.move(x, y);
+        await page.mouse.down();
+        await page.mouse.move(x - 0.4 * width, y, { steps: 5 });
+        // Кільце вже їде за рухом.
+        await expect(ring).toHaveAttribute('style', /\* 0\.4/);
+        await page.mouse.up();
+
+        await expect(ring).toHaveAttribute('style', /\* 0\)/);
+        await expect(counter(page)).toHaveText(/^1\s*\/\s*21/);
+        await expect(page.getByRole('dialog')).toHaveCount(0);
+    });
+
+    test('a click after a swipe opens the photo in the centre', async ({ page }, testInfo) => {
+        test.skip(testInfo.project.name === 'webkit', 'the 3D ring is checked in Chromium');
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+        await dragRing(page, -1);
+        await expect(counter(page)).toHaveText(/^2\s*\/\s*21/);
+
+        const { x, y } = await ringPhoto(page);
+
+        await page.mouse.click(x, y);
+
+        await expect(viewer(page, 2)).toContainText('2 / 21');
+    });
+
+    // Справжній жест пальцем: браузер сам ділить його за `touch-action`.
+    test('a finger: across turns the ring, down scrolls the page', async ({ page, isMobile }) => {
+        test.skip(!isMobile, 'touch');
+        await page.goto(PERSON, { waitUntil: 'networkidle' });
+
+        const { x, y, width } = await ringPhoto(page);
+        const client = await page.context().newCDPSession(page);
+        const scrollY = () => page.evaluate(() => window.scrollY);
+        const before = await scrollY();
+
+        await expect(gallery(page).locator('[data-photo-ring] > div').first()).toHaveCSS('touch-action', 'pan-y pinch-zoom');
+        await client.send('Input.synthesizeScrollGesture', { x, y, yDistance: 200, gestureSourceType: 'touch' });
+
+        expect(before - await scrollY()).toBeGreaterThan(100);
+        await expect(counter(page)).toHaveText(/^1\s*\/\s*21/);
+
+        const moved = await ringPhoto(page);
+
+        await client.send('Input.synthesizeScrollGesture', { x: moved.x, y: moved.y, xDistance: -width, gestureSourceType: 'touch' });
+
+        await expect(counter(page)).toHaveText(/^2\s*\/\s*21/);
+        await expect(page.getByRole('dialog')).toHaveCount(0);
     });
 });
 
@@ -293,6 +509,10 @@ test('reduced motion: the photo and the ring stand still', async ({ page }) => {
     }
 
     await expect(main(page).locator('[data-ring]')).toHaveCSS('transition-duration', '0s');
+
+    // Свайп працює так само, лише стає на фото одразу.
+    await dragRing(page, -1);
+    await expect(counter(page)).toHaveText(/^2\s*\/\s*21/);
 });
 
 // spec «Person renders on the server and without JavaScript».

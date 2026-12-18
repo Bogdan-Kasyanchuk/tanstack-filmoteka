@@ -101,12 +101,17 @@ function publicPath(match: Match | undefined) {
 // нешарове правило. Тому це правило — у тому ж `base`, з `!important` і вищою
 // специфічністю.
 //
+// Люди Crew, яких згорнута секція не тримає в DOM, стоять у `<noscript>`
+// (gallery-viewer-and-crew, D6). Решта відділів — прямо в сітці, тож сам
+// `<noscript>` — `display: contents`: інакше він був би однією її клітинкою.
+//
 // Галерея фото людини (page-person, D6): кільце без JS не крутиться, тож його
 // й ряд, що стоїть у парі з ним, сховано — усі фото показує сітка в `<noscript>`.
 const NO_SCRIPT_CSS = [
     '[data-expandable]{-webkit-line-clamp:unset;line-clamp:none;display:block}',
     '[data-collapsible]>div{display:block}',
     '[data-collapsible] li{display:list-item}',
+    '[data-collapsible]>noscript{display:contents}',
     '[data-tabs] [role=tablist]{display:none}',
     '@layer base{[data-tabs] [role=tabpanel][hidden]{display:block!important}}',
     '[data-photo-ring],[data-photo-row]{display:none}'

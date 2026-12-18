@@ -43,6 +43,23 @@ describe('useHeroCarousel', () => {
         expect(result.current.lastChange).toBe('initial');
     });
 
+    // gallery-viewer-and-crew, D1: фото з ряду чи збоку кільця — одразу на кілька місць.
+    test('"move" steps by any number of places, as the user', () => {
+        const { result } = setup({ canAutoplay: false });
+
+        act(() => {
+            result.current.move(3);
+        });
+
+        expect(result.current).toMatchObject({ position: 3, index: 3, lastChange: 'user' });
+
+        act(() => {
+            result.current.move(-5);
+        });
+
+        expect(result.current).toMatchObject({ position: -2, index: TOTAL - 2, lastChange: 'user' });
+    });
+
     // Позиція не загортається (D1): кільце крутиться на −36° · position, і
     // крок з останнього на перший — ті самі 36°, а не 684° назад.
     test('"next" twenty times comes back to the first movie at position 20', () => {

@@ -68,5 +68,9 @@ export const PHOTO_ROW_SIZES = `(min-width: ${ breakpoints.xl }px) 150px, (min-w
 // 124 × 186 на mobile.
 export const PHOTO_RING_SIZES = `(min-width: ${ breakpoints.md }px) 160px, 124px`;
 
+// Фото в модалці (PhotoDialog, gallery-viewer-and-crew, D2): до 421 — найбільша
+// ширина `profile` (h632); на mobile — вікно без падінгів по 20.
+export const PHOTO_DIALOG_SIZES = `(min-width: ${ breakpoints.md }px) 421px, calc(100vw - 40px)`;
+
 // Постер рядка фільмографії (page-person, D4): 44 × 66 на всіх ширинах.
 export const CREDIT_POSTER_SIZES = '44px';

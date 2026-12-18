@@ -15,27 +15,31 @@ type Props = {
     crew: Department[]
 };
 
-// Скільки людей видно в згорнутій секції: від md — у кожному відділі першого
-// ряду (те саме число, що в утиліті `crew-folded`, app.css: `nth-child(n + 4)`
-// ховає з четвертого), на mobile — разом, підряд з відділів.
+// Згорнута секція — чотири відділи (перший ряд на xl) по три людини. Це і є
+// все, що стоїть у DOM, доки не натиснуто «Show more».
+const DEPARTMENTS = 4;
 const VISIBLE = 3;
 
-// Crew (spec «Cast and crew»; D10): відділи TMDB окремо (Directing, Writing,
-// Production першими), у відділі людина один раз з посадами через кому.
-// Колонки 1 / md 2 / lg 3 / xl 4 (≈ 260+ на ширині контенту) з gap 32/40, на
-// mobile — стовпчик з gap 20.
+const LIST = 'flex flex-col gap-3';
+
+// Crew (spec «Cast and crew»; page-movie-tv-details, D10; gallery-viewer-and-crew,
+// D6): відділи TMDB окремо (Directing, Writing, Production першими), у відділі
+// людина один раз з посадами через кому. Колонки 1 / md 2 / lg 3 / xl 4 (≈ 260+
+// на ширині контенту) з gap 32/40, на mobile — стовпчик з gap 20.
 //
-// Секція згорнута до трьох рядів людей. Від md — перший ряд відділів, у
-// кожному по три (`crew-folded` в app.css — числа колонок там ті самі). На
-// mobile відділи стовпчиком, тож видно перших трьох людей підряд: у відділі
-// одна людина — далі двоє з наступного. Їх позначає `data-fold-mobile` (людей
-// за трійкою і відділи, що цілком за нею) — з даних, тож HTML сервера й
-// браузера той самий. Одна кнопка «Show more» / «Show less» під сіткою (як
-// «Load more»: по центру, mobile — на всю ширину) розгортає все. Уся розмітка
-// в DOM, ховають лише стилі, тож пошук по сторінці й SEO бачать усіх. Кнопка
-// — після гідратації; на ширинах, де ховати нічого, її немає. Без JS
-// `<noscript>`-стиль кореня знімає приховування з `[data-collapsible]`, як
-// обрізання з `ExpandableText`.
+// - Згорнута секція — три ряди людей. Від md — перший ряд відділів, на mobile —
+//   перші троє підряд: у відділі одна людина — далі двоє з наступного. У DOM —
+//   найширший вигляд, 4 × 3; зайве з нього на вужчих екранах ховає
+//   `crew-folded` (app.css; числа колонок там ті самі), на mobile — за
+//   `data-fold-mobile`. Обидва — з даних, тож HTML сервера й браузера той самий.
+// - Решту додає одна кнопка «Show more» / «Show less» (як «Load more»: по
+//   центру, mobile — на всю ширину): у фільмі бувають сотні людей, і приховані
+//   стилями вони однаково коштували б DOM і гідратації (O16).
+// - Без JS кнопки немає, тож решта — в `<noscript>`: люди відділу другим
+//   списком, а відділи — прямо в сітці (`NO_SCRIPT_CSS` кореня дає йому
+//   `display: contents` і знімає приховування з `[data-collapsible]`). React
+//   рендерить його вміст лише на сервері, а браузер з JS бачить там текст.
+// - Кнопка — після гідратації; на ширинах, де ховати нічого, її немає.
 export default function Crew(props: Props) {
     const id = useId();
     const hydrated = useHydrated();
@@ -57,6 +61,7 @@ export default function Crew(props: Props) {
         xl: long || count > 4
     };
     const collapsible = folds.mobile || folds.md;
+    const restDepartments = departments.slice(DEPARTMENTS);
 
     return (
         <DetailsSection
@@ -78,29 +83,42 @@ export default function Crew(props: Props) {
                     )
                 }
             >
-                { departments.map((department, index) => (
-                    <div
-                        key={ department.department }
-                        data-fold-mobile={ starts[ index ]! >= VISIBLE ? '' : undefined }
-                    >
-                        <h3 className="mb-3 text-12 font-semibold tracking-[0.06em] text-muted uppercase">
-                            { departmentLabel(department.department) }
-                        </h3>
-                        <ul className="flex flex-col gap-3">
-                            { department.people.map((person, place) => (
-                                <li
-                                    key={ person.key }
-                                    data-fold-mobile={ starts[ index ]! + place >= VISIBLE ? '' : undefined }
-                                >
-                                    <PersonRow
-                                        person={ person }
-                                        subtitle={ person.jobs.length > 0 ? person.jobs.join(', ') : null }
-                                    />
-                                </li>
-                            )) }
-                        </ul>
-                    </div>
-                )) }
+                { departments.slice(0, DEPARTMENTS).map((department, index) => {
+                    const rest = department.people.slice(VISIBLE);
+
+                    return (
+                        <div
+                            key={ department.department }
+                            data-fold-mobile={ starts[ index ]! >= VISIBLE ? '' : undefined }
+                        >
+                            <DepartmentTitle department={ department } />
+                            <ul className={ LIST }>
+                                { department.people.slice(0, VISIBLE).map((person, place) => (
+                                    <li
+                                        key={ person.key }
+                                        data-fold-mobile={ starts[ index ]! + place >= VISIBLE ? '' : undefined }
+                                    >
+                                        <CrewRow person={ person } />
+                                    </li>
+                                )) }
+                                { expanded ? <RestRows people={ rest } /> : null }
+                            </ul>
+                            { rest.length > 0 ? (
+                                <noscript>
+                                    <ul className={ cn(LIST, 'mt-3') }>
+                                        <RestRows people={ rest } />
+                                    </ul>
+                                </noscript>
+                            ) : null }
+                        </div>
+                    );
+                }) }
+                { expanded ? <RestDepartments departments={ restDepartments } /> : null }
+                { restDepartments.length > 0 ? (
+                    <noscript>
+                        <RestDepartments departments={ restDepartments } />
+                    </noscript>
+                ) : null }
             </div>
             { hydrated && collapsible ? (
                 <div
@@ -139,4 +157,43 @@ export default function Crew(props: Props) {
             ) : null }
         </DetailsSection>
     );
+}
+
+function DepartmentTitle(props: { department: Department }) {
+    return (
+        <h3 className="mb-3 text-12 font-semibold tracking-[0.06em] text-muted uppercase">
+            { departmentLabel(props.department.department) }
+        </h3>
+    );
+}
+
+function CrewRow(props: { person: Department[ 'people' ][ number ] }) {
+    return (
+        <PersonRow
+            person={ props.person }
+            subtitle={ props.person.jobs.length > 0 ? props.person.jobs.join(', ') : null }
+        />
+    );
+}
+
+function RestRows(props: { people: Department[ 'people' ] }) {
+    return props.people.map(person => (
+        <li
+            key={ person.key }
+            className="crew-lazy"
+        >
+            <CrewRow person={ person } />
+        </li>
+    ));
+}
+
+function RestDepartments(props: { departments: Department[] }) {
+    return props.departments.map(department => (
+        <div key={ department.department }>
+            <DepartmentTitle department={ department } />
+            <ul className={ LIST }>
+                <RestRows people={ department.people } />
+            </ul>
+        </div>
+    ));
 }

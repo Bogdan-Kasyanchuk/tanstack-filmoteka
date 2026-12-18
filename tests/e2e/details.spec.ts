@@ -289,6 +289,10 @@ test.describe('organization popup', () => {
     });
 });
 
+// Crew фікстури `/movies/550`: 11 відділів. Згорнутий — чотири по щонайбільше три людини.
+const CREW_FOLDED = 11;
+const CREW_TOTAL = 187;
+
 test.describe('crew', () => {
     test('folded to three rows of people (from md the first row of departments, on mobile three in a row); one "Show more" opens everything', async ({ page }) => {
         await page.goto('/movies/550', { waitUntil: 'networkidle' });
@@ -296,7 +300,6 @@ test.describe('crew', () => {
         const crew = page.getByRole('region', { name: 'Crew' });
         // `locator('li')`, а не `getByRole('listitem')`: роль не бачить схованих.
         const people = crew.locator('li');
-        const total = await people.count();
         const columns = await crew.locator('[data-collapsible]').evaluate(grid => {
             return getComputedStyle(grid).gridTemplateColumns.split(' ').length;
         });
@@ -319,10 +322,39 @@ test.describe('crew', () => {
         await expect(crew.getByRole('button')).toHaveCount(1);
 
         await crew.getByRole('button', { name: 'Show more' }).click();
-        await expect(people.filter({ visible: true })).toHaveCount(total);
+        await expect(people.filter({ visible: true })).toHaveCount(CREW_TOTAL);
 
         await crew.getByRole('button', { name: 'Show less' }).click();
         await expect(people.filter({ visible: true })).toHaveCount(folded);
+    });
+
+    // gallery-viewer-and-crew, D6: схованих людей у документі немає.
+    test('the folded people are not in the document: 11 links → 187 → 11, without a request', async ({ page }) => {
+        await page.goto('/movies/550', { waitUntil: 'networkidle' });
+
+        const crew = page.getByRole('region', { name: 'Crew' });
+        const links = crew.locator('a[href*="/people/"]');
+        const button = crew.locator('button');
+        const serverFns: string[] = [];
+
+        page.on('request', request => {
+            if (request.url().includes('/_serverFn/')) {
+                serverFns.push(request.url());
+            }
+        });
+
+        await expect(links).toHaveCount(CREW_FOLDED);
+
+        // З клавіатури: WebKit не ставить фокус на кнопку кліком миші.
+        await button.focus();
+        await page.keyboard.press('Enter');
+        await expect(links).toHaveCount(CREW_TOTAL);
+        await expect(button).toHaveText('Show less');
+
+        await page.keyboard.press('Enter');
+        await expect(links).toHaveCount(CREW_FOLDED);
+        await expect(button).toBeFocused();
+        expect(serverFns).toEqual([]);
     });
 });
 
@@ -417,7 +449,9 @@ test.describe('without JavaScript', () => {
 
         const crew = page.getByRole('region', { name: 'Crew' }).locator('li');
 
-        await expect(crew.filter({ visible: true })).toHaveCount(await crew.count());
+        await expect(crew).toHaveCount(CREW_TOTAL);
+        await expect(crew.filter({ visible: true })).toHaveCount(CREW_TOTAL);
+        await expect(page.getByRole('region', { name: 'Crew' }).getByRole('heading', { level: 3 })).toHaveCount(11);
         await expect(page.getByRole('button', { name: /^About / })).toHaveCount(0);
     });
 });
