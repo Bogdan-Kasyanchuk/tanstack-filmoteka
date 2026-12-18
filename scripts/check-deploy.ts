@@ -1,7 +1,7 @@
 // Перевірка задеплоєного сайту (задача 9.1 tmdb-data-layer; сторінки деталей —
 // page-movie-tv-details, 10.3; сторінки схожих — page-similar, 7.5; сторінка
 // сезону й модалка епізоду — page-season-episode-modal, 9.5; сторінка людини —
-// page-person, 8.2).
+// page-person, 8.2; пошук — search, 5.3).
 //
 //   node scripts/check-deploy.ts https://develop--<сайт>.netlify.app
 //   node --env-file=.env scripts/check-deploy.ts <url>   # + пошук самого ключа
@@ -310,6 +310,47 @@ const checks: Check[] = [
             }
 
             return Number.isNaN(ttl) || ttl <= 3600 ? null : `ttl ${ ttl } is longer than an hour`;
+        }
+    },
+    {
+        // Пошук (зміна search): назва з запитом і мовою адреси; без запиту — розділ.
+        name: 'search pages show their titles in both languages',
+        run: async () => {
+            const pages = [
+                [ '/search?query=the', 'Results for “the” | Filmoteka' ],
+                [ '/uk/search', 'Пошук | Фільмотека' ]
+            ] as const;
+
+            for (const [ path, title ] of pages) {
+                const { response, body } = await get(path);
+                const actualTitle = /<title>([^<]*)<\/title>/.exec(body)?.[ 1 ];
+
+                if (response.status !== 200 || actualTitle !== title) {
+                    return `${ path }: status ${ response.status }, title ${ JSON.stringify(actualTitle) }`;
+                }
+            }
+
+            return null;
+        }
+    },
+    {
+        // Клас `search` — `no-store`: запитів безліч, кешувати документ нема сенсу.
+        name: 'the second request of /search?query=the is not a CDN hit',
+        run: async () => {
+            await get('/search?query=the');
+
+            const { response } = await get('/search?query=the');
+            const status = response.headers.get('cache-status') ?? '';
+
+            return /;\s*hit\b/i.test(status) ? `Cache-Status is ${ JSON.stringify(status) }` : null;
+        }
+    },
+    {
+        name: '/search?type=collection answers 404',
+        run: async () => {
+            const { response } = await get('/search?query=the&type=collection');
+
+            return response.status === 404 ? null : `status ${ response.status }`;
         }
     },
     {

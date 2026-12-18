@@ -1,5 +1,5 @@
 import { Link, type LinkComponentProps } from '@tanstack/react-router';
-import type { ReactNode } from 'react';
+import type { MouseEvent, ReactNode } from 'react';
 
 import { type IconButtonShape, iconButtonClasses } from './classes';
 
@@ -10,6 +10,10 @@ type Props = Pick<LinkComponentProps, 'to' | 'params' | 'search' | 'state' | 're
     // Доступне ім'я: у посилання лише іконка.
     label: string,
     shape?: IconButtonShape,
+    // Посилання, яке після гідратації відкриває попап (`SearchTrigger`): обробник
+    // скасовує перехід через `preventDefault()`.
+    hasPopup?: 'dialog',
+    onClick?: (event: MouseEvent) => void,
     className?: string,
     children: ReactNode
 };
@@ -25,7 +29,9 @@ export default function IconLink(props: Props) {
             resetScroll={ props.resetScroll }
             id={ props.id }
             aria-label={ props.label }
+            aria-haspopup={ props.hasPopup }
             className={ iconButtonClasses(props.shape, props.className) }
+            onClick={ props.onClick }
         >
             { props.children }
         </Link>

@@ -26,7 +26,7 @@ paths:
 - **`canAutoplay`** у `HomeHero` = не reduced motion · hero на екрані · вкладка
   видима · немає фокуса з клавіатури (`:focus-visible`) всередині hero.
   Браузерні хуки — `src/lib/hooks/` (`useReducedMotion`, `useInView`,
-  `useDocumentVisible`, `useSyncExternalStore` де можна); перевикористовувати.
+  `useDocumentVisible`, `useDebouncedValue`, `useSyncExternalStore` де можна); перевикористовувати.
 - **`PosterRing`** — CSS-3D-кільце (10 слотів над 20 фільмами, `ringSlots`),
   декоративне (`aria-hidden`, без кліків); у зміні 13 стане fallback'ом
   R3F-сцени з тими самими пропсами. Шари світла — утиліти `beam` / `motes` /

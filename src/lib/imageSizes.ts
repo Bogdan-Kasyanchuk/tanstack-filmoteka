@@ -72,5 +72,5 @@ export const PHOTO_RING_SIZES = `(min-width: ${ breakpoints.md }px) 160px, 124px
 // ширина `profile` (h632); на mobile — вікно без падінгів по 20.
 export const PHOTO_DIALOG_SIZES = `(min-width: ${ breakpoints.md }px) 421px, calc(100vw - 40px)`;
 
-// Постер рядка фільмографії (page-person, D4): 44 × 66 на всіх ширинах.
-export const CREDIT_POSTER_SIZES = '44px';
+// Картинка рядка (RowFrame: фільмографія, попап пошуку): 44 × 66 на всіх ширинах.
+export const ROW_IMAGE_SIZES = '44px';

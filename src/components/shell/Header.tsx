@@ -1,9 +1,8 @@
 import { Link } from '@tanstack/react-router';
 
-import { Search } from '@/components/icons';
 import LocaleSwitcher from '@/components/LocaleSwitcher';
+import SearchTrigger from '@/components/search/SearchTrigger';
 import { CONTAINER } from '@/components/ui/classes';
-import IconLink from '@/components/ui/IconLink';
 import cn from '@/lib/cn';
 import { m } from '@/paraglide/messages';
 
@@ -55,13 +54,7 @@ export default function Header() {
                 </nav>
 
                 <div className="ml-auto flex items-center gap-2">
-                    { /* Зміна 11 зробить з неї кнопку попапа пошуку, лишивши посилання fallback'ом без JS. */ }
-                    <IconLink
-                        to="/search"
-                        label={ m.a11y_search_open() }
-                    >
-                        <Search />
-                    </IconLink>
+                    <SearchTrigger />
                     <LocaleSwitcher />
                 </div>
             </div>

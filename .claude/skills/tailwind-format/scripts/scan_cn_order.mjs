@@ -13,7 +13,8 @@ for (const file of sourceFiles([ '.tsx', '.ts' ])) {
     for (const [ number, line ] of lines(file)) {
         const stripped = line.trim();
 
-        if (stripped.startsWith('cn(')) {
+        // і `cn([` у JSX, і `const X = cn([`
+        if (/\bcn\(/.test(stripped)) {
             previous = null;
         }
 

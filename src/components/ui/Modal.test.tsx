@@ -18,7 +18,7 @@ afterEach(() => {
     unstubDialog();
 });
 
-function modal(open: boolean, onClose: () => void, size?: 'fit' | 'tall' | 'photo') {
+function modal(open: boolean, onClose: () => void, size?: 'fit' | 'tall' | 'photo' | 'search') {
     return (
         <Modal
             open={ open }
@@ -33,7 +33,7 @@ function modal(open: boolean, onClose: () => void, size?: 'fit' | 'tall' | 'phot
     );
 }
 
-function renderModal(open: boolean, onClose = vi.fn(), size?: 'fit' | 'tall' | 'photo') {
+function renderModal(open: boolean, onClose = vi.fn(), size?: 'fit' | 'tall' | 'photo' | 'search') {
     const view = render(modal(open, onClose, size));
 
     return { ...view, onClose };
@@ -138,6 +138,21 @@ describe('Modal', () => {
         expect(dialog).toHaveClass('max-w-115.25', 'max-md:max-w-full');
         expect(dialog).not.toHaveClass('max-w-200');
         expect(dialog).not.toHaveClass('h-[calc(100dvh-80px)]');
+    });
+
+    // Зміна search, D9: вікно 680 вгорі, на mobile — весь екран; прокрутку вмісту
+    // дає власник, щоб поле й таби лишалися на місці.
+    test('search — a 680 window at the top, full screen without a handle on mobile', () => {
+        renderModal(true, vi.fn(), 'search');
+
+        const dialog = screen.getByRole('dialog', { name: 'Fight Club trailer' });
+        const body = screen.getByText('Player').parentElement!;
+
+        expect(dialog).toHaveClass('max-w-170', 'md:mt-24', 'max-md:h-dvh', 'max-md:rounded-none');
+        expect(dialog).not.toHaveClass('max-md:rounded-b-none');
+        expect(dialog.querySelector('[aria-hidden="true"].rounded-full')).toBeNull();
+        expect(body).toHaveClass('min-h-0', 'flex-auto');
+        expect(body).not.toHaveClass('overflow-y-auto');
     });
 
     // Сервер віддає відкриту модалку видимою: атрибут `open` без `showModal()`.
