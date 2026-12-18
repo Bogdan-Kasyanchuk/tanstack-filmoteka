@@ -25,7 +25,7 @@ yarn dev               # http://localhost:3000
 
 ## Документація
 
-- Конвенції й архітектура — [`CLAUDE.md`](CLAUDE.md).
+- Конвенції й архітектура — [`CLAUDE.md`](CLAUDE.md), окремих сторінок — [`.claude/rules/`](.claude/rules).
 - Мета, стек, правила — [`openspec/config.yaml`](openspec/config.yaml).
 - План перепису — [`openspec/handoffs/migration-master-plan.md`](openspec/handoffs/migration-master-plan.md).
 
