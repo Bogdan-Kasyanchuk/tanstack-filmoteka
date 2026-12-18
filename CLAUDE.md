@@ -80,7 +80,10 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   `.server.ts` — захист: import protection Start не пускає такі файли в
   клієнтський бандл (build падає). `src/server.ts` імпортує env першим, а
   плагін у `vite.config.ts` перевіряє його на старті `yarn dev`.
-  `tests/e2e/secrets.spec.ts` шукає ключ у `dist/client`.
+  `tests/e2e/secrets.spec.ts` шукає ключ у `dist/client` — у своєму проєкті
+  Playwright `build`, що йде після решти: збірка переписує `src/paraglide`, і
+  dev-сервер перезавантажував би сторінки паралельних тестів. Окремо —
+  `yarn test:e2e secrets --no-deps`.
 - **Тема** — один `@theme` у `src/styles/app.css` («Projector light»): кольори
   `bg/surface/panel/raised/text/muted/dim/lamp/beam/glow/adult`, шрифти `font-sans`
   (Manrope) і `font-display` (Fira Sans Extra Condensed 800), власні шкали
@@ -210,7 +213,8 @@ uk — `/uk/movies`; шляхи однакові.
 - **UI kit** — `src/components/ui/`: `Button`/`ButtonLink`/`IconButton`/`IconLink`
   (класи — `classes.ts`: `buttonClasses`, `iconButtonClasses`, `CONTAINER` —
   контейнер контенту 1280), `Badge`, `ImageBadge`, `Skeleton`, `Spinner`,
-  `Breadcrumbs`, `PageHeading`, `Pagination`, `SearchParamTabs`, `TmdbImage`. Іконки —
+  `Breadcrumbs`, `PageHeading`, `Pagination`, `SearchParamTabs`, `TmdbImage`,
+  `Modal`, `ModalStepper`. Іконки —
   `src/components/icons/` (inline SVG, `aria-hidden`).
 - **Картки** — `src/components/cards/`: `MediaCard`, `PersonCard`, `PersonTile`,
   `MultiCard` (змішані списки), `CardGrid`, `CardGridSkeleton`; ряд-карусель —
@@ -220,6 +224,9 @@ uk — `/uk/movies`; шляхи однакові.
 - **Картинки TMDB** — лише через `TmdbImage` / `src/lib/tmdbImage.ts`
   (`srcset` з ширин свого типу, без `original`); `sizes` — константи
   `src/lib/imageSizes.ts`. Перший ряд сітки — `priority`.
+- **Затемнення й затухання країв** — S-кривою, а не лінійним градієнтом (рішення
+  користувача 2026-12-18): `soft-shade` (колір, напрям і межі — змінні `--shade-*`),
+  `edge-fade` — рядки, що гортаються, `ring-fade` — кільце фото (`app.css`).
 - **Рух** — переходи тривають 0.25 s (`--default-transition-duration` в `@theme`:
   його беруть `transition`, `transition-*` і `poster-lit`; `duration-*` у
   компонентах не писати, виняток — поворот кільця hero, 0.8 s);

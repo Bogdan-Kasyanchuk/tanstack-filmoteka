@@ -1,9 +1,8 @@
 import { useId } from 'react';
 
-import { ChevronLeft, ChevronRight } from '@/components/icons';
 import Badge from '@/components/ui/Badge';
-import IconButton from '@/components/ui/IconButton';
 import Modal from '@/components/ui/Modal';
+import ModalStepper from '@/components/ui/ModalStepper';
 import YouTubePlayer from '@/components/ui/YouTubePlayer';
 import cn from '@/lib/cn';
 import { formatDateTime } from '@/lib/format';
@@ -28,7 +27,7 @@ type Props = {
 };
 
 // Програвач відео в модалці (spec ui-kit «Video previews and player»; D6):
-// ← N / M → у шапці (неактивні на краях), iframe YouTube без cookie, бейджі
+// ← N / M → у шапці (`ModalStepper`), iframe YouTube без cookie, бейджі
 // типу й дати, «Watch on YouTube», назва — h2 і ім'я діалогу. Програвач
 // (`YouTubePlayer`) є лише у відкритій модалці й з `key` відео: закриття чи
 // інше відео розмонтовує його, і відтворення зупиняється.
@@ -37,40 +36,21 @@ export default function VideoDialog(props: Props) {
     const locale = getLocale();
     const index = props.openIndex;
     const video = index === null ? undefined : props.videos[ index ];
-    const total = props.videos.length;
 
     return (
         <Modal
             open={ video !== undefined }
             labelledBy={ titleId }
             controls={ index !== null && video ? (
-                <>
-                    <IconButton
-                        label={ m.a11y_previous_video() }
-                        shape="round"
-                        disabled={ index === 0 }
-                        onClick={ () => {
-                            props.onIndexChange(index - 1);
-                        } }
-                    >
-                        <ChevronLeft />
-                    </IconButton>
-                    <span className="w-[7ch] shrink-0 text-center text-12 font-bold whitespace-nowrap tabular-nums">
-                        <span className="text-white">{ index + 1 }</span>
-                        { ' ' }
-                        <span className="text-dim">{ `/ ${ total }` }</span>
-                    </span>
-                    <IconButton
-                        label={ m.a11y_next_video() }
-                        shape="round"
-                        disabled={ index === total - 1 }
-                        onClick={ () => {
-                            props.onIndexChange(index + 1);
-                        } }
-                    >
-                        <ChevronRight />
-                    </IconButton>
-                </>
+                <ModalStepper
+                    index={ index }
+                    total={ props.videos.length }
+                    previousLabel={ m.a11y_previous_video() }
+                    nextLabel={ m.a11y_next_video() }
+                    onStep={ delta => {
+                        props.onIndexChange(index + delta);
+                    } }
+                />
             ) : null }
             onClose={ props.onClose }
         >

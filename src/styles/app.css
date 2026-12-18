@@ -249,10 +249,11 @@
 }
 
 /*
- * Згорнутий Crew (page-movie-tv-details, Відхилення 13). Mobile (стовпчик
- * відділів) — перші три людини підряд, хоч з кількох відділів: решту `Crew.tsx`
- * позначає `data-fold-mobile` (людей за трійкою й відділи, що цілком за нею).
- * Від md — перший ряд відділів сітки, у кожному по три. Колонок у сітці Crew
+ * Згорнутий Crew (page-movie-tv-details, Відхилення 13; gallery-viewer-and-crew,
+ * D6). У DOM — чотири відділи по три людини, тут ховається зайве на вужчих за xl
+ * екранах. Mobile (стовпчик відділів) — перші три людини підряд, хоч з кількох
+ * відділів: решту `Crew.tsx` позначає `data-fold-mobile` (людей за трійкою й
+ * відділи, що цілком за нею). Від md — перший ряд відділів сітки: колонок у ній
  * md 2 / lg 3 / xl 4 (`Crew.tsx`), тож тут ті самі числа. Сховане —
  * `display: none`, тож Tab його минає.
  */
@@ -264,8 +265,7 @@
     }
 
     @variant md {
-        & > :nth-child(n + 3),
-        & li:nth-child(n + 4) {
+        & > :nth-child(n + 3) {
             display: none;
         }
     }
@@ -281,6 +281,19 @@
             display: block;
         }
     }
+}
+
+/*
+ * Розгорнутий Crew (gallery-viewer-and-crew, D6): рядки поза екраном браузер не
+ * малює (O16). Заглушка — аватар 44. Вміст обрізається по краю рядка, а обводка
+ * фокуса `PersonRow` — зовні (2 + 4), тож рядок ширший за неї на 6 з кожного
+ * боку, а від'ємний відступ лишає його на місці.
+ */
+@utility crew-lazy {
+    margin: -6px;
+    padding: 6px;
+    content-visibility: auto;
+    contain-intrinsic-height: auto 44px;
 }
 
 /*
@@ -300,17 +313,64 @@
 }
 
 /*
+ * Кадр фото в модалці (gallery-viewer-and-crew, D2): 2:3, не ширше за найбільший
+ * `profile` TMDB (421 × 632) і не вище за вікно. 208 — шапка з лінією 81,
+ * падінги 40, бейджі з відступом 44 і 38, які браузер лишає над і під `<dialog>`
+ * (`max-height: calc(100% - 6px - 2em)`), плюс запас. Так фото не обрізане, а
+ * модалка не прокручується.
+ */
+@utility photo-frame {
+    width: min(100%, 421px, (100dvh - 208px) * 2 / 3);
+    aspect-ratio: 2 / 3;
+}
+
+/*
+ * Плавне затемнення з краю (рішення користувача 2026-12-18): темне тримається до
+ * `--shade-start`, далі S-кривою (smoothstep) сходить до прозорого на
+ * `--shade-end`. У лінійного градієнта видно злам там, де він починається й
+ * кінчається. Напрям, колір і межі — змінними в JSX; `--shade-edge` — колір на
+ * самому краю, якщо він темніший за `--shade-color`.
+ */
+@utility soft-shade {
+    --shade-angle: 0deg;
+    --shade-color: var(--color-bg);
+    --shade-start: 0%;
+    --shade-end: 100%;
+
+    background: linear-gradient(
+        var(--shade-angle),
+        var(--shade-edge, var(--shade-color)) 0%,
+        var(--shade-color) var(--shade-start),
+        color-mix(in srgb, var(--shade-color) 94%, transparent) calc(var(--shade-start) + (var(--shade-end) - var(--shade-start)) * 0.15),
+        color-mix(in srgb, var(--shade-color) 78%, transparent) calc(var(--shade-start) + (var(--shade-end) - var(--shade-start)) * 0.3),
+        color-mix(in srgb, var(--shade-color) 50%, transparent) calc(var(--shade-start) + (var(--shade-end) - var(--shade-start)) * 0.5),
+        color-mix(in srgb, var(--shade-color) 22%, transparent) calc(var(--shade-start) + (var(--shade-end) - var(--shade-start)) * 0.7),
+        color-mix(in srgb, var(--shade-color) 6%, transparent) calc(var(--shade-start) + (var(--shade-end) - var(--shade-start)) * 0.85),
+        transparent var(--shade-end)
+    );
+}
+
+/*
  * Затемнення бекдропа hero деталей (page-movie-tv-details, D9; дошки Detail /
  * MobileDetail). Mobile — низ у фон над рядом постера. Від `md` — три шари
  * дошки (згори донизу): низ у фон до 45 %, теплий відсвіт лампи на 18 / 30 %,
- * градієнт зліва .92 → .85 → .55 під текстом.
+ * градієнт зліва .92 → .85 → .55 під текстом. Низ — S-кривою, як у `soft-shade`.
  */
 @utility hero-shade {
     background: linear-gradient(0deg, var(--color-bg) 0%, rgb(11 11 15 / 0.85) 40%);
 
     @variant md {
         background:
-            linear-gradient(0deg, var(--color-bg) 0%, rgb(11 11 15 / 0) 45%),
+            linear-gradient(
+                0deg,
+                var(--color-bg) 0%,
+                rgb(11 11 15 / 0.94) 6.75%,
+                rgb(11 11 15 / 0.78) 13.5%,
+                rgb(11 11 15 / 0.5) 22.5%,
+                rgb(11 11 15 / 0.22) 31.5%,
+                rgb(11 11 15 / 0.06) 38.25%,
+                rgb(11 11 15 / 0) 45%
+            ),
             radial-gradient(40% 60% at 18% 30%, rgb(245 179 1 / 0.12), rgb(245 179 1 / 0)),
             linear-gradient(90deg, rgb(11 11 15 / 0.92) 0%, rgb(11 11 15 / 0.85) 45%, rgb(11 11 15 / 0.55) 100%);
     }
@@ -417,9 +477,59 @@
  * фільтрів на mobile): 20px зліва, 40px справа — з дошки MobileTrending.
  * Вбудовані `mask-l-from-*` / `mask-r-from-*` рахують позицію від
  * протилежного краю, тож ці відступи ними виражаються лише через `calc()`.
+ * Проміжні точки — S-крива, як у `soft-shade`.
  */
 @utility edge-fade {
-    mask-image: linear-gradient(90deg, transparent 0, #000 20px, #000 calc(100% - 40px), transparent 100%);
+    mask-image: linear-gradient(
+        90deg,
+        transparent 0,
+        rgb(0 0 0 / 0.06) 3px,
+        rgb(0 0 0 / 0.22) 6px,
+        rgb(0 0 0 / 0.5) 10px,
+        rgb(0 0 0 / 0.78) 14px,
+        rgb(0 0 0 / 0.94) 17px,
+        #000 20px,
+        #000 calc(100% - 40px),
+        rgb(0 0 0 / 0.94) calc(100% - 34px),
+        rgb(0 0 0 / 0.78) calc(100% - 28px),
+        rgb(0 0 0 / 0.5) calc(100% - 20px),
+        rgb(0 0 0 / 0.22) calc(100% - 12px),
+        rgb(0 0 0 / 0.06) calc(100% - 6px),
+        transparent 100%
+    );
+}
+
+/*
+ * Затухання країв кільця фото (PhotoRing; рішення користувача 2026-12-18).
+ * Проміжні точки — S-крива (smoothstep): у лінійного градієнта видно злам там,
+ * де він починається й кінчається. Ширина — частка кільця з кожного боку: на
+ * mobile вужча, бо там видно лише три фото.
+ * На самому краю фото лишається видимим на 20 %, а не гасне зовсім.
+ */
+@utility ring-fade {
+    --fade: 8%;
+
+    mask-image: linear-gradient(
+        90deg,
+        rgb(0 0 0 / 0.2) 0,
+        rgb(0 0 0 / 0.25) calc(var(--fade) * 0.15),
+        rgb(0 0 0 / 0.37) calc(var(--fade) * 0.3),
+        rgb(0 0 0 / 0.6) calc(var(--fade) * 0.5),
+        rgb(0 0 0 / 0.83) calc(var(--fade) * 0.7),
+        rgb(0 0 0 / 0.95) calc(var(--fade) * 0.85),
+        #000 var(--fade),
+        #000 calc(100% - var(--fade)),
+        rgb(0 0 0 / 0.95) calc(100% - var(--fade) * 0.85),
+        rgb(0 0 0 / 0.83) calc(100% - var(--fade) * 0.7),
+        rgb(0 0 0 / 0.6) calc(100% - var(--fade) * 0.5),
+        rgb(0 0 0 / 0.37) calc(100% - var(--fade) * 0.3),
+        rgb(0 0 0 / 0.25) calc(100% - var(--fade) * 0.15),
+        rgb(0 0 0 / 0.2) 100%
+    );
+
+    @variant md {
+        --fade: 12%;
+    }
 }
 
 /*

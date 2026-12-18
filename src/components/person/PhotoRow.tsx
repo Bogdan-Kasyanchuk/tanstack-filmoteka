@@ -12,12 +12,14 @@ type Props = {
     // Поруч є кільце: без JS обидва ховає `NO_SCRIPT_CSS`, а всі фото показує
     // `<noscript>` — інакше вони дублювалися б.
     paired?: boolean,
+    // Відкрити фото з цим номером (від нуля) у модалці.
+    onOpen?: (index: number) => void,
     className?: string
 };
 
 // Фото рядом (spec «Photo gallery»; page-person, D5; дошка PersonGallery):
 // 3 / 5 / 6 / 8 колонок — межі `galleryRowFrom`, gap 8, від lg 12. Менше фото —
-// зайняті ліві колонки. Без JS та сама сітка показує всі фото в кілька рядів.
+// зайняті ліві колонки. Після гідратації кожне фото — кнопка (`onOpen`). Без JS та сама сітка показує всі фото в кілька рядів.
 export default function PhotoRow(props: Props) {
     return (
         <ul
@@ -40,6 +42,9 @@ export default function PhotoRow(props: Props) {
                         photo={ photo }
                         alt={ m.a11y_photo({ name: props.name, number: index + 1 }) }
                         sizes={ PHOTO_ROW_SIZES }
+                        onOpen={ props.onOpen && (() => {
+                            props.onOpen?.(index);
+                        }) }
                     />
                 </li>
             )) }

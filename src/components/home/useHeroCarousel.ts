@@ -14,6 +14,10 @@ export function useHeroCarousel(options: { total: number, canAutoplay: boolean }
         setState(prev => ({ position: prev.position + delta, lastChange: change }));
     };
 
+    const move = (delta: number) => {
+        step(delta, 'user');
+    };
+
     const autoplay = options.canAutoplay && !paused && options.total > 1;
 
     useEffect(() => {
@@ -35,11 +39,14 @@ export function useHeroCarousel(options: { total: number, canAutoplay: boolean }
         index: options.total > 0 ? mod(state.position, options.total) : 0,
         lastChange: state.lastChange,
         paused,
+        // На скільки місць зсунутися: додатне — до наступних. Галерея людини
+        // ставить так кільце одразу на обране фото (gallery-viewer-and-crew, D1).
+        move,
         next: () => {
-            step(1, 'user');
+            move(1);
         },
         previous: () => {
-            step(-1, 'user');
+            move(-1);
         },
         togglePause: () => {
             setPaused(prev => !prev);

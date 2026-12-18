@@ -130,16 +130,16 @@ export default function HomeHero(props: Props) {
                 <div
                     className={
                         cn([
-                            'absolute inset-0 hidden',
-                            'md:block md:bg-linear-to-r md:from-bg md:via-bg/92 md:via-30% md:to-bg/0 md:to-62%'
+                            'absolute inset-0 hidden soft-shade [--shade-angle:90deg] [--shade-color:--alpha(var(--color-bg)/92%)] [--shade-edge:var(--color-bg)] [--shade-end:62%] [--shade-start:30%]',
+                            'md:block'
                         ])
                     }
                 />
                 <div
                     className={
                         cn([
-                            'absolute inset-0 bg-linear-to-t from-bg via-bg/85 via-40% to-bg/0 to-62%',
-                            'md:via-bg/0 md:via-22%'
+                            'absolute inset-0 soft-shade [--shade-color:--alpha(var(--color-bg)/85%)] [--shade-edge:var(--color-bg)] [--shade-end:62%] [--shade-start:40%]',
+                            'md:[--shade-color:var(--color-bg)] md:[--shade-end:22%] md:[--shade-start:0%]'
                         ])
                     }
                 />

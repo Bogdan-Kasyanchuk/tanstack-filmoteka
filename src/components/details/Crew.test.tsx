@@ -1,4 +1,6 @@
+import { RouterProvider } from '@tanstack/react-router';
 import { fireEvent, screen } from '@testing-library/react';
+import { renderToString } from 'react-dom/server';
 import { describe, expect, test } from 'vitest';
 
 import type { CrewDepartment as Department } from '@/tmdb/schemas/details';
@@ -7,11 +9,11 @@ import { renderAtUrl } from '../../../tests/unit/router';
 
 import Crew from './Crew';
 
-// spec media-details-page «Cast and crew»: секція згорнута до трьох рядів
-// людей (від md — перший ряд відділів, по три в кожному; mobile — троє підряд
-// з відділів, `data-fold-mobile`; утиліта `crew-folded`), одна
-// «Show more» на всю секцію; уся розмітка в DOM, ховають лише стилі (jsdom їх
-// не рахує — видимість перевіряє e2e).
+// spec media-details-page «Cast and crew»; gallery-viewer-and-crew, D6. Згорнута
+// секція тримає в DOM щонайбільше чотири відділи по три людини — найширший
+// згорнутий вигляд (xl). Що з них видно на вужчих екранах (mobile — троє підряд
+// з відділів, `data-fold-mobile`), вирішує утиліта `crew-folded`: jsdom стилів
+// не рахує, тож видимість перевіряє e2e.
 
 const FOLDED = 'crew-folded';
 
@@ -33,10 +35,15 @@ function grid() {
 }
 
 describe('Crew', () => {
-    test('one "Show more" for the whole section; everyone stays in the DOM', async () => {
-        await renderAtUrl(<Crew crew={ [ department('Directing', 2), department('Production', 5), department('Sound', 4) ] } />, '/movies/550');
+    const five = () => [ 'Directing', 'Writing', 'Production', 'Sound', 'Art' ].map(name => department(name, 5));
+    const people = () => screen.queryAllByRole('listitem').length;
+    const headings = () => screen.getAllByRole('heading', { level: 3 }).length;
 
-        expect(screen.getAllByRole('listitem')).toHaveLength(11);
+    test('folded: four departments by three people in the DOM, one "Show more"', async () => {
+        await renderAtUrl(<Crew crew={ five() } />, '/movies/550');
+
+        expect(people()).toBe(12);
+        expect(headings()).toBe(4);
         expect(screen.getAllByRole('button')).toHaveLength(1);
 
         const button = screen.getByRole('button', { name: 'Show more' });
@@ -45,6 +52,45 @@ describe('Crew', () => {
         expect(button).toHaveAttribute('aria-controls', grid().id);
         expect(grid()).toHaveAttribute('data-collapsible');
         expect(grid()).toHaveClass(FOLDED);
+    });
+
+    test('"Show more" adds the rest, "Show less" removes it and keeps the focus', async () => {
+        await renderAtUrl(<Crew crew={ five() } />, '/movies/550');
+
+        const button = screen.getByRole('button', { name: 'Show more' });
+        const first = screen.getAllByRole('listitem')[ 0 ];
+
+        button.focus();
+        fireEvent.click(button);
+
+        expect(people()).toBe(25);
+        expect(headings()).toBe(5);
+        expect(screen.getAllByRole('listitem')[ 0 ]).toBe(first);
+
+        fireEvent.click(button);
+
+        expect(people()).toBe(12);
+        expect(headings()).toBe(4);
+        expect(button).toHaveFocus();
+    });
+
+    // Без JS: решта — у `<noscript>`, і ніхто не повторюється.
+    test('the server sends the rest in <noscript>, each person once', async () => {
+        const { router } = await renderAtUrl(<Crew crew={ five() } />, '/movies/550');
+        const html = renderToString(<RouterProvider router={ router } />);
+        const outside = html.replaceAll(/<noscript>.*?<\/noscript>/gs, '');
+        const links = (part: string) => [ ...part.matchAll(/href="(\/people\/\d+)"/g) ].map(match => match[ 1 ]);
+
+        expect(links(outside)).toHaveLength(12);
+        expect(links(html)).toHaveLength(25);
+        expect(new Set(links(html)).size).toBe(25);
+        expect(html).not.toContain('<button');
+    });
+
+    test('nothing to add — no <noscript>', async () => {
+        const { router } = await renderAtUrl(<Crew crew={ [ department('Directing', 3), department('Writing', 1) ] } />, '/movies/550');
+
+        expect(renderToString(<RouterProvider router={ router } />)).not.toContain('<noscript>');
     });
 
     test('"Show more" opens every department, "Show less" folds them again', async () => {

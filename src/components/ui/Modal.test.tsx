@@ -18,7 +18,7 @@ afterEach(() => {
     unstubDialog();
 });
 
-function modal(open: boolean, onClose: () => void, size?: 'fit' | 'tall') {
+function modal(open: boolean, onClose: () => void, size?: 'fit' | 'tall' | 'photo') {
     return (
         <Modal
             open={ open }
@@ -33,7 +33,7 @@ function modal(open: boolean, onClose: () => void, size?: 'fit' | 'tall') {
     );
 }
 
-function renderModal(open: boolean, onClose = vi.fn(), size?: 'fit' | 'tall') {
+function renderModal(open: boolean, onClose = vi.fn(), size?: 'fit' | 'tall' | 'photo') {
     const view = render(modal(open, onClose, size));
 
     return { ...view, onClose };
@@ -127,6 +127,17 @@ describe('Modal', () => {
 
         expect(screen.getByRole('dialog', { name: 'Fight Club trailer' })).not.toHaveClass('h-[calc(100dvh-80px)]');
         expect(screen.getByText('Player').parentElement).not.toHaveClass('overflow-y-auto');
+    });
+
+    // gallery-viewer-and-crew, D2: фото 421 і падінги по 20.
+    test('photo — as "fit", but 461 wide; still a full-width sheet on mobile', () => {
+        renderModal(true, vi.fn(), 'photo');
+
+        const dialog = screen.getByRole('dialog', { name: 'Fight Club trailer' });
+
+        expect(dialog).toHaveClass('max-w-115.25', 'max-md:max-w-full');
+        expect(dialog).not.toHaveClass('max-w-200');
+        expect(dialog).not.toHaveClass('h-[calc(100dvh-80px)]');
     });
 
     // Сервер віддає відкриту модалку видимою: атрибут `open` без `showModal()`.
