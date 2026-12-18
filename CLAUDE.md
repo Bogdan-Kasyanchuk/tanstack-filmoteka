@@ -9,6 +9,24 @@ TanStack Start + Tailwind v4 + React Three Fiber. Проект водночас 
 Порядок змін, реєстр багів і оптимізацій — `openspec/handoffs/migration-master-plan.md`.
 Робота йде змінами openspec: `/opsx:propose` → `/opsx:apply` → `/opsx:archive`.
 
+## Ощадливе читання
+
+Прочитане лишається в контексті до кінця сесії, тож читай рівно стільки, скільки треба.
+
+- Спершу `grep -n`, потім потрібний діапазон (`sed -n`, Read з `offset`/`limit`).
+  Цілком — лише файл, який правиш, або короткий.
+- Вивід, який Claude Code зберіг у `tool-results/`, цілком не відкривати:
+  звузити команду або шукати в збереженому файлі.
+- `openspec/changes/archive/` — лише `grep` за конкретним рішенням. Чинні вимоги —
+  в `openspec/specs/`, план — потрібний розділ `migration-master-plan.md`.
+- Канвас дизайну — лише дошки поточної зміни; `list_files` і `SKILL.md` — не
+  більше разу на сесію. Завантажену дошку шукати `grep` у файлі на диску.
+- Довгі виводи (тести, e2e, збірка) — через `tail` або `grep` за помилками.
+- Не перечитувати файл, який уже є в контексті й не змінився.
+- Етапи зміни (`propose`, `apply`, `archive`) — в окремих сесіях: наприкінці
+  етапу запропонуй користувачу `/clear`. Усе, що потрібно далі, має бути в
+  `openspec/changes/<зміна>/`.
+
 ## Команди
 
 ```bash
@@ -212,248 +230,24 @@ uk — `/uk/movies`; шляхи однакові.
 - **e2e-роути** `src/routes/e2e-titled.tsx` і `e2e-missing.tsx` — опори для
   тестів shell, станів і списків; не видаляти.
 
-## Сторінки списків
+## Сторінки
 
-Зміна `page-lists`, вимоги — spec `list-pages` і ui-kit «Filter tabs».
-Movies, TV Shows, People, Trending (`/trending` — без пункту в меню).
+Конвенції кожної сторінки — у `.claude/rules/`. Файл підвантажується сам, коли
+відкрито щось із його `paths` (Read, Edit, Write або `cat` одного файлу; `cat`
+кількох файлів чи `grep` — ні). **Плануєш зміну сторінки чи робиш нову за її
+зразком — спершу прочитай її файл.**
 
-- **Патерн роуту** (зразок — `src/routes/movies/index.tsx`, його писав
-  користувач; наступні сторінки повторюють):
-  - `validateSearch: z.object({ … .default(…) })` — zod-схема напряму;
-    переліки — з `src/tmdb/lists.ts` (`MOVIE_LIST_TYPES`, `TV_LIST_TYPES`,
-    `TRENDING_TYPES`, `TRENDING_TIMES`), `page` — з `@/tmdb/input`. Не
-    `.catch()` — він тихо показав би інший список;
-  - `search: { middlewares: [ stripSearchParams({ …дефолти }) ] }` — значення
-    за замовчуванням і `page: 1` не потрапляють у жодне посилання;
-  - `onError: notFoundOnInvalidSearch` (`src/lib/listSearch.ts`) — невалідний
-    search → 404. `notFound()` усередині `validateSearch` не працює: роутер
-    загортає його в `SearchParamError`;
-  - `loaderDeps` — рівно те, що читає `loader`; без нього зміна search не
-    перезапускає `loader`;
-  - фабрика опцій з `getLocale()` у момент виклику → `loader` →
-    `ensureQueryData`, компонент → `Route.useLoaderDeps()` → `useSuspenseQuery`;
-  - `head: ({ match })` — з `match.search` (адреса), не з `loaderDeps`;
-    заголовок — `listTitle(розділ, [ фільтри ], page)` (`src/lib/listTitle.ts`),
-    опис = підзаголовок списку.
-- **Вигляд** — `src/components/lists/`: `ListLayout` (крихти, h1, підзаголовок,
-  слот фільтрів, сітка, пагінація), `MediaListPage` (Movie і TV, конфіг
-  `MEDIA_LISTS` у `mediaLists.ts`), `TrendingPage` (`TRENDING_LISTS` у
-  `trendingLists.ts`, `MultiCard`). Тексти в конфігах — функції `m.*`, не рядки.
-- **`SearchParamTabs`** (`src/components/ui/`) — фільтр-посилання на один
-  search param: `to="."`, скидає `page`, інші params лишає. Поточний — за
-  пропом `value`, а не за активністю `<Link>` (`activeOptions: { exact: true }`
-  лише вирівнює позначку роутера). База — чипи mobile (`edge-fade` з `app.css`),
-  `md:` — сегменти в «пігулці».
-- **`FIRST_ROW`** (`src/components/cards/grid.ts`) — перший ряд сітки з `priority`.
-- **e2e** — `tests/e2e/lists.spec.ts`; посилання «Invalid movie list» в
-  `/e2e-titled` — для клієнтського переходу на `/movies?type=550`.
+| Файл | Що там |
+|---|---|
+| `page-lists.md` | Movies, TV Shows, People, Trending; патерн роуту з search params, `ListLayout`, `SearchParamTabs` |
+| `page-home.md` | hero, `useHeroCarousel`, `PosterRing`, `CardRow`, браузерні хуки `src/lib/hooks/` |
+| `page-details.md` | `/movies/$id`, `/tv-shows/$id`; патерн роуту з `params`, «Load more», `ExpandableText`, `SectionTabs`, попап організації |
+| `page-similar.md` | схожі: роут із `params` і `page`, спільний кеш деталей |
+| `page-season.md` | сезон і модалка епізоду в адресі, `Modal`, ARIA tabs |
+| `page-person.md` | людина: фільмографія, галерея, `PhotoRing` |
 
-## Головна
-
-Зміна `page-home`, вимоги — spec `home-page`, ui-kit «Card row», document-shell
-«Title template». Компоненти — `src/components/home/`.
-
-- **Роут** `src/routes/index.tsx`: фабрика `homeQueries()` (hero + три тренди,
-  мова в момент виклику) → `loader` з чотирма `ensureQueryData` паралельно →
-  чотири `useSuspenseQuery` → `HomeHero` + `TrendingRows`. `head` — лише опис;
-  заголовок — назва сайту від `seo()`.
-- **Спільний кеш з `/trending`:** вхід трендів (`type: 'all'`, `page: 1`) — рівно
-  той, що будує `/trending`, тож «Show all» не робить запиту. Людей з рядів
-  фільмів прибирає `TrendingRows`, а не сервер — не розщеплювати ключ.
-- **Стан hero** — `useHeroCarousel({ total, canAutoplay })` (писав користувач):
-  необмежена `position` (кільце крутиться на −36° · position), `index` =
-  `mod(position, total)`, автокрок — один `setTimeout` в ефекті з залежністю
-  від `position`, `lastChange` для live-області. Поточний фільм — не в адресі.
-- **`canAutoplay`** у `HomeHero` = не reduced motion · hero на екрані · вкладка
-  видима · немає фокуса з клавіатури (`:focus-visible`) всередині hero.
-  Браузерні хуки — `src/lib/hooks/` (`useReducedMotion`, `useInView`,
-  `useDocumentVisible`, `useSyncExternalStore` де можна); перевикористовувати.
-- **`PosterRing`** — CSS-3D-кільце (10 слотів над 20 фільмами, `ringSlots`),
-  декоративне (`aria-hidden`, без кліків); у зміні 13 стане fallback'ом
-  R3F-сцени з тими самими пропсами. Шари світла — утиліти `beam` / `motes` /
-  `pool` (`--clip` — форма променя), анімації `animate-sway` / `animate-dust`.
-- **Висота hero від md — рівно 440** (`md:h-110`), щоб ряди під ним не
-  стрибали: h1 — `hero-title` (56 → 88 px плавно, до 3 рядків), опис —
-  `fit-lines` (обрізка по цілих рядках у висоту, що лишилась; «…» — число
-  рядків у `--fit-lines` від хука `useFitLines`, який тримає висоту обгортки
-  опису, як без JS). Обидві утиліти — в `app.css`; решта блоків hero —
-  `shrink-0`. Mobile — висота за вмістом, опис до 5 рядків (`fit-lines-max-5`);
-  хедер на дошках лежить поверх сторінки, тож їхні відступи hero рахуються мінус 60.
-- **Автопрокрутка hero** стоїть, щойно кільце почало ховатися під хедер
-  (`useInView` з `threshold` / `rootMargin`): на mobile крок змінює висоту hero.
-- **Live-область hero** — `aria-live` `off`, після дії користувача `polite`;
-  кнопки поза нею. Керування hero і стрілки `CardRow` — лише після
-  `useHydrated()`: без JS їх немає, ряди гортаються браузером.
-- **`CardRow`** — scroll-snap + `scrollBy` на одну картку (з проміжком) + `IntersectionObserver`
-  на крайніх `li` для стану стрілок; `variant` `media` (5 на desktop,
-  `card-row-5`) чи `people` (6, `card-row-6`), mobile — 128 px.
-- **Тести:** jsdom-стаби `tests/unit/intersectionObserver.ts`,
-  `tests/unit/resizeObserver.ts`, `tests/unit/matchMedia.ts`; hero в RTL — фільми з `loadHomeHero` на MSW
-  (`vi.mock('@/tmdb/cache.server')`). e2e `tests/e2e/home.spec.ts` — автопрокрутка
-  через `page.clock` (пауза після гідратації, далі `runFor`). Опора головної в
-  інших e2e — `data-testid="home-hero"`. **Playwright WebKit на macOS не
-  рендерить `preserve-3d`** — кільце в Safari звіряти вручну.
-
-## Сторінки деталей
-
-Зміна `page-movie-tv-details`, вимоги — spec `media-details-page`, ui-kit
-«Expandable text», «Section tabs», «Video previews and player», «Person rows»;
-дошки `Detail`, `TVShow`, `MobileDetail`, `MobileTV`, `VideoModal`.
-`/movies/$id` і `/tv-shows/$id` — один `MediaDetailsPage`
-(`src/components/details/`), роути відрізняються лише `media`.
-
-- **Роут** (зразок — `src/routes/movies/$id.tsx`, його писав користувач):
-  - `params: { parse, stringify }` — `parseId` (`src/lib/routeParams.ts`) кидає
-    `notFound()` на не-число, `0` і ведучі нулі (одна адреса на тайтл).
-    `notFound()` з `parse` роутер не загортає, тож `onError` не потрібен;
-  - `loader` — **паралельно** три запити `detailsQueries(media, id)`: деталі й
-    тренди — `ensureQueryData` (кидають: без них сторінки чи CDN-класу
-    немає), відгуки — `prefetchInfiniteQuery` (не кидає: помилка лишається в
-    кеші, сторінка без Reviews). Повертає деталі;
-  - `head({ loaderData })` — `loaderData` буває `undefined` (loader кинув),
-    тоді `{}`; preload постера з тими самими `HERO_POSTER_SIZES`.
-- **Без стрімінгу** (D2): усе в HTML, документ кешується CDN за найкоротшим
-  класом (тренди — `list`). Відгуки сторінка читає `useInfiniteQuery` без
-  Suspense: `hasReviews` = успіх + `visibleReviews(data)` не порожній — **одна
-  умова** і для секції, і для пункту табу.
-- **`detailsQueries(media, id)`** — фабрика (мова в момент виклику): `details`,
-  `trending` (вхід рівно як у `/trending?type=…` — «All trending … today» без
-  запиту), `reviews` (без мови: en і uk ділять запис).
-- **Таби** — `detailsSections(details, reviewsTotal)` (`sections.ts`) з тих
-  самих умов, що й рендер секцій; секція — `DetailsSection` (`id`-якір +
-  `scroll-mt` під липкі хедер і таби).
-- **«Load more»**: Recommendations — `recommendationsInfiniteQueryOptions(input,
-  first)`, перша сторінка з деталей як `initialData` +
-  `initialDataUpdatedAt` = `dataUpdatedAt` деталей (свіжість від деталей, а не
-  від монтування); Reviews — `reviewsInfiniteQueryOptions`, по 6 поверх
-  сторінок TMDB по 20. Низ обох — `LoadMore`: помилка дотягування
-  (`isFetchNextPageError`) не ховає показане, повтор — `fetchNextPage()`, не
-  `refetch()`. Дублі між сторінками — геть за `key`.
-- **UI kit, нове**: `Modal` (нативний `<dialog>` + `showModal()`),
-  `ExpandableText` (`line-clamp` + `ResizeObserver`; без JS `<noscript>`-стиль
-  кореня знімає обрізання з `[data-expandable]` — і приховування з
-  `[data-collapsible]`: Crew згорнутий утилітою `crew-folded` до першого ряду
-  відділів по три людини, одна «Show more»), `SectionTabs` (якорі +
-  `navigate` з `hashScrollIntoView`, поточний — `IntersectionObserver`),
-  `PersonRow`, `VideoPreview` (без JS — посилання на YouTube), `SectionTitle`.
-  Попап організації — `popover="auto"` + `@floating-ui/dom`, дані — після
-  першого відкриття.
-- **Тести:** server fn у Vitest не працюють — тест, що рендерить infinite-запит,
-  підміняє його `queryFn` на `load*` (`vi.mock('@/tmdb/media')`, зразок —
-  `Reviews.test.tsx`). e2e — `tests/e2e/details.spec.ts`; сценарії мока TMDB —
-  `tests/e2e/tmdb-mock/scenarios.ts` (`REVIEWS_FAIL_ID`: деталі 550, відгуки
-  500); посилання «Invalid movie id» і «Missing TV show» в `/e2e-titled` — для
-  клієнтських 404.
-
-## Сторінки схожих
-
-Зміна `page-similar`, вимоги — spec `similar-page`; дошки `Similar`, `SimilarTV`,
-`MobileSimilar`, `MobileSimilarTV`. `/movies/$id/similar` і
-`/tv-shows/$id/similar` — один `SimilarPage` (`src/components/similar/`).
-
-- **Роут** (зразок — `src/routes/movies/$id_.similar.tsx`, його писав
-  користувач): невкладений (`$id_`), `params` — `parseId`; search — як на
-  списках (`page.default(1)` + `stripSearchParams` + `notFoundOnInvalidSearch`
-  + `loaderDeps: { page }`); `loader` — **паралельно** деталі й схожі, потім
-  `notFound()` за даними: `!hasSimilar` (та сама умова, що ховає кнопку Similar
-  на деталях) або порожня сторінка; `head` — `listTitle(…, [ назва ], page)` з
-  `loaderData` і `match.search`.
-- **`similarQueries(media, id, page)`** — фабрика (мова в момент виклику);
-  вхід деталей — рівно як у `detailsQueries`, тож запис кешу спільний (O5):
-  перехід деталі ↔ схожі не запитує деталі вдруге. Тест фабрики звіряє ключі.
-  Не розщеплювати.
-- **`SimilarTitleCard`** — уся картка одне посилання на деталі (`alt=""` у
-  постера й фону); фон — розмитий бекдроп `w300`, без бекдропа — `bg-panel`;
-  розмітка одна, «Back to …» переїжджає праворуч від `md`. h1 —
-  `SectionTitle as="h1"` (48 / 42 / 32).
-- **Тести:** e2e `tests/e2e/similar.spec.ts`; сценарій мока `SIMILAR_NONE_ID`
-  (деталі 550 з порожнім `similar`) і посилання «Movie without similar» в
-  `/e2e-titled`. Фікстури схожих 550 — дві сторінки: `lookup` спершу бере
-  запис саме цієї `page`, інакше будь-який запис ресурсу. Запити server fn в
-  e2e розрізняє назва експорту в id (`/_serverFn/<base64 JSON>`, лише dev);
-  preload за наміром (hover карток) запитує деталі **інших** id — фільтруй за id.
-
-## Сторінка сезону
-
-Зміна `page-season-episode-modal`, вимоги — spec `season-page`; дошки `Season`,
-`MobileSeason`, `EpisodeModal*`, `MobileEpisodeModal*`. Компоненти —
-`src/components/season/`.
-
-- **Роут** `src/routes/tv-shows/$id_.season.$season.tsx` (його писав
-  користувач): невкладений (`$id_`), `params` — `parseId` / `parseSeason`
-  (сезон 0 — Specials, ведучі нулі — 404). `?episode` — **стан модалки**, а не
-  фільтр: `z.int().positive().optional()` без значення за замовчуванням +
-  `notFoundOnInvalidSearch`; `loaderDeps: { episode }`; `loader` — паралельно
-  сезон і (якщо є) епізод через `seasonQueries(id, season, episode?)`.
-  Невідомий епізод — 404 від самого запиту. `head` — «<епізод> — <шоу>:
-  <сезон>», тож `<title>` іде за модалкою.
-- **`useEpisodeNavigation()`** → `{ episode, openOptions(n), stepOptions(n),
-  close() }`. Відкриття карткою — push з `state.episodeFromSeason` (тип —
-  `HistoryState` у `src/router.tsx`), крок — replace з тією ж позначкою,
-  закриття — `history.back()` з позначкою або replace на адресу без `episode`
-  без неї (пряма адреса). Скрізь `resetScroll: false`. Back після кроків
-  закриває модалку, а не гортає епізоди. Не замінювати на `useState` чи
-  `useCanGoBack()`: позначка мусить пережити оновлення й Back/Forward.
-- **Вигляд:** `SeasonPage` = `SeasonHero` → `EpisodeGrid` (`EpisodeCard`, перші
-  `EPISODE_FIRST_ROW` = 4 з `priority`) → `EpisodeDialog`, лише коли
-  `episode` є (без нього `<dialog>` у DOM немає). Поточна картка —
-  `data-current`.
-- **`EpisodeDialog`** — `Modal size="tall"`; стрілки — `IconLink` зі
-  `stepOptions`, на краях — неактивна `IconButton` (фокус переходить на
-  протилежну); лічильник — позиція в `season.episodes`; `busy` (`aria-busy` +
-  приглушення) поки роутер вантажить інший епізод. Таб — `useState`, при кроці
-  лишається, якщо в новому епізоді він є. Крок довший за `defaultPendingMs`
-  показує `PendingPage` замість сторінки (design.md, Risks).
-- **`Modal`** (`src/components/ui/`): `size` `fit` | `tall`; з сервера
-  приходить з атрибутом `open` (немодальний, вигляд —
-  `dialog[open]:not(:modal)` в `app.css`), після гідратації — `showModal()`;
-  «Close» — `<form method="dialog">`, тож закривається й без JS; `onClose` —
-  лише закриття користувачем, не пропом.
-- **Таби модалки** — `EpisodeTabs`, ARIA tabs (roving `tabIndex`, ←/→/Home/End,
-  неактивні панелі `hidden`); список — чиста `episodeTabs()` у
-  `episodeTabList.ts` (не `episodeTabs.ts`: на macOS `./EpisodeTabs` знаходив би
-  його). Без JS `NO_SCRIPT_CSS` ховає `[role=tablist]` у `[data-tabs]` і
-  показує всі панелі — правило в `@layer base` з `!important`, бо preflight
-  ховає `[hidden]` так само. Media монтується лише в активній панелі: відео
-  (`VideoPreview playing` → `YouTubePlayer` на місці прев'ю) зупиняється при
-  перемиканні таба й кроці.
-- **e2e** — `tests/e2e/season.spec.ts` (фікстури: сезон 1, повні епізоди 1 і 2;
-  епізоду 3 немає). Посилання «Missing season» і «Invalid episode» в
-  `/e2e-titled` — для клієнтських 404. Перед другим `goto` поспіль чекай
-  `networkidle`: WebKit інакше рве перехід `replaceState` старої сторінки.
-
-## Сторінка людини
-
-Зміна `page-person`, вимоги — spec `person-page`; дошки `Person`, `MobilePerson`,
-`PersonGallery`. Компоненти — `src/components/person/`.
-
-- **Роут** `src/routes/people/$id.tsx`: `params` — `parseId` (`id` — число і в
-  картках людей); `loader` — **паралельно** людина й тренди дня, обидва
-  `ensureQueryData` через `personQueries(id)` (вхід трендів — рівно як у
-  `/trending?type=person` і на головній, O6 — не розщеплювати); `head` — з
-  `loaderData`, preload фото `kind: 'profile'`. `<PersonPage key={ id } />`:
-  перехід між людьми — той самий роут, і без `key` позиція кільця й розгорнуті
-  відділи дісталися б наступній людині.
-- **Спільне з деталями:** `HeroPoster` (`kind="profile"`, `fallback` — ініціали),
-  `TextWithFacts` (розклад Overview і Biography), `Fact.wide` — рядок фактів на
-  всю ширину; `personFacts` повертає ті самі `Fact[]`.
-- **Фільмографія** — `filmographyGroups(person)`: відділ, яким людина відома →
-  Acting → решта за кількістю. У DOM 12 рядків відділу, «Show more» монтує решту
-  (`credit-lazy` — `content-visibility`, тож обводка фокуса `CreditRow` —
-  всередину). Не CSS-згортання, як у Crew: рядків бувають сотні (O16). Без JS
-  решта — другим списком у `<noscript>`. Списки — fallback карти кар'єри зміни 15.
-- **Галерея** — ряд чи кільце за `galleryRowFrom(count)` (3 / md 5 / lg 6 / xl 8);
-  колонки `PhotoRow` — ті самі числа. Для 4–8 фото в HTML обидва вигляди, зайвий
-  ховає CSS (ширини сервер не знає); без JS обидва ховає `NO_SCRIPT_CSS`
-  (`[data-photo-ring]`, `[data-photo-row]`), а всі фото — у `<noscript>`.
-- **`PhotoRing`** — увігнуте CSS-3D-кільце (`--photo-step/radius/depth`), стан —
-  `useHeroCarousel({ canAutoplay: false })`, слоти — `ringWindow` (11 позицій,
-  ключ — необмежена позиція, а не номер слота, як у `ringSlots`). Залишок для
-  від'ємних — `src/lib/mod.ts`, один на всі каруселі.
-- **e2e** — `tests/e2e/person.spec.ts`; `PERSON_SIX_PHOTOS_ID` — перша людина
-  трендів дня з шістьма фото (на неї веде «Trending today»); посилання «Missing
-  person» в `/e2e-titled`. WebKit на macOS не фокусує кнопку кліком миші — фокус
-  перевіряти з клавіатури.
+Нова сторінка — новий файл у `.claude/rules/` з `paths` і рядок у цій таблиці,
+а не розділ тут.
 
 ## Код
 
