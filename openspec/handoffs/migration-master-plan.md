@@ -14,7 +14,7 @@
 |---|---|
 | Хто пише код | Гібрид: 🤖 каркас, дані, i18n, рутинна верстка; 👤 ключові патерни TanStack і R3F (тест + підказки + рев'ю) |
 | i18n | Paraglide JS, en без префікса, uk — `/uk` |
-| 3D | Усі 6 сцен з дошки R3F, по черзі P1 → P2 → P3 |
+| 3D | Три сцени на three.js: 13 → 15 → 18 (рішення 2026-12-18; спершу було шість). 14 — на CSS, 16 і 17 скасовано |
 | Пакетний менеджер | Yarn 4 |
 | Каруселі | CSS scroll-snap + стрілки (`scrollBy`), стан стрілок через `IntersectionObserver`; без `scrollend`/`scrollsnapchange`/`::scroll-button()` |
 
@@ -90,7 +90,9 @@
 
 ### Фаза C — 3D
 
-Спільні вимоги до кожної сцени: `lazy` + `<ClientOnly>`, статичний fallback = LCP, `prefers-reduced-motion`, `dpr={[1,1.5]}`, пауза поза viewport.
+**Порядок:** 12 → 13 → 15 → 18; 14 (CSS) від three.js не залежить (рішення користувача 2026-12-18). Номери скасованих змін не перевикористовувати.
+
+Спільні вимоги до кожної сцени на three.js: `lazy` + `<ClientOnly>`, статичний fallback = LCP, `prefers-reduced-motion`, `dpr={[1,1.5]}`, пауза поза viewport.
 
 12. **`r3f-foundation`** — залежності, обгортка `Scene`, `useReducedMotion`, детекція слабкого GPU, смоук із WebGL.
     - `useReducedMotion` (і `useInView`, `useDocumentVisible`) уже є — `src/lib/hooks/` (page-home): перевикористати, не писати заново.
@@ -99,17 +101,16 @@
 13. **`3d-home-poster-ring`** (P1).
     - 👤 `ringPosition`, `useFrame`, `SpotLight`, керування, синхронізація з hero.
     - Готове з page-home: стан — `useHeroCarousel` (необмежена `position`, `next`/`previous`, `canAutoplay`); CSS-кільце `PosterRing` з тими самими пропсами (`items`, `position`) стає fallback'ом `<ClientOnly>`; шари `beam`/`motes`/`pool` лягають поверх канваса. Сцені лишається читати `position` і кликати `next`/`previous` на клік/перетягування. Зерно плівки — тут (page-home, Відхилення 8).
-14. **`3d-depth-poster`** (P1).
-    - 👤 Товщина, `PresentationControls`, бекдроп, відблиск.
-    - 🤖 Гіроскоп, reflector.
-    - Fallback — CSS-постер `HeroPoster` з page-movie-tv-details (нахил `animate-tilt`).
+    - Передусім навчальна: CSS-кільце вже дає майже той самий вигляд. Готову сцену порівняти з ним на телефоні (LCP, плавність); якщо різниці не видно або сторінка повільніша — на сайті лишається CSS.
+14. **`poster-tilt`** (було `3d-depth-poster`) — **на CSS, без three.js** (рішення користувача 2026-12-18): сторінки деталей найважчі на сайті, а `HeroPoster` уже має товщину, похитування й відблиск.
+    - Нахил за курсором, на телефоні — за гіроскопом; без руху — як зараз (`animate-tilt`), з reduced motion постер стоїть.
+    - Бекдропа на площині й відображення не робити: на дошках сторінок їх немає.
 15. **`3d-person-constellation`** (P2).
+    - Панель над списками `Filmography`, як на дошках Person / MobilePerson (400 / 290 px), а не окрема вкладка. Сегменти — справжні відділи людини (`filmographyGroups`), головний перший, а не лише Acting / Producing.
     - 👤 Мапінг у координати, `Instances`.
     - 🤖 `Html`, `OrbitControls`, `Line`.
-16. **`3d-season-film-strip`** (P2).
-    - 👤 Вигнута плівка, `ScrollControls`.
-17. **`3d-reel-loader`** (P3).
-    - 👤 Бобіна, політ постерів (`@react-spring/three`).
+16. ~~`3d-season-film-strip`~~ — скасовано (2026-12-18): у дизайні сторінка сезону «без плівки», на її місці — сітка карток епізодів.
+17. ~~`3d-reel-loader`~~ — скасовано (2026-12-18): CSS-версія `PendingPage` уже збігається з дошкою Loading, а three.js може вантажитися довше за саму сторінку.
 18. **`3d-404-lost-reel`** (P3).
     - 👤 rapier.
 
@@ -236,6 +237,7 @@
   - «See all» біля заголовків — акцент + підкреслення;
   - 404/Error — декор у контейнері 1280;
   - Crew на mobile — повний список без «All crew» (тому crew на сервері не обрізається, лише зливається по людині).
+- **18.12** (3D; дошка R3F і журнал канваса оновлені): на three.js — кільце Home, карта кар'єри, 404; плівку сезону прибрано, постер Movie/TV — на CSS, reel loader скасовано.
 
 ## Відкладено / не переносимо
 

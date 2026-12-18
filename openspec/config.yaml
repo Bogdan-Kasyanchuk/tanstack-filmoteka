@@ -40,9 +40,8 @@ context: |
   server fn, `validateSearch`, схеми відповідей TMDB з `.transform()` у
   view model), Paraglide JS (en без префікса, uk — `/uk`), Tailwind v4
   (`@tailwindcss/vite`, CSS-first `@theme`, класи інлайново в JSX),
-  three + @react-three/fiber 9 + @react-three/drei 10 (+ rapier і
-  @react-spring/three у P3-сценах), Vitest + Testing Library + MSW,
-  Playwright, Netlify, Yarn 4 (`nodeLinker: node-modules`), TypeScript
+  three + @react-three/fiber 9 + @react-three/drei 10 (+ rapier на 404),
+  Vitest + Testing Library + MSW, Playwright, Netlify, Yarn 4 (`nodeLinker: node-modules`), TypeScript
   strict + `noUncheckedIndexedAccess`.
 
   ## Режим роботи (погоджено 2026-12-09)
