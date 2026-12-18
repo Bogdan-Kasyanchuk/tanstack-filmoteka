@@ -18,7 +18,7 @@ const PREFIX = '/3/';
 createServer((request, response) => {
     const url = new URL(request.url ?? '/', `http://localhost:${ PORT }`);
     const path = request.method === 'GET' && url.pathname.startsWith(PREFIX) ? url.pathname.slice(PREFIX.length) : '';
-    const result = scenario(path, other => lookup(other, url.searchParams)) ?? lookup(path, url.searchParams);
+    const result = scenario(path, url.searchParams, other => lookup(other, url.searchParams)) ?? lookup(path, url.searchParams);
 
     response.writeHead(result.status, { 'Content-Type': 'application/json;charset=utf-8' });
     response.end(JSON.stringify(result.body));

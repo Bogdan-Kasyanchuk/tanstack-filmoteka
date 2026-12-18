@@ -6,11 +6,18 @@ import { FRESHNESS } from './freshness';
 import { locale, page } from './input';
 import { loadSearch, loadSearchPreview } from './search.server';
 
+export type { SearchCount, SearchPreview } from './search.server';
+
+// Спільний для входу server fn і схеми search роуту `/search` (зміна search, D2).
+export const SEARCH_TYPES = [ 'multi', 'movie', 'tv', 'person' ] as const;
+
+export type SearchType = typeof SEARCH_TYPES[ number ];
+
 // Порожній запит після обрізання пробілів відхиляється до звернення в TMDB.
 const query = z.string().trim().min(1);
 
 export const searchInput = z.object({
-    type: z.enum([ 'multi', 'movie', 'tv', 'person' ]),
+    type: z.enum(SEARCH_TYPES),
     query,
     adult: z.boolean(),
     page,

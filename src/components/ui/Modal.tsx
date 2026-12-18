@@ -17,14 +17,23 @@ type Props = {
     labelledBy: string,
     // `fit` — висота за вмістом (відео); `tall` — майже на весь екран, шапка
     // нерухома, тіло прокручується (епізод); `photo` — як `fit`, але вузька:
-    // портретному фото у вікні на 800 лишалося б по 190 порожнечі з боків.
-    size?: 'fit' | 'tall' | 'photo',
+    // портретному фото у вікні на 800 лишалося б по 190 порожнечі з боків;
+    // `search` — вікно 680 вгорі, на mobile — весь екран, без ручки й лінії;
+    // прокручує вміст власник, щоб таби під полем лишалися на місці.
+    size?: 'fit' | 'tall' | 'photo' | 'search',
     // Керування зліва в шапці (стрілки й лічильник відео, фото, епізоду)
     controls?: ReactNode,
     // `aria-busy` тіла: вміст оновлюється (крок до іншого епізоду)
     busy?: boolean,
     children: ReactNode
 };
+
+const WIDTHS = {
+    fit: 'max-w-200',
+    tall: 'max-w-200',
+    photo: 'max-w-115.25',
+    search: 'max-w-170'
+} as const;
 
 // Модалка (spec ui-kit «Video previews and player»; page-movie-tv-details, D6;
 // page-season-episode-modal, D3; каркас — дошки модалки епізоду,
@@ -53,6 +62,7 @@ export default function Modal(props: Props) {
     const closingByProp = useRef(false);
     const hydrated = useHydrated();
     const tall = props.size === 'tall';
+    const search = props.size === 'search';
 
     useLayoutEffect(() => {
         const dialog = dialogRef.current;
@@ -83,9 +93,10 @@ export default function Modal(props: Props) {
             className={
                 cn([
                     'm-auto w-[calc(100%-40px)] overflow-hidden rounded-16 bg-surface p-0 text-text shadow-modal backdrop:bg-bg/72 backdrop:backdrop-blur-xl',
-                    props.size === 'photo' ? 'max-w-115.25' : 'max-w-200',
+                    WIDTHS[ props.size ?? 'fit' ],
                     { 'h-[calc(100dvh-80px)] max-h-none max-md:h-[calc(100dvh-120px)]': tall },
-                    'max-md:mb-0 max-md:w-full max-md:max-w-full max-md:rounded-b-none max-md:shadow-sheet'
+                    'max-md:mb-0 max-md:w-full max-md:max-w-full max-md:rounded-b-none max-md:shadow-sheet',
+                    { 'open:flex max-md:m-0 max-md:h-dvh max-md:max-h-none max-md:rounded-none max-md:bg-bg max-md:shadow-none md:mt-24 md:max-h-[calc(100dvh-136px)]': search }
                 ])
             }
             onClose={ () => {
@@ -107,24 +118,26 @@ export default function Modal(props: Props) {
                 className={
                     cn([
                         'relative flex flex-col',
-                        { 'h-full': tall }
+                        { 'h-full': tall, 'min-h-0 w-full': search }
                     ])
                 }
             >
-                <span
-                    aria-hidden="true"
-                    className={
-                        cn([
-                            'absolute top-2 left-1/2 h-1 w-10 -translate-x-1/2 rounded-full bg-white/40',
-                            'md:hidden'
-                        ])
-                    }
-                />
+                { search ? null : (
+                    <span
+                        aria-hidden="true"
+                        className={
+                            cn([
+                                'absolute top-2 left-1/2 h-1 w-10 -translate-x-1/2 rounded-full bg-white/40',
+                                'md:hidden'
+                            ])
+                        }
+                    />
+                ) }
                 <div
                     className={
                         cn([
                             'flex shrink-0 items-center gap-2 p-5',
-                            'md:border-b md:border-white/6'
+                            search ? 'gap-4 pb-0' : 'md:border-b md:border-white/6'
                         ])
                     }
                 >
@@ -152,7 +165,7 @@ export default function Modal(props: Props) {
                         cn([
                             'flex flex-col gap-5 px-5 pb-5 transition-opacity aria-busy:opacity-60',
                             { 'min-h-0 flex-1 overflow-y-auto overscroll-contain pb-0 after:pointer-events-none after:sticky after:bottom-0 after:-mt-5 after:h-20 after:shrink-0 after:soft-shade after:[--shade-color:var(--color-surface)]': tall },
-                            'md:pt-5'
+                            search ? 'min-h-0 flex-auto pt-5 pb-0' : 'md:pt-5'
                         ])
                     }
                 >

@@ -85,8 +85,9 @@
    - **Клавіатура й закриття** (рішення користувача 2026-12-18): у кільці кнопка — лише центральне фото (зараз усі `aria-hidden` і не у фокусі), до решти доходять стрілками; після закриття модалки кільце стає на фото, яке дивилися останнім, і фокус — на ньому.
    - **Свайп кільця** — pointer-події пальцем і мишею над тією самою `position` з `useHeroCarousel`, прилипання до найближчого фото; перетягування не відкриває модалку, вертикальний скрол сторінки не ламається. Кільце лишається на CSS, без three.js.
    - **Crew на деталях** — у DOM перші 4 відділи по 3 людини, решту монтує «Show more» (`content-visibility`), без JS — у `<noscript>`, як `Filmography`. Змінило вимогу «Cast and crew» (media-details-page): доти всі люди були в розмітці, приховані стилями. Замір dev-HTML до зміни: Avatar — 986 посилань, 82 % елементів сторінки; Endgame — 592, 63 %; Fight Club — 187, 50 %. Після неї Fight Club — 11 посилань, елементів на сторінці 2723 → 1474.
-11. **`search`** — сторінка пошуку.
-    - 👤 Попап пошуку в `<dialog>`.
+11. **`search`** ✅ (2026-12-18) — сторінка `/search` (стан — в адресі, пошук під час набору, без JS — форма) і попап пошуку в хедері (тренди, прев'ю з лічильниками).
+    - 🤖 Попап пошуку в `<dialog>` ✅ (2026-12-18) — за планом був 👤, рішення користувача 2026-12-18.
+    - ⏳ Перевірка деплою (`check-deploy`) відкладена разом зі змінами 8–10: Netlify недоступний, вичерпано ліміти (2026-12-18).
 
 ### Фаза C — 3D
 
@@ -128,7 +129,7 @@
 |---|---|---|---|
 | 1.1 | ✔H `?type=` не валідується: `/movies?type=550` → 500 (деталі фільму замість списку), `?type=550/similar` показує similar як «Movies»; на TV `?type=1399/season/1` ще й колізія query key із сезоном; `generateMetadata` підписує невідомий type як «Upcoming»/«Top rated» | `app/[locale]/movies/[[...page]]/page.tsx:68,82`, TV — те саме | 5 ✅ (2026-12-14): `validateSearch` зі схемою переліку + `onError` → 404 (SSR і клієнтський перехід), e2e `lists.spec.ts` |
 | 1.2 | ✔H Page 1 має дві адреси (`/movies` і `/movies/page/1`); пагінація, фільтри й пошук пушать `/page/1` | `components/app/Pagination/Pagination.tsx:22-26`, усі `Filter.tsx`, `Search.tsx:35` | 4 ✅ (2026-12-14): `Pagination` — page 1 без `page`, решта search params незмінні; 5 ✅ (2026-12-14): фільтри (`SearchParamTabs`) скидають `page`, `stripSearchParams` прибирає значення за замовчуванням; 11 — пошук |
-| 1.3 | ✔L Пошук за межами сторінок показує «No results» замість 404 і без пагінації назад | `search/[[...page]]/page.tsx` | 11 |
+| 1.3 | ✔L Пошук за межами сторінок показує «No results» замість 404 і без пагінації назад | `search/[[...page]]/page.tsx` | 11 ✅ (2026-12-18): `ensurePageInRange` → 404, e2e |
 | 1.4 | ✔M Пункт меню на поточній сторінці disabled лише в uk (порівняння з `/${locale}${href}`): на `/uk/movies?type=top_rated` не скинути фільтр | `Header/components/Navigation/Navigation.tsx:110` | 4 ✅ (2026-12-14): `<Link activeOptions>` дає `aria-current` в обох мовах, поточний пункт лишається посиланням — скидає фільтр |
 | 1.5 | ✔L Метадані списків однакові для всіх сторінок і type | усі `generateMetadata` списків | 5 ✅ (2026-12-14): `head()` з `match.search` — «Movies: Top rated, page 2», опис = підзаголовок списку |
 
@@ -136,18 +137,18 @@
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 2.1 | ✔H Поле пошуку не стежить за URL: Back/Forward лишає старий текст | `search/components/Search.tsx:21` | 11 |
-| 2.2 | ✔M Кожна пауза під час набору — новий запис в історії (`push` замість `replace`) | `Search.tsx:38` | 11 |
-| 2.3 | ✔H Порожній пошук робить запит до TMDB і показує «No results» до того, як користувач щось набрав | `search/[[...page]]/page.tsx:54-66`, `Content.tsx:61` | 11 |
-| 2.4 | ✔M Без `trim` і без мінімальної довжини на сторінці (у попапі — 3, але пробіли проходять) | `Search.tsx:29`, `Navigation.tsx:84-85` | 11 |
-| 2.5 | ✔M Пошук із хедера — нативний GET-form: повне перезавантаження, кеш втрачається | `Navigation.tsx:74-75` | 11 |
-| 2.6 | ?L Клік по фільтру під час debounce — дві навігації | `search/components/Filter/Filter.tsx:52-60` | 11 |
+| 2.1 | ✔H Поле пошуку не стежить за URL: Back/Forward лишає старий текст | `search/components/Search.tsx:21` | 11 ✅ (2026-12-18): `useSearchTerm` відрізняє чужу навігацію від власної; Back/Forward — e2e |
+| 2.2 | ✔M Кожна пауза під час набору — новий запис в історії (`push` замість `replace`) | `Search.tsx:38` | 11 ✅ (2026-12-18): набір — `replace`, історія без проміжних запитів; e2e |
+| 2.3 | ✔H Порожній пошук робить запит до TMDB і показує «No results» до того, як користувач щось набрав | `search/[[...page]]/page.tsx:54-66`, `Content.tsx:61` | 11 ✅ (2026-12-18): без запиту — «Start your search», `loader` у TMDB не ходить |
+| 2.4 | ✔M Без `trim` і без мінімальної довжини на сторінці (у попапі — 3, але пробіли проходять) | `Search.tsx:29`, `Navigation.tsx:84-85` | 11 ✅ (2026-12-18): `activeQuery` — одне правило (3 символи без крайніх пробілів) для роуту, поля й попапа |
+| 2.5 | ✔M Пошук із хедера — нативний GET-form: повне перезавантаження, кеш втрачається | `Navigation.tsx:74-75` | 11 ✅ (2026-12-18): попап — перехід роутера; форма — лише без JS |
+| 2.6 | ?L Клік по фільтру під час debounce — дві навігації | `search/components/Filter/Filter.tsx:52-60` | 11 ✅ (2026-12-18): blur одразу робить запит адресою, фільтр додається до неї; e2e |
 
 ### 3. Ключі React і списки
 
 | # | Баг | Де | Зміна |
 |---|---|---|---|
-| 3.1 | ✔M `key={id}` у змішаних списках (movie і tv id з різних просторів) і в recommendations між сторінками | trending/home/search `Content.tsx`, `Recommendations.tsx:25` | 2 ✅ дані (2026-12-11), 5 ✅ (2026-12-14): тренди — `MultiCard` з ключем `card.key`, RTL на однакових id; 6 ✅ (2026-12-15): ряди головної — `CardRow` з ключем `card.key`, RTL «фільм і серіал з однаковим id»; 7 ✅ (2026-12-16): рекомендації між сторінками — без дублів за `key` |
+| 3.1 | ✔M `key={id}` у змішаних списках (movie і tv id з різних просторів) і в recommendations між сторінками | trending/home/search `Content.tsx`, `Recommendations.tsx:25` | 2 ✅ дані (2026-12-11), 5 ✅ (2026-12-14): тренди — `MultiCard` з ключем `card.key`, RTL на однакових id; 6 ✅ (2026-12-15): ряди головної — `CardRow` з ключем `card.key`, RTL «фільм і серіал з однаковим id»; 7 ✅ (2026-12-16): рекомендації між сторінками — без дублів за `key`; 11 ✅ (2026-12-18): пошук — `MultiCard` і `card.key` |
 | 3.2 | ✔L Дублі в combined credits (людина з кількома посадами) | `persons/[id]/components/Timeline.tsx`, crew-каруселі | 2 ✅ дані (2026-12-11), 7 ✅ (2026-12-16): Crew на деталях — людина з кількома посадами одним рядком (посади через кому); 10 ✅ (2026-12-18): фільмографія — тайтл один раз у своєму відділі, ролі через « / », посади через кому |
 
 ### 4. Query і помилки
@@ -197,7 +198,7 @@
 | # | Баг | Де | Зміна |
 |---|---|---|---|
 | 9.1 | ✔M Перемикач мови: `aria-label` перекриває видимий текст, показує поточну мову, а не цільову | `Header/components/SwitchLocale.tsx:24-34` | 3 ✅ (2026-12-14): посилання з видимою цільовою мовою, ім'я «UK — Українська», `hreflang`/`lang`; канвас оновлено; компонент — 👤 `LocaleSwitcher.tsx` |
-| 9.2 | ✔L–M Поле пошуку в хедері без видимого фокусу (`outline: none`) | `styles/parts/header/navigation.css:41` | 4 ✅ (2026-12-14): у хедері іконка пошуку з видимим фокусом замість поля, 19 — фокус поля на сторінці пошуку |
+| 9.2 | ✔L–M Поле пошуку в хедері без видимого фокусу (`outline: none`) | `styles/parts/header/navigation.css:41` | 4 ✅ (2026-12-14): у хедері іконка пошуку з видимим фокусом замість поля; 11 ✅ (2026-12-18): фокус поля на сторінці пошуку й у попапі — глобальна обводка `:focus-visible` |
 | 9.3 | ✔L Голі числа popularity, `alt` бекдропа дублює назву, підписи соцмереж — сирі ключі | `PersonCard`, `CastCard`, `MovieDetails.tsx:42`, `SocialLinks.tsx:18` | 4 ✅ (2026-12-14): картки без popularity, `alt=""` у постерів (назва вже в тексті посилання); 7 ✅ (2026-12-16): бекдроп hero `alt=""`, соцмережі деталей — іконки з `aria-label` назвою мережі (`SOCIAL_LABELS`); 19 — решта |
 
 ### 10. Мертвий код
@@ -216,10 +217,10 @@
 | O6 | Home і `/trending/day` p1 — різні ключі; reviews з locale в ключі | дубль кешу | одна фабрика на ендпоінт | 2 ✅ (2026-12-11), 6 ✅ (2026-12-15): ряди головної й `/trending` (`all/day`, `all/week`, p1) — той самий запис кешу, e2e «Show all без запиту `/_serverFn`»; 7 ✅ (2026-12-16): «All trending … today» на деталях — той самий запис, що `/trending?type=…`; відгуки без мови в ключі |
 | O7 | ~15 ручних пар key+fn між `page.tsx` і `Content.tsx`; `PrefetchSuspense`, `withNotFound`, boilerplate | **висока** для підтримки | `queryOptions` + loader + `useSuspenseQuery` | 2, 5 ✅ (2026-12-14): сторінки списків — `loaderDeps` → `ensureQueryData` → `useSuspenseQuery` з тими самими опціями; 6 ✅ (2026-12-15): головна — чотири `ensureQueryData` паралельно, без `useQueries` + `combine`; 7 ✅ (2026-12-16): деталі — `detailsQueries` (деталі, тренди, відгуки) паралельно в `loader` |
 | O8 | Проксі + allow-list шляхів + allow-list параметрів — три джерела правди | **висока** | `createServerFn` | 2 ✅ (2026-12-11) |
-| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7 ✅ (2026-12-16): один `MediaDetailsPage` на `/movies/$id` і `/tv-shows/$id`; 8 ✅ (2026-12-17): один `SimilarPage` на обидві сторінки схожих |
+| O9 | Movie/TV-близнюки (~2500 рядків), trending day/week копії, 4 Filter, 5 копій switch по `media_type` | **висока** | медіа-модуль, `/trending?time` (замість `/trending/$time`, page-lists D1), `SearchParamTabs`, `MultiCard` | 4 ✅ `MultiCard` (2026-12-14), 5 ✅ (2026-12-14): один `/trending`, один `SearchParamTabs`, одна `MediaListPage` для Movie і TV; 7 ✅ (2026-12-16): один `MediaDetailsPage` на `/movies/$id` і `/tv-shows/$id`; 8 ✅ (2026-12-17): один `SimilarPage` на обидві сторінки схожих; 11 ✅ (2026-12-18): пошук — ті самі `SearchParamTabs` і `MultiCard`; рядок попапа і фільмографії — один `RowFrame` |
 | O10 | YouTube-iframe на кожне відео | **висока** | фасад | 7 ✅ (2026-12-16): `VideoPreview` — обкладинка, iframe `youtube-nocookie` лише в `Modal` після кліку; без JS — посилання на YouTube |
 | O11 | Backdrop `original` (1–3 MB) з preload під затемненням 85 %; фото Person двічі; ~7 preload-іконок | **висока** для LCP | ≤ `w1280`, `fetchpriority="low"`, preload лише LCP-постера, inline SVG | 4 ✅ (2026-12-14): ≤ `w1280`, `fetchpriority` у `TmdbImage`, `tmdbPreloadLink` для LCP-постера — підключать детальні сторінки; 7 ✅ (2026-12-16): деталі — preload постера hero з `HERO_POSTER_SIZES`, бекдроп ≤ w1280; 10 ✅ (2026-12-18): фото людини в hero й на фоні — з ширин `profile` (до h632), preload одного файлу |
-| O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver`; 6 ✅ (2026-12-15): ряди-каруселі — `CardRow` на scroll-snap + `scrollBy` + `IntersectionObserver` замість Swiper; 7 ✅ (2026-12-16): деталі — `ExpandableText` (`line-clamp`) замість react-truncate, `Modal` на `<dialog>`, попап на `popover` + `@floating-ui/dom` замість Radix; 9 ✅ (2026-12-17): модалка епізоду — `<dialog>` з SSR, ARIA-таби без бібліотек, відео на місці прев'ю; 10а ✅ (2026-12-18): перегляд фото — той самий `<dialog>`, свайп кільця — pointer-події (`useRingDrag`) |
+| O12 | Swiper (~113 KB разом із react-truncate), Radix (~65 KB), `@mantine/hooks` (scroll-to-top ре-рендерить на кожен скрол) | середня | нативне | 4 ✅ (2026-12-14): shell без Swiper, Radix і `@mantine/hooks`; «нагору» — `IntersectionObserver`; 6 ✅ (2026-12-15): ряди-каруселі — `CardRow` на scroll-snap + `scrollBy` + `IntersectionObserver` замість Swiper; 7 ✅ (2026-12-16): деталі — `ExpandableText` (`line-clamp`) замість react-truncate, `Modal` на `<dialog>`, попап на `popover` + `@floating-ui/dom` замість Radix; 9 ✅ (2026-12-17): модалка епізоду — `<dialog>` з SSR, ARIA-таби без бібліотек, відео на місці прев'ю; 10а ✅ (2026-12-18): перегляд фото — той самий `<dialog>`, свайп кільця — pointer-події (`useRingDrag`); 11 ✅ (2026-12-18): попап — `Modal` на `<dialog>`, debounce — власний `useDebouncedValue` замість `@mantine/hooks` |
 | O13 | Плейсхолдер data-URI в `style` кожної картки, імпорт із `next/dist/...` | низька | CSS-фон обгортки | 4 ✅ (2026-12-14): плейсхолдер — фон обгортки постера |
 | O14 | Власний `NavigationProgress` з подіями | середня | `useRouterState` | 4 ✅ (2026-12-14): `ProgressBar` на `useRouterState` |
 | O15 | `staleTime: Infinity` vs revalidate vs `Cache-Control` max-age 60; `gcTime` 5 хв | середня | одна таблиця | 2 ✅ (2026-12-11) |

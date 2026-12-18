@@ -10,7 +10,7 @@ import { extendTailwindMerge } from 'tailwind-merge';
 const twMerge = extendTailwindMerge({
     extend: {
         theme: {
-            text: [ '10', '12', '14', '16', '20', '24', '32', '36', '42', '44', '48', '56', '72', '88', '104', '120', '168' ],
+            text: [ '10', '12', '14', '16', '20', '24', '28', '32', '36', '42', '44', '48', '56', '72', '88', '104', '120', '168' ],
             radius: [ '8', '12', '16' ],
             shadow: [ 'poster', 'poster-lit', 'lamp', 'ring-poster', 'ring-poster-lit', 'hero-poster', 'modal', 'sheet', 'popover' ]
         }

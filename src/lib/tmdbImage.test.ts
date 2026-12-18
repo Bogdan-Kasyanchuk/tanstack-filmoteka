@@ -5,7 +5,6 @@ import {
     CARD_GRID_SIZES,
     CARD_ROW_SIZES,
     CAST_ROW_SIZES,
-    CREDIT_POSTER_SIZES,
     EPISODE_CARD_SIZES,
     EPISODE_DIALOG_STILL_SIZES,
     EPISODE_STILL_GRID_SIZES,
@@ -16,6 +15,7 @@ import {
     PHOTO_RING_SIZES,
     PHOTO_ROW_SIZES,
     RING_POSTER_SIZES,
+    ROW_IMAGE_SIZES,
     SEASON_POSTER_SIZES,
     SIMILAR_POSTER_SIZES,
     VIDEO_ROW_SIZES
@@ -146,6 +146,6 @@ describe('sizes', () => {
         expect(PHOTO_ROW_SIZES).toBe('(min-width: 1320px) 150px, (min-width: 1024px) 16vw, (min-width: 768px) 19vw, 31vw');
         expect(PHOTO_RING_SIZES).toBe('(min-width: 768px) 160px, 124px');
         expect(PHOTO_DIALOG_SIZES).toBe('(min-width: 768px) 421px, calc(100vw - 40px)');
-        expect(CREDIT_POSTER_SIZES).toBe('44px');
+        expect(ROW_IMAGE_SIZES).toBe('44px');
     });
 });

@@ -22,16 +22,39 @@ const trendingPerson = (readFixture('trending-person-day.en.json') as { results:
 export const PERSON_SIX_PHOTOS_ID = trendingPerson.id;
 export const PERSON_SIX_PHOTOS_NAME = trendingPerson.name;
 
+// Пошук (зміна search, D12). Фікстури записані на запит «the», а `lookup` запиту
+// не бачить, тож на будь-який інший він віддав би те саме. Ці запити — нічого
+// не знайдено, сторінка від `SEARCH_LAST_PAGE + 1` — за межами результатів.
+export const SEARCH_NONE_QUERIES = [ 'zorro', 'xyzq' ];
+export const SEARCH_LAST_PAGE = 3;
+// Запит, на якому TMDB падає, — помилка даних на SSR.
+export const SEARCH_FAIL_QUERY = 'kaboom';
+
 type RawPerson = { images: { profiles: unknown[] } };
 
+const SERVER_ERROR = { status_code: 11, status_message: 'Internal error: Something went wrong, contact TMDB.' };
 const EMPTY_PAGE = { page: 1, results: [], total_pages: 0, total_results: 0 };
 
 export type ScenarioResponse = { status: number, body: unknown };
 
 // `null` — звичайна відповідь з фікстур.
-export function scenario(path: string, lookup: (path: string) => ScenarioResponse): ScenarioResponse | null {
+export function scenario(path: string, params: URLSearchParams, lookup: (path: string) => ScenarioResponse): ScenarioResponse | null {
+    if (path.startsWith('search/')) {
+        if (params.get('query') === SEARCH_FAIL_QUERY) {
+            return { status: 500, body: SERVER_ERROR };
+        }
+
+        if (SEARCH_NONE_QUERIES.includes(params.get('query') ?? '')) {
+            return { status: 200, body: EMPTY_PAGE };
+        }
+
+        if (Number(params.get('page')) > SEARCH_LAST_PAGE) {
+            return { status: 200, body: { page: Number(params.get('page')), results: [], total_pages: SEARCH_LAST_PAGE, total_results: 47 } };
+        }
+    }
+
     if (path === `movie/${ REVIEWS_FAIL_ID }/reviews`) {
-        return { status: 500, body: { status_code: 11, status_message: 'Internal error: Something went wrong, contact TMDB.' } };
+        return { status: 500, body: SERVER_ERROR };
     }
 
     if (path === `movie/${ REVIEWS_FAIL_ID }`) {

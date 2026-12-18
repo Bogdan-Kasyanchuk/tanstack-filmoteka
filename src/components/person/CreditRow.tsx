@@ -1,11 +1,8 @@
 import { Link } from '@tanstack/react-router';
 
-import { NoImage } from '@/components/icons';
+import { ROW_LINK, ROW_TEXT, ROW_TITLE, RowImage } from '@/components/cards/RowFrame';
 import Badge from '@/components/ui/Badge';
-import TmdbImage from '@/components/ui/TmdbImage';
-import cn from '@/lib/cn';
 import { formatYear } from '@/lib/format';
-import { CREDIT_POSTER_SIZES } from '@/lib/imageSizes';
 import { m } from '@/paraglide/messages';
 
 import type { Credit } from './filmographyGroups';
@@ -18,10 +15,7 @@ type Props = {
 // Person / MobilePerson, `.rowcard`): постер 44, назва в один рядок, «as … · N
 // episodes», справа — тип і рік. Увесь рядок — посилання на тайтл; доступне
 // ім'я — його текст, тож постер декоративний, а `{ ' ' }` між частинами не дає
-// словам злипнутися.
-//
-// Обводка фокуса — всередину: розгорнуті рядки мають `content-visibility`
-// (`credit-lazy`), і все за межами рядка браузер обрізав би.
+// словам злипнутися. Каркас рядка — `RowFrame`, спільний з попапом пошуку.
 export default function CreditRow(props: Props) {
     const { card, kind, roles, episodeCount } = props.credit;
     const year = formatYear(card.date);
@@ -35,40 +29,14 @@ export default function CreditRow(props: Props) {
         <Link
             to={ card.media === 'movie' ? '/movies/$id' : '/tv-shows/$id' }
             params={ { id: card.id } }
-            className={
-                cn([
-                    'flex w-full min-w-0 items-center gap-2 rounded-12 border border-white/6 bg-surface p-2 text-text transition hover:border-white/12 hover:bg-raised focus-visible:-outline-offset-2',
-                    'md:gap-3 md:p-3'
-                ])
-            }
+            className={ ROW_LINK }
         >
-            <span className="flex aspect-2/3 w-11 shrink-0 items-center justify-center overflow-hidden rounded-12 bg-raised">
-                { card.posterPath ? (
-                    <TmdbImage
-                        kind="poster"
-                        path={ card.posterPath }
-                        alt=""
-                        sizes={ CREDIT_POSTER_SIZES }
-                        className="size-full object-cover"
-                    />
-                ) : (
-                    <NoImage
-                        size={ 20 }
-                        className="text-dim"
-                    />
-                ) }
-            </span>
-            <span className="flex min-w-0 flex-1 flex-col gap-2">
-                <span
-                    className={
-                        cn([
-                            'truncate text-14 font-bold',
-                            'md:text-16'
-                        ])
-                    }
-                >
-                    { card.title }
-                </span>
+            <RowImage
+                kind="poster"
+                path={ card.posterPath }
+            />
+            <span className={ ROW_TEXT }>
+                <span className={ ROW_TITLE }>{ card.title }</span>
                 { meta ? (
                     <>
                         { ' ' }

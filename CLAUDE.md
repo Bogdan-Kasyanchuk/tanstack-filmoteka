@@ -202,8 +202,8 @@ uk — `/uk/movies`; шляхи однакові.
 
 - **Shell** — `src/components/shell/`, рендерить `RootDocument` у `__root.tsx`:
   `Header` (меню — `navItems.ts`, активність через `<Link activeOptions>`, без
-  власного порівняння шляхів), `TabBar` (mobile), `Footer`, `ScrollToTop`,
-  `ProgressBar` (`useRouterState`). Shell без даних — він живе й на 404 та
+  власного порівняння шляхів; кнопка пошуку — `SearchTrigger`), `TabBar`
+  (mobile), `Footer`, `ScrollToTop`, `ProgressBar` (`useRouterState`). Shell без даних — він живе й на 404 та
   помилках.
 - **Сторінки станів** — там само: `NotFoundPage`, `ErrorPage`, `PendingPage`
   (`ReelBackdrop` + `StateLayout` — декор 404 і помилки). Підключені двічі: у
@@ -213,11 +213,12 @@ uk — `/uk/movies`; шляхи однакові.
 - **UI kit** — `src/components/ui/`: `Button`/`ButtonLink`/`IconButton`/`IconLink`
   (класи — `classes.ts`: `buttonClasses`, `iconButtonClasses`, `CONTAINER` —
   контейнер контенту 1280), `Badge`, `ImageBadge`, `Skeleton`, `Spinner`,
-  `Breadcrumbs`, `PageHeading`, `Pagination`, `SearchParamTabs`, `TmdbImage`,
+  `Breadcrumbs`, `PageHeading`, `Pagination`, `SearchParamTabs`, `CountTabs`, `TmdbImage`,
   `Modal`, `ModalStepper`. Іконки —
   `src/components/icons/` (inline SVG, `aria-hidden`).
 - **Картки** — `src/components/cards/`: `MediaCard`, `PersonCard`, `PersonTile`,
-  `MultiCard` (змішані списки), `CardGrid`, `CardGridSkeleton`; ряд-карусель —
+  `MultiCard` (змішані списки), `CardGrid`, `CardGridSkeleton`, `RowFrame` (рядок-
+  посилання з картинкою 44: фільмографія, попап пошуку); ряд-карусель —
   `CardRow` (`src/components/ui/`). **Сторінки не пишуть своїх карток, сіток і
   рядів** — беруть ці. Доступне ім'я картки — текст
   посилання (назва + мета + рейтинг), тому `alt=""` у постера.
@@ -252,6 +253,7 @@ uk — `/uk/movies`; шляхи однакові.
 | `page-similar.md` | схожі: роут із `params` і `page`, спільний кеш деталей |
 | `page-season.md` | сезон і модалка епізоду в адресі, `Modal`, ARIA tabs |
 | `page-person.md` | людина: фільмографія, галерея, `PhotoRing` |
+| `page-search.md` | `/search` і попап пошуку: каркас з `<Outlet />`, `useSearchTerm`, `activeQuery`, `useSearchPreview` |
 
 Нова сторінка — новий файл у `.claude/rules/` з `paths` і рядок у цій таблиці,
 а не розділ тут.
