@@ -1,3 +1,5 @@
+import { readFixture } from '../../fixtures/tmdb/lookup.ts';
+
 // Особливі відповіді мока TMDB для e2e (окремий модуль: його імпортують і
 // сервер, і тести, а `server.ts` при імпорті запустив би сервер).
 //
@@ -10,6 +12,17 @@ export const REVIEWS_FAIL_ID = 550550;
 // фікстура 550 з порожнім `similar` (тож `hasSimilar` false і кнопки Similar
 // немає), а окремий ендпоінт схожих — порожня перша сторінка.
 export const SIMILAR_NONE_ID = 550551;
+
+// Людина з шістьма фото (page-person, D9; spec «Six photos on different widths»,
+// «Next person starts fresh»): фікстура 17288 під іншим id та ім'ям. Це перша
+// людина трендів дня — тож на неї веде «Trending today» сторінки людини, і
+// перезапис фікстур нічого не ламає.
+const trendingPerson = (readFixture('trending-person-day.en.json') as { results: { id: number, name: string }[] }).results[ 0 ]!;
+
+export const PERSON_SIX_PHOTOS_ID = trendingPerson.id;
+export const PERSON_SIX_PHOTOS_NAME = trendingPerson.name;
+
+type RawPerson = { images: { profiles: unknown[] } };
 
 const EMPTY_PAGE = { page: 1, results: [], total_pages: 0, total_results: 0 };
 
@@ -35,6 +48,26 @@ export function scenario(path: string, lookup: (path: string) => ScenarioRespons
         return details.status === 200
             ? { status: 200, body: { ...details.body as object, id: SIMILAR_NONE_ID, similar: EMPTY_PAGE } }
             : details;
+    }
+
+    if (path === `person/${ PERSON_SIX_PHOTOS_ID }`) {
+        const person = lookup('person/17288');
+
+        if (person.status !== 200) {
+            return person;
+        }
+
+        const body = person.body as RawPerson;
+
+        return {
+            status: 200,
+            body: {
+                ...body,
+                id: PERSON_SIX_PHOTOS_ID,
+                name: PERSON_SIX_PHOTOS_NAME,
+                images: { ...body.images, profiles: body.images.profiles.slice(0, 6) }
+            }
+        };
     }
 
     return null;

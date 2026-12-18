@@ -83,6 +83,8 @@
     /* Перспектива постера hero деталей (D9): 1000px з дошки — між
        стандартними `midrange` (800) і `distant` (1200). */
     --perspective-hero: 1000px;
+    /* Кільце фото людини (page-person, D6; дошка PersonGallery). */
+    --perspective-photos: 700px;
 
     /* Тривалість переходів (`transition`, `transition-*`, `poster-lit`) —
        0.25 s на весь сайт (рішення користувача 2026-12-15; типово в Tailwind —
@@ -104,6 +106,8 @@
     --animate-dust: dust 14s linear infinite alternate;
     /* Постер hero деталей повертається в просторі (page-movie-tv-details, D9). */
     --animate-tilt: tilt 7s ease-in-out infinite alternate;
+    /* Кільце фото людини похитується навколо глядача (page-person, D6). */
+    --animate-pan: pan 8s ease-in-out infinite alternate;
 
     @keyframes shimmer {
         from {
@@ -179,6 +183,16 @@
 
         to {
             transform: rotateY(12deg) rotateX(-3deg);
+        }
+    }
+
+    @keyframes pan {
+        from {
+            transform: rotateY(-7deg);
+        }
+
+        to {
+            transform: rotateY(7deg);
         }
     }
 
@@ -266,6 +280,22 @@
         & > :nth-child(4) {
             display: block;
         }
+    }
+}
+
+/*
+ * Фільмографія людини (page-person, D4): розгорнуті рядки поза екраном
+ * браузер не малює (O16).
+ * Висота-заглушка — рядок з постером 66, падінгами й рамкою; `auto` запам'ятовує
+ * справжню після першого показу. Вміст обрізається по рядку, тому обводка
+ * фокуса `CreditRow` — всередину.
+ */
+@utility credit-lazy {
+    content-visibility: auto;
+    contain-intrinsic-height: auto 84px;
+
+    @variant md {
+        contain-intrinsic-height: auto 92px;
     }
 }
 

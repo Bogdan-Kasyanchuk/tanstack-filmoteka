@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react';
+
 import { NoImage } from '@/components/icons';
 import TmdbImage from '@/components/ui/TmdbImage';
 import cn from '@/lib/cn';
@@ -5,7 +7,12 @@ import { HERO_POSTER_SIZES } from '@/lib/imageSizes';
 
 type Props = {
     posterPath: string | null,
-    title: string
+    title: string,
+    // `profile` — фото людини (page-person, D2): інший набір ширин TMDB.
+    kind?: 'poster' | 'profile',
+    // Замість картинки, якої немає: за замовчуванням — іконка, у людини —
+    // ініціали.
+    fallback?: ReactNode
 };
 
 // Постер hero деталей (spec «Details hero»; page-movie-tv-details, D9; дошки
@@ -16,8 +23,8 @@ type Props = {
 // - Об'єм — CSS: перспектива 1000, `animate-tilt` (7 s туди й назад), задня
 //   пластина на 14px глибше й відблиск на 1px ближче. Під reduced motion
 //   анімацію гасить правило з app.css — постер стоїть рівно.
-// - Зміна 14 поставить сюди R3F-сцену, а цей компонент стане її fallback'ом
-//   з тими самими пропсами.
+// - Постер лишається на CSS (рішення користувача 2026-12-18): зміна 14 додасть
+//   сюди нахил за курсором і гіроскопом, без three.js.
 // - Картинка декоративна (`alt=""`): назва тайтлу — h1 поруч.
 export default function HeroPoster(props: Props) {
     return (
@@ -37,14 +44,14 @@ export default function HeroPoster(props: Props) {
                 <div className="relative size-full overflow-hidden rounded-12 bg-panel shadow-hero-poster">
                     { props.posterPath ? (
                         <TmdbImage
-                            kind="poster"
+                            kind={ props.kind ?? 'poster' }
                             path={ props.posterPath }
                             alt=""
                             sizes={ HERO_POSTER_SIZES }
                             className="size-full object-cover"
                             priority
                         />
-                    ) : (
+                    ) : props.fallback ?? (
                         <span
                             aria-hidden="true"
                             className="flex size-full items-center justify-center bg-linear-160 from-raised to-surface"

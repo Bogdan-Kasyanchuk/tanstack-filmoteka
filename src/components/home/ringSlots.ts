@@ -1,10 +1,7 @@
+import { mod } from '@/lib/mod';
+
 // Слотів у CSS-кільці hero: 10 постерів по 36° (дошки Main / Mobile).
 export const RING_SLOTS = 10;
-
-// Залишок, що для від'ємних чисел теж дає 0…m−1 (`-1 % 20 === -1` у JS).
-function mod(n: number, m: number) {
-    return ((n % m) + m) % m;
-}
 
 // Який фільм стоїть у кожному слоті кільця (page-home, D3).
 //

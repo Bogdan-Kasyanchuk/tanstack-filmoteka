@@ -22,7 +22,7 @@ export default function PersonCard(props: Props) {
     return (
         <Link
             to="/people/$id"
-            params={ { id: String(props.card.id) } }
+            params={ { id: props.card.id } }
             className={ CARD_LINK }
         >
             <PosterFrame>

@@ -10,7 +10,7 @@ import { m } from '@/paraglide/messages';
 // показує — сервер чекає loader'и.
 //
 // Оголошується лише `role="status"` з «Loading…»; бобіна, рамки й скелетон
-// — декор. Бобіна — статичний CSS-fallback для `3d-reel-loader`.
+// — декор. Бобіна лишається на CSS: 3D-лоадер скасовано (план, зміна 17).
 export default function PendingPage() {
     return (
         <div className="px-5">

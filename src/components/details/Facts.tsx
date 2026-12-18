@@ -9,7 +9,7 @@ type Props = {
 
 // Факти тайтлу (spec «Overview and facts»; дошки `.facts` / `.mfacts`): панель
 // р16, сітка 2 колонки; `dt` 12/600 капсом над `dd` 16/700 (mobile 14).
-// WebSite — на всю ширину, посиланням лампою в новій вкладці.
+// `wide` — на всю ширину; WebSite — посиланням лампою в новій вкладці.
 export default function Facts(props: Props) {
     if (props.facts.length === 0) {
         return null;
@@ -30,7 +30,7 @@ export default function Facts(props: Props) {
             { props.facts.map(fact => (
                 <div
                     key={ fact.key }
-                    className={ cn('min-w-0', { 'col-span-2': 'href' in fact }) }
+                    className={ cn('min-w-0', { 'col-span-2': fact.wide }) }
                 >
                     <dt className="mb-2 text-12 font-semibold tracking-[0.06em] text-muted uppercase">{ fact.label }</dt>
                     <dd

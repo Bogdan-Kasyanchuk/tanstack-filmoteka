@@ -22,7 +22,7 @@ export default function PersonRow(props: Props) {
     return (
         <Link
             to="/people/$id"
-            params={ { id: String(props.person.id) } }
+            params={ { id: props.person.id } }
             className="flex min-w-0 items-center gap-3 rounded-12 text-text transition-opacity hover:opacity-70 focus-visible:outline-offset-4"
         >
             <span className="size-11 shrink-0 overflow-hidden rounded-12 bg-panel">

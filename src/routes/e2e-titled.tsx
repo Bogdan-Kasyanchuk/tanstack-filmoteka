@@ -9,7 +9,8 @@ import { seo } from '@/lib/seo';
 // переході (lists.spec.ts), невалідний id і неіснуючий серіал при клієнтському
 // переході (details.spec.ts), тайтл без схожих при клієнтському переході
 // (similar.spec.ts; 550551 — `SIMILAR_NONE_ID` мока TMDB), неіснуючий сезон
-// і епізод при клієнтському переході (season.spec.ts).
+// і епізод при клієнтському переході (season.spec.ts), неіснуюча людина при
+// клієнтському переході (person.spec.ts).
 export const Route = createFileRoute('/e2e-titled')({
     head: () => ({ meta: seo({ title: 'Movies' }) }),
     component: RouteComponent
@@ -60,6 +61,12 @@ function RouteComponent() {
                 search={ { episode: 99 } }
             >
                 Invalid episode
+            </Link>
+            <Link
+                to="/people/$id"
+                params={ { id: 999999999 } }
+            >
+                Missing person
             </Link>
         </div>
     );

@@ -1,12 +1,10 @@
 import { useEffect, useState } from 'react';
 
+import { mod } from '@/lib/mod';
+
 const AUTOPLAY_MS = 5000;
 
 type Change = 'initial' | 'user' | 'auto';
-
-function mod(n: number, m: number) {
-    return ((n % m) + m) % m;
-}
 
 export function useHeroCarousel(options: { total: number, canAutoplay: boolean }) {
     const [ state, setState ] = useState({ position: 0, lastChange: 'initial' as Change });

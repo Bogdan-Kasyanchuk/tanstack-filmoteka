@@ -22,7 +22,7 @@ describe('detailsFacts', () => {
             { key: 'revenue', label: 'Revenue', value: '$100,853,753' },
             { key: 'spoken-languages', label: 'Spoken languages', value: 'English' },
             { key: 'countries', label: 'Countries', value: 'Germany • United States' },
-            { key: 'website', label: 'WebSite', href: 'https://www.20thcenturystudios.com/movies/fight-club' }
+            { key: 'website', label: 'WebSite', href: 'https://www.20thcenturystudios.com/movies/fight-club', wide: true }
         ]);
     });
 
@@ -42,7 +42,7 @@ describe('detailsFacts', () => {
             { key: 'original-language', label: 'Original language', value: 'English' },
             { key: 'spoken-languages', label: 'Spoken languages', value: 'English • German • Spanish' },
             { key: 'countries', label: 'Countries', value: 'United States' },
-            { key: 'website', label: 'WebSite', href: 'https://www.sonypictures.com/tv/breakingbad' }
+            { key: 'website', label: 'WebSite', href: 'https://www.sonypictures.com/tv/breakingbad', wide: true }
         ]);
     });
 
