@@ -5,6 +5,8 @@ import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import { loadEpisode, loadSeason } from '@/tmdb/tv.server';
 
 import { stubDialog, unstubDialog } from '../../../tests/unit/dialog';
+import { stubIntersectionObserver } from '../../../tests/unit/intersectionObserver';
+import { stubMatchMedia } from '../../../tests/unit/matchMedia';
 import { stubResizeObserver } from '../../../tests/unit/resizeObserver';
 import { renderAtUrl } from '../../../tests/unit/router';
 
@@ -20,6 +22,8 @@ const SEASON = '/tv-shows/1396/season/1';
 
 beforeEach(() => {
     stubDialog();
+    stubMatchMedia();
+    stubIntersectionObserver();
     stubResizeObserver();
 });
 

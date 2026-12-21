@@ -4,12 +4,14 @@ paths:
   - "src/routes/movies/*id.*"
   - "src/routes/tv-shows/*id.*"
   - "src/lib/routeParams*"
+  - "src/lib/deviceOrientation*"
   - "src/components/ui/ExpandableText*"
   - "src/components/ui/SectionTabs*"
   - "src/components/ui/SectionTitle*"
   - "src/components/ui/PersonRow*"
   - "src/components/ui/VideoPreview*"
   - "tests/e2e/details.spec.ts"
+  - "tests/e2e/poster-tilt.spec.ts"
 ---
 
 # Сторінки деталей
@@ -63,6 +65,25 @@ paths:
   — у `<noscript>`: люди відділу другим списком, відділи — прямо в сітці
   (`display: contents` і зняття приховування з `[data-collapsible]` —
   `NO_SCRIPT_CSS`). Не повертати всіх у DOM: у «Avatar» це 986 посилань.
+- **Нахил постера** (`poster-tilt`; ui-kit «Hero poster tilt») — `HeroPoster` +
+  `usePosterTilt(ref)`, спільний для деталей, сезону й людини:
+  - курсор діє в усьому `<section data-tilt-area>` — новому hero з `HeroPoster`
+    поставити цей атрибут (без нього діє лише над самим постером);
+  - два шари: `animate-tilt` похитується, `poster-follow` у ньому нахиляється.
+    `--sway` на обгортці — вага похитування, 0 на час нахилу. Перемикається
+    миттєво, а стрибок ховає FLIP у хуку (`switchSmoothly`). Не замінювати на
+    `transition: --sway` з `@property`: Firefox не показує переходу змінної в
+    keyframes, і постер стрибає на 16°;
+  - хук пише змінні прямо в `style`, без стану React і `requestAnimationFrame`;
+    кути — чисті функції в `posterTilt.ts`;
+  - датчик — лише без миші й поки постер на екрані; нейтраль — де пристрій
+    тримали, 3 s спокою — нова нейтраль і похитування;
+  - дозвіл — `src/lib/deviceOrientation.ts`: тиха спроба, далі один запит із
+    дотику до постера. «Рішення ще немає» iOS віддає відхиленим промісом,
+    Chromium — відповіддю `prompt`; це не відмова;
+  - тест, що рендерить hero, потребує `stubMatchMedia()` і
+    `stubIntersectionObserver()`; e2e датчика — `grantPermissions` і портретний
+    `screen`.
 - **Тести:** server fn у Vitest не працюють — тест, що рендерить infinite-запит,
   підміняє його `queryFn` на `load*` (`vi.mock('@/tmdb/media')`, зразок —
   `Reviews.test.tsx`). e2e — `tests/e2e/details.spec.ts`; сценарії мока TMDB —

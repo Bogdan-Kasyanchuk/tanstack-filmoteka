@@ -21,7 +21,8 @@ spec `person-page`; дошки `Person`, `MobilePerson`, `PersonGallery`, `Photo
   відділи дісталися б наступній людині.
 - **Спільне з деталями:** `HeroPoster` (`kind="profile"`, `fallback` — ініціали),
   `TextWithFacts` (розклад Overview і Biography), `Fact.wide` — рядок фактів на
-  всю ширину; `personFacts` повертає ті самі `Fact[]`.
+  всю ширину; `personFacts` повертає ті самі `Fact[]`. Фото нахиляється, як
+  постер деталей: `data-tilt-area` у `PersonHero`, правила — `page-details.md`.
 - **Фільмографія** — `filmographyGroups(person)`: відділ, яким людина відома →
   Acting → решта за кількістю. У DOM 12 рядків відділу, «Show more» монтує решту
   (`credit-lazy` — `content-visibility`, тож обводка фокуса `CreditRow` —

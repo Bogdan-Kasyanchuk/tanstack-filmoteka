@@ -5,6 +5,8 @@ import type { Locale } from '@/lib/locale';
 import type { Season } from '@/tmdb/schemas/tv';
 import { loadSeason } from '@/tmdb/tv.server';
 
+import { stubIntersectionObserver } from '../../../tests/unit/intersectionObserver';
+import { stubMatchMedia } from '../../../tests/unit/matchMedia';
 import { stubResizeObserver } from '../../../tests/unit/resizeObserver';
 import { renderAtUrl } from '../../../tests/unit/router';
 
@@ -18,6 +20,8 @@ vi.mock('@/tmdb/cache.server', () => ({ cacheFor: vi.fn() }));
 const PREFIX: Record<Locale, string> = { en: '', uk: '/uk' };
 
 beforeEach(() => {
+    stubMatchMedia();
+    stubIntersectionObserver();
     stubResizeObserver();
 });
 

@@ -177,13 +177,15 @@
         }
     }
 
+    /* `--sway` — вага похитування: 0, поки постер нахиляє користувач
+       (утиліта `poster-follow`); фаза анімації при цьому не губиться. */
     @keyframes tilt {
         from {
-            transform: rotateY(-16deg) rotateX(6deg);
+            transform: rotateY(calc(-16deg * var(--sway, 1))) rotateX(calc(6deg * var(--sway, 1)));
         }
 
         to {
-            transform: rotateY(12deg) rotateX(-3deg);
+            transform: rotateY(calc(12deg * var(--sway, 1))) rotateX(calc(-3deg * var(--sway, 1)));
         }
     }
 
@@ -389,6 +391,20 @@
     border-radius: inherit;
     transform: translateZ(1px);
     background: linear-gradient(115deg, rgb(255 226 160 / 0) 30%, rgb(255 226 160 / 0.32) 47%, rgb(255 226 160 / 0) 62%);
+}
+
+/*
+ * Шар нахилу постера hero за курсором і датчиком (poster-tilt, D1), усередині
+ * `animate-tilt`. `--tilt-x`, `--tilt-y` і вагу похитування `--sway` пише на
+ * обгортку `usePosterTilt`; без JS їх немає — є лише похитування.
+ *
+ * `--sway` перемикається між 1 і 0 миттєво: перехід змінної всередині
+ * keyframes Firefox не показує. Стрибок ховає хук — цей шар підхоплює позу
+ * постера й звідти плавно йде до цілі.
+ */
+@utility poster-follow {
+    transform: rotateY(var(--tilt-y, 0deg)) rotateX(var(--tilt-x, 0deg));
+    transition: transform var(--default-transition-duration) var(--ease-out);
 }
 
 /*

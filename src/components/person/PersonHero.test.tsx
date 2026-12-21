@@ -1,10 +1,12 @@
 import { screen, within } from '@testing-library/react';
-import { describe, expect, test, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 
 import type { Locale } from '@/lib/locale';
 import { loadPerson } from '@/tmdb/person.server';
 import type { Person } from '@/tmdb/schemas/person';
 
+import { stubIntersectionObserver } from '../../../tests/unit/intersectionObserver';
+import { stubMatchMedia } from '../../../tests/unit/matchMedia';
 import { renderAtUrl } from '../../../tests/unit/router';
 
 import PersonHero from './PersonHero';
@@ -15,6 +17,15 @@ import PersonHero from './PersonHero';
 vi.mock('@/tmdb/cache.server', () => ({ cacheFor: vi.fn() }));
 
 const PREFIX: Record<Locale, string> = { en: '', uk: '/uk' };
+
+beforeEach(() => {
+    stubMatchMedia();
+    stubIntersectionObserver();
+});
+
+afterEach(() => {
+    vi.unstubAllGlobals();
+});
 
 async function renderHero(locale: Locale, patch: Partial<Person> = {}) {
     const person = { ...await loadPerson({ id: 17288, locale }), ...patch };

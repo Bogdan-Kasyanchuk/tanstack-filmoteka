@@ -1,13 +1,25 @@
 import { render } from '@testing-library/react';
-import { describe, expect, test } from 'vitest';
+import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 
 import { HERO_POSTER_SIZES } from '@/lib/imageSizes';
 import { tmdbSrcSet } from '@/lib/tmdbImage';
+
+import { stubIntersectionObserver } from '../../../tests/unit/intersectionObserver';
+import { stubMatchMedia } from '../../../tests/unit/matchMedia';
 
 import HeroPoster from './HeroPoster';
 
 // Постер hero деталей і сезону, а з `kind="profile"` — фото людини
 // (page-person, D2).
+
+beforeEach(() => {
+    stubMatchMedia();
+    stubIntersectionObserver();
+});
+
+afterEach(() => {
+    vi.unstubAllGlobals();
+});
 
 describe('HeroPoster', () => {
     test('a poster by default', () => {
