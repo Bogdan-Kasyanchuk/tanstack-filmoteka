@@ -38,6 +38,24 @@ describe('useInView', () => {
         expect(observers[ 0 ]?.targets.has(screen.getByTestId('target'))).toBe(true);
     });
 
+    // Сцена не має вантажити код, доки браузер не сказав, що місце поруч
+    // (r3f-foundation, D2).
+    test('initial: false — not in view until the observer says so', () => {
+        const observers = stubIntersectionObserver();
+
+        render(<Probe options={ { initial: false } } />);
+
+        const target = screen.getByTestId('target');
+
+        expect(target).toHaveTextContent('false');
+
+        act(() => {
+            observers[ 0 ]?.report(target, true);
+        });
+
+        expect(target).toHaveTextContent('true');
+    });
+
     test('follows the element leaving and entering the viewport', () => {
         const observers = stubIntersectionObserver();
 

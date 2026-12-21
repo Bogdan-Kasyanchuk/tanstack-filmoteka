@@ -12,6 +12,36 @@ import reactHooks from 'eslint-plugin-react-hooks';
 import globals from 'globals';
 import tsEslint from 'typescript-eslint';
 
+// Назва файлу — межа бандла (r3f-foundation, D1): three.js імпортують лише
+// `*Scene.tsx`, `SceneCanvas.tsx` і їхні тести, решта потрапляє в спільні
+// чанки. `Scene.tsx` під маску теж підпадає, але це DOM-половина без three.js.
+const SCENE_FILES = [
+    '**/*Scene.tsx',
+    '**/*Scene.test.tsx',
+    '**/SceneCanvas.tsx',
+    '**/SceneCanvas.test.tsx'
+];
+
+const DOM_SCENE_FILES = [
+    '**/Scene.tsx',
+    '**/Scene.test.tsx'
+];
+
+const noThree = {
+    '@typescript-eslint/no-restricted-imports': [
+        'error',
+        {
+            patterns: [
+                {
+                    group: [ 'three', 'three/*', '@react-three/*' ],
+                    allowTypeImports: true,
+                    message: 'three.js — лише у файлах сцен (*Scene.tsx, SceneCanvas.tsx): інакше він потрапить у спільний бандл.'
+                }
+            ]
+        }
+    ]
+};
+
 const eslintConfig = defineConfig([
     js.configs.recommended,
     tsEslint.configs.recommended,
@@ -431,6 +461,35 @@ const eslintConfig = defineConfig([
                         }
                     ]
                 }
+            ]
+        }
+    },
+
+    {
+        files: [
+            'src/**/*.{ts,tsx}',
+            'tests/**/*.{ts,tsx}'
+        ],
+
+        ignores: SCENE_FILES,
+
+        rules: noThree
+    },
+
+    {
+        files: DOM_SCENE_FILES,
+        rules: noThree
+    },
+
+    {
+        files: SCENE_FILES,
+
+        ignores: DOM_SCENE_FILES,
+
+        rules: {
+            // `args`, `position`, `intensity` — пропси three.js, а не DOM.
+            'react/no-unknown-property': [
+                'off'
             ]
         }
     },

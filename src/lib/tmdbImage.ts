@@ -6,25 +6,29 @@
 
 const BASE = 'https://image.tmdb.org/t/p';
 
-type Size = {
+type Size<TWidth extends number = number> = {
     // Сегмент адреси TMDB.
     size: string,
     // Ширина в пікселях — дескриптор `w` у srcset.
-    width: number
+    width: TWidth
 };
 
-const byWidth = (widths: number[]): Size[] => widths.map(width => ({ size: `w${ width }`, width }));
+// Літерали ширин лишаються в типі — з них `ImageWidth`.
+const byWidth = <const TWidth extends number>(widths: TWidth[]): Size<TWidth>[] => widths.map(width => ({ size: `w${ width }`, width }));
 
 const SIZES = {
     poster: byWidth([ 92, 154, 185, 342, 500, 780 ]),
     backdrop: byWidth([ 300, 780, 1280 ]),
     // h632 — за висотою; для srcset переводимо в ширину кадру 2:3.
-    profile: [ ...byWidth([ 45, 185 ]), { size: 'h632', width: 421 } ],
+    profile: [ ...byWidth([ 45, 185 ]), { size: 'h632', width: 421 as const } ],
     logo: byWidth([ 45, 92, 154, 185, 300, 500 ]),
     still: byWidth([ 92, 185, 300 ])
 } satisfies Record<string, Size[]>;
 
 export type ImageKind = keyof typeof SIZES;
+
+// Ширини, які TMDB має для типу: `ImageWidth<'poster'>` — 92 | 154 | … | 780.
+export type ImageWidth<TKind extends ImageKind> = (typeof SIZES)[ TKind ][ number ][ 'width' ];
 
 function url(size: Size, path: string) {
     return `${ BASE }/${ size.size }${ path }`;
@@ -39,6 +43,16 @@ export function tmdbSrc(kind: ImageKind, path: string) {
     const sizes: Size[] = SIZES[ kind ];
 
     return url(sizes[ Math.floor(sizes.length / 2) ]!, path);
+}
+
+// Адреса текстури для 3D-сцени (r3f-foundation, D6). WebGL бере картинку лише з
+// дозволом CORS, а CDN TMDB дає його тільки на запит з `Origin` і без
+// `Vary: Origin`. Якщо `<img>` уже поклав ту саму адресу в кеш, Chromium дістає
+// відповідь без дозволу й відмовляє. `?texture` — окремий запис у кеші.
+export function tmdbTextureUrl<TKind extends ImageKind>(kind: TKind, path: string, width: ImageWidth<TKind>) {
+    const sizes: Size[] = SIZES[ kind ];
+
+    return `${ url(sizes.find(size => size.width === width)!, path) }?texture`;
 }
 
 type PreloadInput = {

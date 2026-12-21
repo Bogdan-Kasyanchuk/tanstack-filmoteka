@@ -235,8 +235,8 @@ uk — `/uk/movies`; шляхи однакові.
   `prefers-reduced-motion: reduce` вимикає все одним правилом у `@layer base`,
   тож у компонентах `motion-reduce:` потрібен лише там, де стан без анімації
   має виглядати інакше (лінія прогресу).
-- **e2e-роути** `src/routes/e2e-titled.tsx` і `e2e-missing.tsx` — опори для
-  тестів shell, станів і списків; не видаляти.
+- **e2e-роути** `src/routes/e2e-titled.tsx`, `e2e-missing.tsx` і `e2e-scene.tsx` —
+  опори для тестів shell, станів, списків і 3D-сцен; не видаляти.
 
 ## Сторінки
 
@@ -253,6 +253,7 @@ uk — `/uk/movies`; шляхи однакові.
 | `page-similar.md` | схожі: роут із `params` і `page`, спільний кеш деталей |
 | `page-season.md` | сезон і модалка епізоду в адресі, `Modal`, ARIA tabs |
 | `page-person.md` | людина: фільмографія, галерея, `PhotoRing` |
+| `scenes.md` | 3D-сцени: `Scene`, `SceneCanvas`, як додати сцену, рух від `delta`, `tmdbTextureUrl`, e2e з підміною рендера |
 | `page-search.md` | `/search` і попап пошуку: каркас з `<Outlet />`, `useSearchTerm`, `activeQuery`, `useSearchPreview` |
 
 Нова сторінка — новий файл у `.claude/rules/` з `paths` і рядок у цій таблиці,
