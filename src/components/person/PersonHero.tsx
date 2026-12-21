@@ -36,7 +36,10 @@ export default function PersonHero(props: Props) {
     const hasBadges = person.department !== null || person.adult;
 
     return (
-        <section className="relative overflow-hidden">
+        <section
+            className="relative overflow-hidden"
+            data-tilt-area
+        >
             { person.profilePath ? (
                 <div
                     aria-hidden="true"

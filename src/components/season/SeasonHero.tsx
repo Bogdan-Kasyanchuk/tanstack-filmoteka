@@ -40,7 +40,10 @@ export default function SeasonHero(props: Props) {
     const date = formatDate(season.date, locale);
 
     return (
-        <section className="relative overflow-hidden">
+        <section
+            className="relative overflow-hidden"
+            data-tilt-area
+        >
             <div
                 aria-hidden="true"
                 className={

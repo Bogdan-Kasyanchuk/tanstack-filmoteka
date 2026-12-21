@@ -32,6 +32,8 @@ paths:
   `EPISODE_FIRST_ROW` = 4 з `priority`) → `EpisodeDialog`, лише коли
   `episode` є (без нього `<dialog>` у DOM немає). Поточна картка —
   `data-current`.
+- **Нахил постера** — як на деталях: `data-tilt-area` на `<section>` у
+  `SeasonHero`, правила — `page-details.md`.
 - **`EpisodeDialog`** — `Modal size="tall"`; стрілки — `IconLink` зі
   `stepOptions`, на краях — неактивна `IconButton` (фокус переходить на
   протилежну); лічильник — позиція в `season.episodes`; `busy` (`aria-busy` +

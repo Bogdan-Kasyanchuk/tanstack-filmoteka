@@ -64,7 +64,10 @@ export default function DetailsHero(props: Props) {
     const hasTrailer = details.videos.length > 0;
 
     return (
-        <section className="relative overflow-hidden">
+        <section
+            className="relative overflow-hidden"
+            data-tilt-area
+        >
             <div
                 aria-hidden="true"
                 className={
