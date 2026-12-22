@@ -2,6 +2,25 @@
     "$schema": "https://inlang.com/schema/inlang-message-format",
     "a11y_about": "About {name}",
     "a11y_breadcrumb": "Breadcrumb",
+    "a11y_career_map": [
+        {
+            "declarations": [
+                "input department",
+                "input count",
+                "input years",
+                "local countPlural = count: plural",
+                "local countText = count: number"
+            ],
+            "selectors": [
+                "countPlural"
+            ],
+            "match": {
+                "countPlural=one": "Career map: {department}, {countText} title, {years}",
+                "countPlural=other": "Career map: {department}, {countText} titles, {years}"
+            }
+        }
+    ],
+    "a11y_career_map_departments": "Career map department",
     "a11y_clear_search": "Clear search",
     "a11y_close": "Close",
     "a11y_episode_sections": "Episode sections",

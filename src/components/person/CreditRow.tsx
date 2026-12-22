@@ -5,7 +5,7 @@ import Badge from '@/components/ui/Badge';
 import { formatYear } from '@/lib/format';
 import { m } from '@/paraglide/messages';
 
-import type { Credit } from './filmographyGroups';
+import { type Credit, creditRole } from './filmographyGroups';
 
 type Props = {
     credit: Credit
@@ -17,11 +17,10 @@ type Props = {
 // ім'я — його текст, тож постер декоративний, а `{ ' ' }` між частинами не дає
 // словам злипнутися. Каркас рядка — `RowFrame`, спільний з попапом пошуку.
 export default function CreditRow(props: Props) {
-    const { card, kind, roles, episodeCount } = props.credit;
+    const { card, episodeCount } = props.credit;
     const year = formatYear(card.date);
-    const role = roles ? (kind === 'cast' ? m.label_as_character({ character: roles }) : m.label_as_job({ job: roles })) : null;
     const meta = [
-        role,
+        creditRole(props.credit),
         episodeCount === null ? null : m.count_episodes({ count: episodeCount })
     ].filter(Boolean).join(' · ');
 

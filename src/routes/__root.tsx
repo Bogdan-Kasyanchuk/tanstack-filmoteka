@@ -107,6 +107,9 @@ function publicPath(match: Match | undefined) {
 //
 // Галерея фото людини (page-person, D6): кільце без JS не крутиться, тож його
 // й ряд, що стоїть у парі з ним, сховано — усі фото показує сітка в `<noscript>`.
+//
+// Карта кар'єри (3d-person-constellation, D9): без JS видно перший відділ, тож
+// перемикач нічого не робив би.
 const NO_SCRIPT_CSS = [
     '[data-expandable]{-webkit-line-clamp:unset;line-clamp:none;display:block}',
     '[data-collapsible]>div{display:block}',
@@ -114,7 +117,8 @@ const NO_SCRIPT_CSS = [
     '[data-collapsible]>noscript{display:contents}',
     '[data-tabs] [role=tablist]{display:none}',
     '@layer base{[data-tabs] [role=tabpanel][hidden]{display:block!important}}',
-    '[data-photo-ring],[data-photo-row]{display:none}'
+    '[data-photo-ring],[data-photo-row]{display:none}',
+    '[data-career-tabs]{display:none}'
 ].join('');
 
 type Props = {
