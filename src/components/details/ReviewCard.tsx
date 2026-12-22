@@ -7,6 +7,7 @@ import { formatDateTime, formatNumber } from '@/lib/format';
 import { m } from '@/paraglide/messages';
 import { getLocale } from '@/paraglide/runtime';
 import type { Review } from '@/tmdb/schemas/reviews';
+import type { TextRun } from '@/tmdb/schemas/reviewText';
 
 type Props = {
     review: Review
@@ -19,6 +20,8 @@ type Props = {
 // - Оцінки немає — бейджа немає, «0» не показуємо (баг 5.1).
 // - Дати — `formatDateTime`: TMDB дає момент (`…T17:51:53Z`), а день беремо
 //   за Києвом, як усюди, щоб сервер і браузер дали той самий рядок.
+// - Текст — фрагменти з `parseReviewText`, а не HTML: виділення автора —
+//   `<strong>` і `<em>`, решта — звичайні текстові вузли (баг 5.6).
 export default function ReviewCard(props: Props) {
     const locale = getLocale();
     // 0 у TMDB — «без оцінки», як і null.
@@ -66,7 +69,7 @@ export default function ReviewCard(props: Props) {
                 lines={ 6 }
                 className="text-14 leading-[1.6] text-text/80"
             >
-                { props.review.content }
+                { props.review.content.map(renderRun) }
             </ExpandableText>
             { created || updated ? (
                 <footer className="flex flex-wrap items-center gap-2">
@@ -76,6 +79,13 @@ export default function ReviewCard(props: Props) {
             ) : null }
         </article>
     );
+}
+
+// Список фрагментів не змінюється, тож індекс — надійний ключ.
+function renderRun(run: TextRun, index: number) {
+    const text = run.em ? <em key={ index }>{ run.text }</em> : run.text;
+
+    return run.strong ? <strong key={ index }>{ text }</strong> : text;
 }
 
 type AvatarProps = {

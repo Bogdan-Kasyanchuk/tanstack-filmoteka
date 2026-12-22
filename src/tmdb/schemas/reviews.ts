@@ -1,6 +1,7 @@
 import { z } from 'zod';
 
 import { text } from './primitives';
+import { parseReviewText } from './reviewText';
 
 // Відгук (design.md, D5). Відгуки TMDB майже всі англійською, тож операція
 // завжди просить en-US і ділить кеш між мовами сторінки (O6).
@@ -34,7 +35,8 @@ export const review = z.object({
         avatarPath: avatarPath(raw.author_details.avatar_path)
     },
     rating: raw.author_details.rating ?? null,
-    content: raw.content,
+    // фрагменти без розмітки; [] — тексту немає (баг 5.6)
+    content: parseReviewText(raw.content),
     createdAt: raw.created_at,
     updatedAt: raw.updated_at
 }));

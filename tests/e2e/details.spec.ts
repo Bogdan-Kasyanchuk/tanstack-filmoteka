@@ -141,6 +141,28 @@ test.describe('reviews on the server', () => {
         expect(html).toContain(firstReview);
     });
 
+    // spec «Reviews», «Emphasis instead of markup» (баг 5.6). Розмітки автора
+    // немає ні в тексті (`&lt;em`), ні в даних гідратації (`\x3Cem`).
+    for (const path of [ '/movies/550', '/uk/movies/550' ]) {
+        test(`${ path }: emphasis of the authors, no markup in the HTML`, async ({ page, request }) => {
+            const html = await (await request.get(path)).text();
+
+            expect(html).toContain('Finding enlightenment thru');
+            expect(html).not.toMatch(/(?:&lt;|\\x3C|\\u003C)\/?em/i);
+            expect(html).not.toContain('**Finding');
+
+            await page.goto(path);
+
+            const reviews = main(page).getByRole('article');
+            const title = reviews.filter({ hasText: 'Wuchak' }).getByRole('strong');
+
+            await expect(reviews.filter({ hasText: 'r96sk' }).getByRole('emphasis')).toHaveText('\'Fight Club\'');
+            await expect(title).toHaveText('Finding enlightenment thru beating each other to a pulp');
+            await expect(title).toHaveCSS('font-weight', '700');
+            await expect(title.getByRole('emphasis')).toHaveCSS('font-style', 'italic');
+        });
+    }
+
     test('reviews fail — the page is still there, without Reviews and its tab', async ({ request }) => {
         const response = await request.get(`/movies/${ REVIEWS_FAIL_ID }`);
         const html = await response.text();

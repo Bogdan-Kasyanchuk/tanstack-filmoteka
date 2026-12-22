@@ -174,7 +174,7 @@
 | 5.3 | ✔M Країни TV і мереж — ISO-коди замість назв | `helpers/transformData.ts:169-173,202-204` | 2 ✅ (2026-12-11) |
 | 5.4 | ✔L Порожні рядки «Type:» і «Original language:» на TV | `TVShowDetails.tsx:175-178,198-201` | 7 ✅ (2026-12-16): факти — лише рядки зі значенням (`detailsFacts`) |
 | 5.5 | ✔L Фільмографія: TV-ролі датуються датою старту шоу; весь crew підписаний «Producing» | `transformData.ts:372-376`, `Timeline.tsx:40` | 2 ✅ дані (2026-12-11), 10 ✅ (2026-12-18): рік TV-ролі — перша участь людини, crew — справжні відділи TMDB |
-| 5.6 | ✔H Текст відгуку TMDB показується сирим: HTML (`<em>Fight Club</em>`) і markdown (`**…**`, `_…_`) видно як є. Безпечно (React екранує), але виглядає зламано; у Fight Club — відгуки r96sk, Wuchak. Варіанти: на сервері в схемі `review` звести до тексту (прибрати теги й markdown-розмітку) або рендерити безпечну підмножину markdown без HTML | `ReviewCard.tsx:103` (старий); новий — `src/components/details/ReviewCard.tsx`, схема `src/tmdb/schemas/reviews.ts` | відкладено (знайдено в 7, 2026-12-16): 19 або окремо |
+| 5.6 | ✔H Текст відгуку TMDB показується сирим: HTML (`<em>Fight Club</em>`) і markdown (`**…**`, `_…_`) видно як є. Безпечно (React екранує), але виглядає зламано; у Fight Club — відгуки r96sk, Wuchak. Варіанти: на сервері в схемі `review` звести до тексту (прибрати теги й markdown-розмітку) або рендерити безпечну підмножину markdown без HTML | `ReviewCard.tsx:103` (старий); новий — `src/components/details/ReviewCard.tsx`, схема `src/tmdb/schemas/reviews.ts` | `review-text-markup` ✅ (2026-12-22): `parseReviewText` у схемі `review` — фрагменти з жирним і курсивом, решта розмітки зведена до тексту |
 
 ### 6. i18n
 

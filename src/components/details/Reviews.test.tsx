@@ -6,6 +6,7 @@ import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 import { loadReviews } from '@/tmdb/media.server';
 import type { Page } from '@/tmdb/schemas/cards';
 import type { Review } from '@/tmdb/schemas/reviews';
+import { parseReviewText } from '@/tmdb/schemas/reviewText';
 
 import { recordingTmdbHandler, tmdbPath } from '../../../tests/msw/tmdb';
 import { server } from '../../../tests/setup';
@@ -65,7 +66,8 @@ async function splitInTwo() {
     return { first, second };
 }
 
-// Відповідь TMDB для сторінки 2 — сирий JSON, як його віддає API.
+// Відповідь TMDB для сторінки 2 — сирий JSON, як його віддає API. Виділення
+// тексту тут не важливі, тож `content` — лише склеєні фрагменти.
 function rawPage(page: Page<Review>) {
     return {
         id: 550,
@@ -81,7 +83,7 @@ function rawPage(page: Page<Review>) {
                 avatar_path: review.author.avatarPath,
                 rating: review.rating
             },
-            content: review.content,
+            content: review.content.map(run => run.text).join(''),
             created_at: review.createdAt,
             updated_at: review.updatedAt
         }))
@@ -199,7 +201,7 @@ describe('Reviews', () => {
         const page = await fightClub();
         const [ blank, ...rest ] = page.results;
 
-        await renderReviews({ ...page, results: [ { ...blank!, content: '  ' }, ...rest ] });
+        await renderReviews({ ...page, results: [ { ...blank!, content: [] }, ...rest ] });
 
         expect(authors()[ 0 ]).toBe(rest[ 0 ]!.author.name);
 
@@ -211,9 +213,41 @@ describe('Reviews', () => {
     test('no reviews with text — no section', async () => {
         const page = await fightClub();
 
-        await renderReviews({ ...page, results: page.results.map(review => ({ ...review, content: '' })) });
+        await renderReviews({ ...page, results: page.results.map(review => ({ ...review, content: [] })) });
 
         expect(screen.queryByRole('region', { name: 'Reviews' })).toBeNull();
+    });
+
+    // Баг 5.6: виділення автора, а не його розмітка.
+    test('emphasis of the author is <em> and <strong>, no markup and no links in the text', async () => {
+        await renderReviews();
+
+        const [ , , , r96sk, , wuchak ] = reviews();
+
+        expect(within(r96sk!).getByRole('emphasis')).toHaveTextContent('\'Fight Club\'');
+        expect(r96sk!).not.toHaveTextContent('<em>');
+        // `6*` і `7*` — оцінки автора, вони лишаються.
+        expect(r96sk!).toHaveTextContent('give it 7*.');
+
+        const title = 'Finding enlightenment thru beating each other to a pulp';
+
+        expect(within(within(wuchak!).getByRole('strong')).getByRole('emphasis')).toHaveTextContent(title);
+        expect(wuchak!).not.toHaveTextContent(/\*\*|_/);
+    });
+
+    test('a link in a review is shown as its text', async () => {
+        const page = await fightClub();
+        const [ first, ...rest ] = page.results;
+
+        await renderReviews({
+            ...page,
+            results: [ { ...first!, content: parseReviewText('See [my **blog**](http://example.com) or https://example.com') }, ...rest ]
+        });
+
+        const [ card ] = reviews();
+
+        expect(card!).toHaveTextContent('See my blog or https://example.com');
+        expect(within(card!).queryByRole('link')).toBeNull();
     });
 
     test('author, @username, dates; avatar — TMDB photo, an absolute URL or the first letter', async () => {

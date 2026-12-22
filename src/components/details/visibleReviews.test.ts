@@ -33,7 +33,7 @@ describe('visibleReviews', () => {
         const first = await fightClub();
         const [ blank, ...rest ] = first.results;
 
-        expect(visibleReviews(infinite({ ...first, results: [ { ...blank!, content: ' \n ' }, ...rest ] }))).toEqual(rest);
+        expect(visibleReviews(infinite({ ...first, results: [ { ...blank!, content: [] }, ...rest ] }))).toEqual(rest);
     });
 
     test('no data — no reviews', () => {

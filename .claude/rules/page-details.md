@@ -49,6 +49,12 @@ paths:
   сторінок TMDB по 20. Низ обох — `LoadMore`: помилка дотягування
   (`isFetchNextPageError`) не ховає показане, повтор — `fetchNextPage()`, не
   `refetch()`. Дублі між сторінками — геть за `key`.
+- **Текст відгуку** — `content: TextRun[]` (`{ text, strong?, em? }`), а не рядок:
+  markdown і HTML авторів розбирає `parseReviewText` (`src/tmdb/schemas/reviewText.ts`)
+  на сервері, у `transform` схеми; `ReviewCard` дає `<strong>` / `<em>`, без
+  `dangerouslySetInnerHTML`. `[]` — тексту немає, картки теж. Розбір навмисно
+  не CommonMark (`f**k`, `***½` — текст) і лінійний за часом: новий вираз —
+  новий рядок у тесті на час.
 - **UI kit, нове**: `Modal` (нативний `<dialog>` + `showModal()`),
   `ExpandableText` (`line-clamp` + `ResizeObserver`; без JS `<noscript>`-стиль
   кореня знімає обрізання з `[data-expandable]`), `ModalStepper` (← N / M → у шапці
