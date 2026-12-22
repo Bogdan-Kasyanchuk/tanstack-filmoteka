@@ -2,9 +2,9 @@ import type { ReactNode } from 'react';
 
 import cn from '@/lib/cn';
 
-import ReelBackdrop from './ReelBackdrop';
-
 type Props = {
+    // Декор за колонкою: `ReelBackdrop` або його 3D-версія `LostReel`.
+    backdrop: ReactNode,
     children: ReactNode
 };
 
@@ -20,7 +20,7 @@ export default function StateLayout(props: Props) {
                 ])
             }
         >
-            <ReelBackdrop />
+            { props.backdrop }
             <div
                 className={
                     cn([

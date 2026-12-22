@@ -206,7 +206,9 @@ uk — `/uk/movies`; шляхи однакові.
   (mobile), `Footer`, `ScrollToTop`, `ProgressBar` (`useRouterState`). Shell без даних — він живе й на 404 та
   помилках.
 - **Сторінки станів** — там само: `NotFoundPage`, `ErrorPage`, `PendingPage`
-  (`ReelBackdrop` + `StateLayout` — декор 404 і помилки). Підключені двічі: у
+  (`StateLayout` з пропом `backdrop`: помилка — плоский `ReelBackdrop`, 404 —
+  `LostReel`, той самий декор, що оживає в 3D (`scenes.md`); числа обох —
+  `reelLayout.ts`). Підключені двічі: у
   корені (`notFoundComponent`, `errorComponent`) і в `createRouter`
   (`defaultNotFoundComponent`, `defaultErrorComponent`, `defaultPendingComponent`).
   Роут сторінки власних станів не пише — `notFound()` з даних сам дає 404.

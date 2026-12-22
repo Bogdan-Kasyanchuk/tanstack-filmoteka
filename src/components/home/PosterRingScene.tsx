@@ -1,8 +1,9 @@
 import { PerspectiveCamera, useCursor, useTexture } from '@react-three/drei';
 import { type ThreeEvent, useFrame, useThree } from '@react-three/fiber';
-import { Suspense, useEffect, useMemo, useRef, useState } from 'react';
-import { DoubleSide, type Group, MathUtils, type Mesh, type MeshBasicMaterial, Object3D, Shape, ShapeGeometry } from 'three';
+import { Suspense, useEffect, useRef, useState } from 'react';
+import { DoubleSide, type Group, MathUtils, type Mesh, type MeshBasicMaterial, Object3D, type ShapeGeometry } from 'three';
 
+import { useRoundedPlane } from '@/components/scene/roundedPlane';
 import SceneCanvas from '@/components/scene/SceneCanvas';
 import { BEAM, LAMP, PANEL } from '@/components/scene/sceneColors';
 import { useScene } from '@/components/scene/sceneContext';
@@ -37,41 +38,6 @@ const SPOT = 3.85;
 
 function posterUrl(item: HeroItem | undefined) {
     return item?.posterPath ? tmdbTextureUrl('poster', item.posterPath, 342) : null;
-}
-
-// Прямокутник із заокругленими кутами й центром у нулі. `ShapeGeometry` бере за
-// UV самі координати — перераховуємо їх у 0…1, щоб картинка лягла на весь постер.
-function roundedPlane(width: number, height: number, radius: number) {
-    const right = width / 2;
-    const top = height / 2;
-    const shape = new Shape();
-
-    shape.absarc(right - radius, top - radius, radius, 0, Math.PI / 2);
-    shape.absarc(radius - right, top - radius, radius, Math.PI / 2, Math.PI);
-    shape.absarc(radius - right, radius - top, radius, Math.PI, 1.5 * Math.PI);
-    shape.absarc(right - radius, radius - top, radius, 1.5 * Math.PI, 2 * Math.PI);
-
-    const geometry = new ShapeGeometry(shape, 8);
-    const uv = geometry.getAttribute('uv');
-
-    for (let index = 0; index < uv.count; index++) {
-        uv.setXY(index, uv.getX(index) / width + 0.5, uv.getY(index) / height + 0.5);
-    }
-
-    return geometry;
-}
-
-// Одна площина на всі постери. Створено не fiber'ом, тож і звільняємо самі.
-function useRoundedPlane(width: number, height: number, radius: number) {
-    const geometry = useMemo(() => roundedPlane(width, height, radius), [ width, height, radius ]);
-
-    useEffect(() => {
-        return () => {
-            geometry.dispose();
-        };
-    }, [ geometry ]);
-
-    return geometry;
 }
 
 type PosterPlaneProps = {

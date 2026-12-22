@@ -43,6 +43,7 @@ export default defineConfig(({ command }) => ({
         include: [
             '@react-three/drei',
             '@react-three/fiber',
+            '@react-three/rapier',
             'three'
         ]
     },

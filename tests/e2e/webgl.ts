@@ -3,7 +3,7 @@ import { type Page, expect } from '@playwright/test';
 // Помічники для сторінок із 3D-сценами (r3f-foundation, D10): стежать за WebGL,
 // видають процесорний рендер Chromium за відеокарту й подають картинки TMDB.
 
-export const CODE_3D = /\/deps\/(three|@react-three|react-three)|HelloPosterScene|PosterRingScene|CareerMapScene/;
+export const CODE_3D = /\/deps\/(three|@react-three|react-three)|HelloPosterScene|PosterRingScene|CareerMapScene|LostReelScene|rapier/;
 export const TEXTURE = /image\.tmdb\.org.*\?texture$/;
 // Код 3D у dev — кілька мегабайтів без мініфікації, малює його процесор.
 export const SLOW = { timeout: 20_000 };
@@ -13,8 +13,14 @@ type Probe = {
     contexts: number,
     draws: number,
     // Кути постера (градуси) — з матриць, які three.js віддає відеокарті.
-    angles: number[]
+    angles: number[],
+    // Де меш востаннє намальовано, у координатах камери. Ключ — `faceKey`.
+    places: Record<string, [ number, number, number ]>
 };
+
+// Наскільки меш повернутий до камери. Обертання в площині екрана цього не міняє,
+// тож постери сцени 404 упізнаємо за цим числом.
+export const faceKey = (cosine: number) => cosine.toFixed(3);
 
 declare global {
     interface Window {
@@ -24,7 +30,7 @@ declare global {
 
 export async function watchWebgl(page: Page) {
     await page.addInitScript(() => {
-        const probe: Probe = { contexts: 0, draws: 0, angles: [] };
+        const probe: Probe = { contexts: 0, draws: 0, angles: [], places: {} };
         const { getContext } = HTMLCanvasElement.prototype;
         const { drawElements, uniformMatrix4fv } = WebGL2RenderingContext.prototype;
 
@@ -49,6 +55,7 @@ export async function watchWebgl(page: Page) {
             // навколо Y (на відміну від матриці камери).
             if (matrix[ 15 ] === 1 && matrix[ 8 ] !== 0) {
                 probe.angles.push(Math.atan2(matrix[ 8 ]!, matrix[ 0 ]!) * 180 / Math.PI);
+                probe.places[ matrix[ 10 ]!.toFixed(3) ] = [ matrix[ 12 ]!, matrix[ 13 ]!, matrix[ 14 ]! ];
             }
 
             return Reflect.apply(uniformMatrix4fv, this, args);

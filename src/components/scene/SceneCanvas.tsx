@@ -15,6 +15,9 @@ type Props = Omit<CanvasProps, 'dpr' | 'fallback' | 'flat' | 'frameloop'> & {
 // енергозбереження iPhone обмежує браузер до 30, і сцена там має лишатися.
 const MIN_FPS = 25;
 const SAMPLE_MS = 250;
+// Рішення — за близько 3 с: замір починається з наступного кадру після
+// попереднього, тож за 10 кадрів/с він займає 400 ms, а за 25 — 320.
+const SAMPLES = 8;
 // `PerformanceMonitor` рахує кадри на обох краях заміру, тобто на один більше:
 // за 250 ms це зайві 4 кадри на секунду.
 const MEASURED_MIN_FPS = MIN_FPS + 1000 / SAMPLE_MS;
@@ -74,7 +77,7 @@ function ContextLoss() {
 // - `flat` — без tone mapping: постер має ті самі кольори, що в розмітці.
 // - `dpr` до 1.5: на екранах 2–3× різниці майже не видно, а пікселів удвічі–
 //   вчетверо менше.
-// - Частота кадрів: 10 замірів, і якщо понад 75 % повільні — `onFail`. Лише
+// - Частота кадрів: 8 замірів, і якщо понад 75 % повільні — `onFail`. Лише
 //   коли сцена справді рухається: під `demand` кадрів мало за задумом. Після
 //   паузи монтується заново, тож час у прихованій вкладці в замір не входить.
 // - Помилки текстур і самого WebGL `<Canvas>` прокидає назовні — їх ловить
@@ -95,6 +98,7 @@ export default function SceneCanvas(props: Props) {
             { watchFrameRate && frameloop === 'always' && (
                 <PerformanceMonitor
                     ms={ SAMPLE_MS }
+                    iterations={ SAMPLES }
                     bounds={ frameRateBounds }
                     onDecline={ onFail }
                 />
