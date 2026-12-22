@@ -3,6 +3,7 @@ import ButtonLink from '@/components/ui/ButtonLink';
 import cn from '@/lib/cn';
 import { m } from '@/paraglide/messages';
 
+import LostReel from './LostReel';
 import StateLayout, { STATE_BADGE, StateText } from './StateLayout';
 
 // Сторінка «не знайдено» (spec app-shell «Not-found page», D5; баги 4.3, 6.3):
@@ -11,7 +12,7 @@ import StateLayout, { STATE_BADGE, StateText } from './StateLayout';
 // переході. Статус 404 документу ставить Start.
 export default function NotFoundPage() {
     return (
-        <StateLayout>
+        <StateLayout backdrop={ <LostReel /> }>
             <div className="flex flex-col items-center gap-5">
                 <Badge
                     tone="accent"

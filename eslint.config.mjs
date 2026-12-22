@@ -13,13 +13,18 @@ import globals from 'globals';
 import tsEslint from 'typescript-eslint';
 
 // Назва файлу — межа бандла (r3f-foundation, D1): three.js імпортують лише
-// `*Scene.tsx`, `SceneCanvas.tsx` і їхні тести, решта потрапляє в спільні
-// чанки. `Scene.tsx` під маску теж підпадає, але це DOM-половина без three.js.
+// `*Scene.tsx`, `SceneCanvas.tsx`, `roundedPlane.ts` і їхні тести, решта
+// потрапляє в спільні чанки. `Scene.tsx` під маску теж підпадає, але це
+// DOM-половина без three.js.
 const SCENE_FILES = [
     '**/*Scene.tsx',
     '**/*Scene.test.tsx',
     '**/SceneCanvas.tsx',
-    '**/SceneCanvas.test.tsx'
+    '**/SceneCanvas.test.tsx',
+    '**/scene/roundedPlane.ts',
+    '**/scene/roundedPlane.test.ts',
+    // Звіряє CSS-числа рамок з камерою three.js; сам `reelLayout.ts` — без нього.
+    '**/shell/reelLayout.test.ts'
 ];
 
 const DOM_SCENE_FILES = [
@@ -35,7 +40,7 @@ const noThree = {
                 {
                     group: [ 'three', 'three/*', '@react-three/*' ],
                     allowTypeImports: true,
-                    message: 'three.js — лише у файлах сцен (*Scene.tsx, SceneCanvas.tsx): інакше він потрапить у спільний бандл.'
+                    message: 'three.js — лише у файлах сцен (*Scene.tsx, SceneCanvas.tsx, roundedPlane.ts): інакше він потрапить у спільний бандл.'
                 }
             ]
         }

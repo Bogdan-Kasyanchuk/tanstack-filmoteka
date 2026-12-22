@@ -116,7 +116,9 @@ test.describe('with the clock stopped', () => {
         page.on('pageerror', error => problems.push(error.message));
         await openStopped(page);
         await next(page).click();
-        await frames(page, 45, 100);
+        // Рішення — за близько 3 с, але заміри йдуть вікнами: якщо перше почалося ще до зупинки
+        // годинника, рішення дає лише друге.
+        await frames(page, 60, 100);
 
         await expect(canvas(page)).toHaveCount(0);
         await expect(flat(page)).toBeVisible();

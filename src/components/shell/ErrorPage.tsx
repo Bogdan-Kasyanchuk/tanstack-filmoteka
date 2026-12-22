@@ -9,6 +9,7 @@ import ButtonLink from '@/components/ui/ButtonLink';
 import cn from '@/lib/cn';
 import { m } from '@/paraglide/messages';
 
+import ReelBackdrop from './ReelBackdrop';
 import StateLayout, { STATE_BADGE, StateText } from './StateLayout';
 
 // Сторінка помилки (spec app-shell «Error page», D5; баги 4.2, 6.3).
@@ -34,7 +35,7 @@ export default function ErrorPage(props: ErrorComponentProps) {
     }, [ queryErrorResetBoundary ]);
 
     return (
-        <StateLayout>
+        <StateLayout backdrop={ <ReelBackdrop /> }>
             <div
                 role="alert"
                 className="flex flex-col items-center gap-5"

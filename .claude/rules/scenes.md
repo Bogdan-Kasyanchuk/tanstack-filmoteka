@@ -7,20 +7,26 @@ paths:
   - "src/routes/e2e-ring.tsx"
   - "tests/e2e/ring-scene.spec.ts"
   - "tests/e2e/webgl.ts"
+  - "src/components/shell/LostReel*"
+  - "src/components/shell/reelLayout*"
+  - "tests/e2e/lost-reel.spec.ts"
 ---
 
 # 3D-сцени
 
-Зміни `r3f-foundation`, `3d-home-poster-ring` і `3d-person-constellation`, вимоги — spec `scene-3d`. Сцена — декор поверх плоскої
+Зміни `r3f-foundation`, `3d-home-poster-ring`, `3d-person-constellation` і
+`3d-404-lost-reel`, вимоги — spec `scene-3d`. Сцена — декор поверх плоскої
 версії: усе, що вона каже чи дає зробити, є на сторінці й без неї.
 
 - **Де сцени зараз:** `CareerMapScene` — карта кар'єри на сторінці людини
-  (`page-person.md`); на тестових роутах — `HelloPosterScene` на `/e2e-scene`,
+  (`page-person.md`); `LostReelScene` — постери, що падають на 404 (фізика,
+  нижче); на тестових роутах — `HelloPosterScene` на `/e2e-scene`,
   `PosterRingScene` на `/e2e-ring` (на головній лишилось CSS-кільце:
   `3d-home-poster-ring`, D10).
 - **Дві половини** (D1): `Scene` — DOM, без three.js (плоска версія, умови, межа
   помилок); `XScene.tsx` — окремий чанк із `SceneCanvas` і мешами. three.js і
-  `@react-three/*` імпортують лише `*Scene.tsx` і `SceneCanvas.tsx` — решті
+  `@react-three/*` імпортують лише `*Scene.tsx`, `SceneCanvas.tsx` і `roundedPlane.ts`
+  (площина постера із заокругленням) — решті
   забороняє ESLint (`import type` можна). `Scene.tsx` під забороною теж.
 - **Додати сцену:**
   1. `XScene.tsx`: `<SceneCanvas camera={ … }>` з мешами; `dpr`, `flat` і
@@ -42,6 +48,23 @@ paths:
   `always`, у спокої кадрів немає, частоту не міряємо. Зміну пропсів fiber малює
   сам, `OrbitControls` просить кадри сам, а матриці й усе повз React —
   `invalidate()`.
+- **Сцена, що сама спиняється** (`LostReel`): під час руху — `always`, тож частоту
+  міряємо, а в спокої сторінка ставить `still`. Про спокій каже сцена
+  (`onRest`); дотик скидає його й кличе `invalidate()`. Стан — у компоненті, що
+  зникає разом зі `<Scene>`: інакше нова сцена почала б «у спокої».
+- **Сцена, весь зміст якої — рух,** під reduced motion не монтується: сторінка
+  рендерить плоску версію без `<Scene>` (`LostReel`).
+- **Фізика — `@react-three/rapier`**, лише в `LostReelScene` (823 KB gzip). Імпорт
+  тільки звідти: `@dimforge/rapier3d-compat` у корені `node_modules` може бути
+  іншої версії.
+  - `paused`, доки полотно не з'явилося: під `demand` фізика вже рухала б тіла;
+  - тіло, що котиться, довго не засинає, і спокою немає — `lockRotations`;
+  - предмет у руці — швидкість до вказівника в `useBeforePhysicsStep`, а не
+    місце: він далі стикається, а кидок виходить сам;
+  - прокрутка пальцем повз предмет — непасивний `touchstart` на полотні,
+    `preventDefault()` лише коли `pointerdown` щось узяв;
+  - тести — справжній rapier на `@react-three/test-renderer`, кадри по одному:
+    `advanceFrames(n)` проганяє підписників по черзі.
 - **Багато однакових мешів** — один `<instancedMesh>` (`StarLayer`): матриці в
   `useLayoutEffect`, далі `instanceMatrix.needsUpdate` і `computeBoundingSphere()` —
   без неї промінь не влучає в нові місця. `key={ кількість }`: її меш дістає лише
@@ -70,7 +93,8 @@ paths:
   відмовляє.
 - **Розмір** плоскої версії й мешів має збігатися: у `HelloPosterScene` постер —
   80% місця (`POSTER_SHARE`), решта — запас, щоб повернутий бокс не обрізало.
-- **Бюджет:** чанк 3D ≤ 280 KB gzip (карта кар'єри — 261).
+- **Бюджет:** чанк 3D ≤ 280 KB gzip (карта кар'єри — 261); 404 з фізикою — свій,
+  ≤ 1.15 MB (зараз 1.04).
 - **Тести:** чисті функції — Vitest; меші — `@react-three/test-renderer` із
   замоканим `useTexture`; `Scene` — RTL з підробленою сценою. e2e: Chromium у
   Playwright малює WebGL процесором, тож сам показує плоску версію; для сцени —
