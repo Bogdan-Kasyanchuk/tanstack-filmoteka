@@ -11,12 +11,13 @@ paths:
 
 # 3D-сцени
 
-Зміни `r3f-foundation` і `3d-home-poster-ring`, вимоги — spec `scene-3d`. Сцена — декор поверх плоскої
+Зміни `r3f-foundation`, `3d-home-poster-ring` і `3d-person-constellation`, вимоги — spec `scene-3d`. Сцена — декор поверх плоскої
 версії: усе, що вона каже чи дає зробити, є на сторінці й без неї.
 
-- **Де сцени зараз:** лише тестові роути — `HelloPosterScene` на `/e2e-scene`,
+- **Де сцени зараз:** `CareerMapScene` — карта кар'єри на сторінці людини
+  (`page-person.md`); на тестових роутах — `HelloPosterScene` на `/e2e-scene`,
   `PosterRingScene` на `/e2e-ring` (на головній лишилось CSS-кільце:
-  `3d-home-poster-ring`, D10). На сторінках сайту three.js немає.
+  `3d-home-poster-ring`, D10).
 - **Дві половини** (D1): `Scene` — DOM, без three.js (плоска версія, умови, межа
   помилок); `XScene.tsx` — окремий чанк із `SceneCanvas` і мешами. three.js і
   `@react-three/*` імпортують лише `*Scene.tsx` і `SceneCanvas.tsx` — решті
@@ -37,6 +38,20 @@ paths:
 - **Рух до цілі — `MathUtils.damp(…, delta)`**, не `lerp` на частку за кадр: той
   залежить від частоти кадрів. Кути — в ref групи; під reduced motion зміну, якої
   меші не бачать, показує лише `invalidate()`. Зразок — `RingPosters`.
+- **`<Scene still>`** — сцена, що рухається лише від дій користувача: `demand` замість
+  `always`, у спокої кадрів немає, частоту не міряємо. Зміну пропсів fiber малює
+  сам, `OrbitControls` просить кадри сам, а матриці й усе повз React —
+  `invalidate()`.
+- **Багато однакових мешів** — один `<instancedMesh>` (`StarLayer`): матриці в
+  `useLayoutEffect`, далі `instanceMatrix.needsUpdate` і `computeBoundingSphere()` —
+  без неї промінь не влучає в нові місця. `key={ кількість }`: її меш дістає лише
+  під час створення.
+- **`Html` з drei** — окремий корінь React: контекстів сторінки (роутера) там
+  немає, дії — пропсами. Завжди з `portal` (зразок — `MapHtml`), інакше корінь
+  перестворюється після монтування і вміст губиться. `zIndexRange` задавати своїм,
+  на місці сцени — `isolate`. `pointerEvents` діє лише з `transform` — інакше клас.
+- **`OrbitControls` і прокрутка** — `touch-pan-y! touch-pinch-zoom!` на полотні: він
+  ставить `touch-action: none` просто в `style`.
 - **Частота кадрів:** `SceneCanvas` сам повертає плоску версію, якщо пристрій
   ~3 с малює повільніше за 25 кадрів/с. `watchFrameRate={ false }` — лише для
   опори e2e.
@@ -55,7 +70,7 @@ paths:
   відмовляє.
 - **Розмір** плоскої версії й мешів має збігатися: у `HelloPosterScene` постер —
   80% місця (`POSTER_SHARE`), решта — запас, щоб повернутий бокс не обрізало.
-- **Бюджет:** чанк 3D ≤ 280 KB gzip (зараз 235).
+- **Бюджет:** чанк 3D ≤ 280 KB gzip (карта кар'єри — 261).
 - **Тести:** чисті функції — Vitest; меші — `@react-three/test-renderer` із
   замоканим `useTexture`; `Scene` — RTL з підробленою сценою. e2e: Chromium у
   Playwright малює WebGL процесором, тож сам показує плоску версію; для сцени —

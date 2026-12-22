@@ -252,7 +252,7 @@ uk — `/uk/movies`; шляхи однакові.
 | `page-details.md` | `/movies/$id`, `/tv-shows/$id`; патерн роуту з `params`, «Load more», `ExpandableText`, `SectionTabs`, попап організації |
 | `page-similar.md` | схожі: роут із `params` і `page`, спільний кеш деталей |
 | `page-season.md` | сезон і модалка епізоду в адресі, `Modal`, ARIA tabs |
-| `page-person.md` | людина: фільмографія, галерея, `PhotoRing` |
+| `page-person.md` | людина: фільмографія, карта кар'єри, галерея, `PhotoRing` |
 | `scenes.md` | 3D-сцени: `Scene`, `SceneCanvas`, як додати сцену, рух від `delta`, `tmdbTextureUrl`, e2e з підміною рендера |
 | `page-search.md` | `/search` і попап пошуку: каркас з `<Outlet />`, `useSearchTerm`, `activeQuery`, `useSearchPreview` |
 

@@ -2,6 +2,27 @@
     "$schema": "https://inlang.com/schema/inlang-message-format",
     "a11y_about": "Про {name}",
     "a11y_breadcrumb": "Навігаційний ланцюжок",
+    "a11y_career_map": [
+        {
+            "declarations": [
+                "input department",
+                "input count",
+                "input years",
+                "local countPlural = count: plural",
+                "local countText = count: number"
+            ],
+            "selectors": [
+                "countPlural"
+            ],
+            "match": {
+                "countPlural=one": "Карта кар’єри: {department}, {countText} робота, {years}",
+                "countPlural=few": "Карта кар’єри: {department}, {countText} роботи, {years}",
+                "countPlural=many": "Карта кар’єри: {department}, {countText} робіт, {years}",
+                "countPlural=other": "Карта кар’єри: {department}, {countText} роботи, {years}"
+            }
+        }
+    ],
+    "a11y_career_map_departments": "Відділ на карті кар’єри",
     "a11y_clear_search": "Очистити пошук",
     "a11y_close": "Закрити",
     "a11y_episode_sections": "Розділи епізоду",

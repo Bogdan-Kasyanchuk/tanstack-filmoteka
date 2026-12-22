@@ -11,6 +11,7 @@ import { m } from '@/paraglide/messages';
 import { getLocale } from '@/paraglide/runtime';
 import type { Person } from '@/tmdb/schemas/person';
 
+import CareerMap from './CareerMap';
 import CreditRow from './CreditRow';
 import { type Credit, type CreditGroup, filmographyGroups } from './filmographyGroups';
 
@@ -32,7 +33,8 @@ type Props = {
 // page-person, D4; дошки Person / MobilePerson): списки за відділами, у
 // кожного свій стан «Show more».
 //
-// Карта кар'єри зміни 15 стане між h2 і цими списками: вони й є її fallback.
+// Між h2 і списками — карта кар'єри (`CareerMap`): наочний підсумок, у якому
+// немає нічого, чого не було б у списках.
 export default function Filmography(props: Props) {
     const titleId = useId();
     const groups = filmographyGroups(props.person);
@@ -46,12 +48,10 @@ export default function Filmography(props: Props) {
             aria-labelledby={ titleId }
             className={ CONTAINER }
         >
-            <SectionTitle
-                id={ titleId }
-                className="mb-5"
-            >
-                { m.section_filmography() }
-            </SectionTitle>
+            <CareerMap
+                groups={ groups }
+                title={ <SectionTitle id={ titleId }>{ m.section_filmography() }</SectionTitle> }
+            />
             <div className="flex flex-col gap-5">
                 { groups.map(group => (
                     <Department

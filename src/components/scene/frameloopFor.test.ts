@@ -21,6 +21,11 @@ describe('frameloopFor', () => {
         expect(frameloopFor({ ready: true, visible: true, reducedMotion: true })).toBe('demand');
     });
 
+    test('a still scene: only on demand, and nothing when not seen', () => {
+        expect(frameloopFor({ ready: true, visible: true, reducedMotion: false, still: true })).toBe('demand');
+        expect(frameloopFor({ ready: true, visible: false, reducedMotion: false, still: true })).toBe('never');
+    });
+
     test('seen: every frame', () => {
         expect(frameloopFor({ ready: true, visible: true, reducedMotion: false })).toBe('always');
     });

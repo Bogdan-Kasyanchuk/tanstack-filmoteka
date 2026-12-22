@@ -37,9 +37,12 @@ function lazyScene(load: () => Promise<{ default: ComponentType }> = async () =>
     return { Lazy: lazy(loader), loader };
 }
 
-function renderScene(Lazy: ComponentType) {
+function renderScene(Lazy: ComponentType, still?: boolean) {
     return render(
-        <Scene fallback={ <p>Flat</p> }>
+        <Scene
+            fallback={ <p>Flat</p> }
+            still={ still }
+        >
             <Lazy />
         </Scene>
     );
@@ -279,6 +282,21 @@ describe('what the scene is told', () => {
         });
 
         expect(scene.frameloop).toBe('always');
+    });
+
+    // spec «Scenes that move only on input» (3d-person-constellation, D6).
+    test('a still scene draws on demand while on screen', async () => {
+        const { Lazy } = lazyScene();
+
+        renderScene(Lazy, true);
+        await showScene();
+        await sceneSays('onReady');
+
+        expect(scene.frameloop).toBe('demand');
+
+        await report('onScreen', false);
+
+        expect(scene.frameloop).toBe('never');
     });
 
     test('reduced motion turned on while the page is open', async () => {

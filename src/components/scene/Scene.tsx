@@ -16,7 +16,9 @@ type Props = {
     // Сцена з `lazy(() => import('./XScene'))`.
     children: ReactNode,
     // Розмір місця задає сторінка — від сцени він не залежить.
-    className?: string
+    className?: string,
+    // Сама не рухається, лише від дій користувача: у спокої кадрів немає.
+    still?: boolean
 };
 
 // `flat` → `loading` (код і текстури вантажаться) → `ready`; з будь-якого
@@ -102,7 +104,7 @@ export default function Scene(props: Props) {
                             <SceneContext
                                 value={
                                     {
-                                        frameloop: frameloopFor({ ready, visible: onScreen && documentVisible, reducedMotion }),
+                                        frameloop: frameloopFor({ ready, visible: onScreen && documentVisible, reducedMotion, still: props.still }),
                                         reducedMotion,
                                         onReady,
                                         onFail

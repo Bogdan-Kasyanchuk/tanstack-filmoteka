@@ -1,11 +1,13 @@
 import { RouterProvider } from '@tanstack/react-router';
 import { fireEvent, screen, within } from '@testing-library/react';
 import { renderToString } from 'react-dom/server';
-import { beforeAll, describe, expect, test, vi } from 'vitest';
+import { afterEach, beforeAll, beforeEach, describe, expect, test, vi } from 'vitest';
 
 import { loadPerson } from '@/tmdb/person.server';
 import type { Person } from '@/tmdb/schemas/person';
 
+import { stubIntersectionObserver } from '../../../tests/unit/intersectionObserver';
+import { stubMatchMedia } from '../../../tests/unit/matchMedia';
 import { renderAtUrl } from '../../../tests/unit/router';
 
 import Filmography from './Filmography';
@@ -19,6 +21,16 @@ let person: Person;
 
 beforeAll(async () => {
     person = await loadPerson({ id: 17288, locale: 'en' });
+});
+
+// Місце 3D-сцени: у jsdom немає ні `matchMedia`, ні `IntersectionObserver`.
+beforeEach(() => {
+    stubIntersectionObserver();
+    stubMatchMedia();
+});
+
+afterEach(() => {
+    vi.unstubAllGlobals();
 });
 
 function list(name: RegExp) {
@@ -74,6 +86,15 @@ describe('Filmography', () => {
         expect(button(/Acting/)).toHaveFocus();
     });
 
+    test('the career map is between the title and the lists', async () => {
+        await renderAtUrl(<Filmography person={ person } />, '/people/17288');
+
+        const map = screen.getByRole('img', { name: /^Career map: Acting, 75 titles/ });
+
+        expect(screen.getByRole('heading', { level: 2 }).compareDocumentPosition(map)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+        expect(map.compareDocumentPosition(list(/Acting/))).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    });
+
     test('a department of 12 has no button', async () => {
         await renderAtUrl(
             <Filmography person={ { ...person, filmography: { cast: person.filmography.cast.slice(0, 12), crew: [] } } } />,
@@ -91,9 +112,11 @@ describe('Filmography', () => {
         const noscripts = [ ...html.matchAll(/<noscript>(.*?)<\/noscript>/gs) ].map(match => match[ 1 ]!);
         const outside = html.replace(/<noscript>.*?<\/noscript>/gs, '');
 
-        expect(noscripts.map(part => part.match(/<li/g)?.length)).toEqual([ 86 - 12, 15 - 12 ]);
-        expect(outside.match(/<li/g)).toHaveLength(24);
-        expect(html).not.toContain('<button');
+        expect(noscripts.map(part => part.match(/<li[ >]/g)?.length)).toEqual([ 86 - 12, 15 - 12 ]);
+        expect(outside.match(/<li[ >]/g)).toHaveLength(24);
+        // Кнопки є лише в перемикача карти кар'єри, його без JS ховає `NO_SCRIPT_CSS`.
+        expect(html.match(/<button/g)).toHaveLength(2);
+        expect(html).not.toContain('aria-expanded');
     });
 
     test('no credits — no section', async () => {

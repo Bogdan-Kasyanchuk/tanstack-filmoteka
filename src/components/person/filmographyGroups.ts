@@ -1,3 +1,4 @@
+import { m } from '@/paraglide/messages';
 import type { MediaCard } from '@/tmdb/schemas/cards';
 import type { Person } from '@/tmdb/schemas/person';
 
@@ -16,6 +17,15 @@ export type CreditGroup = {
     department: string,
     credits: Credit[]
 };
+
+// «as Magneto», «as Producer»; невідома роль — `null`.
+export function creditRole({ kind, roles }: Credit) {
+    if (!roles) {
+        return null;
+    }
+
+    return kind === 'cast' ? m.label_as_character({ character: roles }) : m.label_as_job({ job: roles });
+}
 
 const ACTING = 'Acting';
 

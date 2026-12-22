@@ -3,7 +3,7 @@ import { type Page, expect } from '@playwright/test';
 // Помічники для сторінок із 3D-сценами (r3f-foundation, D10): стежать за WebGL,
 // видають процесорний рендер Chromium за відеокарту й подають картинки TMDB.
 
-export const CODE_3D = /\/deps\/(three|@react-three|react-three)|HelloPosterScene|PosterRingScene/;
+export const CODE_3D = /\/deps\/(three|@react-three|react-three)|HelloPosterScene|PosterRingScene|CareerMapScene/;
 export const TEXTURE = /image\.tmdb\.org.*\?texture$/;
 // Код 3D у dev — кілька мегабайтів без мініфікації, малює його процесор.
 export const SLOW = { timeout: 20_000 };
