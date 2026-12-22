@@ -372,6 +372,22 @@ describe('reviews', () => {
         expect(page.results[ 1 ]!.author.avatarPath).toBe('/mwR7rFHoDcobAx1i61I3skzMW3U.jpg');
     });
 
+    // Баг 5.6: розмітка авторів розібрана в схемі.
+    test('the text comes as runs without markup', async () => {
+        const page = await loadReviews(reviews);
+        const contentOf = (name: string) => page.results.find(review => review.author.name === name)!.content;
+
+        expect(contentOf('Brett Pascoe')).toHaveLength(1);
+        expect(contentOf('r96sk')).toContainEqual({ text: '\'Fight Club\'', em: true });
+        expect(contentOf('Wuchak')[ 0 ]).toEqual({
+            text: 'Finding enlightenment thru beating each other to a pulp', strong: true, em: true
+        });
+
+        for (const run of page.results.flatMap(review => review.content)) {
+            expect(run.text).not.toMatch(/<em>|\*\*/);
+        }
+    });
+
     test('a page past the results is not found', async () => {
         serveDetails('movie/550/reviews', { id: 550, page: 3, results: [], total_pages: 1, total_results: 14 });
 

@@ -1,5 +1,5 @@
 import { useHydrated } from '@tanstack/react-router';
-import { useEffect, useId, useRef, useState } from 'react';
+import { type ReactNode, useEffect, useId, useRef, useState } from 'react';
 
 import cn from '@/lib/cn';
 import { m } from '@/paraglide/messages';
@@ -16,7 +16,8 @@ const MD_LINES = {
 } as const;
 
 type Props = {
-    children: string,
+    // Рядок або рядковий вміст (виділення у відгуку): тег навколо — `<p>`.
+    children: ReactNode,
     // Скільки рядків видно в згорнутому стані; `mdLines` — від 768 px.
     lines: keyof typeof LINES,
     mdLines?: keyof typeof MD_LINES,
