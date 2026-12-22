@@ -36,6 +36,16 @@ export default defineConfig(({ command }) => ({
     server: {
         port: 3000
     },
+    optimizeDeps: {
+        // Сцени вантажаться ліниво: без цього dev-сервер знаходив би three.js
+        // лише на першому відкритті сцени й перезавантажував би сторінку
+        // (r3f-foundation, D8).
+        include: [
+            '@react-three/drei',
+            '@react-three/fiber',
+            'three'
+        ]
+    },
     plugins: [
         validateEnvOnDevStart(),
         tailwindcss(),

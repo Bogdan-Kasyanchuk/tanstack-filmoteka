@@ -20,7 +20,7 @@ import {
     SIMILAR_POSTER_SIZES,
     VIDEO_ROW_SIZES
 } from './imageSizes';
-import { type ImageKind, tmdbPreloadLink, tmdbSrc, tmdbSrcSet } from './tmdbImage';
+import { type ImageKind, tmdbPreloadLink, tmdbSrc, tmdbSrcSet, tmdbTextureUrl } from './tmdbImage';
 
 // Requirement «TMDB images sized by kind» (specs/ui-kit; app-shell-design-system,
 // D6; баг 8.1). Кожен тип картинки — свій набір ширин з /configuration TMDB,
@@ -71,6 +71,26 @@ describe('tmdbSrc', () => {
         expect(tmdbSrc('poster', '/a.jpg')).toBe(`${ BASE }/w342/a.jpg`);
         expect(tmdbSrc('backdrop', '/b.jpg')).toBe(`${ BASE }/w780/b.jpg`);
         expect(tmdbSrc('profile', '/p.jpg')).toBe(`${ BASE }/w185/p.jpg`);
+    });
+});
+
+// spec scene-3d «Poster colours match the page» (r3f-foundation, D6): своя
+// адреса, інакше Chromium бере з кешу відповідь для `<img>` — без CORS.
+describe('tmdbTextureUrl', () => {
+    test('a width of the kind, apart from the <img> address', () => {
+        expect(tmdbTextureUrl('poster', '/a.jpg', 342)).toBe(`${ BASE }/w342/a.jpg?texture`);
+        expect(tmdbTextureUrl('backdrop', '/b.jpg', 1280)).toBe(`${ BASE }/w1280/b.jpg?texture`);
+    });
+
+    test('profile: h632 goes by its 2:3 width', () => {
+        expect(tmdbTextureUrl('profile', '/p.jpg', 421)).toBe(`${ BASE }/h632/p.jpg?texture`);
+    });
+
+    test('a width outside the kind is a type error', () => {
+        // @ts-expect-error -- w300 є в backdrop і still, але не в poster
+        expect(() => tmdbTextureUrl('poster', '/a.jpg', 300)).toThrow();
+        // @ts-expect-error -- довільного числа немає в жодному наборі
+        expect(() => tmdbTextureUrl('profile', '/p.jpg', 1000)).toThrow();
     });
 });
 

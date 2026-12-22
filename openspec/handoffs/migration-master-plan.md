@@ -93,16 +93,17 @@
 
 **Порядок:** 12 → 13 → 15 → 18; 14 (CSS) від three.js не залежить (рішення користувача 2026-12-18). Номери скасованих змін не перевикористовувати.
 
-Спільні вимоги до кожної сцени на three.js: `lazy` + `<ClientOnly>`, статичний fallback = LCP, `prefers-reduced-motion`, `dpr={[1,1.5]}`, пауза поза viewport.
+Спільні вимоги до кожної сцени на three.js виконує обгортка `<Scene fallback>` (зміна 12, `.claude/rules/scenes.md`): `lazy`, статичний fallback = LCP, `prefers-reduced-motion`, `dpr={[1,1.5]}`, пауза поза viewport. Без `<ClientOnly>`: сервер і гідратація й так бачать плоску версію.
 
-12. **`r3f-foundation`** — залежності, обгортка `Scene`, `useReducedMotion`, детекція слабкого GPU, смоук із WebGL.
+12. **`r3f-foundation`** ✅ (2026-12-21) — залежності, обгортка `Scene`, `useReducedMotion`, детекція слабкого GPU, смоук із WebGL.
     - `useReducedMotion` (і `useInView`, `useDocumentVisible`) уже є — `src/lib/hooks/` (page-home): перевикористати, не писати заново.
     - Playwright WebKit на macOS не рендерить `preserve-3d` (page-home, design.md Risks) — WebGL-смоук у WebKit перевірити окремо.
-    - 👤 «Hello poster».
+    - 🤖 «Hello poster» (рішення користувача 2026-12-21; був 👤) — на тестовому роуті `/e2e-scene`.
 13. **`3d-home-poster-ring`** (P1).
     - 👤 `ringPosition`, `useFrame`, `SpotLight`, керування, синхронізація з hero.
-    - Готове з page-home: стан — `useHeroCarousel` (необмежена `position`, `next`/`previous`, `canAutoplay`); CSS-кільце `PosterRing` з тими самими пропсами (`items`, `position`) стає fallback'ом `<ClientOnly>`; шари `beam`/`motes`/`pool` лягають поверх канваса. Сцені лишається читати `position` і кликати `next`/`previous` на клік/перетягування. Зерно плівки — тут (page-home, Відхилення 8).
+    - Готове з page-home: стан — `useHeroCarousel` (необмежена `position`, `next`/`previous`, `canAutoplay`); CSS-кільце `PosterRing` з тими самими пропсами (`items`, `position`) стає `fallback` обгортки `<Scene>`; шари `beam`/`motes`/`pool` лягають поверх канваса. Сцені лишається читати `position` і кликати `next`/`previous` на клік/перетягування. Зерно плівки — тут (page-home, Відхилення 8).
     - Передусім навчальна: CSS-кільце вже дає майже той самий вигляд. Готову сцену порівняти з ним на телефоні (LCP, плавність); якщо різниці не видно або сторінка повільніша — на сайті лишається CSS.
+    - З 12 перенесено: вимір частоти кадрів під час роботи (drei `PerformanceMonitor`) — пороги підібрати на цій сцені й справжньому телефоні.
 14. **`poster-tilt`** ✅ (2026-12-21; було `3d-depth-poster`) — **на CSS, без three.js** (рішення користувача 2026-12-18): сторінки деталей найважчі на сайті, а `HeroPoster` уже має товщину, похитування й відблиск.
     - Нахил за курсором, на телефоні — за гіроскопом; без руху — як зараз (`animate-tilt`), з reduced motion постер стоїть.
     - Бекдропа на площині й відображення не робити: на дошках сторінок їх немає.
