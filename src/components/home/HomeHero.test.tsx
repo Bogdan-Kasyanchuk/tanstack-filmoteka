@@ -1,4 +1,4 @@
-import { fireEvent, screen, within } from '@testing-library/react';
+import { act, fireEvent, screen, within } from '@testing-library/react';
 import { afterEach, beforeAll, beforeEach, describe, expect, test, vi } from 'vitest';
 
 import { REDUCED_MOTION_QUERY } from '@/lib/hooks/useReducedMotion';
@@ -28,10 +28,13 @@ beforeEach(() => {
     stubMatchMedia();
     stubIntersectionObserver();
     stubResizeObserver();
+    Object.defineProperty(HTMLElement.prototype, 'setPointerCapture', { configurable: true, value: vi.fn() });
 });
 
 afterEach(() => {
+    vi.useRealTimers();
     vi.unstubAllGlobals();
+    delete (HTMLElement.prototype as Partial<HTMLElement>).setPointerCapture;
 });
 
 function hero() {
@@ -167,5 +170,53 @@ describe('HomeHero', () => {
         fireEvent.click(screen.getByRole('button', { name: 'Next movie' }));
 
         expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(en[ 1 ]!.title);
+    });
+});
+
+// Самі жести перевіряє PosterRing.test; тут — що з ними робить hero (spec
+// home-page «Hero ring gestures», «Hero autoplay»).
+describe('ring gestures', () => {
+    const heading = () => screen.getByRole('heading', { level: 1 });
+    const poster = (slot: number) => hero().querySelectorAll('[data-front]')[ slot ]!;
+    const pointer = { pointerId: 1, isPrimary: true, button: 0, buttons: 1 };
+
+    test('a click on a side poster is a step of the user', async () => {
+        await renderAtUrl(<HomeHero items={ en } />, '/');
+
+        fireEvent.click(poster(2));
+
+        expect(heading()).toHaveTextContent(en[ 2 ]!.title);
+        expect(liveRegion()).toHaveAttribute('aria-live', 'polite');
+    });
+
+    test('the front poster opens the current movie in the language of the page', async () => {
+        const { router } = await renderAtUrl(<HomeHero items={ uk } />, '/uk');
+
+        fireEvent.click(poster(1));
+        await act(async () => {
+            fireEvent.click(poster(1));
+        });
+
+        expect(router.state.location.publicHref).toBe(`/uk/movies/${ uk[ 1 ]!.id }`);
+    });
+
+    test('while the ring is held, the movie does not change; released — the next one in five seconds', async () => {
+        vi.useFakeTimers({ toFake: [ 'setTimeout', 'clearTimeout' ] });
+        await renderAtUrl(<HomeHero items={ en } />, '/');
+
+        fireEvent.pointerDown(poster(0), { ...pointer, clientX: 300 });
+        fireEvent.pointerMove(poster(0), { ...pointer, clientX: 270 });
+        await act(() => vi.advanceTimersByTimeAsync(10_000));
+
+        expect(heading()).toHaveTextContent(en[ 0 ]!.title);
+
+        fireEvent.pointerUp(poster(0), { ...pointer, buttons: 0, clientX: 270 });
+        await act(() => vi.advanceTimersByTimeAsync(4900));
+
+        expect(heading()).toHaveTextContent(en[ 0 ]!.title);
+
+        await act(() => vi.advanceTimersByTimeAsync(200));
+
+        expect(heading()).toHaveTextContent(en[ 1 ]!.title);
     });
 });

@@ -89,6 +89,8 @@ export default function Scene(props: Props) {
             { (status === 'loading' || ready) && (
                 <div
                     aria-hidden="true"
+                    // Поки полотно невидиме, кліків воно не ловить.
+                    inert={ !ready }
                     className={ cn('absolute inset-0 transition-opacity', ready ? 'opacity-100' : 'opacity-0') }
                 >
                     <CatchBoundary

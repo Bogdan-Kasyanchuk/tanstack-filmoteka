@@ -1,105 +1,27 @@
 import { type Page, expect, test } from '@playwright/test';
 
+import {
+    CODE_3D,
+    SLOW,
+    TEXTURE,
+    expectFramesRunning,
+    expectFramesStopped,
+    pretendRealGpu,
+    probe,
+    requestsOf,
+    servePosters,
+    watchWebgl
+} from './webgl';
+
 // 3D-сцени (зміна r3f-foundation, D10; spec scene-3d) на опорному роуті
 // `/e2e-scene`: дві сцени, угорі й далеко під першим екраном.
 //
 // Chromium у Playwright малює WebGL процесором (SwiftShader), тож сам показує
 // плоску версію — це й перевіряє «Software rendering». Для решти сценаріїв
-// `pretendRealGpu` підміняє лише назву рендера; кадри справжні. WebKit підміни
-// не потребує. Перемикача в коді сайту немає.
+// `pretendRealGpu` (`webgl.ts`) підміняє лише назву рендера; кадри справжні.
+// WebKit підміни не потребує. Перемикача в коді сайту немає.
 
 const SCENE = '/e2e-scene';
-const CODE_3D = /\/deps\/(three|@react-three|react-three)|HelloPosterScene/;
-const TEXTURE = /image\.tmdb\.org.*\?texture$/;
-// Код 3D у dev — кілька мегабайтів без мініфікації, малює його процесор.
-const SLOW = { timeout: 20_000 };
-
-type Probe = {
-    // Скільки разів сторінка просила контекст WebGL 2.
-    contexts: number,
-    draws: number,
-    // Кути постера (градуси) — з матриць, які three.js віддає відеокарті.
-    angles: number[]
-};
-
-declare global {
-    interface Window {
-        probe: Probe
-    }
-}
-
-async function watchWebgl(page: Page) {
-    await page.addInitScript(() => {
-        const probe: Probe = { contexts: 0, draws: 0, angles: [] };
-        const { getContext } = HTMLCanvasElement.prototype;
-        const { drawElements, uniformMatrix4fv } = WebGL2RenderingContext.prototype;
-
-        window.probe = probe;
-
-        HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, ...args: unknown[]) {
-            probe.contexts += args[ 0 ] === 'webgl2' ? 1 : 0;
-
-            return Reflect.apply(getContext, this, args);
-        } as typeof getContext;
-
-        WebGL2RenderingContext.prototype.drawElements = function (...args) {
-            probe.draws += 1;
-
-            return drawElements.apply(this, args);
-        };
-
-        WebGL2RenderingContext.prototype.uniformMatrix4fv = function (this: WebGL2RenderingContext, ...args: unknown[]) {
-            const matrix = args[ 2 ] as Float32Array;
-
-            // modelView меша: афінна (на відміну від проєкції) і повернута
-            // навколо Y (на відміну від матриці камери).
-            if (matrix[ 15 ] === 1 && matrix[ 8 ] !== 0) {
-                probe.angles.push(Math.atan2(matrix[ 8 ]!, matrix[ 0 ]!) * 180 / Math.PI);
-            }
-
-            return Reflect.apply(uniformMatrix4fv, this, args);
-        } as typeof uniformMatrix4fv;
-    });
-}
-
-async function pretendRealGpu(page: Page) {
-    if (page.context().browser()?.browserType().name() !== 'chromium') {
-        return;
-    }
-
-    await page.addInitScript(() => {
-        const UNMASKED_RENDERER_WEBGL = 0x9246;
-        const { getParameter } = WebGL2RenderingContext.prototype;
-
-        WebGL2RenderingContext.prototype.getParameter = function (name) {
-            return name === UNMASKED_RENDERER_WEBGL ? 'ANGLE (NVIDIA GeForce RTX 3060)' : getParameter.call(this, name);
-        };
-    });
-}
-
-// Постери — локальний файл. Як CDN TMDB: дозвіл CORS лише на запит з `Origin`.
-async function servePosters(page: Page) {
-    await page.route('https://image.tmdb.org/**', route => {
-        const origin = route.request().headers().origin;
-
-        return route.fulfill({
-            path: 'public/apple-touch-icon.png',
-            headers: origin ? { 'Access-Control-Allow-Origin': '*' } : {}
-        });
-    });
-}
-
-function requestsOf(page: Page, pattern: RegExp) {
-    const urls: string[] = [];
-
-    page.on('request', request => {
-        if (pattern.test(request.url())) {
-            urls.push(request.url());
-        }
-    });
-
-    return urls;
-}
 
 function place(page: Page, which: 'top' | 'bottom' = 'top') {
     const root = page.getByTestId(`scene-${ which }`);
@@ -119,24 +41,6 @@ async function expectFlat(page: Page) {
 
     await expect(canvas).toHaveCount(0, SLOW);
     await expect(flat).toBeVisible();
-}
-
-const probe = (page: Page) => page.evaluate(() => window.probe);
-
-async function expectFramesStopped(page: Page) {
-    await expect.poll(async () => {
-        const before = (await probe(page)).draws;
-
-        await page.waitForTimeout(500);
-
-        return (await probe(page)).draws - before;
-    }, SLOW).toBe(0);
-}
-
-async function expectFramesRunning(page: Page) {
-    const before = (await probe(page)).draws;
-
-    await expect.poll(async () => (await probe(page)).draws, SLOW).toBeGreaterThan(before + 12);
 }
 
 test.beforeEach(async ({ page }) => {

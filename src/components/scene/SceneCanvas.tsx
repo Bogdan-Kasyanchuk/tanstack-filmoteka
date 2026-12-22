@@ -1,10 +1,27 @@
+import { PerformanceMonitor } from '@react-three/drei';
 import { Canvas, type CanvasProps, useFrame, useThree } from '@react-three/fiber';
 import { Suspense, useEffect, useLayoutEffect, useRef } from 'react';
 
 import { useScene } from './sceneContext';
 
 // Спільне для всіх сцен задає обгортка; решту (`camera`, `shadows`) — сцена.
-type Props = Omit<CanvasProps, 'dpr' | 'fallback' | 'flat' | 'frameloop'>;
+type Props = Omit<CanvasProps, 'dpr' | 'fallback' | 'flat' | 'frameloop'> & {
+    // Повернути плоску версію, якщо пристрій не встигає малювати. Вимикає лише
+    // опора e2e (`HelloPosterScene`).
+    watchFrameRate?: boolean
+};
+
+// Повільніше — плоска версія (3d-home-poster-ring, D9). Не 40–60, як у drei:
+// енергозбереження iPhone обмежує браузер до 30, і сцена там має лишатися.
+const MIN_FPS = 25;
+const SAMPLE_MS = 250;
+// `PerformanceMonitor` рахує кадри на обох краях заміру, тобто на один більше:
+// за 250 ms це зайві 4 кадри на секунду.
+const MEASURED_MIN_FPS = MIN_FPS + 1000 / SAMPLE_MS;
+
+function frameRateBounds(): [ number, number ] {
+    return [ MEASURED_MIN_FPS, Infinity ];
+}
 
 // Стоїть в одному `<Suspense>` з мешами сцени, тож монтується лише тоді, коли
 // всі текстури завантажено. Просить кадр і каже «готово» вже після нього:
@@ -57,22 +74,33 @@ function ContextLoss() {
 // - `flat` — без tone mapping: постер має ті самі кольори, що в розмітці.
 // - `dpr` до 1.5: на екранах 2–3× різниці майже не видно, а пікселів удвічі–
 //   вчетверо менше.
+// - Частота кадрів: 10 замірів, і якщо понад 75 % повільні — `onFail`. Лише
+//   коли сцена справді рухається: під `demand` кадрів мало за задумом. Після
+//   паузи монтується заново, тож час у прихованій вкладці в замір не входить.
 // - Помилки текстур і самого WebGL `<Canvas>` прокидає назовні — їх ловить
 //   межа в `Scene`. Його власний `fallback` не годиться: fiber кладе його
 //   всередину `<canvas>`.
 export default function SceneCanvas(props: Props) {
-    const { frameloop } = useScene();
+    const { frameloop, onFail } = useScene();
+    const { watchFrameRate = true, children, ...canvas } = props;
 
     return (
         <Canvas
-            { ...props }
+            { ...canvas }
             dpr={ [ 1, 1.5 ] }
             frameloop={ frameloop }
             flat
         >
             <ContextLoss />
+            { watchFrameRate && frameloop === 'always' && (
+                <PerformanceMonitor
+                    ms={ SAMPLE_MS }
+                    bounds={ frameRateBounds }
+                    onDecline={ onFail }
+                />
+            ) }
             <Suspense fallback={ null }>
-                { props.children }
+                { children }
                 <FirstFrame />
             </Suspense>
         </Canvas>

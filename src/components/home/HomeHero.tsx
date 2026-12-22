@@ -1,3 +1,4 @@
+import { useNavigate } from '@tanstack/react-router';
 import { type FocusEvent, useRef, useState } from 'react';
 
 import { CONTAINER } from '@/components/ui/classes';
@@ -26,32 +27,41 @@ type Props = {
 
 // Hero головної «Popular movies» (spec home-page; D4, D9; дошки Main / Mobile).
 //
-// Фільми — пропсом, а не з Query: hero тестується без роутера даних, а R3F-сцена
-// зміни 13 вбудується сюди замість `PosterRing`, читаючи той самий
-// `useHeroCarousel`.
+// Фільми — пропсом, а не з Query: hero тестується без роутера даних.
+//
+// Поточний фільм знає лише `useHeroCarousel`: кільце читає `position`, а його
+// жести просять кроки через `move`, як кнопки (3d-home-poster-ring, D8). Кільце —
+// CSS: 3D-сцена нічим помітним від нього не відрізнялася (там само, D10).
 //
 // Автопрокрутка дозволена (D4), коли:
 // - користувач не просить менше руху;
 // - кільце (майже) цілком на екрані під липким хедером: на mobile висота
 //   hero — за текстом, і крок під час прокрутки зсував би все, що нижче;
 // - вкладка видима;
+// - кільце не тримають, перетягуючи;
 // - фокус з клавіатури не всередині hero — інакше «More details» змінив би
 //   ціль під фокусом. Клавіатура від миші відрізняється через `:focus-visible`:
 //   клік мишею по стрілці його не дає, і автопрокрутка не стає.
 //
 // Шари (згори донизу в DOM — знизу догори на екрані): кільце з плямою лампи,
 // промінь і пил (`--clip` — форма променя, desktop і mobile різні), градієнти,
-// що гасять кільце під текстом, текст і керування.
+// що гасять кільце під текстом, зерно плівки, текст і керування.
+//
+// Контейнер тексту накриває всю секцію, тож вказівник крізь нього проходить до
+// кільця (`pointer-events-none`), а самі тексти й кнопки його повертають собі
+// (3d-home-poster-ring, D7).
 export default function HomeHero(props: Props) {
     const ringRef = useRef<HTMLDivElement>(null);
     const reducedMotion = useReducedMotion();
     const ringInView = useInView(ringRef, RING_IN_VIEW);
     const documentVisible = useDocumentVisible();
     const [ keyboardFocus, setKeyboardFocus ] = useState(false);
+    const [ dragging, setDragging ] = useState(false);
+    const navigate = useNavigate();
 
     const carousel = useHeroCarousel({
         total: props.items.length,
-        canAutoplay: !reducedMotion && ringInView && documentVisible && !keyboardFocus
+        canAutoplay: !reducedMotion && ringInView && documentVisible && !keyboardFocus && !dragging
     });
 
     const onFocus = (event: FocusEvent<HTMLElement>) => {
@@ -114,6 +124,11 @@ export default function HomeHero(props: Props) {
                                     'md:origin-top-right md:scale-95'
                                 ])
                             }
+                            onMove={ carousel.move }
+                            onOpen={ () => {
+                                void navigate({ to: '/movies/$id', params: { id: item.id } });
+                            } }
+                            onDragChange={ setDragging }
                         />
                         <div
                             className={
@@ -144,11 +159,16 @@ export default function HomeHero(props: Props) {
                     }
                 />
             </div>
+            { /* Поза шаром декору: зерно змішується і з тлом секції. */ }
+            <div
+                aria-hidden="true"
+                className="-z-10 grain"
+            />
             <div
                 className={
                     cn([
                         CONTAINER,
-                        'relative pt-77.5',
+                        'pointer-events-none relative pt-77.5',
                         'md:flex md:h-full md:flex-col md:justify-end md:pt-10'
                     ])
                 }
