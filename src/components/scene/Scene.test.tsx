@@ -127,6 +127,23 @@ describe('flat version first', () => {
     });
 });
 
+describe('pointer', () => {
+    // Невидиме полотно не ловить кліків, що належать плоскій версії під ним.
+    test('the canvas takes no pointer until its first frame', async () => {
+        const { Lazy } = lazyScene();
+
+        renderScene(Lazy);
+        await showScene();
+
+        expect(canvas()!.closest('[inert]')).not.toBeNull();
+        expect(flat().closest('[inert]')).toBeNull();
+
+        await sceneSays('onReady');
+
+        expect(canvas()!.closest('[inert]')).toBeNull();
+    });
+});
+
 describe('3D code loads on demand', () => {
     test('not before the page has loaded', async () => {
         const readyState = vi.spyOn(document, 'readyState', 'get').mockReturnValue('interactive');

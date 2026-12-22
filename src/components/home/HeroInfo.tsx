@@ -39,6 +39,9 @@ type Props = {
 //   користувача 2026-12-16): висота hero там — за вмістом, обгортка не
 //   стискається, `100%` у `fit-lines` не визначене, і лишається сама межа.
 //   Від `md` межі немає (`md:fit-lines-max-none`) — рядків, скільки влазить.
+// - Під текстом — кільце, що приймає жести (3d-home-poster-ring, D7). Вказівник
+//   беруть лише самі тексти й кнопки (`pointer-events-auto`), а обгортки його
+//   пропускають; `w-fit` — щоб порожній кінець рядка не закривав кільце.
 export default function HeroInfo(props: Props) {
     const overview = useRef<HTMLParagraphElement>(null);
     const locale = getLocale();
@@ -97,7 +100,7 @@ export default function HeroInfo(props: Props) {
                         ])
                     }
                 >
-                    <div className="flex flex-wrap items-center gap-2">
+                    <div className="pointer-events-auto flex w-fit flex-wrap items-center gap-2">
                         <Badge
                             tone="accent"
                             size="sm"
@@ -119,7 +122,7 @@ export default function HeroInfo(props: Props) {
                         <p
                             className={
                                 cn([
-                                    'flex flex-wrap items-center gap-1 text-12 font-semibold text-text/85',
+                                    'pointer-events-auto flex w-fit flex-wrap items-center gap-1 text-12 font-semibold text-text/85',
                                     'md:text-14'
                                 ])
                             }
@@ -148,8 +151,8 @@ export default function HeroInfo(props: Props) {
                     <h1
                         className={
                             cn([
-                                'font-display text-48 leading-[0.9] font-extrabold wrap-break-word uppercase',
-                                'md:line-clamp-3 md:max-w-190 md:shrink-0 md:hero-title'
+                                'pointer-events-auto font-display text-48 leading-[0.9] font-extrabold wrap-break-word uppercase',
+                                'md:line-clamp-3 md:w-fit md:max-w-190 md:shrink-0 md:hero-title'
                             ])
                         }
                     >
@@ -161,7 +164,7 @@ export default function HeroInfo(props: Props) {
                                 ref={ overview }
                                 className={
                                     cn([
-                                        'text-14 leading-[1.6] text-text/80 fit-lines fit-lines-max-5',
+                                        'pointer-events-auto text-14 leading-[1.6] text-text/80 fit-lines fit-lines-max-5',
                                         'md:max-w-130 md:text-16 md:fit-lines-max-none'
                                     ])
                                 }
@@ -175,7 +178,7 @@ export default function HeroInfo(props: Props) {
             <div
                 className={
                     cn([
-                        'flex flex-wrap items-center gap-3',
+                        'flex flex-wrap items-center gap-3 *:pointer-events-auto',
                         'md:shrink-0'
                     ])
                 }

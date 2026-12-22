@@ -4,13 +4,19 @@ paths:
   - "src/**/*Scene.tsx"
   - "src/routes/e2e-scene.tsx"
   - "tests/e2e/scene.spec.ts"
+  - "src/routes/e2e-ring.tsx"
+  - "tests/e2e/ring-scene.spec.ts"
+  - "tests/e2e/webgl.ts"
 ---
 
 # 3D-сцени
 
-Зміна `r3f-foundation`, вимоги — spec `scene-3d`. Сцена — декор поверх плоскої
+Зміни `r3f-foundation` і `3d-home-poster-ring`, вимоги — spec `scene-3d`. Сцена — декор поверх плоскої
 версії: усе, що вона каже чи дає зробити, є на сторінці й без неї.
 
+- **Де сцени зараз:** лише тестові роути — `HelloPosterScene` на `/e2e-scene`,
+  `PosterRingScene` на `/e2e-ring` (на головній лишилось CSS-кільце:
+  `3d-home-poster-ring`, D10). На сторінках сайту three.js немає.
 - **Дві половини** (D1): `Scene` — DOM, без three.js (плоска версія, умови, межа
   помилок); `XScene.tsx` — окремий чанк із `SceneCanvas` і мешами. three.js і
   `@react-three/*` імпортують лише `*Scene.tsx` і `SceneCanvas.tsx` — решті
@@ -28,6 +34,22 @@ paths:
   `frameloop` (пауза поза екраном) обнуляє годинник, і рух стрибнув би на
   початок. Зразок — `HelloPoster`. Під `useScene().reducedMotion` `useFrame`
   одразу виходить; кадр на дію користувача — `invalidate()`.
+- **Рух до цілі — `MathUtils.damp(…, delta)`**, не `lerp` на частку за кадр: той
+  залежить від частоти кадрів. Кути — в ref групи; під reduced motion зміну, якої
+  меші не бачать, показує лише `invalidate()`. Зразок — `RingPosters`.
+- **Частота кадрів:** `SceneCanvas` сам повертає плоску версію, якщо пристрій
+  ~3 с малює повільніше за 25 кадрів/с. `watchFrameRate={ false }` — лише для
+  опори e2e.
+- **Текстура, що з'являється згодом,** — у власному `<Suspense>` меша: інакше
+  вона сховала б усю сцену.
+- **Кліки** — `onClick` на групі, з `event.stopPropagation()`: промінь дістає всі
+  меші на своєму шляху. Перетягування — події DOM на `<div>` полотна
+  (`SceneCanvas` передає їх): `pointercancel` до мешів не доходить.
+- **Полотно всередині `scale-*`** — `resize={ { offsetSize: true } }`, інакше fiber
+  зменшить його вдруге.
+- **`SpotLight`** світить у свій `target`, і той мусить бути в сцені
+  (`<primitive object>`). `decay={ 0 }` — яскравість не залежить від відстані.
+- **Кольори теми** для three.js — `sceneColors.ts`.
 - **Текстури TMDB — `tmdbTextureUrl(kind, path, width)`**, не `tmdbSrc`: з тією
   самою адресою, що в `<img>`, Chromium бере з кешу відповідь без CORS і
   відмовляє.
@@ -37,7 +59,10 @@ paths:
 - **Тести:** чисті функції — Vitest; меші — `@react-three/test-renderer` із
   замоканим `useTexture`; `Scene` — RTL з підробленою сценою. e2e: Chromium у
   Playwright малює WebGL процесором, тож сам показує плоску версію; для сцени —
-  `pretendRealGpu(page)` (підміняє назву рендера), картинки — `servePosters(page)`.
+  `pretendRealGpu(page)` (підміняє назву рендера), картинки — `servePosters(page)`
+  (усе — `tests/e2e/webgl.ts`). Процесорний рендер паралельних тестів дає ~10
+  кадрів/с, і сцену справедливо знімає перевірка частоти: сцену, що триває довше
+  секунди, тестувати з reduced motion або зі зупиненим `page.clock`.
   Чекати на стан (`expectScene`), а не на час.
 - Попередження «THREE.Clock: This module has been deprecated» — від fiber 9,
   нешкідливе.

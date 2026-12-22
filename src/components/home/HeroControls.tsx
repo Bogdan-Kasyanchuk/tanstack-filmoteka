@@ -30,6 +30,8 @@ type Props = {
 //   показує, що зробить натискання. Прихована двічі: `motion-reduce:hidden`
 //   — з першого кадру, ще до того, як JS дізнається про налаштування;
 //   `reducedMotion` — щоб кнопки не було й у дереві доступності.
+// - На mobile група завширшки з екран і лежить над кільцем: вказівник беруть
+//   лише самі кнопки й лічильник.
 export default function HeroControls(props: Props) {
     const hydrated = useHydrated();
 
@@ -41,7 +43,7 @@ export default function HeroControls(props: Props) {
         <div
             role="group"
             aria-label={ m.a11y_popular_movies_carousel() }
-            className={ cn('flex items-center gap-2', props.className) }
+            className={ cn('flex items-center gap-2 *:pointer-events-auto', props.className) }
         >
             <IconButton
                 label={ m.a11y_previous_movie() }

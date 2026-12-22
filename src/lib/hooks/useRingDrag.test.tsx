@@ -3,25 +3,35 @@ import { afterEach, beforeEach, describe, expect, test, vi } from 'vitest';
 
 import { useRingDrag } from './useRingDrag';
 
-// spec person-page «Photo ring swipe»; gallery-viewer-and-crew, D5. jsdom не
-// рахує розкладку й не захоплює вказівник — обидва тут підставні.
+// spec person-page «Photo ring swipe», home-page «Hero ring gestures»;
+// gallery-viewer-and-crew, D5; 3d-home-poster-ring, D7. jsdom не захоплює
+// вказівник — захоплення тут підставне, а ширину кроку дає сам тест.
 
 const WIDTH = 160;
 const capture = vi.fn();
 
 beforeEach(() => {
     capture.mockClear();
-    vi.spyOn(HTMLElement.prototype, 'offsetWidth', 'get').mockReturnValue(WIDTH);
     Object.defineProperty(HTMLElement.prototype, 'setPointerCapture', { configurable: true, value: capture });
 });
 
 afterEach(() => {
-    vi.restoreAllMocks();
     delete (HTMLElement.prototype as Partial<HTMLElement>).setPointerCapture;
 });
 
-function Scene(props: { onMove: (delta: number) => void, onClick: () => void }) {
-    const drag = useRingDrag(props.onMove);
+type SceneProps = {
+    stepWidth: (stage: HTMLElement) => number,
+    onMove: (delta: number) => void,
+    onDragChange: (dragging: boolean) => void,
+    onClick: () => void
+};
+
+function Scene(props: SceneProps) {
+    const drag = useRingDrag({
+        stepWidth: props.stepWidth,
+        onMove: props.onMove,
+        onDragChange: props.onDragChange
+    });
 
     return (
         <div
@@ -32,7 +42,6 @@ function Scene(props: { onMove: (delta: number) => void, onClick: () => void }) 
         >
             <button
                 type="button"
-                data-position="0"
                 onClick={ props.onClick }
             >
                 Photo
@@ -41,12 +50,16 @@ function Scene(props: { onMove: (delta: number) => void, onClick: () => void }) 
     );
 }
 
-function setup() {
+function setup(width = WIDTH) {
+    const stepWidth = vi.fn(() => width);
     const onMove = vi.fn();
+    const onDragChange = vi.fn();
     const onClick = vi.fn();
 
-    render(<Scene
+    const { unmount } = render(<Scene
+        stepWidth={ stepWidth }
         onMove={ onMove }
+        onDragChange={ onDragChange }
         onClick={ onClick }
     />);
 
@@ -55,8 +68,11 @@ function setup() {
     const pointer = { pointerId: 1, isPrimary: true, button: 0, buttons: 1 };
 
     return {
+        stepWidth,
         onMove,
+        onDragChange,
         onClick,
+        unmount,
         scene,
         photo,
         down: (x: number, init = {}) => fireEvent.pointerDown(photo, { ...pointer, clientX: x, ...init }),
@@ -209,6 +225,71 @@ describe('useRingDrag', () => {
         ring.click(0);
 
         expect(ring.onClick).toHaveBeenCalledTimes(1);
+    });
+
+    test('the step width is measured on the stage', () => {
+        const ring = setup();
+
+        ring.down(300);
+
+        expect(ring.stepWidth).toHaveBeenCalledExactlyOnceWith(ring.scene);
+    });
+
+    test('an unknown step width: nothing to drag', () => {
+        const ring = setup(0);
+
+        ring.down(300);
+        ring.move(100);
+
+        expect(ring.dragging()).toBe(false);
+        expect(ring.onMove).not.toHaveBeenCalled();
+    });
+
+    // Поки кільце тримають, автопрокрутка hero стоїть (3d-home-poster-ring, D8).
+    describe('onDragChange', () => {
+        test('silent up to the threshold, true past it — once per drag', () => {
+            const ring = setup();
+
+            ring.down(300);
+            ring.move(292);
+
+            expect(ring.onDragChange).not.toHaveBeenCalled();
+
+            ring.move(280);
+            ring.move(200);
+            ring.move(100);
+
+            expect(ring.onDragChange).toHaveBeenCalledExactlyOnceWith(true);
+        });
+
+        test.each([
+            [ 'a release', (ring: ReturnType<typeof setup>) => {
+                ring.up(200);
+            } ],
+            [ 'pointercancel', (ring: ReturnType<typeof setup>) => {
+                fireEvent.pointerCancel(ring.photo, { pointerId: 1, isPrimary: true });
+            } ],
+            // Сцена може впасти посеред жесту.
+            [ 'unmounting', (ring: ReturnType<typeof setup>) => {
+                ring.unmount();
+            } ]
+        ])('false on %s', (_, end) => {
+            const ring = setup();
+
+            ring.down(300);
+            ring.move(200);
+            end(ring);
+
+            expect(ring.onDragChange.mock.calls).toEqual([ [ true ], [ false ] ]);
+        });
+
+        test('unmounting without a drag says nothing', () => {
+            const ring = setup();
+
+            ring.unmount();
+
+            expect(ring.onDragChange).not.toHaveBeenCalled();
+        });
     });
 
     test('the browser does not drag the picture away', () => {

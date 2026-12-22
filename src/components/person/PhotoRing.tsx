@@ -4,13 +4,13 @@ import type { useHeroCarousel } from '@/components/home/useHeroCarousel';
 import { ChevronLeft, ChevronRight } from '@/components/icons';
 import IconButton from '@/components/ui/IconButton';
 import cn from '@/lib/cn';
+import { useRingDrag } from '@/lib/hooks/useRingDrag';
 import { PHOTO_RING_SIZES } from '@/lib/imageSizes';
 import { m } from '@/paraglide/messages';
 import type { Photo } from '@/tmdb/schemas/details';
 
 import GalleryPhoto from './GalleryPhoto';
 import { ringWindow } from './ringWindow';
-import { useRingDrag } from './useRingDrag';
 
 type Props = {
     photos: readonly Photo[],
@@ -24,6 +24,11 @@ type Props = {
     buttonId?: string,
     className?: string
 };
+
+// Крок свайпу — ширина фото: трансформації на `offsetWidth` не впливають.
+function photoWidth(stage: HTMLElement) {
+    return stage.querySelector<HTMLElement>('[data-position]')?.offsetWidth ?? 0;
+}
 
 // CSS-3D-кільце фото (spec «Photo gallery», «Photo ring controls»; page-person,
 // D6; дошки Person / MobilePerson / PersonGallery). Споріднене з `PosterRing`,
@@ -55,7 +60,7 @@ export default function PhotoRing(props: Props) {
     const hydrated = useHydrated();
     const total = props.photos.length;
     const carousel = props.carousel;
-    const drag = useRingDrag(carousel.move);
+    const drag = useRingDrag({ stepWidth: photoWidth, onMove: carousel.move });
 
     return (
         <div

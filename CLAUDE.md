@@ -235,7 +235,7 @@ uk — `/uk/movies`; шляхи однакові.
   `prefers-reduced-motion: reduce` вимикає все одним правилом у `@layer base`,
   тож у компонентах `motion-reduce:` потрібен лише там, де стан без анімації
   має виглядати інакше (лінія прогресу).
-- **e2e-роути** `src/routes/e2e-titled.tsx`, `e2e-missing.tsx` і `e2e-scene.tsx` —
+- **e2e-роути** `src/routes/e2e-titled.tsx`, `e2e-missing.tsx`, `e2e-scene.tsx` і `e2e-ring.tsx` —
   опори для тестів shell, станів, списків і 3D-сцен; не видаляти.
 
 ## Сторінки

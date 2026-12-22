@@ -6,6 +6,7 @@ import { MathUtils, type Mesh } from 'three';
 import { tmdbTextureUrl } from '@/lib/tmdbImage';
 
 import SceneCanvas from './SceneCanvas';
+import { BEAM, PANEL } from './sceneColors';
 import { useScene } from './sceneContext';
 
 type Props = {
@@ -30,10 +31,6 @@ const POSTER_SHARE = 0.8;
 // вміщався постер разом із запасом.
 const CAMERA_DISTANCE = 5.7;
 const CAMERA_FOV = MathUtils.radToDeg(2 * Math.atan(HEIGHT / POSTER_SHARE / 2 / CAMERA_DISTANCE));
-
-// Кольори з `@theme` (app.css): CSS-змінних three.js не читає.
-const PANEL = '#16161d';
-const BEAM = '#ffe2a0';
 
 // Кут через `time` секунд: плавно від одного краю до іншого й назад.
 function swayAngle(time: number) {
@@ -98,9 +95,14 @@ export function HelloPoster(props: Props) {
     );
 }
 
+// `watchFrameRate` вимкнено: кадри e2e малює процесор під навантаженням
+// паралельних тестів. Саму перевірку частоти тестує `home-ring.spec.ts`.
 export default function HelloPosterScene(props: Props) {
     return (
-        <SceneCanvas camera={ { position: [ 0, 0, CAMERA_DISTANCE + DEPTH / 2 ], fov: CAMERA_FOV } }>
+        <SceneCanvas
+            camera={ { position: [ 0, 0, CAMERA_DISTANCE + DEPTH / 2 ], fov: CAMERA_FOV } }
+            watchFrameRate={ false }
+        >
             <HelloPoster posterPath={ props.posterPath } />
         </SceneCanvas>
     );
