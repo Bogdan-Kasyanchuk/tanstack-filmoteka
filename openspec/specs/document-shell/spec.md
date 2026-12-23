@@ -59,7 +59,7 @@ HTML-документ, який сервер віддає на будь-який
 Кожен документ SHALL містити Open Graph і Twitter-теги для прев'ю посилань:
 - `og:title`;
 - `og:type` = `website`;
-- `og:image` (1200×630, абсолютний URL на основі адреси застосунку);
+- `og:image` (1200×630, не більше 200 KB, абсолютний URL на основі адреси застосунку);
 - `og:url` — абсолютна публічна адреса поточної сторінки на домені застосунку, з мовним префіксом і search params, без `#фрагмента`;
 - `og:locale` — `en_US` для англійської сторінки, `uk_UA` для української;
 - `twitter:card` = `summary_large_image`.
@@ -68,7 +68,7 @@ HTML-документ, який сервер віддає на будь-який
 
 #### Scenario: Default preview image
 - **WHEN** відкрито `/`
-- **THEN** `og:image` вказує на абсолютний URL `/og.png` на домені застосунку, а `twitter:card` дорівнює `summary_large_image`
+- **THEN** `og:image` вказує на абсолютний URL `/og.jpg` на домені застосунку, а `twitter:card` дорівнює `summary_large_image`
 
 #### Scenario: Preview URL of a Ukrainian page
 - **WHEN** відкрито `/uk?page=2`
@@ -81,6 +81,10 @@ HTML-документ, який сервер віддає на будь-який
 #### Scenario: Preview URL follows client navigation
 - **WHEN** у браузері виконано перехід з `/uk` на іншу сторінку застосунку без перезавантаження
 - **THEN** у `<head>` рівно один `og:url`, і він дорівнює публічній адресі нової сторінки з префіксом `/uk`
+
+#### Scenario: Preview image is light
+- **WHEN** запитано картинку прев'ю за замовчуванням
+- **THEN** відповідь — JPEG 1200×630, не більший за 200 KB
 
 ### Requirement: Web app manifest and icons
 
