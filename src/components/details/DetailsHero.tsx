@@ -106,6 +106,7 @@ export default function DetailsHero(props: Props) {
                         details.media === 'movie' ? { label: m.nav_movies(), to: '/movies' } : { label: m.nav_tv_shows(), to: '/tv-shows' },
                         { label: details.title }
                     ] }
+                    overImage
                 />
                 <div
                     className={
@@ -184,7 +185,7 @@ export default function DetailsHero(props: Props) {
                                     <p
                                         className={
                                             cn([
-                                                'text-14 text-muted italic',
+                                                'text-14 text-text/80 italic',
                                                 'md:text-16'
                                             ])
                                         }

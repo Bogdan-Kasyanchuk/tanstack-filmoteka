@@ -44,7 +44,7 @@ test.describe('title template', () => {
         await expect(meta(page, 'property="og:title"')).toHaveAttribute('content', 'Movies | Filmoteka');
         // Дочірній роут не задає og:image — лишається кореневий (design.md, D8).
         await expect(meta(page, 'property="og:image"')).toHaveCount(1);
-        await expect(meta(page, 'property="og:image"')).toHaveAttribute('content', `${ baseURL }/og.png`);
+        await expect(meta(page, 'property="og:image"')).toHaveAttribute('content', `${ baseURL }/og.jpg`);
     });
 
     // Назва сайту в документі — мовою сторінки, лого — ні (page-home, D11).
@@ -85,20 +85,27 @@ test.describe('link preview', () => {
         await page.goto('/');
 
         await expect(meta(page, 'property="og:type"')).toHaveAttribute('content', 'website');
-        await expect(meta(page, 'property="og:image"')).toHaveAttribute('content', `${ baseURL }/og.png`);
+        await expect(meta(page, 'property="og:image"')).toHaveAttribute('content', `${ baseURL }/og.jpg`);
         await expect(meta(page, 'name="twitter:card"')).toHaveAttribute('content', 'summary_large_image');
     });
 
-    test('og.png is a 1200×630 image', async ({ page }) => {
-        const response = await page.request.get('/og.png');
+    test('og.jpg is a 1200×630 JPEG up to 200 KB', async ({ page }) => {
+        const response = await page.request.get('/og.jpg');
 
         expect(response.status()).toBe(200);
-        expect(response.headers()[ 'content-type' ]).toContain('image/png');
+        expect(response.headers()[ 'content-type' ]).toContain('image/jpeg');
+        expect((await response.body()).length).toBeLessThanOrEqual(200 * 1024);
 
-        // Розміри PNG — у заголовку IHDR: ширина з 16-го байта, висота з 20-го.
-        const png = await response.body();
+        await page.goto('/');
 
-        expect([ png.readUInt32BE(16), png.readUInt32BE(20) ]).toEqual([ 1200, 630 ]);
+        expect(await page.evaluate(async () => {
+            const image = new Image();
+
+            image.src = '/og.jpg';
+            await image.decode();
+
+            return [ image.naturalWidth, image.naturalHeight ];
+        })).toEqual([ 1200, 630 ]);
     });
 });
 

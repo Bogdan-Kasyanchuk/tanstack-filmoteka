@@ -150,14 +150,14 @@ test.describe('mobile tab bar', () => {
 });
 
 test.describe('keyboard focus in the header', () => {
-    test('Tab shows a focus ring on the logo, menu, search and language', async ({ page, browserName }) => {
+    test('Tab shows a focus ring on the skip link, logo, menu, search and language', async ({ page, browserName }) => {
         test.skip(!isDesktop(page), 'the header menu is desktop-only');
 
         await page.goto('/', { waitUntil: 'networkidle' });
 
         // WebKit за замовчуванням не ставить посилання в порядок Tab (як Safari) — Alt+Tab ставить.
         const tab = browserName === 'webkit' ? 'Alt+Tab' : 'Tab';
-        const expected = [ 'Filmoteka', 'Movies', 'TV Shows', 'People', 'Search movies, TV shows and people', 'UK — Українська' ];
+        const expected = [ 'Skip to content', 'Filmoteka', 'Movies', 'TV Shows', 'People', 'Search movies, TV shows and people', 'UK — Українська' ];
         const focused: { name: string, outline: string }[] = [];
 
         for (let index = 0; index < expected.length; index++) {

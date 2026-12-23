@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import SeasonPage from '@/components/season/SeasonPage';
 import { seasonQueries, seasonTitle } from '@/components/season/seasonQueries';
@@ -23,7 +23,7 @@ export const Route = createFileRoute('/tv-shows/$id_/season/$season')({
         parse: raw => ({ id: parseId(raw.id), season: parseSeason(raw.season) }),
         stringify: params => ({ id: String(params.id), season: String(params.season) })
     },
-    validateSearch: z.object({ episode: z.int().positive().optional() }),
+    validateSearch: z.object({ episode: z.optional(z.int().check(z.positive())) }),
     onError: notFoundOnInvalidSearch,
     loaderDeps: ({ search }) => ({ episode: search.episode }),
     loader: async ({ context, params, deps }) => {

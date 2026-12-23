@@ -1,5 +1,5 @@
 import { createFileRoute, notFound, stripSearchParams } from '@tanstack/react-router';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import SimilarPage from '@/components/similar/SimilarPage';
 import { similarQueries } from '@/components/similar/similarQueries';
@@ -17,7 +17,7 @@ export const Route = createFileRoute('/movies/$id_/similar')({
         parse: raw => ({ id: parseId(raw.id) }),
         stringify: params => ({ id: String(params.id) })
     },
-    validateSearch: z.object({ page: page.default(1) }),
+    validateSearch: z.object({ page: z._default(page, 1) }),
     search: { middlewares: [ stripSearchParams({ page: 1 }) ] },
     onError: notFoundOnInvalidSearch,
     loaderDeps: ({ search }) => ({ page: search.page }),

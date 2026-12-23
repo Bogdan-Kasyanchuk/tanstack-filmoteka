@@ -37,7 +37,7 @@ yarn check          # i18n:compile + lint + typecheck + test — критері�
 yarn lint           # ESLint 9 flat (lint:fix — з автоправками)
 yarn typecheck      # tsc --noEmit
 yarn test           # Vitest: *.test.ts — node, *.test.tsx — jsdom (test:watch — у режимі стеження)
-yarn test:e2e       # Playwright: chromium, webkit, mobile 390×844; сам піднімає yarn dev
+yarn test:e2e       # Playwright: прогрів → chromium, webkit, mobile 390×844 → build; сам піднімає yarn dev
 yarn specs:check    # звірка дельт специфікацій з головними (скіл specs-check); --verify перед архівом
 yarn i18n:compile   # компіляція messages/*.json у src/paraglide (сам іде в postinstall і check)
 
@@ -70,7 +70,7 @@ e2e не потребує `.env` і не ходить у справжній TMDB
 - **SEO** — `src/lib/seo.ts`: `seo({ appUrl?, title?, description?, image? })` →
   масив `meta` (шаблон `X | <назва сайту>`, OG, Twitter; назва — `m.page_site_name()`
   мовою сторінки: Filmoteka / Фільмотека, лого лишається «Filmoteka»). Корінь передає `appUrl`,
-  дочірні роути — лише `title`.
+  дочірні роути — лише `title`. Картинка прев'ю — `public/og.jpg` (1200×630, до 200 KB).
 - **`head()` ізоморфний** — при клієнтській навігації він виконується в
   браузері. Серверні значення (`APP_URL`) приходять у нього через
   `createServerFn` → `loader` → `head({ loaderData })`, а не читанням env.
@@ -84,6 +84,10 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   Playwright `build`, що йде після решти: збірка переписує `src/paraglide`, і
   dev-сервер перезавантажував би сторінки паралельних тестів. Окремо —
   `yarn test:e2e secrets --no-deps`.
+- **Бюджет коду** — `tests/e2e/budget.spec.ts`, теж у проєкті `build` (один потік:
+  обидва файли переписують `dist/client`): gzip спільного коду ≤ 180 KB, карти
+  кар'єри ≤ 225, сцени 404 ≤ 1040. Лише він — `yarn test:e2e budget --no-deps`;
+  граф чанків — `tests/unit/chunkGraph.ts`.
 - **Тема** — один `@theme` у `src/styles/app.css` («Projector light»): кольори
   `bg/surface/panel/raised/text/muted/dim/lamp/beam/glow/adult`, шрифти `font-sans`
   (Manrope) і `font-display` (Fira Sans Extra Condensed 800), власні шкали
@@ -101,6 +105,12 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   замовчуванням відповідає фікстурами (`tests/msw/tmdb.ts`); тест перекриває
   його через `server.use(...)` — спеціальний обробник ставити першим.
   `vitest.config.ts` задає тестовий env (`test.env`).
+- **Прогрів e2e** — проєкт `warmup` (`tests/e2e/warmup.setup.ts`): відкриває кожен
+  роут раз, інакше перші тести на холодному dev-сервері не дочікуються
+  гідратації за 5 с. Новий роут — додай туди. З `--no-deps` прогріву немає.
+- **Доступність у e2e** — `a11y.spec.ts` (axe, WCAG 2.2 AA) і `contrast.spec.ts`
+  (пікселями, з білою картинкою замість усіх: поверх картинки axe контрасту не
+  рахує). Нова сторінка — рядок у `PAGES` обох файлів.
 
 ## Дані (TMDB)
 
@@ -110,7 +120,7 @@ e2e не потребує `.env` і не ходить у справжній TMDB
 
 - **Розріз `x.ts` / `x.server.ts`** (домени: `lists`, `search`, `media`, `tv`,
   `person`, `organization`):
-  - `x.ts` (ізоморфний, імпортують роути) — zod-схема входу, server fn
+  - `x.ts` (ізоморфний, імпортують роути) — схема входу на `zod/mini`, server fn
     `createServerFn().validator(input).handler(({ data }) => loadX(data))`,
     `xQueryOptions(input)`;
   - `x.server.ts` — `loadX(input)`: `fetchTmdb` + схема + `ensurePageInRange`
@@ -119,6 +129,9 @@ e2e не потребує `.env` і не ходить у справжній TMDB
   (мова в `input`; у відгуків мови немає), `queryFn: ({ signal }) => getX({ data: input, signal })`,
   `staleTime` з `FRESHNESS`. `loader` → `context.queryClient.ensureQueryData(opts)`,
   компонент → `useSuspenseQuery(opts)` (приклад — `src/routes/index.tsx`).
+- **`zod/mini` у браузері:** схеми входу в `x.ts` і `validateSearch` роутів —
+  `import * as z from 'zod/mini'` (`z._default(…)`, `.check(z.minimum(1))`); повний
+  `zod` — лише в `schemas/`, `*.server.ts` і тестах, решті забороняє ESLint.
 - **Ядро:** `fetch.server.ts` — `fetchTmdb(path, { schema, locale?, params? })`,
   єдиний вихід у TMDB (таймаут 8 с, 404 → `notFound()`, інше → `TmdbError`, не
   за схемою → 502); `input.ts` — `page`, `locale`, `id`, `seasonNumber`,
@@ -205,6 +218,11 @@ uk — `/uk/movies`; шляхи однакові.
   власного порівняння шляхів; кнопка пошуку — `SearchTrigger`), `TabBar`
   (mobile), `Footer`, `ScrollToTop`, `ProgressBar` (`useRouterState`). Shell без даних — він живе й на 404 та
   помилках.
+- **Перехід між сторінками** — `RouteAnnouncer`: на `onRendered` переносить фокус на
+  `#top` і оголошує `document.title`; правила — чиста `pageChangeResponse`
+  (`pageChange.ts`). Нова сторінка нічого для цього не робить. Сторінка, що
+  оголошує свої зміни сама, має `role="status"` у `main` (пошук). `SkipLink` —
+  перше посилання документа, веде на `<main id="content">`.
 - **Сторінки станів** — там само: `NotFoundPage`, `ErrorPage`, `PendingPage`
   (`StateLayout` з пропом `backdrop`: помилка — плоский `ReelBackdrop`, 404 —
   `LostReel`, той самий декор, що оживає в 3D (`scenes.md`); числа обох —
@@ -230,6 +248,9 @@ uk — `/uk/movies`; шляхи однакові.
 - **Затемнення й затухання країв** — S-кривою, а не лінійним градієнтом (рішення
   користувача 2026-12-18): `soft-shade` (колір, напрям і межі — змінні `--shade-*`),
   `edge-fade` — рядки, що гортаються, `ring-fade` — кільце фото (`app.css`).
+- **Текст поверх картинки TMDB** — контраст 4.5:1 і на білому кадрі: `text-text/80`
+  замість `text-muted`, затемнення щонайменше 0.75 під самим текстом
+  (`EpisodeCard`), у крихт — проп `overImage`.
 - **Рух** — переходи тривають 0.25 s (`--default-transition-duration` в `@theme`:
   його беруть `transition`, `transition-*` і `poster-lit`; `duration-*` у
   компонентах не писати, виняток — поворот кільця hero, 0.8 s);

@@ -1,6 +1,6 @@
 import { queryOptions } from '@tanstack/react-query';
 import { createServerFn } from '@tanstack/react-start';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import { FRESHNESS } from './freshness';
 import { id, locale } from './input';

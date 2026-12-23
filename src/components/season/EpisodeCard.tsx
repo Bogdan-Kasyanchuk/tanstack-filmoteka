@@ -29,6 +29,11 @@ type Props = {
 // назви, а все лежить абсолютно, тож на вигляд порядок не впливає. Пробіли між
 // частинами — окремими вузлами, щоб слова в імені не злиплися.
 //
+// Затемнення — у блока тексту, а не в картки (polish-a11y-perf, D2): дворядкова
+// назва росте вгору разом зі своїм фоном. Під верхнім рядком воно ще щонайменше
+// 0.75 — текст читається й на білому кадрі. `pt-10` — місце, де воно сходить на
+// нівець; початок затухання — на 51px нижче за верх блока.
+//
 // Поточна (відкрита в модалці) — `data-current`: рамка й бейдж номера акцентом.
 // Рамка й hover-рамка — `::after` поверх кадру: тінь самого посилання кадр би
 // закрив.
@@ -67,14 +72,10 @@ export default function EpisodeCard(props: Props) {
                 </span>
             ) }
             <span
-                aria-hidden="true"
-                className="absolute inset-0 bg-linear-to-t from-bg/95 via-bg/55 to-bg/10"
-            />
-            <span
                 className={
                     cn([
-                        'absolute inset-x-3 bottom-3 flex flex-col-reverse gap-1',
-                        'md:inset-x-5 md:bottom-5'
+                        'absolute inset-x-0 bottom-0 flex flex-col-reverse gap-1 soft-shade px-3 pt-10 pb-3 [--shade-color:--alpha(var(--color-bg)/90%)] [--shade-start:calc(100%-51px)]',
+                        'md:px-5 md:pb-5'
                     ])
                 }
             >
@@ -91,7 +92,7 @@ export default function EpisodeCard(props: Props) {
                 { meta ? (
                     <>
                         { ' ' }
-                        <span className="truncate text-12 font-medium text-muted">{ meta }</span>
+                        <span className="truncate text-12 font-medium text-text/85">{ meta }</span>
                     </>
                 ) : null }
             </span>

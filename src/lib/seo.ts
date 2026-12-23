@@ -25,7 +25,7 @@ export function seo({ appUrl, title, description, image, url, locale }: Options)
 
     const fullTitle = title ? `${ title } | ${ siteName }` : siteName;
 
-    const src = image ?? (appUrl ? '/og.png' : undefined);
+    const src = image ?? (appUrl ? '/og.jpg' : undefined);
 
     const imageUrl = src ? URL.parse(src, appUrl)?.href : undefined;
 

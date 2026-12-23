@@ -1,6 +1,6 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute, stripSearchParams } from '@tanstack/react-router';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import MediaListPage from '@/components/lists/MediaListPage';
 import { MEDIA_LISTS } from '@/components/lists/mediaLists';
@@ -15,8 +15,8 @@ import { TV_LIST_TYPES, type TvListType, mediaListQueryOptions } from '@/tmdb/li
 // вигляд і тексти — спільні (`MediaListPage`, `MEDIA_LISTS.tv`).
 
 const tvShowsSearch = z.object({
-    type: z.enum(TV_LIST_TYPES).default('airing_today'),
-    page: page.default(1)
+    type: z._default(z.enum(TV_LIST_TYPES), 'airing_today'),
+    page: z._default(page, 1)
 });
 
 const tvShows = (deps: { type: TvListType, page: number }) =>

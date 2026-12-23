@@ -1,6 +1,6 @@
 import { queryOptions } from '@tanstack/react-query';
 import { createServerFn } from '@tanstack/react-start';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import { FRESHNESS } from './freshness';
 import { locale, page } from './input';
@@ -14,7 +14,7 @@ export const SEARCH_TYPES = [ 'multi', 'movie', 'tv', 'person' ] as const;
 export type SearchType = typeof SEARCH_TYPES[ number ];
 
 // Порожній запит після обрізання пробілів відхиляється до звернення в TMDB.
-const query = z.string().trim().min(1);
+const query = z.string().check(z.trim(), z.minLength(1));
 
 export const searchInput = z.object({
     type: z.enum(SEARCH_TYPES),

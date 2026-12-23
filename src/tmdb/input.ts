@@ -1,4 +1,4 @@
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import { LOCALES } from '@/lib/locale';
 
@@ -10,11 +10,11 @@ import { LOCALES } from '@/lib/locale';
 // у відповіді (schemas/cards.ts), тож межа запиту й відповіді не розійдуться.
 export const MAX_PAGE = 500;
 
-export const page = z.int().min(1).max(MAX_PAGE);
+export const page = z.int().check(z.minimum(1), z.maximum(MAX_PAGE));
 
 export const locale = z.enum(LOCALES);
 
-export const id = z.int().positive();
+export const id = z.int().check(z.positive());
 
 // Сезон 0 — «Specials», реальний сезон у TMDB.
-export const seasonNumber = z.int().min(0);
+export const seasonNumber = z.int().check(z.minimum(0));

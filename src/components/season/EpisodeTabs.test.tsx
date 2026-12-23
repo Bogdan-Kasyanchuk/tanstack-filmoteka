@@ -180,7 +180,7 @@ describe('Media', () => {
 
         expect(players).toHaveLength(1);
         expect(players[ 0 ]).toHaveAttribute('title', first!.name);
-        expect(within(secondItem).getByRole('link', { name: `Play ${ second!.name }` })).toBeInTheDocument();
+        expect(within(secondItem).getByRole('link', { name: name => name.startsWith(`Play ${ second!.name } `) })).toBeInTheDocument();
 
         fireEvent.click(tab(/^Overview/));
 

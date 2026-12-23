@@ -17,15 +17,16 @@ type LabelProps = {
 const GAP = 2;
 
 // Назва над зіркою. Зсунута вліво на стільки ж відсотків своєї ширини, на
-// скільки зірка — від лівого краю панелі: тож біля країв вона не обрізається. Тінь
-// відділяє її від сусідніх зірок.
+// скільки зірка — від лівого краю панелі: тож біля країв вона не обрізається. Тло
+// кольору панелі видно лише на сусідніх зірках: там без нього назва не читалася
+// (polish-a11y-perf, D2).
 export function MapLabel(props: LabelProps) {
     const { x, scale } = project(props.star);
     const lift = props.star.radius * scale + HALO + GAP;
 
     return (
         <span
-            className={ cn('absolute w-max truncate text-12 leading-4 font-bold text-text text-shadow-[0_0_4px_var(--color-bg)]', { 'hidden md:block': props.wideOnly }) }
+            className={ cn('absolute box-content w-max truncate rounded-8 bg-bg/70 px-1 py-px text-12 leading-4 font-bold text-text', { 'hidden md:block': props.wideOnly }) }
             style={
                 {
                     ...props.style,
@@ -42,7 +43,7 @@ export function MapLabel(props: LabelProps) {
 export function MapYear(props: { year: number, style?: CSSProperties }) {
     return (
         <span
-            className="absolute -translate-1/2 text-12 leading-4 font-bold text-dim"
+            className="absolute -translate-1/2 text-12 leading-4 font-bold text-muted"
             style={ props.style }
         >
             { props.year }

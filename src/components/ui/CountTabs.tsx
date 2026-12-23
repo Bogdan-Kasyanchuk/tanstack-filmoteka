@@ -22,7 +22,7 @@ type Props<TValue extends string> = {
     onSelect: (value: TValue) => void
 };
 
-const COUNT = 'ml-1 text-12 font-bold text-muted group-disabled:text-dim group-aria-pressed:text-dim';
+const COUNT = 'ml-1 text-12 font-bold text-muted group-disabled:text-dim group-aria-pressed:text-bg/65';
 
 export default function CountTabs<TValue extends string>(props: Props<TValue>) {
     return (

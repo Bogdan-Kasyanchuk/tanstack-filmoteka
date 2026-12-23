@@ -63,7 +63,7 @@ paths:
   `tests/unit/resizeObserver.ts`, `tests/unit/matchMedia.ts`; hero в RTL — фільми з `loadHomeHero` на MSW
   (`vi.mock('@/tmdb/cache.server')`). e2e `tests/e2e/home.spec.ts` — автопрокрутка
   через `page.clock` (пауза після гідратації, далі `runFor`); жести —
-  `home-ring.spec.ts`, місця постерів рахує `posterAt` (`tests/e2e/ring.ts`). На холодному dev-сервері
-  перші тести в Chromium можуть не дочекатися гідратації за 5 с. Опора головної в
+  `home-ring.spec.ts`, місця постерів рахує `posterAt` (`tests/e2e/ring.ts`). Холодний dev-сервер
+  прогріває проєкт `warmup`; з `--no-deps` перші тести можуть не дочекатися гідратації за 5 с. Опора головної в
   інших e2e — `data-testid="home-hero"`. **Playwright WebKit на macOS не
   рендерить `preserve-3d`** — кільце в Safari звіряти вручну.

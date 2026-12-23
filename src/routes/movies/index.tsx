@@ -1,6 +1,6 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute, stripSearchParams } from '@tanstack/react-router';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import MediaListPage from '@/components/lists/MediaListPage';
 import { MEDIA_LISTS } from '@/components/lists/mediaLists';
@@ -12,8 +12,8 @@ import { page } from '@/tmdb/input';
 import { MOVIE_LIST_TYPES, type MovieListType, mediaListQueryOptions } from '@/tmdb/lists';
 
 const moviesSearch = z.object({
-    type: z.enum(MOVIE_LIST_TYPES).default('now_playing'),
-    page: page.default(1)
+    type: z._default(z.enum(MOVIE_LIST_TYPES), 'now_playing'),
+    page: z._default(page, 1)
 });
 
 const movies = (deps: { type: MovieListType, page: number }) =>

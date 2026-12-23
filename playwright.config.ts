@@ -3,7 +3,8 @@ import { defineConfig, devices } from '@playwright/test';
 const PORT = 3000;
 const TMDB_MOCK_PORT = 3101;
 // Тести продакшн-збірки: самі запускають `vite build`, браузер їм не потрібен.
-const BUILD_TESTS = 'secrets.spec.ts';
+const BUILD_TESTS = [ 'secrets.spec.ts', 'budget.spec.ts' ];
+const WARMUP = 'warmup.setup.ts';
 
 export default defineConfig({
     testDir: './tests/e2e',
@@ -17,18 +18,28 @@ export default defineConfig({
     },
     projects: [
         {
+            // Перед рештою: перші тести на холодному dev-сервері чекали б
+            // гідратації довше за межу `expect` (polish-a11y-perf, D10).
+            name: 'warmup',
+            testMatch: WARMUP,
+            use: { ...devices[ 'Desktop Chrome' ] }
+        },
+        {
             name: 'chromium',
             testIgnore: BUILD_TESTS,
+            dependencies: [ 'warmup' ],
             use: { ...devices[ 'Desktop Chrome' ] }
         },
         {
             name: 'webkit',
             testIgnore: BUILD_TESTS,
+            dependencies: [ 'warmup' ],
             use: { ...devices[ 'Desktop Safari' ] }
         },
         {
             name: 'mobile',
             testIgnore: BUILD_TESTS,
+            dependencies: [ 'warmup' ],
             use: {
                 ...devices[ 'Desktop Chrome' ],
                 viewport: { width: 390, height: 844 },
@@ -41,6 +52,9 @@ export default defineConfig({
             // перезавантажує відкриті сторінки — паралельні тести падали б.
             name: 'build',
             testMatch: BUILD_TESTS,
+            // Кожен файл сам переписує `dist/client`.
+            workers: 1,
+            fullyParallel: false,
             dependencies: [ 'chromium', 'webkit', 'mobile' ]
         }
     ],

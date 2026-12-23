@@ -39,7 +39,7 @@ export default function StatTile(props: Props) {
                     { props.value }
                 </span>
                 { ' ' }
-                <span className="text-12 font-semibold whitespace-nowrap text-muted">{ props.label }</span>
+                <span className="text-12 font-semibold whitespace-nowrap text-text/80">{ props.label }</span>
             </div>
         </div>
     );

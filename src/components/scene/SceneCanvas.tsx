@@ -1,11 +1,12 @@
 import { PerformanceMonitor } from '@react-three/drei';
-import { Canvas, type CanvasProps, useFrame, useThree } from '@react-three/fiber';
+import { useFrame, useThree } from '@react-three/fiber';
 import { Suspense, useEffect, useLayoutEffect, useRef } from 'react';
 
+import CanvasRoot, { type CanvasRootProps } from './CanvasRoot';
 import { useScene } from './sceneContext';
 
-// Спільне для всіх сцен задає обгортка; решту (`camera`, `shadows`) — сцена.
-type Props = Omit<CanvasProps, 'dpr' | 'fallback' | 'flat' | 'frameloop'> & {
+// Спільне для всіх сцен задає обгортка; решту (`camera`, `gl`) — сцена.
+type Props = Omit<CanvasRootProps, 'dpr' | 'flat' | 'frameloop'> & {
     // Повернути плоску версію, якщо пристрій не встигає малювати. Вимикає лише
     // опора e2e (`HelloPosterScene`).
     watchFrameRate?: boolean
@@ -72,7 +73,7 @@ function ContextLoss() {
     return null;
 }
 
-// `<Canvas>` з нашими значеннями (r3f-foundation, D5, D7).
+// `CanvasRoot` з нашими значеннями (r3f-foundation, D5, D7).
 //
 // - `flat` — без tone mapping: постер має ті самі кольори, що в розмітці.
 // - `dpr` до 1.5: на екранах 2–3× різниці майже не видно, а пікселів удвічі–
@@ -80,15 +81,14 @@ function ContextLoss() {
 // - Частота кадрів: 8 замірів, і якщо понад 75 % повільні — `onFail`. Лише
 //   коли сцена справді рухається: під `demand` кадрів мало за задумом. Після
 //   паузи монтується заново, тож час у прихованій вкладці в замір не входить.
-// - Помилки текстур і самого WebGL `<Canvas>` прокидає назовні — їх ловить
-//   межа в `Scene`. Його власний `fallback` не годиться: fiber кладе його
-//   всередину `<canvas>`.
+// - Помилки текстур і самого WebGL `CanvasRoot` прокидає назовні — їх ловить
+//   межа в `Scene`.
 export default function SceneCanvas(props: Props) {
     const { frameloop, onFail } = useScene();
     const { watchFrameRate = true, children, ...canvas } = props;
 
     return (
-        <Canvas
+        <CanvasRoot
             { ...canvas }
             dpr={ [ 1, 1.5 ] }
             frameloop={ frameloop }
@@ -107,6 +107,6 @@ export default function SceneCanvas(props: Props) {
                 { children }
                 <FirstFrame />
             </Suspense>
-        </Canvas>
+        </CanvasRoot>
     );
 }

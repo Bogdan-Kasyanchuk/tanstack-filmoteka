@@ -58,8 +58,8 @@ describe('seo', () => {
         expect(contentOf(seo({ appUrl }), 'og:type')).toBe('website');
     });
 
-    test('default og:image is the absolute /og.png on the app origin', () => {
-        expect(contentOf(seo({ appUrl }), 'og:image')).toBe('https://filmoteka.test/og.png');
+    test('default og:image is the absolute /og.jpg on the app origin', () => {
+        expect(contentOf(seo({ appUrl }), 'og:image')).toBe('https://filmoteka.test/og.jpg');
     });
 
     test('custom image path is made absolute too', () => {
@@ -88,7 +88,7 @@ describe('seo', () => {
     });
 
     test('trailing slash in appUrl does not double the slash', () => {
-        expect(contentOf(seo({ appUrl: `${ appUrl }/` }), 'og:image')).toBe('https://filmoteka.test/og.png');
+        expect(contentOf(seo({ appUrl: `${ appUrl }/` }), 'og:image')).toBe('https://filmoteka.test/og.jpg');
     });
 
     test('twitter card is a large image', () => {

@@ -1,5 +1,5 @@
 import { Outlet, createFileRoute, stripSearchParams, useChildMatches } from '@tanstack/react-router';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import SearchControls from '@/components/search/SearchControls';
 import { toText } from '@/components/search/searchQuery';
@@ -18,10 +18,10 @@ import { SEARCH_TYPES } from '@/tmdb/search';
 
 // Короткий запит — не помилка адреси: сторінка покаже стан без запиту.
 const searchSearch = z.object({
-    query: z.preprocess(toText, z.string().trim()).default(''),
-    type: z.enum(SEARCH_TYPES).default('multi'),
-    adult: z.boolean().default(false),
-    page: page.default(1)
+    query: z._default(z.pipe(z.transform(toText), z.string().check(z.trim())), ''),
+    type: z._default(z.enum(SEARCH_TYPES), 'multi'),
+    adult: z._default(z.boolean(), false),
+    page: z._default(page, 1)
 });
 
 export const Route = createFileRoute('/search')({

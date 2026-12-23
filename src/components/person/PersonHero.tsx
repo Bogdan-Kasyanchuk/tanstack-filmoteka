@@ -76,6 +76,7 @@ export default function PersonHero(props: Props) {
                         { label: m.nav_people(), to: '/people' },
                         { label: person.name }
                     ] }
+                    overImage
                 />
                 <div
                     className={
