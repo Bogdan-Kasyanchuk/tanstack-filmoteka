@@ -16,8 +16,8 @@ export const SceneContext = createContext<SceneContextValue | null>(null);
 
 SceneContext.displayName = 'SceneContext';
 
-// Що `<Scene>` каже сцені (r3f-foundation, D1). Працює і всередині `<Canvas>`:
-// fiber прокидає контексти сторінки у своє дерево.
+// Що `<Scene>` каже сцені (r3f-foundation, D1). Працює і всередині полотна:
+// `CanvasRoot` передає цей контекст у дерево fiber (решту контекстів сторінки — ні).
 export function useScene() {
     const scene = useContext(SceneContext);
 

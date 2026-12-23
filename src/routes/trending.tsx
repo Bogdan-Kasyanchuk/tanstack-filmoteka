@@ -1,6 +1,6 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute, stripSearchParams } from '@tanstack/react-router';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import { TRENDING_LISTS } from '@/components/lists/trendingLists';
 import TrendingPage from '@/components/lists/TrendingPage';
@@ -18,9 +18,9 @@ import { TRENDING_TIMES, TRENDING_TYPES, type TrendingTime, type TrendingType, t
 // самим входом (`day`, `all`, 1) — запис кешу один.
 
 const trendingSearch = z.object({
-    time: z.enum(TRENDING_TIMES).default(TRENDING_LISTS.defaultTime),
-    type: z.enum(TRENDING_TYPES).default(TRENDING_LISTS.defaultType),
-    page: page.default(1)
+    time: z._default(z.enum(TRENDING_TIMES), TRENDING_LISTS.defaultTime),
+    type: z._default(z.enum(TRENDING_TYPES), TRENDING_LISTS.defaultType),
+    page: z._default(page, 1)
 });
 
 const trending = (deps: { time: TrendingTime, type: TrendingType, page: number }) =>

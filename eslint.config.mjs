@@ -13,7 +13,7 @@ import globals from 'globals';
 import tsEslint from 'typescript-eslint';
 
 // Назва файлу — межа бандла (r3f-foundation, D1): three.js імпортують лише
-// `*Scene.tsx`, `SceneCanvas.tsx`, `roundedPlane.ts` і їхні тести, решта
+// `*Scene.tsx`, файли полотна в `src/components/scene/` і їхні тести, решта
 // потрапляє в спільні чанки. `Scene.tsx` під маску теж підпадає, але це
 // DOM-половина без three.js.
 const SCENE_FILES = [
@@ -21,6 +21,10 @@ const SCENE_FILES = [
     '**/*Scene.test.tsx',
     '**/SceneCanvas.tsx',
     '**/SceneCanvas.test.tsx',
+    '**/scene/CanvasRoot.tsx',
+    '**/scene/CanvasRoot.test.tsx',
+    '**/scene/catalogue.ts',
+    '**/scene/catalogue.test.ts',
     '**/scene/roundedPlane.ts',
     '**/scene/roundedPlane.test.ts',
     // Звіряє CSS-числа рамок з камерою three.js; сам `reelLayout.ts` — без нього.
@@ -32,17 +36,42 @@ const DOM_SCENE_FILES = [
     '**/Scene.test.tsx'
 ];
 
+const THREE_PATTERN = {
+    group: [ 'three', 'three/*', '@react-three/*' ],
+    allowTypeImports: true,
+    message: 'three.js — лише у файлах сцен (список — SCENE_FILES у eslint.config.mjs): інакше він потрапить у спільний бандл.'
+};
+
 const noThree = {
     '@typescript-eslint/no-restricted-imports': [
         'error',
         {
-            patterns: [
+            patterns: [ THREE_PATTERN ]
+        }
+    ]
+};
+
+// Повний zod лишається на сервері: схеми відповідей TMDB, env, `fetchTmdb`.
+// Решта потрапляє в браузер, і один його імпорт повернув би у спільний код
+// ~17 KB gzip (polish-a11y-perf, D7).
+const SERVER_ZOD_FILES = [
+    'src/tmdb/schemas/**',
+    '**/*.server.ts',
+    '**/*.test.{ts,tsx}'
+];
+
+const noThreeNoZod = {
+    '@typescript-eslint/no-restricted-imports': [
+        'error',
+        {
+            paths: [
                 {
-                    group: [ 'three', 'three/*', '@react-three/*' ],
+                    name: 'zod',
                     allowTypeImports: true,
-                    message: 'three.js — лише у файлах сцен (*Scene.tsx, SceneCanvas.tsx, roundedPlane.ts): інакше він потрапить у спільний бандл.'
+                    message: 'У браузері — `import * as z from \'zod/mini\'`: повний zod утричі важчий.'
                 }
-            ]
+            ],
+            patterns: [ THREE_PATTERN ]
         }
     ]
 };
@@ -479,6 +508,16 @@ const eslintConfig = defineConfig([
         ignores: SCENE_FILES,
 
         rules: noThree
+    },
+
+    {
+        files: [
+            'src/**/*.{ts,tsx}'
+        ],
+
+        ignores: [ ...SCENE_FILES, ...SERVER_ZOD_FILES ],
+
+        rules: noThreeNoZod
     },
 
     {

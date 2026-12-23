@@ -1,6 +1,6 @@
 import { queryOptions } from '@tanstack/react-query';
 import { createServerFn } from '@tanstack/react-start';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import { FRESHNESS } from './freshness';
 import { id, locale, seasonNumber } from './input';
@@ -27,7 +27,7 @@ export const seasonQueryOptions = (input: SeasonInput) => queryOptions({
 export const episodeInput = z.object({
     id,
     season: seasonNumber,
-    episode: z.int().positive(),
+    episode: z.int().check(z.positive()),
     locale
 });
 

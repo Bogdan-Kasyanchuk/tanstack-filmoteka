@@ -640,7 +640,7 @@ export default function LostReelScene(props: LostReelSceneProps) {
             <SceneCanvas
                 // Плівку обрізано краями контейнера (`clippingPlanes`).
                 gl={ { localClippingEnabled: true } }
-                resize={ { debounce: 200 } }
+                resizeDelay={ 200 }
                 className="select-none"
             >
                 <ReelWorld

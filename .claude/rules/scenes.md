@@ -25,9 +25,15 @@ paths:
   `3d-home-poster-ring`, D10).
 - **Дві половини** (D1): `Scene` — DOM, без three.js (плоска версія, умови, межа
   помилок); `XScene.tsx` — окремий чанк із `SceneCanvas` і мешами. three.js і
-  `@react-three/*` імпортують лише `*Scene.tsx`, `SceneCanvas.tsx` і `roundedPlane.ts`
-  (площина постера із заокругленням) — решті
-  забороняє ESLint (`import type` можна). `Scene.tsx` під забороною теж.
+  `@react-three/*` імпортують лише `*Scene.tsx` і файли полотна: `SceneCanvas.tsx`,
+  `CanvasRoot.tsx`, `catalogue.ts`, `roundedPlane.ts` (площина постера із
+  заокругленням) — решті забороняє ESLint (`import type` можна). `Scene.tsx` під забороною теж.
+- **`CanvasRoot` замість `<Canvas>`** (`polish-a11y-perf`, D6): `<Canvas>` реєструє
+  весь three.js, це +43 KB gzip на кожній сцені. Класи для тегів — у
+  `catalogue.ts`: **новий тег (`<torusGeometry>`) — новий рядок там**, забутий
+  ловить `catalogue.test.ts`. Клас, який рендерить сам drei чи rapier, тест не
+  бачить — сцена тихо стане плоскою, і впаде лише `expectScene` в e2e.
+  Контекстів сторінки в дереві fiber немає, крім `SceneContext`.
 - **Додати сцену:**
   1. `XScene.tsx`: `<SceneCanvas camera={ … }>` з мешами; `dpr`, `flat` і
      `frameloop` уже задані. Меші — окремим експортом, щоб тестувати без WebGL;
@@ -83,8 +89,8 @@ paths:
 - **Кліки** — `onClick` на групі, з `event.stopPropagation()`: промінь дістає всі
   меші на своєму шляху. Перетягування — події DOM на `<div>` полотна
   (`SceneCanvas` передає їх): `pointercancel` до мешів не доходить.
-- **Полотно всередині `scale-*`** — `resize={ { offsetSize: true } }`, інакше fiber
-  зменшить його вдруге.
+- **Розмір полотна** — `offsetWidth` / `offsetHeight`, тож `scale-*` навколо нього не
+  заважає. `resizeDelay` — для сцени, яку зміна розміру починає спочатку (`LostReel`).
 - **`SpotLight`** світить у свій `target`, і той мусить бути в сцені
   (`<primitive object>`). `decay={ 0 }` — яскравість не залежить від відстані.
 - **Кольори теми** для three.js — `sceneColors.ts`.
@@ -93,8 +99,8 @@ paths:
   відмовляє.
 - **Розмір** плоскої версії й мешів має збігатися: у `HelloPosterScene` постер —
   80% місця (`POSTER_SHARE`), решта — запас, щоб повернутий бокс не обрізало.
-- **Бюджет:** чанк 3D ≤ 280 KB gzip (карта кар'єри — 261); 404 з фізикою — свій,
-  ≤ 1.15 MB (зараз 1.04).
+- **Бюджет** (gzip, понад код сторінки): карта кар'єри ≤ 225 KB (зараз 211), 404 з
+  фізикою ≤ 1040 (1018). Стереже `tests/e2e/budget.spec.ts`.
 - **Тести:** чисті функції — Vitest; меші — `@react-three/test-renderer` із
   замоканим `useTexture`; `Scene` — RTL з підробленою сценою. e2e: Chromium у
   Playwright малює WebGL процесором, тож сам показує плоску версію; для сцени —

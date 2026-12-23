@@ -1,6 +1,6 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute, stripSearchParams } from '@tanstack/react-router';
-import { z } from 'zod';
+import * as z from 'zod/mini';
 
 import CardGrid from '@/components/cards/CardGrid';
 import { FIRST_ROW } from '@/components/cards/grid';
@@ -19,7 +19,7 @@ import { peopleListQueryOptions } from '@/tmdb/lists';
 // у search лише `page`. Невідомі ключі (`?type=popular`) схема викидає.
 
 const peopleSearch = z.object({
-    page: page.default(1)
+    page: z._default(page, 1)
 });
 
 const people = (deps: { page: number }) => peopleListQueryOptions({ ...deps, locale: getLocale() });

@@ -16,7 +16,7 @@ paths:
 - **Роут** `src/routes/tv-shows/$id_.season.$season.tsx` (його писав
   користувач): невкладений (`$id_`), `params` — `parseId` / `parseSeason`
   (сезон 0 — Specials, ведучі нулі — 404). `?episode` — **стан модалки**, а не
-  фільтр: `z.int().positive().optional()` без значення за замовчуванням +
+  фільтр: `z.optional(z.int().check(z.positive()))` без значення за замовчуванням +
   `notFoundOnInvalidSearch`; `loaderDeps: { episode }`; `loader` — паралельно
   сезон і (якщо є) епізод через `seasonQueries(id, season, episode?)`.
   Невідомий епізод — 404 від самого запиту. `head` — «<епізод> — <шоу>:
@@ -31,7 +31,9 @@ paths:
 - **Вигляд:** `SeasonPage` = `SeasonHero` → `EpisodeGrid` (`EpisodeCard`, перші
   `EPISODE_FIRST_ROW` = 4 з `priority`) → `EpisodeDialog`, лише коли
   `episode` є (без нього `<dialog>` у DOM немає). Поточна картка —
-  `data-current`.
+  `data-current`. Затемнення картки — у блока тексту (`soft-shade`, `pt-10` і
+  `--shade-start` від його верху), а не в картки: дворядкова назва росте разом зі
+  своїм фоном. Стереже `contrast.spec.ts`.
 - **Нахил постера** — як на деталях: `data-tilt-area` на `<section>` у
   `SeasonHero`, правила — `page-details.md`.
 - **`EpisodeDialog`** — `Modal size="tall"`; стрілки — `IconLink` зі

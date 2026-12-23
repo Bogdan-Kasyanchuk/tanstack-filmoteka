@@ -83,6 +83,7 @@ export default function SeasonHero(props: Props) {
                         { label: season.show.title, to: '/tv-shows/$id', params: { id: season.show.id } },
                         { label: title }
                     ] }
+                    overImage
                 />
                 <div
                     className={
@@ -187,7 +188,7 @@ export default function SeasonHero(props: Props) {
                                     mdLines={ 9 }
                                     className={
                                         cn([
-                                            'text-14 leading-[1.6] text-muted',
+                                            'text-14 leading-[1.6] text-text/80',
                                             'md:text-16'
                                         ])
                                     }

@@ -330,8 +330,6 @@ type Props = Pick<RingPostersProps, 'items' | 'position' | 'onMove' | 'onOpen' |
 // - Стан — зовні, у `useHeroCarousel`: сцена читає `position` і просить кроки.
 // - Перетягування — події DOM на `<div>` полотна, а не мешів: fiber не передає
 //   мешам `pointercancel`. `touch-pan-y` лишає браузеру вертикальну прокрутку.
-// - `offsetSize`: від `md` блок кільця зменшено (`scale-95`), а fiber типово міряє
-//   вже зменшене полотно й зменшив би його вдруге.
 export default function PosterRingScene(props: Props) {
     const size = useMediaQuery(`(min-width: ${ breakpoints.md }px)`) ? RING_DESKTOP : RING_MOBILE;
     const drag = useRingDrag({
@@ -343,7 +341,6 @@ export default function PosterRingScene(props: Props) {
     return (
         <SceneCanvas
             { ...drag.handlers }
-            resize={ { offsetSize: true } }
             className={ cn('touch-pan-y touch-pinch-zoom select-none', { 'cursor-grabbing': drag.dragging }) }
         >
             <RingCamera perspective={ size.perspective } />

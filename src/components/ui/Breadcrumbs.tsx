@@ -13,7 +13,9 @@ export type Crumb = {
 type Props = {
     // Рівні після «Home»: головна в крихтах є завжди, тож її не передають.
     // Останній — поточна сторінка, без посилання.
-    items: Crumb[]
+    items: Crumb[],
+    // Крихти поверх бекдропа (hero): `muted` на світлому кадрі не читається.
+    overImage?: boolean
 };
 
 // Хлібні крихти (spec ui-kit «Page heading», D8). Сірі дошки `#b4b4c0` /
@@ -31,7 +33,8 @@ export default function Breadcrumbs(props: Props) {
             <ol
                 className={
                     cn([
-                        '-mx-5 -my-1 flex items-center gap-2 overflow-x-auto scrollbar-none px-5 py-1 text-14 leading-4 font-semibold whitespace-nowrap text-muted edge-fade',
+                        '-mx-5 -my-1 flex items-center gap-2 overflow-x-auto scrollbar-none px-5 py-1 text-14 leading-4 font-semibold whitespace-nowrap edge-fade',
+                        props.overImage ? 'text-text/80' : 'text-muted',
                         'md:mx-0 md:my-0 md:flex-wrap md:overflow-visible md:px-0 md:py-0 md:text-16 md:leading-5 md:whitespace-normal md:mask-none'
                     ])
                 }

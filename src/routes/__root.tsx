@@ -6,8 +6,11 @@ import ErrorPage from '@/components/shell/ErrorPage';
 import Footer from '@/components/shell/Footer';
 import Header from '@/components/shell/Header';
 import NotFoundPage from '@/components/shell/NotFoundPage';
+import RouteAnnouncer from '@/components/shell/RouteAnnouncer';
 import ScrollToTop from '@/components/shell/ScrollToTop';
+import SkipLink from '@/components/shell/SkipLink';
 import TabBar from '@/components/shell/TabBar';
+import { CONTENT_ID, TOP_ID } from '@/components/shell/topAnchor';
 import TopSentinel from '@/components/shell/TopSentinel';
 import { getAppUrl } from '@/lib/appUrl';
 import { seo } from '@/lib/seo';
@@ -144,15 +147,23 @@ function RootDocument(props: Props) {
             </head>
 
             <body className="flex min-h-dvh flex-col">
-                { /* Ціль «нагору»: фокус сюди — наступний Tab іде з початку документа. */ }
+                { /* Ціль «нагору» й переходу між сторінками (`RouteAnnouncer`): фокус
+                    сюди — наступний Tab іде з початку документа, на `SkipLink`. */ }
                 <div
-                    id="top"
+                    id={ TOP_ID }
                     tabIndex={ -1 }
                     className="outline-none"
                 />
+                <SkipLink />
+                <RouteAnnouncer />
                 <TopSentinel />
                 <Header />
-                <main className="flex-1">
+                { /* `tabIndex` — щоб перехід до якоря «Skip to content» переніс і фокус. */ }
+                <main
+                    id={ CONTENT_ID }
+                    tabIndex={ -1 }
+                    className="flex-1 outline-none"
+                >
                     { props.children }
                 </main>
                 <Footer />

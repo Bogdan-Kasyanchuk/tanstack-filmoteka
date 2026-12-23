@@ -34,6 +34,9 @@ function thumbnail(key: string, name: 'mqdefault' | 'hqdefault') {
 // гідратації звичайний клік відкриває програвач на сторінці (`onOpen`), а
 // Ctrl/Cmd-клік і середня кнопка лишаються браузеру. Скриптів і iframe
 // YouTube до відкриття немає — лише кадр.
+//
+// Доступне ім'я — вміст: «Play», назва й підпис. `aria-label` сховав би підпис, і
+// голосом за видимим текстом прев'ю було б не викликати (polish-a11y-perf, D3).
 export default function VideoPreview(props: Props) {
     const hydrated = useHydrated();
     const locale = getLocale();
@@ -46,6 +49,7 @@ export default function VideoPreview(props: Props) {
     const caption = (
         <span className="flex min-w-0 flex-col gap-0.5">
             <span className="line-clamp-2 text-16 leading-[1.3] font-bold wrap-anywhere">{ props.video.name }</span>
+            { ' ' }
             <span className="truncate text-12 font-medium text-muted">{ meta }</span>
         </span>
     );
@@ -69,7 +73,6 @@ export default function VideoPreview(props: Props) {
             href={ `https://www.youtube.com/watch?v=${ props.video.key }` }
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={ m.a11y_play_video({ name: props.video.name }) }
             className="group flex min-w-0 flex-1 flex-col gap-2 rounded-12 text-text focus-visible:outline-offset-4"
             onClick={
                 onOpen ? (event => {
@@ -95,7 +98,9 @@ export default function VideoPreview(props: Props) {
                 <span className="absolute inset-0 m-auto flex size-15 items-center justify-center rounded-full border border-white/22 bg-bg/60 text-white backdrop-blur-sm transition group-hover:scale-108 group-hover:border-lamp group-hover:bg-lamp group-hover:text-lamp-ink">
                     <Play size={ 36 } />
                 </span>
+                <span className="sr-only">{ m.a11y_play_video() }</span>
             </span>
+            { ' ' }
             { caption }
         </a>
     );

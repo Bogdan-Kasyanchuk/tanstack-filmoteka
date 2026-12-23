@@ -65,7 +65,7 @@ export default function SimilarTitleCard(props: Props) {
                     </span>
                     <span
                         aria-hidden="true"
-                        className="absolute inset-0 -z-10 bg-linear-to-r from-bg/85 to-bg/35 transition group-hover:from-bg/75 group-hover:to-bg/20"
+                        className="absolute inset-0 -z-10 bg-linear-to-r from-bg/85 to-bg/60 transition group-hover:from-bg/80 group-hover:to-bg/50"
                     />
                 </>
             ) : null }
@@ -188,7 +188,7 @@ export default function SimilarTitleCard(props: Props) {
                             <span
                                 className={
                                     cn([
-                                        'text-12 font-medium text-muted',
+                                        'text-12 font-medium text-text/80',
                                         'md:text-14'
                                     ])
                                 }

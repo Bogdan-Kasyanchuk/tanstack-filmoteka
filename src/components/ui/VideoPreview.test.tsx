@@ -22,7 +22,11 @@ describe('VideoPreview', () => {
             sizes="302px"
         />);
 
-        const link = screen.getByRole('link', { name: 'Play Fight Club | #TBT Trailer | 20th Century FOX' });
+        // Ім'я — дія й весь видимий підпис (spec accessibility «Accessible name
+        // contains the visible label»).
+        const link = screen.getByRole('link', {
+            name: 'Play Fight Club | #TBT Trailer | 20th Century FOX Trailer · YouTube · October 15, 2019'
+        });
         const image = link.querySelector('img')!;
 
         expect(link).toHaveAttribute('href', 'https://www.youtube.com/watch?v=dfeUzm6KF4g');
