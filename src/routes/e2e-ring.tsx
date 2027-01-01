@@ -1,5 +1,6 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';
+import { createClientOnlyFn } from '@tanstack/react-start';
 import { lazy, useRef, useState } from 'react';
 
 import HeroControls from '@/components/home/HeroControls';
@@ -10,7 +11,7 @@ import cn from '@/lib/cn';
 import { getLocale } from '@/paraglide/runtime';
 import { homeHeroQueryOptions } from '@/tmdb/lists';
 
-const LazyPosterRingScene = lazy(() => import('@/components/home/PosterRingScene'));
+const LazyPosterRingScene = lazy(createClientOnlyFn(() => import('@/components/home/PosterRingScene')));
 
 const hero = () => homeHeroQueryOptions({ locale: getLocale() });
 

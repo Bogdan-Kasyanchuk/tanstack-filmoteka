@@ -13,7 +13,7 @@ import { sceneSupport } from './sceneSupport';
 type Props = {
     // Плоска версія: повноцінний вміст місця, є в HTML сервера.
     fallback: ReactNode,
-    // Сцена з `lazy(() => import('./XScene'))`.
+    // Сцена з `lazy(createClientOnlyFn(() => import('./XScene')))`.
     children: ReactNode,
     // Розмір місця задає сторінка — від сцени він не залежить.
     className?: string,
@@ -42,7 +42,7 @@ const renderNothing = () => null;
 // DOM-половина, без three.js: показує плоску версію, вирішує, чи й коли
 // вантажити сцену, і повертає плоску версію за будь-якої відмови.
 //
-//   const LazyRingScene = lazy(() => import('./RingScene'));
+//   const LazyRingScene = lazy(createClientOnlyFn(() => import('./RingScene')));
 //
 //   <Scene fallback={ <PosterRing … /> }><LazyRingScene … /></Scene>
 export default function Scene(props: Props) {

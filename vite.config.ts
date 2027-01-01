@@ -58,7 +58,17 @@ export default defineConfig(({ command }) => ({
             // Обидві розкладки — файли з `.d.ts`, тож tsc і ESLint їх бачать.
             outputStructure: command === 'serve' ? 'locale-modules' : paraglideOptions.outputStructure
         }),
-        tanstackStart(),
+        tanstackStart({
+            // three.js — лише в браузері. Netlify склеює серверну збірку в один
+            // файл, і код лінивих сцен виконується на старті функції, а
+            // `three.cjs` робить require(esm), вимкнений в AWS Lambda: падав
+            // увесь сайт. Сцена без `createClientOnlyFn` валить `yarn build`.
+            importProtection: {
+                server: {
+                    specifiers: [ /^three(\/|$)/, /^@react-three\// ]
+                }
+            }
+        }),
         viteReact(),
         babel({
             presets: [

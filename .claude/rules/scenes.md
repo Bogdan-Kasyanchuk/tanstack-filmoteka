@@ -37,8 +37,13 @@ paths:
 - **Додати сцену:**
   1. `XScene.tsx`: `<SceneCanvas camera={ … }>` з мешами; `dpr`, `flat` і
      `frameloop` уже задані. Меші — окремим експортом, щоб тестувати без WebGL;
-  2. на сторінці — `const LazyXScene = lazy(() => import('./XScene'))` і
+  2. на сторінці — `const LazyXScene = lazy(createClientOnlyFn(() => import('./XScene')))` і
      `<Scene fallback={ <Плоска /> } className="розмір"><LazyXScene … /></Scene>`.
+
+  `createClientOnlyFn` (`@tanstack/react-start`) вирізає сцену із серверної
+  збірки. Без нього Netlify склеїв би three.js у функцію, і вона падала б на
+  старті (`ERR_REQUIRE_ESM`) на кожній сторінці. Забутий ловить `yarn build`:
+  `importProtection.server` у `vite.config.ts`.
 
   Коли вантажити, пауза й відмови — справа `Scene`, автор сцени їх не пише.
   Кнопки керування — на сторінці поруч, не на полотні (воно `aria-hidden`), і не

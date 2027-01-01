@@ -1,4 +1,5 @@
 import { useNavigate } from '@tanstack/react-router';
+import { createClientOnlyFn } from '@tanstack/react-start';
 import { type ReactNode, lazy, useState } from 'react';
 
 import Scene from '@/components/scene/Scene';
@@ -11,7 +12,7 @@ import CareerMapFlat from './CareerMapFlat';
 import { careerMap } from './careerMapLayout';
 import type { Credit, CreditGroup } from './filmographyGroups';
 
-const LazyCareerMapScene = lazy(() => import('./CareerMapScene'));
+const LazyCareerMapScene = lazy(createClientOnlyFn(() => import('./CareerMapScene')));
 
 type Props = {
     // Усі відділи людини, у порядку списків.

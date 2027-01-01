@@ -1,3 +1,4 @@
+import { createClientOnlyFn } from '@tanstack/react-start';
 import { lazy, useRef, useState } from 'react';
 
 import Scene from '@/components/scene/Scene';
@@ -6,7 +7,7 @@ import { useReducedMotion } from '@/lib/hooks/useReducedMotion';
 import ReelBackdrop from './ReelBackdrop';
 import type { ReelKind } from './reelLayout';
 
-const LazyLostReelScene = lazy(() => import('./LostReelScene'));
+const LazyLostReelScene = lazy(createClientOnlyFn(() => import('./LostReelScene')));
 
 // Декор 404 (3d-404-lost-reel; spec app-shell «Falling posters on the not-found
 // page»): плоска версія, а де пристрій тягне 3D — постери, що падають.

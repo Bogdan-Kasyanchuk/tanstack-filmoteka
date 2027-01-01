@@ -1,5 +1,6 @@
 import { useSuspenseQuery } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';
+import { createClientOnlyFn } from '@tanstack/react-start';
 import { lazy } from 'react';
 
 import Scene from '@/components/scene/Scene';
@@ -7,7 +8,7 @@ import TmdbImage from '@/components/ui/TmdbImage';
 import { getLocale } from '@/paraglide/runtime';
 import { mediaDetailsQueryOptions } from '@/tmdb/media';
 
-const LazyHelloPosterScene = lazy(() => import('@/components/scene/HelloPosterScene'));
+const LazyHelloPosterScene = lazy(createClientOnlyFn(() => import('@/components/scene/HelloPosterScene')));
 
 const movie = () => mediaDetailsQueryOptions({ media: 'movie', id: 550, locale: getLocale() });
 
